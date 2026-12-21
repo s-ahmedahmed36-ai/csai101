@@ -1,0 +1,691 @@
+{
+ "id": "02",
+ "n": 2,
+ "title_ar": "Selection and Looping",
+ "title_en": "",
+ "subtitle_ar": "From the first decision a program makes to the first loop that repeats the work. Explained in slide order, with the same code the lecture uses.",
+ "pdf": "assets/pdf/lectures/L02.pdf",
+ "stats": {
+  "slides": 24,
+  "parts": 5,
+  "terms": 32,
+  "minutes": 42
+ },
+ "outcomes": [
+  "Read a word problem and pull out three things before writing any code: the input and its range, the output, and the relationship between them.",
+  "Write if / else correctly: the condition, the colon, and the body indented by the same amount every time.",
+  "Tell the difference between a statement inside else and a statement after it, knowing indentation is what decides.",
+  "Use relational and logical operators (>, <, ==, !=, and, or, not) to write one compound condition.",
+  "Read range(start, stop, step), say how many times the loop runs, and give the counter's first and last value.",
+  "Write loop programs: the sum 1..N, a factorial, the average of the positive inputs, and the sum of only the even ones."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "From problem to program",
+   "title_en": "",
+   "range": "1–5",
+   "summary_en": "This part is not about Python, it is about what comes before Python. The lecture starts at step zero: read the problem, pull out the input, the output and the relationship between them, write the steps as an algorithm, turn each step into a line of code, then test the result against a number you already know. A program is not written in one shot: it is written, run, and compared. Get this order right and every program in the rest of the lecture is the same four steps at a bigger size.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 02: Selection and Looping",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The second lecture: selection and looping. Selection means the program picks one of two paths; looping means it repeats the same work a number of times.",
+       "why": "Every program from lecture 1 was a straight line: line after line, no choices. From here a program can react to the data it is given.",
+       "example": "A program that prints the larger of two numbers is selection. The same program run five times is looping.",
+       "trap": "These two names come back in every later lecture, so do not memorise them as vocabulary: you will use them every time you write a program."
+      },
+      {
+       "type": "term",
+       "t": "Selection",
+       "d": "Selection: the program runs one block when a condition is true and another when it is false. In Python it is written with if / else."
+      },
+      {
+       "type": "term",
+       "t": "Looping",
+       "d": "Looping: a block of code runs more than once without being written more than once. In this lecture it is written with for."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: a quick review, then program control, then if-else with its relational and logical operators, and finally the for loop.",
+       "why": "The order is deliberate: decision first, repetition second, because a loop usually contains a decision. Reverse it and the loop gets hard.",
+       "example": "Summing only the positive inputs: the loop runs, and inside it an if asks whether the number is positive.",
+       "trap": "The 'logical expressions' line is what becomes the exam question 'write the condition', so do not skim it."
+      },
+      {
+       "type": "term",
+       "t": "Program control",
+       "d": "Program control: the program's ability to skip statements or repeat them, based on the data."
+      },
+      {
+       "type": "term",
+       "t": "if-else statement",
+       "d": "Python's decision statement: if with a condition, else for everything else."
+      },
+      {
+       "type": "term",
+       "t": "for loop",
+       "d": "A loop that runs a fixed number of times, using a counter that walks over the values of a range."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "How to write a software program?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Four steps: (1) read the problem and pin down the input and its range, the output, and the relationship between them; (2) write your thoughts as ordered steps, the algorithm; (3) turn the steps into code, the program; (4) test it and compare the result with one you worked out by hand.",
+       "why": "Because the most common mistake is starting with code. With no written steps there is nothing to compare against when the output is wrong.",
+       "example": "Area of a rectangle: input is height and width, output is the area, the relationship is multiplication. Steps: get h, get w, compute h*w, print.",
+       "trap": "'The input range' is the part students skip. If the problem is about lengths, a length cannot be negative, and that changes the code you write."
+      },
+      {
+       "type": "term",
+       "t": "Input / Output",
+       "d": "Input: what the program takes from the user or a file. Output: what it returns or prints."
+      },
+      {
+       "type": "term",
+       "t": "Range of the input",
+       "d": "The set of values the input may take: positive? between 1 and 100? an integer? The range decides whether you need an if at all."
+      },
+      {
+       "type": "term",
+       "t": "Algorithm",
+       "d": "A finite, ordered list of unambiguous steps that leads to a solution. Written in human language, not code."
+      },
+      {
+       "type": "term",
+       "t": "Testing",
+       "d": "Running the program on values whose answer you already know, then comparing. If they differ, the bug is in the program, not the machine."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "Calculate Area of a Rectangle (Problem to Algorithm)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The computer solves it the way a person would: it takes the values into memory, multiplies them, stores the result, and reports it. The difference is that every step has to be written explicitly.",
+       "why": "To show that an algorithm is not academic: it is the sentences you say to yourself while solving, written down in order.",
+       "example": "Get height as h, get width as w, calculate area = h*w, print area. Four steps, each becoming one line of code.",
+       "trap": "'Get height as h' means the typed value becomes a number. Leave it as text and the multiplication either fails or repeats the string."
+      },
+      {
+       "type": "term",
+       "t": "h, w, area",
+       "d": "The variable names used in the steps: short, meaningful, each pointing at one box in memory."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "Program Control",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Program control gives a program two powers: (1) run some statements and skip others depending on the input, a decision; (2) run statements more than once, repetition.",
+       "why": "Without them a program is a straight line that prints the same thing whatever the data. That is not a program, it is a printer.",
+       "example": "Max of two numbers prints one line only, because the decision skips the other. Summing 1..N runs the addition line N times.",
+       "trap": "These two are not alternatives: most real programs use both, with the decision inside the repetition."
+      },
+      {
+       "type": "term",
+       "t": "Decision",
+       "d": "A decision: the program asks a question whose answer is True or False and follows one path or the other."
+      },
+      {
+       "type": "term",
+       "t": "Repetition",
+       "d": "Running the same block more than once, with a counter that eventually stops it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "The decision: if and else",
+   "title_en": "",
+   "range": "6–12",
+   "summary_en": "This is the heart of the lecture: the if-else statement, built on two small programs, the max of two numbers and two numbers in ascending order. It then shows the step that trips people up: indentation. The same two lines with a different indent print different things, because Python does not mark a block with braces, it marks it with indentation. The part closes with how a condition is written and the colon you must not forget.",
+   "slides": [
+    {
+     "n": 6,
+     "title_ar": "Print the Maximum of Two Numbers (Algorithm → Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The steps become code line by line: 'get number1 as X' becomes X = int(input(...)), 'if X > Y' becomes if X > Y:, and 'otherwise' becomes else:.",
+       "why": "To show that if is not new: it is the step you already wrote in words, now written in Python.",
+       "example": "X = 8 and Y = 3: the condition X > Y is true, so the program runs print(X), prints 8, and skips the else line.",
+       "trap": "else never takes a condition. Writing else X < Y: is a SyntaxError, because else already means 'everything else'."
+      },
+      {
+       "type": "term",
+       "t": "int(input(...))",
+       "d": "input returns what the user typed as text; int turns it into a whole number. Without int, X > Y compares text."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "Print the Maximum of Two Numbers (Program and Testing)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same program runs twice with different input: (8, 3) prints 8, and (5, 10) prints 10. One program, and the output follows the input.",
+       "why": "This is what testing means: not one run, but both cases, the one where the condition is true and the one where it is false.",
+       "example": "Once the condition was true (8 > 3) and it printed 8; once it was false (5 > 10) and else printed 10.",
+       "trap": "Test only (8, 3) and you will believe the program works when half of it is broken. Always run the pair in both orders."
+      },
+      {
+       "type": "term",
+       "t": "Test case",
+       "d": "A set of input values together with the expected output. Good cases cover both paths, not one."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title_ar": "Print Two Numbers in Ascending Order (Algorithm → Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same idea with the condition flipped: if X < Y print X then Y, else print Y then X. The smaller value always comes out first.",
+       "why": "To show that what changes is the condition and the statements inside it, not the shape of if. The decision stays a decision; the question changes.",
+       "example": "5 and 10: 5 < 10 is true, so it prints 5 10. 8 and 3: false, so else prints 3 8.",
+       "trap": "It is print(X, Y), not print(X Y). The comma separates the two values; without it Python reads them as one invalid thing."
+      },
+      {
+       "type": "term",
+       "t": "print(X, Y)",
+       "d": "Prints both values on one line, separated by a space, in the order you wrote them."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Print Two Numbers in Ascending Order (Program and Testing)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same test as before: (5, 10) prints 5 10, and (8, 3) prints 3 8.",
+       "why": "To see the output come out ordered in both cases even though the program does not know the values in advance.",
+       "example": "The user typed 8 first and 3 second; the program printed 3 first. The order was fixed inside the program, not by the user.",
+       "trap": "Write the condition backwards (X > Y) and it prints descending and still looks like it runs. Only the test catches that."
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "If-else Statement",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The shape: if, the condition, a colon, then an indented block; then else, a colon, and another indented block. The condition is written with the relational operators > < >= <= == !=.",
+       "why": "Because Python reads the block from the colon and the indentation. The colon says a block is coming; the indent says what is in it.",
+       "example": "if X > Y:\n    print(X)\nelse:\n    print(Y)",
+       "trap": "Forgetting the colon after if or else is the most common error in this lecture, and Python rejects the whole file, not just the line."
+      },
+      {
+       "type": "term",
+       "t": "==",
+       "d": "Equality in a comparison. A single = stores a value; == asks whether two values are equal."
+      },
+      {
+       "type": "term",
+       "t": "!=",
+       "d": "Not equal. The slide also lists <> from older languages, but in Python 3 write != because <> is rejected."
+      },
+      {
+       "type": "term",
+       "t": ":",
+       "d": "The colon: the end marker of an if, else or for line. It means the block follows on the next lines."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title_ar": "What is the difference?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Two nearly identical programs: in the first, print('Done') is indented inside else, so it runs only when the condition is false. In the second it is not indented, so it always runs.",
+       "why": "Because Python uses indentation instead of braces. The indent is not formatting, it is the structure.",
+       "example": "When the condition is true, the first program prints only the numbers, the second prints the numbers and Done.",
+       "trap": "One line indented or not indented changes the logic with no error at all. No SyntaxError warns you; only the output differs."
+      },
+      {
+       "type": "term",
+       "t": "Indentation",
+       "d": "The leading space at the start of a line. In Python it decides which block the line belongs to."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title_ar": "If-else Statement (Indentation)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Three rules: use either one tab or a fixed number of spaces; keep the same choice through the whole file, never mix; and every nested level adds one more indent.",
+       "why": "Because Python compares indentation literally. A tab and four spaces look alike on screen, and Python reads them as two different levels and refuses the file.",
+       "example": "An if inside a for: the if line takes one indent, the line inside the if takes two.",
+       "trap": "Mix tabs and spaces and you get TabError or IndentationError, the hardest error to see by eye because the code looks fine."
+      },
+      {
+       "type": "term",
+       "t": "IndentationError",
+       "d": "The error raised when the indentation of a block does not match, or is missing after a line that ends with a colon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Relational and logical operators",
+   "title_en": "",
+   "range": "13–15",
+   "summary_en": "The condition inside an if does not have to be one comparison. This part shows that a comparison itself evaluates to True or False, and that logical operators (and, or, not) join comparisons so you can write one long condition instead of nesting ifs. The last slide turns four word problems into four conditions, which is exactly the exam shape: say it in words first, then write the code.",
+   "slides": [
+    {
+     "n": 13,
+     "title_ar": "Relational Operators",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Relational operators test the relationship between two operands, and an operand can be a whole expression such as x + 1. The result is a truth statement: True or False, which Python also treats as 1 and 0.",
+       "why": "Because if does not ask what a value is, it asks whether a statement is true. Every condition is one statement that evaluates to True or False.",
+       "example": "5 > 3 gives True, 5 < 3 gives False, and (x % 2 == 0) gives True when x is even.",
+       "trap": "The classic mistake is = instead of ==. One equals sign stores; two compare. Inside if you need ==."
+      },
+      {
+       "type": "term",
+       "t": "True / False",
+       "d": "Python's two boolean values, capitalised and without quotes: True, not 'True'."
+      },
+      {
+       "type": "term",
+       "t": ">= and <=",
+       "d": "Greater than or equal, and less than or equal: the relationship including the equal case."
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title_ar": "Logical Operators",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Relational operators take only two operands, so a compound condition needs logical operators: and (both true), or (at least one true), not (flips the value).",
+       "why": "Because some problems are naturally two conditions at once: 'positive and under 100'. Without and you end up nesting ifs.",
+       "example": "if x > 0 and x < 100: the number is positive and under a hundred. if x < 0 or x > 100: it is outside the range.",
+       "trap": "and is not the Arabic 'and' in speech: both sides must be full conditions. x > 0 and x < 100 works; x > 0 and < 100 does not."
+      },
+      {
+       "type": "term",
+       "t": "and",
+       "d": "True only when both sides are true; one false side makes it False."
+      },
+      {
+       "type": "term",
+       "t": "or",
+       "d": "True when at least one side is true; False only when both are false."
+      },
+      {
+       "type": "term",
+       "t": "not",
+       "d": "Flips the value: not True is False. It goes before the condition, as in not (x > y)."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Logical Expressions Examples",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Four cases in words, each written as one condition: x > y > z becomes x > y and y > z; 'x greater than y or at most z' becomes x > y or x <= z; 'x differs from y but equals z' becomes x != y and x == z; 'x is even' becomes x % 2 == 0.",
+       "why": "To practise turning words into a condition. That is the skill being tested, not memorising the operators.",
+       "example": "x = 7, y = 5, z = 2: the first condition (7 > 5 and 5 > 2) is true, so the program enters the if.",
+       "trap": "Python does accept x > y > z and reads it as x > y and y > z, but many other languages do not. Write it with and: clearer and safer."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "if x > y and y > z:      # x > y > z",
+        "if x > y or x <= z:      # greater than y, or at most z",
+        "if x != y and x == z:    # differs from y, equals z",
+        "if x % 2 == 0:           # x is even"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "x % 2 == 0",
+       "d": "The even test: the remainder after dividing by 2 is zero. A remainder of 1 means odd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "The for loop",
+   "title_en": "",
+   "range": "16–17",
+   "summary_en": "The loop is not magic: it is the same program as before, placed inside a for, with the counter i walking over it. Everything is in range(start, stop, step): where it starts, where it stops (that value is not included), and the step. The last slide asks 'how many times does this loop run' for four ranges, a question that repeats every year and is answered by counting, not memorising.",
+   "slides": [
+    {
+     "n": 16,
+     "title_ar": "Repeat a Program N times",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "for i in range(1, 6, 1): i is the counter, 1 is its first value, 6 is the value it stops before, and 1 is the step. The program inside the block runs once per pass.",
+       "why": "So you write the program once and run it ten times without copy-paste. Change something once, and it changes everywhere.",
+       "example": "range(1, 6, 1) gives i = 1, 2, 3, 4, 5: five passes, and 6 is never included.",
+       "trap": "The last value of a range is never reached, which is why summing 1..N uses range(1, N+1) and not range(1, N)."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(1, 6, 1):",
+        "    X = int(input('Enter num1: '))",
+        "    Y = int(input('Enter num2: '))",
+        "    if X > Y:",
+        "        print(X)",
+        "    else:",
+        "        print(Y)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "range(start, stop, step)",
+       "d": "Produces numbers from start, adding step each time, stopping before stop. range(N) alone starts at 0 and stops before N."
+      },
+      {
+       "type": "term",
+       "t": "i",
+       "d": "The iteration counter. Its value changes every pass and you can use it inside the loop."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title_ar": "Try it in Python",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Four loops and one question: how many passes? range(1, 11, 2) runs 5 times, range(10, 21, 2) 6 times, range(10, 0, -2) 5 times, and range(1, 11) 10 times.",
+       "why": "Because the number of passes decides the output of any loop program. Without it you cannot predict the output or find the bug.",
+       "example": "range(10, 0, -2) gives 10, 8, 6, 4, 2: five passes, and the negative step counts down.",
+       "trap": "A step of 0 raises an error (range() arg 3 must not be zero): the counter never moves and the loop never ends."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "range(1, 11, 2)   # 1 3 5 7 9      -> 5",
+        "range(10, 21, 2)  # 10 12 14 16 18 20 -> 6",
+        "range(10, 0, -2)  # 10 8 6 4 2      -> 5",
+        "range(1, 11)      # 1 2 3 ... 10    -> 10"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Loop programs",
+   "title_en": "",
+   "range": "18–24",
+   "summary_en": "The last part turns the loop into a skill: six programs, each adding one idea. Summing 1..N introduces the accumulator, the variable that carries the running total; the factorial is the same shape with multiplication. Then the programs take input inside the loop and mix in a decision (add the positives only), and a counter counts the positive cases so the average can be computed. The final slides compare range(N) with range(0, N): the same number of passes, differing only in the counter's first value.",
+   "slides": [
+    {
+     "n": 18,
+     "title_ar": "Calculate Sum from 1 to N",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "sum = 0 before the loop, sum = sum + i inside it, print(sum) after it. sum is the accumulator: it adds onto itself.",
+       "why": "Because the loop remembers nothing by itself. A variable declared outside it is the memory that survives between passes.",
+       "example": "N = 4: i takes 1, 2, 3, 4, and sum becomes 1, then 3, then 6, then 10, so it prints 10.",
+       "trap": "Put sum = 0 inside the loop and every pass resets the total, so you print only the last value. Zero it outside."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter a number: '))",
+        "sum = 0",
+        "for i in range(1, N+1):",
+        "    sum = sum + i",
+        "print(sum)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "accumulator",
+       "d": "A variable that carries the running result of each pass: a sum, a product, a count. Created before the loop, printed after it."
+      },
+      {
+       "type": "note",
+       "text": "The slide asks how to add only the even numbers: the same program, with if i % 2 == 0 inside the loop before the addition."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "Calculate Factorial of a Number N",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The factorial of N is the product of every number from 1 to N. The code has the shape of the sum, but f starts at 1 and the loop does f = f * i.",
+       "why": "Because the identity for multiplication is 1 and for addition it is 0. Start f at 0 and every product collapses to zero.",
+       "example": "N = 5: f becomes 1, 2, 6, 24, 120, so it prints 120.",
+       "trap": "Factorials grow violently: 20! is over 2.4 quintillion. Huge numbers are not a bug in your program."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter a number: '))",
+        "f = 1",
+        "for i in range(1, N+1):",
+        "    f = f * i",
+        "print(f)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Factorial",
+       "d": "The product of 1 through N, written N! and read 'N factorial'. By definition 0! = 1."
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title_ar": "What does this program do?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The program reads N, then asks for N values and adds them all, then prints the total. Unlike the earlier one, the value comes from input inside the loop, not from the counter.",
+       "why": "To separate a loop that uses i (the counter) from one that uses user input. The shape is the same; the source of the number changes.",
+       "example": "N = 3 with values 4, 5, 6: sum becomes 9 then 15, so it prints 15.",
+       "trap": "The loop runs exactly N times, so N = 3 means three prompts. To ask a different number of times, change N, not the loop."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter a number: '))",
+        "sum = 0",
+        "for i in range(1, N+1):",
+        "    x = int(input('Enter a value: '))",
+        "    sum = sum + x",
+        "print(sum)"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "The slide asks how to get the average: you already have the total, divide it by N. One extra line: avg = sum / N."
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "title_ar": "Sum Only Positive Numbers?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same summing program, with the addition line wrapped in if x > 0:. A negative number or a zero is read and then ignored.",
+       "why": "Because the decision inside the loop does the filtering: the loop visits every input, the if chooses which ones count.",
+       "example": "Values 5, -3, 2: sum becomes 5, -3 is skipped, 2 is added, so it prints 7.",
+       "trap": "Indentation is the whole story here. print(sum) inside the loop prints a running total after every number; inside the if it prints only on a positive number; outside both it prints once at the end."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter a number: '))",
+        "sum = 0",
+        "for i in range(1, N+1):",
+        "    x = int(input('Enter a value: '))",
+        "    if x > 0:",
+        "        sum = sum + x",
+        "print(sum)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "Sum and Average positive numbers?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A counter c is added: each time the number is positive, it is added to the total and c goes up by one. The average is sum / c.",
+       "why": "Because the average is not over N. Dividing by N would count the skipped numbers in the denominator, and the average would be wrong.",
+       "example": "Values 5, -3, 2: sum = 7 and c = 2, so the average is 3.5.",
+       "trap": "If every value is negative, c = 0 and dividing raises ZeroDivisionError. Check that c is above zero before dividing."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter a number: '))",
+        "sum = 0",
+        "c = 0",
+        "for i in range(1, N+1):",
+        "    x = int(input('Enter a value: '))",
+        "    if x > 0:",
+        "        sum = sum + x",
+        "        c = c + 1",
+        "avg = sum / c",
+        "print(sum)",
+        "print(avg)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "counter",
+       "d": "A variable that counts something: how many positives, how many tries, how often a condition held. It starts at 0 and goes up by one inside the if."
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title_ar": "Sum and Average positive numbers (range(0, N))",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Instead of range(1, N+1) the loop is range(0, N): the counter starts at 0 and stops before N, so it still makes N passes.",
+       "why": "Because what matters is the number of passes, not the counter's values. As long as i is not used inside the loop, the output does not change.",
+       "example": "N = 3: range(1, 4) gives 1, 2, 3 and range(0, 3) gives 0, 1, 2: three passes either way.",
+       "trap": "If i is used in the arithmetic the difference matters: summing 1..N must start at 1, or you are adding the wrong set of numbers."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(0, N):    # i = 0, 1, ..., N-1",
+        "    ..."
+       ]
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title_ar": "Sum and Average positive numbers (range(N))",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "range(N) is short for range(0, N, 1): start at 0, step 1, stop before N. The loop still runs N times.",
+       "why": "Because Python fills in the defaults you omit: start 0 and step 1. The short form is fine and readable when you do not need to set them.",
+       "example": "range(5) gives 0, 1, 2, 3, 4: five passes.",
+       "trap": "The usual confusion: range(5) is not 1..5. For 1..5 you write range(1, 6)."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "range(N)        # 0, 1, ..., N-1",
+        "range(1, N+1)   # 1, 2, ..., N"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "default step",
+       "d": "The values Python uses when you omit them: start 0 and step 1. They change only when you write them yourself."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 42
+ },
+ "lab": {
+  "id": "02",
+  "title_ar": "لاب ٠٢: الانتقاء والتكرار",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و٩ برامج من شيت اللاب مكتوبة ومشغّلة، كل واحد بالحل والتشغيل بتاعه."
+ }
+}

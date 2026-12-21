@@ -1,0 +1,181 @@
+{
+ "id": "03",
+ "n": 3,
+ "lecture": "03",
+ "title_ar": "Lab 03 — Strings and Lists",
+ "title_en": "",
+ "intro_ar": "The third lab sheet on strings and lists: three broken programs to fix, then ten to write. They cover the whole lecture: index and value loops, slicing, split, the maximum and its index, counting occurrences and printing match positions. Every program comes with its solution and its real run.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "Fix the errors",
+   "title_en": "",
+   "sub_ar": "Three broken programs: one tries to change a character in a string, one adds text instead of numbers, and one compares text with a number while skipping the last item.",
+   "items": [
+    {
+     "n": 1,
+     "code": "word = input(Enter a word: )\nword[0] = \"A\"\nprint(word)",
+     "answer": "word = input(\"Enter a word: \")\nword = \"A\" + word[1:]\nprint(word)",
+     "errors": [
+      {
+       "bad": "input(Enter a word: )",
+       "fix": "input(\"Enter a word: \")",
+       "why_ar": "The input prompt must be in quotes, otherwise Python tries to read it as variable names and raises a SyntaxError."
+      },
+      {
+       "bad": "word[0] = \"A\"",
+       "fix": "word = \"A\" + word[1:]",
+       "why_ar": "Strings are immutable: assigning to a position raises TypeError. Build a new string instead: the new first character plus the rest from index 1."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "grades = input(\"Enter grades: \").split()\ntotal = 0\nfor g in grades:\n    total = total + g\nprint(\"Sum\" + total)",
+     "answer": "grades = input(\"Enter grades: \").split()\ntotal = 0\nfor g in grades:\n    total = total + int(g)\nprint(\"Sum\", total)",
+     "errors": [
+      {
+       "bad": "total = total + g",
+       "fix": "total = total + int(g)",
+       "why_ar": "split returns strings, so total + g glues text ('0' + '8' is '08') and then raises TypeError. Convert with int(g)."
+      },
+      {
+       "bad": "print(\"Sum\" + total)",
+       "fix": "print(\"Sum\", total)",
+       "why_ar": "+ between a string and a number raises TypeError; a comma in print puts them side by side without adding."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "x_arr = input(\"Enter elements: \").split()\ncount = 0\nfor i in range(len(x_arr) - 1):\n    if x_arr[i] == 0:\n        count = count + 1\nprint(\"Count\", count)",
+     "answer": "x_arr = input(\"Enter elements: \").split()\ncount = 0\nfor i in range(len(x_arr)):\n    if int(x_arr[i]) == 0:\n        count = count + 1\nprint(\"Count\", count)",
+     "errors": [
+      {
+       "bad": "range(len(x_arr) - 1)",
+       "fix": "range(len(x_arr))",
+       "why_ar": "A range stop is excluded, so len - 1 drops the last item: a zero at the end is never counted."
+      },
+      {
+       "bad": "x_arr[i] == 0",
+       "fix": "int(x_arr[i]) == 0",
+       "why_ar": "x_arr[i] is text and 0 is a number, so the comparison is always False and the count stays 0. Use int."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "Write the programs",
+   "title_en": "",
+   "sub_ar": "Ten programs on strings and lists in lecture order. Write them first, then compare your run with the one below.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Read a string and print every character on its own line.",
+     "hint_ar": "Loop by index with for i in range(len(s)) then print(s[i]), or by value with for c in s when the index is not needed.",
+     "code": "s = input(\"Enter string: \")\nfor i in range(len(s)):\n    print(s[i])",
+     "inputs": [
+      "Hello World"
+     ],
+     "run": "Enter string: Hello World\nH\ne\nl\nl\no\n \nW\no\nr\nl\nd"
+    },
+    {
+     "n": 2,
+     "en": "Read a string and print each character with its index: \"Character 0 is H\".",
+     "hint_ar": "This needs the index, so loop by position: print('Character', i, 'is', s[i]); the commas space the values out.",
+     "code": "s = input(\"Enter string: \")\nfor i in range(len(s)):\n    print(\"Character\", i, \"is\", s[i])",
+     "inputs": [
+      "Hello World"
+     ],
+     "run": "Enter string: Hello World\nCharacter 0 is H\nCharacter 1 is e\nCharacter 2 is l\nCharacter 3 is l\nCharacter 4 is o\nCharacter 5 is  \nCharacter 6 is W\nCharacter 7 is o\nCharacter 8 is r\nCharacter 9 is l\nCharacter 10 is d"
+    },
+    {
+     "n": 3,
+     "en": "Read a string and count how many vowels it has (a, e, i, o, u).",
+     "hint_ar": "Zero a counter, loop by value, and test membership with c in 'aeiouAEIOU'. Include both cases so capitals count.",
+     "code": "s = input(\"Enter string: \")\ncount = 0\nfor c in s:\n    if c in \"aeiouAEIOU\":\n        count = count + 1\nprint(\"Vowels\", count)",
+     "inputs": [
+      "Programming is fun"
+     ],
+     "run": "Enter string: Programming is fun\nVowels 5"
+    },
+    {
+     "n": 4,
+     "en": "Read the student grades on one line and print their sum and average.",
+     "hint_ar": "split first, then int(g) inside the loop. Divide the average by len(grades), not a fixed number.",
+     "code": "grades = input(\"Enter student grades: \").split()\ntotal = 0\nfor g in grades:\n    total = total + int(g)\navg = total / len(grades)\nprint(\"Sum\", total)\nprint(\"Average\", avg)",
+     "inputs": [
+      "8 7 9 5 6"
+     ],
+     "run": "Enter student grades: 8 7 9 5 6\nSum 35\nAverage 7.0"
+    },
+    {
+     "n": 5,
+     "en": "Read a list of numbers and print the maximum value and its index.",
+     "hint_ar": "Start at the first element and index 0. Loop by position and update both the value and the index inside the same condition.",
+     "code": "x_arr = input(\"Enter elements: \").split()\nlargest = int(x_arr[0])\nmaxi = 0\nfor i in range(len(x_arr)):\n    if int(x_arr[i]) > largest:\n        largest = int(x_arr[i])\n        maxi = i\nprint(\"Max\", largest)\nprint(\"Index\", maxi)",
+     "inputs": [
+      "3 5 -2 7 1"
+     ],
+     "run": "Enter elements: 3 5 -2 7 1\nMax 7\nIndex 3"
+    },
+    {
+     "n": 6,
+     "en": "Read a list of numbers and count the zeroes. If there are none, print \"Not found\".",
+     "hint_ar": "A counter, a loop, and the test int(x) == 0. Decide after the loop: count > 0 prints the number, otherwise Not found.",
+     "code": "x_arr = input(\"Enter elements: \").split()\ncount = 0\nfor x in x_arr:\n    if int(x) == 0:\n        count = count + 1\nif count > 0:\n    print(\"Count\", count)\nelse:\n    print(\"Not found\")",
+     "inputs": [
+      "6 0 12 0 12"
+     ],
+     "run": "Enter elements: 6 0 12 0 12\nCount 2"
+    },
+    {
+     "n": 7,
+     "en": "Read a list and a key, and count how many times the key appears.",
+     "hint_ar": "The zero-counter with the condition changed to int(x) == key, and the key read with int(input(...)) before the loop.",
+     "code": "x_arr = input(\"Enter elements: \").split()\nkey = int(input(\"Enter key: \"))\ncount = 0\nfor x in x_arr:\n    if int(x) == key:\n        count = count + 1\nif count > 0:\n    print(\"Count\", count)\nelse:\n    print(\"Not found\")",
+     "inputs": [
+      "6 5 12 4 12",
+      "12"
+     ],
+     "run": "Enter elements: 6 5 12 4 12\nEnter key: 12\nCount 2"
+    },
+    {
+     "n": 8,
+     "en": "Read a list and a key, and print the position of every match. If none, print \"Not found\".",
+     "hint_ar": "Print inside the loop at each match, and put the message after the loop under count == 0. The loop must be by index so i exists.",
+     "code": "x_arr = input(\"Enter elements: \").split()\nkey = int(input(\"Enter key: \"))\ncount = 0\nfor i in range(len(x_arr)):\n    if int(x_arr[i]) == key:\n        print(\"Found at\", i)\n        count = count + 1\nif count == 0:\n    print(\"Not found\")",
+     "inputs": [
+      "6 5 12 4 12",
+      "12"
+     ],
+     "run": "Enter elements: 6 5 12 4 12\nEnter key: 12\nFound at 2\nFound at 4"
+    },
+    {
+     "n": 9,
+     "en": "Read a string and print it reversed, without using slicing.",
+     "hint_ar": "Loop from the last index down: range(len(s) - 1, -1, -1). The step is -1 to go down and the stop is -1 so index 0 is included.",
+     "code": "s = input(\"Enter string: \")\nfor i in range(len(s) - 1, -1, -1):\n    print(s[i], end=\"\")\nprint()",
+     "inputs": [
+      "Python"
+     ],
+     "run": "Enter string: Python\nnohtyP"
+    },
+    {
+     "n": 10,
+     "en": "Read a sentence and print every word with its number of letters.",
+     "hint_ar": "split turns the sentence into a list of words and len(w) gives each word's length: a value loop is enough.",
+     "code": "words = input(\"Enter a sentence: \").split()\nfor w in words:\n    print(w, \"has\", len(w), \"letters\")",
+     "inputs": [
+      "I speak Python"
+     ],
+     "run": "Enter a sentence: I speak Python\nI has 1 letters\nspeak has 5 letters\nPython has 6 letters"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "04",
+ "n": 4,
+ "lecture": "04",
+ "title_ar": "لاب ٠٤: الانتقاء المتقدم",
+ "title_en": "Lab 04 — Advanced Selection",
+ "intro_ar": "شيت اللاب الرابع على القرار المتعدد: تلات أكواد فيها أخطاء تتصلّح، وبعدهم عشرة برامج. البرامج بتغطي المحاضرة كلها — أكبر رقم من تلاتة، ترتيب تلات أرقام بالنسختين، in، elif، قائمة اختيارات، وأولوية المعاملات في المسائل الحسابية. كل برنامج بالحل والتشغيل الحقيقي.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "تلات برامج بايظة: واحد بيحسب المتوسط غلط بسبب الأولوية، وواحد كتب else if بدل elif، وواحد المسافات فيه مخلوطة فالـ else اتربطت بالـ if الغلط.",
+   "items": [
+    {
+     "n": 1,
+     "code": "a = int(input(\"Enter a: \"))\nb = int(input(\"Enter b: \"))\navg = a + b / 2\nprint(\"Average\", avg)",
+     "answer": "a = int(input(\"Enter a: \"))\nb = int(input(\"Enter b: \"))\navg = (a + b) / 2\nprint(\"Average\", avg)",
+     "errors": [
+      {
+       "bad": "a + b / 2",
+       "fix": "(a + b) / 2",
+       "why_ar": "القسمة قبل الجمع في جدول الأولوية، فـ a + b/2 معناها a + (b/2): بتقسم b لوحده وبعدين تجمع. المتوسط محتاج قوسين حوالين المجموع."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "g = int(input(\"Enter grade: \"))\nif g >= 90:\n    print(\"A\")\nelse if g >= 80:\n    print(\"B\")\nelse:\n    print(\"C\")",
+     "answer": "g = int(input(\"Enter grade: \"))\nif g >= 90:\n    print(\"A\")\nelif g >= 80:\n    print(\"B\")\nelse:\n    print(\"C\")",
+     "errors": [
+      {
+       "bad": "else if g >= 80:",
+       "fix": "elif g >= 80:",
+       "why_ar": "بايثون معندهاش else if ككلمتين. elif هي الكلمة الواحدة اللي معناها else if، وبأي شكل تاني بيطلع SyntaxError."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "x = int(input(\"Enter x: \"))\nif x > 0:\n    print(\"Positive\")\n    if x > 100:\n        print(\"and big\")\n    else:\n    print(\"Not positive\")",
+     "answer": "x = int(input(\"Enter x: \"))\nif x > 0:\n    print(\"Positive\")\n    if x > 100:\n        print(\"and big\")\nelse:\n    print(\"Not positive\")",
+     "errors": [
+      {
+       "bad": "else: في مستوى الـ if الداخلية",
+       "fix": "else: في مستوى الـ if الخارجية",
+       "why_ar": "الـ else متزحزح مستوى زيادة، فبيتبع الـ if الداخلية (x > 100) مش الخارجية. النتيجة: رسالة Not positive بتتطبع لما x موجب وصغير، وده غلط. المسافة هي اللي بتحدد التبعية."
+      },
+      {
+       "bad": "print(\"Not positive\") بعد else",
+       "fix": "    print(\"Not positive\")",
+       "why_ar": "جملة الـ else نفسها لازم تكون متزحزحة مستوى واحد جوه الـ else. من غير مسافة بايثون بيطلع IndentationError."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "اكتب البرامج",
+   "title_en": "Write the programs",
+   "sub_ar": "عشرة برامج بقرارات متعددة. جرّب تكتبهم الأول، وبعدين قارن تشغيلك بالتشغيل اللي تحت.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Read three numbers and print the largest, using if / elif / else.",
+     "hint_ar": "قارن كل رقم بالاتنين التانيين. >= أنضف من > هنا عشان حالة التساوي تدخل في أول شرط بدل ما تسقط لـ else.",
+     "code": "X = int(input(\"Enter num1: \"))\nY = int(input(\"Enter num2: \"))\nZ = int(input(\"Enter num3: \"))\nif X >= Y and X >= Z:\n    print(\"Max\", X)\nelif Y >= X and Y >= Z:\n    print(\"Max\", Y)\nelse:\n    print(\"Max\", Z)",
+     "inputs": [
+      "5",
+      "9",
+      "3"
+     ],
+     "run": "Enter num1: 5\nEnter num2: 9\nEnter num3: 3\nMax 9"
+    },
+    {
+     "n": 2,
+     "en": "Read three numbers and print whether they are sorted ascending, descending, or not sorted.",
+     "hint_ar": "شرطين مركّبين بـ and: X > Y and Y > Z للتنازلي، و X < Y and Y < Z للتصاعدي، وغير كده Not sorted.",
+     "code": "X = int(input(\"Enter num1: \"))\nY = int(input(\"Enter num2: \"))\nZ = int(input(\"Enter num3: \"))\nif X > Y and Y > Z:\n    print(\"Desc\")\nelif X < Y and Y < Z:\n    print(\"Asc\")\nelse:\n    print(\"Not sorted\")",
+     "inputs": [
+      "2",
+      "1",
+      "3"
+     ],
+     "run": "Enter num1: 2\nEnter num2: 1\nEnter num3: 3\nNot sorted"
+    },
+    {
+     "n": 3,
+     "en": "Same program, but 2 2 1 must count as descending and 1 2 2 as ascending.",
+     "hint_ar": "وسّع الشروط: التنازلي هو (X >= Y and Y > Z) or (X > Y and Y >= Z). القوسين مهمين، و or بتغطي مكانين التساوي.",
+     "code": "X = int(input(\"Enter num1: \"))\nY = int(input(\"Enter num2: \"))\nZ = int(input(\"Enter num3: \"))\nif (X >= Y and Y > Z) or (X > Y and Y >= Z):\n    print(\"Desc\")\nelif (X < Y and Y <= Z) or (X <= Y and Y < Z):\n    print(\"Asc\")\nelse:\n    print(\"Not sorted\")",
+     "inputs": [
+      "2",
+      "2",
+      "1"
+     ],
+     "run": "Enter num1: 2\nEnter num2: 2\nEnter num3: 1\nDesc"
+    },
+    {
+     "n": 4,
+     "en": "Read one letter and print whether it is a vowel, using in.",
+     "hint_ar": "c in 'aeiouAEIOU' بتسأل السؤال كله في سطر. حط الحروف الكبيرة كمان عشان A تتحسب.",
+     "code": "c = input(\"Enter one letter: \")\nif c in \"aeiouAEIOU\":\n    print(c, \"is a vowel\")\nelse:\n    print(c, \"is not a vowel\")",
+     "inputs": [
+      "a"
+     ],
+     "run": "Enter one letter: a\na is a vowel"
+    },
+    {
+     "n": 5,
+     "en": "Read a grade 0-100 and print the letter A, B, C, D or F.",
+     "hint_ar": "elif بالترتيب من الأعلى للأقل: أول شرط ينجح بيكسب، فمش محتاج تكتب الحدين في كل شرط (g >= 80 لوحده كفاية بعد ما g >= 90 فشل).",
+     "code": "g = int(input(\"Enter grade: \"))\nif g >= 90:\n    print(\"A\")\nelif g >= 80:\n    print(\"B\")\nelif g >= 70:\n    print(\"C\")\nelif g >= 60:\n    print(\"D\")\nelse:\n    print(\"F\")",
+     "inputs": [
+      "85"
+     ],
+     "run": "Enter grade: 85\nB"
+    },
+    {
+     "n": 6,
+     "en": "Build a small calculator menu: 1 add, 2 subtract, 3 multiply, and a message for anything else.",
+     "hint_ar": "اطبع القائمة الأول، اقرا الاختيار، وبعدين elif لكل عملية، و else للاختيار بره المدى — نفس شكل برنامج الأشكال في المحاضرة.",
+     "code": "print(\"1.Add\")\nprint(\"2.Subtract\")\nprint(\"3.Multiply\")\ns = int(input(\"Select (1-3): \"))\na = int(input(\"Enter first number: \"))\nb = int(input(\"Enter second number: \"))\nif s == 1:\n    print(a + b)\nelif s == 2:\n    print(a - b)\nelif s == 3:\n    print(a * b)\nelse:\n    print(\"Select only from the range (1-3)\")",
+     "inputs": [
+      "2",
+      "10",
+      "4"
+     ],
+     "run": "1.Add\n2.Subtract\n3.Multiply\nSelect (1-3): 2\nEnter first number: 10\nEnter second number: 4\n6"
+    },
+    {
+     "n": 7,
+     "en": "Print the even numbers from 0 up to less than 100.",
+     "hint_ar": "نفس فلوشارت المحاضرة: ابدأ من 0، اطبع، زوّد 2، ولف طول ما I <= 98.",
+     "code": "I = 0\nwhile I <= 98:\n    print(I)\n    I = I + 2",
+     "inputs": [],
+     "run": "0\n2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28\n30\n32\n34\n36\n38\n40\n42\n44\n46\n48\n50\n52\n54\n56\n58\n60\n62\n64\n66\n68\n70\n72\n74\n76\n78\n80\n82\n84\n86\n88\n90\n92\n94\n96\n98"
+    },
+    {
+     "n": 8,
+     "en": "Compute and print the sum of the first 50 counting numbers.",
+     "hint_ar": "عدّاد N و accumulator SUM. زوّد N الأول وبعدين اجمعها، عشان تجمع من 1 لـ 50 مش من 0 لـ 49.",
+     "code": "SUM = 0\nN = 0\nwhile N < 50:\n    N = N + 1\n    SUM = SUM + N\nprint(SUM)",
+     "inputs": [],
+     "run": "1275"
+    },
+    {
+     "n": 9,
+     "en": "Read n, print the odd numbers below it, and print their sum and count.",
+     "hint_ar": "range(1, n, 2) بتديك الفردي الأقل من n مباشرة. عدّاد C ومجموع S بيتحدثوا جوه الحلقة، والطباعة بعدها.",
+     "code": "n = int(input(\"Enter n: \"))\nS = 0\nC = 0\nfor i in range(1, n, 2):\n    print(i)\n    S = S + i\n    C = C + 1\nprint(\"Sum\", S)\nprint(\"Count\", C)",
+     "inputs": [
+      "10"
+     ],
+     "run": "Enter n: 10\n1\n3\n5\n7\n9\nSum 25\nCount 5"
+    },
+    {
+     "n": 10,
+     "en": "Read a number and print whether it is positive, negative or zero, using if / elif / else.",
+     "hint_ar": "تلات حالات، فمحتاج elif. متستخدمش if لوحدها مرتين، لأن الصفر مش موجب ولا سالب وبيحتاج else خاصة بيه.",
+     "code": "x = int(input(\"Enter a number: \"))\nif x > 0:\n    print(\"Positive\")\nelif x < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")",
+     "inputs": [
+      "-7"
+     ],
+     "run": "Enter a number: -7\nNegative"
+    }
+   ]
+  }
+ ]
+}

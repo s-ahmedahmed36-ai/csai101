@@ -1,0 +1,972 @@
+{
+ "lecture": "02",
+ "count": 42,
+ "questions": [
+  {
+   "id": "q02001",
+   "slide": 1,
+   "type": "recall",
+   "q": "يعني إيه Selection في البرمجة؟",
+   "q_en": "What does selection mean in programming?",
+   "options": [
+    "البرنامج بيعيد نفس البلوك عدد مرات",
+    "البرنامج بينفّذ بلوك أو بلوك تاني حسب شرط",
+    "البرنامج بيقرا دخل من المستخدم",
+    "البرنامج بيطبع الناتج على الشاشة"
+   ],
+   "options_en": [
+    "The program repeats the same block several times",
+    "The program runs one block or another depending on a condition",
+    "The program reads input from the user",
+    "The program prints its result to the screen"
+   ],
+   "answer": 1,
+   "why": "الانتقاء إن البرنامج يختار طريق من اتنين: لو الشرط صح ينفّذ بلوك، ولو غلط ينفّذ بلوك تاني. في بايثون بيتكتب بـ if / else.",
+   "why_en": "Selection means choosing between two paths: one block when the condition is true, another when it is false, written with if / else.",
+   "src": "Slide 1: Selection and Looping."
+  },
+  {
+   "id": "q02002",
+   "slide": 1,
+   "type": "recall",
+   "q": "ويعني إيه Looping؟",
+   "q_en": "And what does looping mean?",
+   "options": [
+    "إن بلوك كود يتنفّذ أكتر من مرة من غير ما تكتبه أكتر من مرة",
+    "إن البرنامج يشتغل على أكتر من جهاز",
+    "إن البرنامج ياخد أكتر من قيمة في نفس السطر",
+    "إن البرنامج يوقف لما يحصل خطأ"
+   ],
+   "options_en": [
+    "A block of code runs more than once without being written more than once",
+    "The program runs on more than one machine",
+    "The program reads several values on one line",
+    "The program stops when an error happens"
+   ],
+   "answer": 0,
+   "why": "التكرار إن نفس البلوك يتنفّذ عدد مرات، والعداد هو اللي بيوقفه. في المحاضرة دي بيتكتب بـ for.",
+   "why_en": "Looping runs the same block a number of times, with a counter that stops it. In this lecture it is written with for.",
+   "src": "Slide 1: Selection and Looping."
+  },
+  {
+   "id": "q02003",
+   "slide": 2,
+   "type": "recall",
+   "q": "الأجندة بتحط إيه الأول: if-else ولا for؟",
+   "q_en": "Which does the agenda put first: if-else or for?",
+   "options": [
+    "for loop",
+    "if-else",
+    "الاتنين مع بعض",
+    "المعاملات المنطقية الأول"
+   ],
+   "options_en": [
+    "The for loop",
+    "if-else",
+    "Both together",
+    "The logical operators"
+   ],
+   "answer": 1,
+   "why": "الأجندة بتبدأ بـ if-else ومعاه المعاملات العلائقية والمنطقية، وبعد كده for loop. الترتيب مقصود لأن جوه الحلقة غالبًا فيه قرار.",
+   "why_en": "The agenda lists if-else with its operators first, then the for loop: a loop usually contains a decision.",
+   "src": "Slide 2: Agenda."
+  },
+  {
+   "id": "q02004",
+   "slide": 3,
+   "type": "recall",
+   "q": "أول خطوة في كتابة برنامج حسب المحاضرة؟",
+   "q_en": "What is the first step in writing a program, per the lecture?",
+   "options": [
+    "تفتح المحرر وتكتب أول سطر كود",
+    "تحدد الدخل ونطاقه، والناتج، والعلاقة بينهم",
+    "تختبر البرنامج بقيم عشوائية",
+    "تختار اسم للملف"
+   ],
+   "options_en": [
+    "Open the editor and type the first line of code",
+    "Identify the input and its range, the output, and the relationship between them",
+    "Test the program with random values",
+    "Choose a file name"
+   ],
+   "answer": 1,
+   "why": "الخطوة الأولى إنك تقرا المسألة وتطلّع منها تلات حاجات: الدخل ونطاقه، والناتج، والعلاقة. الكود هو الخطوة التالتة مش الأولى.",
+   "why_en": "Step one is reading the problem and extracting the input and its range, the output, and the relationship. Code is step three.",
+   "src": "Slide 3: How to write a software program?"
+  },
+  {
+   "id": "q02005",
+   "slide": 3,
+   "type": "recall",
+   "q": "الـ algorithm بيتكتب بإيه؟",
+   "q_en": "What is an algorithm written in?",
+   "options": [
+    "بلغة بايثون",
+    "بلغة الإنسان، كخطوات مرتّبة",
+    "بأوامر الجهاز المباشرة",
+    "برسم بياني بس"
+   ],
+   "options_en": [
+    "Python",
+    "Human language, as ordered steps",
+    "Direct machine instructions",
+    "A diagram only"
+   ],
+   "answer": 1,
+   "why": "الـ algorithm خطوات محددة ومرتّبة ومحدودة بلغة الإنسان. تحويلها لكود هو الخطوة اللي بعدها.",
+   "why_en": "An algorithm is a finite, ordered set of steps in human language; turning it into code is the next step.",
+   "src": "Slide 3: Algorithm."
+  },
+  {
+   "id": "q02006",
+   "slide": 3,
+   "type": "apply",
+   "q": "إزاي بنختبر البرنامج حسب الشريحة؟",
+   "q_en": "How do we test the program, per the slide?",
+   "options": [
+    "بنشغّله وندوق على الناتج",
+    "بنقارن ناتج البرنامج بناتج إنت حسبته بإيدك",
+    "بنشغّله على جهاز تاني",
+    "بنقرا الكود كويس بس"
+   ],
+   "options_en": [
+    "Run it and look at the output",
+    "Compare the program's output with a result you worked out by hand",
+    "Run it on another machine",
+    "Read the code carefully"
+   ],
+   "answer": 1,
+   "why": "الاختبار معناه تقارن ناتج البرنامج بناتج إنسان. لو الاتنين متساويين يبقى البرنامج صح، ولو مختلفين الغلطة في الكود.",
+   "why_en": "Testing means comparing the program's result with a human result: equal means correct, different means the bug is in the code.",
+   "src": "Slide 3: Testing."
+  },
+  {
+   "id": "q02007",
+   "slide": 4,
+   "type": "apply",
+   "q": "ترتيب خطوات مساحة المستطيل؟",
+   "q_en": "What is the step order for the area of a rectangle?",
+   "options": [
+    "احسب h*w ← هات h ← هات w ← اطبع",
+    "هات h ← هات w ← احسب h*w ← اطبع",
+    "هات w ← اطبع ← هات h",
+    "اطبع ← هات h ← هات w"
+   ],
+   "options_en": [
+    "Compute h*w, get h, get w, print",
+    "Get h, get w, compute h*w, print",
+    "Get w, print, get h",
+    "Print, get h, get w"
+   ],
+   "answer": 1,
+   "why": "الشريحة بترتّب: Get height as h، Get width as w، Calculate area = h*w، Print area. لازم تجيب القيمتين قبل ما تضرب.",
+   "why_en": "The slide orders it: get height as h, get width as w, calculate area = h*w, print area. Both values must exist before the multiplication.",
+   "src": "Slide 4: Calculate Area of a Rectangle."
+  },
+  {
+   "id": "q02008",
+   "slide": 4,
+   "type": "apply",
+   "q": "«Get height as h» بتتحول لكود إزاي؟",
+   "q_en": "How does 'get height as h' become code?",
+   "options": [
+    "h = input('Height: ')",
+    "h = int(input('Height: '))",
+    "input('Height: ') = h",
+    "print('Height: ', h)"
+   ],
+   "options_en": [
+    "h = input('Height: ')",
+    "h = int(input('Height: '))",
+    "input('Height: ') = h",
+    "print('Height: ', h)"
+   ],
+   "answer": 1,
+   "why": "لازم int لأن input بيرجع نص، والمساحة ضرب. من غير int هتضرب نص في نص وتاخد خطأ.",
+   "why_en": "int is required because input returns text and the area is a product; without it you multiply text.",
+   "src": "Slide 4: Get height as h."
+  },
+  {
+   "id": "q02009",
+   "slide": 5,
+   "type": "recall",
+   "q": "قدرتين التحكم في البرنامج؟",
+   "q_en": "What are the two powers of program control?",
+   "options": [
+    "القراءة والكتابة",
+    "القرار والتكرار",
+    "الجمع والطرح",
+    "التخزين والطباعة"
+   ],
+   "options_en": [
+    "Reading and writing",
+    "Decisions and repetition",
+    "Addition and subtraction",
+    "Storing and printing"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتقول حاجتين: تنفيذ جمل وتخطي غيرها حسب الدخل (قرار)، وتنفيذ جمل أكتر من مرة (تكرار).",
+   "why_en": "The slide names two: running some statements and skipping others by input (a decision), and running statements more than once (repetition).",
+   "src": "Slide 5: Program Control."
+  },
+  {
+   "id": "q02010",
+   "slide": 6,
+   "type": "trace",
+   "q": "X = 8 و Y = 3 في برنامج الأكبر. هيطبع إيه؟",
+   "q_en": "X = 8 and Y = 3 in the max program. What prints?",
+   "options": [
+    "3",
+    "8",
+    "8 3",
+    "مفيش حاجة"
+   ],
+   "options_en": [
+    "3",
+    "8",
+    "8 3",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "الشرط X > Y يعني 8 > 3 صح، فالبرنامج بينفّذ print(X) ويطبع 8، وسطر else بيتخطاه.",
+   "why_en": "X > Y is 8 > 3, true, so print(X) runs and prints 8; the else line is skipped.",
+   "src": "Slide 6: Print the Maximum of Two Numbers."
+  },
+  {
+   "id": "q02011",
+   "slide": 6,
+   "type": "recall",
+   "q": "في جملة if-else، إيه اللي بيتم قبل else؟",
+   "q_en": "In if-else, what does else stand for?",
+   "options": [
+    "شرط تاني لازم يتحقق",
+    "كل الحالات التانية اللي الشرط فيها غلط",
+    "نفس الشرط بس بالعكس",
+    "نهاية البرنامج"
+   ],
+   "options_en": [
+    "A second condition that must hold",
+    "All the other cases where the condition was false",
+    "The same condition reversed",
+    "The end of the program"
+   ],
+   "answer": 1,
+   "why": "else معناها «وإلا»: بتنفّذ لما شرط if يطلع False. ومش بتاخد شرط، ولو كتبتلها شرط هتاخد SyntaxError.",
+   "why_en": "else means 'otherwise': it runs when the if condition is false. It takes no condition; giving it one is a SyntaxError.",
+   "src": "Slide 6: Otherwise → else."
+  },
+  {
+   "id": "q02012",
+   "slide": 7,
+   "type": "apply",
+   "q": "ليه بنشغّل برنامج الأكبر مرتين بقيم مختلفة؟",
+   "q_en": "Why run the max program twice with different values?",
+   "options": [
+    "عشان نتأكد إن الجهاز شغال",
+    "عشان نغطي الحالتين: الشرط صح والشرط غلط",
+    "عشان نطبع ناتجين",
+    "عشان نغيّر الكود"
+   ],
+   "options_en": [
+    "To check the machine works",
+    "To cover both cases: condition true and condition false",
+    "To print two results",
+    "To change the code"
+   ],
+   "answer": 1,
+   "why": "مرة الشرط صح فطبع 8، ومرة غلط فنفّذ else وطبع 10. الاختبار بحالة واحدة بس مش بيكشف لو else بايظ.",
+   "why_en": "Once the condition was true and printed 8, once false and else printed 10. One case alone cannot reveal a broken else.",
+   "src": "Slide 7: Program and Testing."
+  },
+  {
+   "id": "q02013",
+   "slide": 8,
+   "type": "trace",
+   "q": "X = 8 و Y = 3 في برنامج الترتيب التصاعدي. هيطبع إيه؟",
+   "q_en": "X = 8 and Y = 3 in the ascending program. What prints?",
+   "options": [
+    "8 3",
+    "3 8",
+    "8",
+    "3"
+   ],
+   "options_en": [
+    "8 3",
+    "3 8",
+    "8",
+    "3"
+   ],
+   "answer": 1,
+   "why": "الشرط X < Y يعني 8 < 3 غلط، فالبرنامج بينفّذ else ويطبع print(Y, X) يعني 3 8.",
+   "why_en": "X < Y is 8 < 3, false, so else runs print(Y, X) and prints 3 8.",
+   "src": "Slide 8: Print Two Numbers in Ascending Order."
+  },
+  {
+   "id": "q02014",
+   "slide": 9,
+   "type": "trap",
+   "q": "لو شرط برنامج الترتيب التصاعدي اتكتب X > Y بدل X < Y، الناتج هيبقى إيه؟",
+   "q_en": "If the ascending program's condition were X > Y instead of X < Y, what happens?",
+   "options": [
+    "هيشتغل صح زي ما هو",
+    "هيطبع الأرقام تنازلي",
+    "هيطلع SyntaxError",
+    "هيطبع الأرقام مرتين"
+   ],
+   "options_en": [
+    "It works the same",
+    "It prints the numbers in descending order",
+    "It raises a SyntaxError",
+    "It prints the numbers twice"
+   ],
+   "answer": 1,
+   "why": "البرنامج هيلف ويطبع، بس الترتيب هيطلع من الكبير للصغير. الناتج غلط من غير أي رسالة خطأ — وده اللي الاختبار بيكشفه.",
+   "why_en": "It still runs and prints, but the order comes out largest first. The output is wrong with no error at all, which only a test reveals.",
+   "src": "Slide 9: Program and Testing."
+  },
+  {
+   "id": "q02015",
+   "slide": 10,
+   "type": "recall",
+   "q": "إيه اللي لازم ييجي في آخر سطر if أو else؟",
+   "q_en": "What must end an if or else line?",
+   "options": [
+    "فاصلة منقوطة ;",
+    "نقطتين :",
+    "قوس قافل )",
+    "مفيش حاجة"
+   ],
+   "options_en": [
+    "A semicolon ;",
+    "A colon :",
+    "A closing bracket )",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "النقطتين هما اللي بيقولوا لبايثون إن فيه بلوك جاي في السطور اللي بعدها. نسيانهم بيمنع الملف كله من التشغيل.",
+   "why_en": "The colon tells Python a block follows on the next lines. Forgetting it stops the whole file from running.",
+   "src": "Slide 10: If-else Statement."
+  },
+  {
+   "id": "q02016",
+   "slide": 10,
+   "type": "recall",
+   "q": "إيه الفرق بين = و ==؟",
+   "q_en": "What is the difference between = and ==?",
+   "options": [
+    "مفيش فرق",
+    "= بتخزّن قيمة، و == بتقارن قيمتين",
+    "= للمقارنة و == للتخزين",
+    "== للأرقام بس"
+   ],
+   "options_en": [
+    "No difference",
+    "= stores a value, == compares two values",
+    "= compares, == stores",
+    "== works on numbers only"
+   ],
+   "answer": 1,
+   "why": "علامة = واحدة بتسند قيمة لمتغير، وعلامتين == بتسأل: القيمتين متساويين؟ في الشرط لازم ==.",
+   "why_en": "One equals sign assigns a value; two ask whether two values are equal. A condition needs ==.",
+   "src": "Slide 10: Relational operators."
+  },
+  {
+   "id": "q02017",
+   "slide": 10,
+   "type": "recall",
+   "q": "في بايثون ٣، إزاي بتكتب «لا يساوي»؟",
+   "q_en": "In Python 3, how do you write 'not equal'?",
+   "options": [
+    "<>",
+    "!=",
+    "=/=",
+    "not ="
+   ],
+   "options_en": [
+    "<>",
+    "!=",
+    "=/=",
+    "not ="
+   ],
+   "answer": 1,
+   "why": "الشريحة بتحط <> مع المعاملات، لكن دي طريقة لغات قديمة؛ في بايثون ٣ اكتب != لأن <> مش مقبولة.",
+   "why_en": "The slide lists <> among the operators, but that comes from older languages: Python 3 needs !=.",
+   "src": "Slide 10: Relational operators."
+  },
+  {
+   "id": "q02018",
+   "slide": 11,
+   "type": "trace",
+   "q": "print('Done') متزحزح جوه else. إمتى بيتنفّذ؟",
+   "q_en": "print('Done') is indented inside else. When does it run?",
+   "options": [
+    "في كل الحالات",
+    "بس لما الشرط يبقى غلط",
+    "بس لما الشرط يبقى صح",
+    "مش بيتنفّذ خالص"
+   ],
+   "options_en": [
+    "Every time",
+    "Only when the condition is false",
+    "Only when the condition is true",
+    "Never"
+   ],
+   "answer": 1,
+   "why": "لو السطر جوه else يبقى هو جزء من بلوك else، والبلوك ده بيتنفّذ بس لما شرط if يطلع False.",
+   "why_en": "Inside else the line belongs to the else block, which runs only when the if condition is false.",
+   "src": "Slide 11: What is the difference?"
+  },
+  {
+   "id": "q02019",
+   "slide": 11,
+   "type": "trace",
+   "q": "ونفس السطر من غير مسافة بادئة (بره else). إمتى بيتنفّذ؟",
+   "q_en": "The same line with no indent, outside else. When does it run?",
+   "options": [
+    "في كل الحالات، بعد ما if أو else يخلص",
+    "بس لما الشرط يبقى صح",
+    "مش بيتنفّذ خالص",
+    "قبل if"
+   ],
+   "options_en": [
+    "Every time, after if or else finishes",
+    "Only when the condition is true",
+    "Never",
+    "Before the if"
+   ],
+   "answer": 0,
+   "why": "السطر اللي مش متزحزح مش تابع للبلوك، فبيتنفّذ بعد ما if/else يخلصوا، مهما كان الشرط. ده بالظبط اللي بيغيّر منطق البرنامج.",
+   "why_en": "An unindented line belongs to no block, so it runs after if/else finishes whatever the condition was. That is what changes the logic.",
+   "src": "Slide 11: Indentation."
+  },
+  {
+   "id": "q02020",
+   "slide": 12,
+   "type": "recall",
+   "q": "إيه الغلط في خلط tab ومسافات في نفس الملف؟",
+   "q_en": "What goes wrong when tabs and spaces are mixed in one file?",
+   "options": [
+    "مفيش مشكلة",
+    "بايثون بيرفض الملف بـ TabError أو IndentationError",
+    "البرنامج بيشتغل بس أبطأ",
+    "بيتطبع تحذير بس"
+   ],
+   "options_en": [
+    "Nothing",
+    "Python rejects the file with TabError or IndentationError",
+    "It runs but slower",
+    "It only prints a warning"
+   ],
+   "answer": 1,
+   "why": "بايثون بيقارن المسافات حرفيًا، فـ tab و٤ مسافات بيبانوا زي بعض على الشاشة وبيكونوا مستويين مختلفين. اختار واحد وسيبك عليه.",
+   "why_en": "Python compares indentation literally: a tab and four spaces look alike but are different levels. Pick one and keep it.",
+   "src": "Slide 12: Indentation."
+  },
+  {
+   "id": "q02021",
+   "slide": 12,
+   "type": "apply",
+   "q": "لو عندك if جوه for، سطر if بياخد كام مسافة؟",
+   "q_en": "With an if inside a for, how much indent does the if line take?",
+   "options": [
+    "مسافة واحدة (مستوى واحد جوه for)",
+    "مسافتين",
+    "ولا مسافة",
+    "حسب عدد الأسطر"
+   ],
+   "options_en": [
+    "One level, inside the for",
+    "Two levels",
+    "None",
+    "Depends on the line count"
+   ],
+   "answer": 0,
+   "why": "كل مستوى جوه بلوك بياخد مسافة زيادة: سطر if جوه for بياخد مستوى واحد، والجملة جوه if بتاخد مستويين.",
+   "why_en": "Each nested level adds one indent: the if inside the for takes one, and a statement inside the if takes two.",
+   "src": "Slide 12: Indentation for each level."
+  },
+  {
+   "id": "q02022",
+   "slide": 13,
+   "type": "recall",
+   "q": "5 > 3 بترجع إيه في بايثون؟",
+   "q_en": "What does 5 > 3 evaluate to in Python?",
+   "options": [
+    "True",
+    "False",
+    "5",
+    "خطأ"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "5",
+    "An error"
+   ],
+   "answer": 0,
+   "why": "المعاملات العلائقية بترجع True أو False، وبايثون بيعاملهم كـ 1 و0. 5 > 3 صح فالنتيجة True.",
+   "why_en": "Relational operators return True or False, treated as 1 and 0. 5 > 3 is true, so True.",
+   "src": "Slide 13: Relational Operators."
+  },
+  {
+   "id": "q02023",
+   "slide": 14,
+   "type": "recall",
+   "q": "and بترجع True إمتى؟",
+   "q_en": "When does and return True?",
+   "options": [
+    "لو واحد على الأقل من الشرطين صح",
+    "لو الشرطين صح",
+    "لو الاتنين غلط",
+    "دايمًا"
+   ],
+   "options_en": [
+    "When at least one side is true",
+    "When both sides are true",
+    "When both are false",
+    "Always"
+   ],
+   "answer": 1,
+   "why": "and زي «و»: لازم الشرطين يتحققوا. لو واحد غلط الناتج False.",
+   "why_en": "and needs both sides true; one false side makes the whole thing False.",
+   "src": "Slide 14: Logical Operators."
+  },
+  {
+   "id": "q02024",
+   "slide": 14,
+   "type": "recall",
+   "q": "not (x > y) معناها إيه؟",
+   "q_en": "What does not (x > y) mean?",
+   "options": [
+    "x أكبر من y",
+    "x مش أكبر من y (يعني x <= y)",
+    "x يساوي y",
+    "مفيش معنى"
+   ],
+   "options_en": [
+    "x is greater than y",
+    "x is not greater than y, i.e. x <= y",
+    "x equals y",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "not بتقلب القيمة: لو (x > y) بترجع True، فـ not بترجع False. يعني بتسأل عن عكس العلاقة.",
+   "why_en": "not flips the value: if (x > y) is True then not gives False, so it asks for the opposite relationship.",
+   "src": "Slide 14: Logical Operators."
+  },
+  {
+   "id": "q02025",
+   "slide": 15,
+   "type": "apply",
+   "q": "إزاي تكتب شرط «x أكبر من y و y أكبر من z»؟",
+   "q_en": "How do you write 'x greater than y and y greater than z'?",
+   "options": [
+    "if x > y > z or y:",
+    "if x > y and y > z:",
+    "if x > y and z:",
+    "if x and y > z:"
+   ],
+   "options_en": [
+    "if x > y > z or y:",
+    "if x > y and y > z:",
+    "if x > y and z:",
+    "if x and y > z:"
+   ],
+   "answer": 1,
+   "why": "كل مقارنة لازم تتكتب كاملة على جنبها: x > y and y > z. بايثون بيقبل x > y > z بس الشكل بـ and أوضح ومضمون.",
+   "why_en": "Each comparison must be written in full: x > y and y > z. Python accepts x > y > z, but and is clearer and safer.",
+   "src": "Slide 15: Logical Expressions Examples."
+  },
+  {
+   "id": "q02026",
+   "slide": 15,
+   "type": "apply",
+   "q": "شرط «x زوجي» بيتكتب إزاي؟",
+   "q_en": "How is the condition 'x is even' written?",
+   "options": [
+    "if x / 2:",
+    "if x % 2 == 0:",
+    "if x % 2 == 1:",
+    "if x == 2:"
+   ],
+   "options_en": [
+    "if x / 2:",
+    "if x % 2 == 0:",
+    "if x % 2 == 1:",
+    "if x == 2:"
+   ],
+   "answer": 1,
+   "why": "الزوجي هو اللي باقي قسمته على ٢ بصفر. الباقي ١ معناه فردي، مش زوجي.",
+   "why_en": "Even means the remainder after dividing by 2 is zero; a remainder of 1 means odd.",
+   "src": "Slide 15: Check if x is even."
+  },
+  {
+   "id": "q02027",
+   "slide": 16,
+   "type": "recall",
+   "q": "في range(1, 6, 1)، القيمة 6 بتتنفّذ؟",
+   "q_en": "In range(1, 6, 1), is 6 ever used?",
+   "options": [
+    "آه، آخر لفة",
+    "لأ، الحلقة بتقف قبلها",
+    "آه، أول لفة",
+    "بتتنفّذ مرتين"
+   ],
+   "options_en": [
+    "Yes, on the last pass",
+    "No, the loop stops before it",
+    "Yes, on the first pass",
+    "It runs twice"
+   ],
+   "answer": 1,
+   "why": "آخر قيمة في range مش بتوصلها الحلقة. عشان كده range(1, 6, 1) بيدي 1, 2, 3, 4, 5 — خمس لفات.",
+   "why_en": "The loop never reaches the stop value, so range(1, 6, 1) yields 1, 2, 3, 4, 5: five passes.",
+   "src": "Slide 16: Repeat a Program N times."
+  },
+  {
+   "id": "q02028",
+   "slide": 17,
+   "type": "trace",
+   "q": "range(1, 11, 2) هتلف كام مرة؟",
+   "q_en": "How many times does range(1, 11, 2) run?",
+   "options": [
+    "5",
+    "6",
+    "10",
+    "11"
+   ],
+   "options_en": [
+    "5",
+    "6",
+    "10",
+    "11"
+   ],
+   "answer": 0,
+   "why": "القيم 1, 3, 5, 7, 9 — خمس قيم، فالعدد ٥ لفات. الـ 11 مش داخلة لأن الحلقة بتقف قبلها.",
+   "why_en": "The values are 1, 3, 5, 7, 9: five passes. 11 is never reached.",
+   "src": "Slide 17: How many times these loops will run."
+  },
+  {
+   "id": "q02029",
+   "slide": 17,
+   "type": "trace",
+   "q": "range(10, 21, 2) هتلف كام مرة؟",
+   "q_en": "How many times does range(10, 21, 2) run?",
+   "options": [
+    "5",
+    "6",
+    "11",
+    "10"
+   ],
+   "options_en": [
+    "5",
+    "6",
+    "11",
+    "10"
+   ],
+   "answer": 1,
+   "why": "القيم 10, 12, 14, 16, 18, 20 — ست قيم، فالعدد ٦ لفات.",
+   "why_en": "The values are 10, 12, 14, 16, 18, 20: six passes.",
+   "src": "Slide 17: How many times these loops will run."
+  },
+  {
+   "id": "q02030",
+   "slide": 17,
+   "type": "trace",
+   "q": "range(10, 0, -2) هتلف كام مرة؟",
+   "q_en": "How many times does range(10, 0, -2) run?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "answer": 1,
+   "why": "الـ step سالب فبيعد تنازلي: 10, 8, 6, 4, 2 — خمس لفات، وبيقف قبل 0.",
+   "why_en": "A negative step counts down: 10, 8, 6, 4, 2, five passes, stopping before 0.",
+   "src": "Slide 17: How many times these loops will run."
+  },
+  {
+   "id": "q02031",
+   "slide": 17,
+   "type": "trap",
+   "q": "لو الـ step في range كان 0، هيحصل إيه؟",
+   "q_en": "What happens if the step in a range is 0?",
+   "options": [
+    "الحلقة مش هتلف خالص",
+    "بايثون بيرفض ويطلع خطأ لأن العداد مش هيتحرك",
+    "هتلف مرة واحدة",
+    "هتفضل تلف للأبد من غير مشكلة"
+   ],
+   "options_en": [
+    "The loop runs zero times",
+    "Python raises an error: the counter never moves",
+    "It runs once",
+    "It loops forever, no problem"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتسأل عن start = 1, end = 9, step = 0. بايثون بيرفضها: range() arg 3 must not be zero، لأن الحلقة مش هتلاقي حاجة توقفها.",
+   "why_en": "The slide asks about step = 0. Python rejects it (range() arg 3 must not be zero) because the loop would have no way to advance.",
+   "src": "Slide 17: step = 0 case."
+  },
+  {
+   "id": "q02032",
+   "slide": 18,
+   "type": "trace",
+   "q": "برنامج مجموع ١..N بـ N = 4. هيطبع إيه؟",
+   "q_en": "The sum 1..N program with N = 4. What prints?",
+   "options": [
+    "4",
+    "10",
+    "1",
+    "24"
+   ],
+   "options_en": [
+    "4",
+    "10",
+    "1",
+    "24"
+   ],
+   "answer": 1,
+   "why": "اللفات بتجمع 1 ثم 3 ثم 6 ثم 10، فالمجموع النهائي 10.",
+   "why_en": "The passes give 1, then 3, then 6, then 10, so the total is 10.",
+   "src": "Slide 18: Calculate Sum from 1 to N."
+  },
+  {
+   "id": "q02033",
+   "slide": 18,
+   "type": "trap",
+   "q": "لو sum = 0 اتكتب جوه الحلقة بدل ما يكون قبلها؟",
+   "q_en": "If sum = 0 were written inside the loop instead of before it?",
+   "options": [
+    "الناتج يبقى صح",
+    "كل لفة هتصفّر المجموع والناتج يطلع آخر قيمة بس",
+    "هيطلع SyntaxError",
+    "الحلقة متشتغلش"
+   ],
+   "options_en": [
+    "The result stays correct",
+    "Each pass resets the total, so it prints only the last value",
+    "It raises a SyntaxError",
+    "The loop never runs"
+   ],
+   "answer": 1,
+   "why": "التصفير لازم يكون قبل الحلقة عشان المجموع يتراكم. جوه الحلقة معناه إنك بتمسح اللي جمعته كل لفة.",
+   "why_en": "Zeroing must happen before the loop so the total accumulates; inside it you erase what you gathered each pass.",
+   "src": "Slide 18: sum = 0 before the loop."
+  },
+  {
+   "id": "q02034",
+   "slide": 19,
+   "type": "apply",
+   "q": "في برنامج المضروب، f لازم تبدأ بكام؟",
+   "q_en": "In the factorial program, what must f start at?",
+   "options": [
+    "0",
+    "1",
+    "N",
+    "مفيش فرق"
+   ],
+   "options_en": [
+    "0",
+    "1",
+    "N",
+    "It makes no difference"
+   ],
+   "answer": 1,
+   "why": "عنصر محايد الضرب هو ١. لو بدأت بـ 0 حاصل الضرب كله هيطلع صفر.",
+   "why_en": "The identity for multiplication is 1; start at 0 and the whole product collapses to zero.",
+   "src": "Slide 19: Calculate Factorial of a Number N."
+  },
+  {
+   "id": "q02035",
+   "slide": 19,
+   "type": "trace",
+   "q": "مضروب 5 (f لـ N = 5) = ؟",
+   "q_en": "Factorial of 5, i.e. the program with N = 5?",
+   "options": [
+    "15",
+    "120",
+    "25",
+    "5"
+   ],
+   "options_en": [
+    "15",
+    "120",
+    "25",
+    "5"
+   ],
+   "answer": 1,
+   "why": "1×2×3×4×5 = 120. الشريحة بتديك نفس الكود اللي بيطلع الرقم ده.",
+   "why_en": "1×2×3×4×5 = 120, which is what the slide's code produces.",
+   "src": "Slide 19: Calculate Factorial of a Number N."
+  },
+  {
+   "id": "q02036",
+   "slide": 20,
+   "type": "recall",
+   "q": "البرنامج اللي بياخد N وبعدين N قيمة بيطبع إيه؟",
+   "q_en": "The program that reads N then N values prints what?",
+   "options": [
+    "أكبر قيمة",
+    "مجموع القيم اللي المستخدم كتبها",
+    "متوسط القيم",
+    "عدد القيم"
+   ],
+   "options_en": [
+    "The largest value",
+    "The sum of the values the user typed",
+    "The average of the values",
+    "The count of values"
+   ],
+   "answer": 1,
+   "why": "البرنامج بيجمع x في كل لفة ويطبع المجموع في الآخر. الشريحة بتسأل بعدها: وإزاي تحسب المتوسط؟ باقي قسمة المجموع على N.",
+   "why_en": "It adds x each pass and prints the total at the end. The slide then asks how to get the average: divide the total by N.",
+   "src": "Slide 20: What does this program do?"
+  },
+  {
+   "id": "q02037",
+   "slide": 21,
+   "type": "trace",
+   "q": "القيم 5 و -3 و 2 في برنامج جمع الموجب. هيطبع إيه؟",
+   "q_en": "Values 5, -3, 2 in the positive-sum program. What prints?",
+   "options": [
+    "4",
+    "7",
+    "10",
+    "0"
+   ],
+   "options_en": [
+    "4",
+    "7",
+    "10",
+    "0"
+   ],
+   "answer": 1,
+   "why": "5 بتتجمع، -3 بتتخطى لأنها مش أكبر من صفر، 2 بتتجمع. المجموع 7.",
+   "why_en": "5 is added, -3 is skipped because it is not above zero, 2 is added: the total is 7.",
+   "src": "Slide 21: Sum Only Positive Numbers?"
+  },
+  {
+   "id": "q02038",
+   "slide": 21,
+   "type": "trap",
+   "q": "لو زوّدت tab واحد قبل print(sum) في برنامج جمع الموجب؟",
+   "q_en": "If one tab is added before print(sum) in the positive-sum program?",
+   "options": [
+    "نفس الناتج",
+    "بيطبع مجموع جاري بعد كل رقم يدخله المستخدم",
+    "هيطلع IndentationError",
+    "مش هيطبع حاجة"
+   ],
+   "options_en": [
+    "The same output",
+    "It prints a running total after every number entered",
+    "It raises an IndentationError",
+    "It prints nothing"
+   ],
+   "answer": 1,
+   "why": "مسافة واحدة بتحط print جوه الحلقة، فبيتنفّذ كل لفة ويطبع المجموع لحد اللحظة دي. مسافتين بيحطوه جوه if، فبيطبع بس لما الرقم موجب.",
+   "why_en": "One indent puts print inside the loop, so it prints the running total each pass; two indents put it inside the if, so it prints only on a positive number.",
+   "src": "Slide 21: What is the output if 1 tab is inserted before print(sum)?"
+  },
+  {
+   "id": "q02039",
+   "slide": 22,
+   "type": "apply",
+   "q": "في برنامج متوسط الموجب، المتوسط بيتقسم على إيه؟",
+   "q_en": "In the positive-average program, what is the total divided by?",
+   "options": [
+    "N",
+    "c، عدد الأرقام الموجبة",
+    "sum",
+    "2"
+   ],
+   "options_en": [
+    "N",
+    "c, the count of positive numbers",
+    "sum",
+    "2"
+   ],
+   "answer": 1,
+   "why": "c بيزيد واحد بس لما الرقم يبقى موجب، فبيعد الموجب بس. القسمة على N هتكون غلط لأن N فيها السالب اللي مش متجمع.",
+   "why_en": "c goes up only for a positive number, so it counts exactly those. Dividing by N would be wrong because N includes the skipped values.",
+   "src": "Slide 22: c is used to count positive numbers."
+  },
+  {
+   "id": "q02040",
+   "slide": 22,
+   "type": "trap",
+   "q": "لو كل القيم اللي المستخدم دخلها سالبة، إيه اللي يحصل عند avg = sum / c؟",
+   "q_en": "If every entered value is negative, what happens at avg = sum / c?",
+   "options": [
+    "المتوسط يطلع صفر",
+    "ZeroDivisionError لأن c = 0",
+    "المتوسط يطلع سالب",
+    "البرنامج يتجاهل السطر"
+   ],
+   "options_en": [
+    "The average comes out zero",
+    "ZeroDivisionError, because c = 0",
+    "The average comes out negative",
+    "The line is skipped"
+   ],
+   "answer": 1,
+   "why": "c بيفضل صفر لو مفيش ولا رقم موجب، والقسمة على صفر في بايثون بترمي ZeroDivisionError. لازم تتأكد إن c > 0 قبل القسمة.",
+   "why_en": "c stays 0 with no positive input, and dividing by zero raises ZeroDivisionError, so check c > 0 first.",
+   "src": "Slide 22: avg = sum / c."
+  },
+  {
+   "id": "q02041",
+   "slide": 23,
+   "type": "apply",
+   "q": "range(0, N) بتلف كام مرة؟",
+   "q_en": "How many passes does range(0, N) make?",
+   "options": [
+    "N-1",
+    "N",
+    "N+1",
+    "حسب قيمة N"
+   ],
+   "options_en": [
+    "N-1",
+    "N",
+    "N+1",
+    "It depends on N"
+   ],
+   "answer": 1,
+   "why": "من 0 لـ N-1 يعني N قيمة، فـ N لفة — نفس عدد لفات range(1, N+1) بالظبط.",
+   "why_en": "From 0 to N-1 is N values, so N passes: the same count as range(1, N+1).",
+   "src": "Slide 23: range(0, N)."
+  },
+  {
+   "id": "q02042",
+   "slide": 24,
+   "type": "trace",
+   "q": "range(5) بيدي أنهي قيم؟",
+   "q_en": "Which values does range(5) give?",
+   "options": [
+    "1, 2, 3, 4, 5",
+    "0, 1, 2, 3, 4",
+    "0, 1, 2, 3, 4, 5",
+    "5 بس"
+   ],
+   "options_en": [
+    "1, 2, 3, 4, 5",
+    "0, 1, 2, 3, 4",
+    "0, 1, 2, 3, 4, 5",
+    "5 only"
+   ],
+   "answer": 1,
+   "why": "range(N) اختصار range(0, N, 1): بيبدأ من 0 ويقف قبل N، فالقيم 0 لـ 4. لو عايز 1..5 اكتب range(1, 6).",
+   "why_en": "range(N) is range(0, N, 1): start 0, stop before N, so 0 to 4. For 1..5 write range(1, 6).",
+   "src": "Slide 24: range(N)."
+  }
+ ]
+}

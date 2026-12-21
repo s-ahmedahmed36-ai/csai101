@@ -1,0 +1,1064 @@
+{
+ "lecture": "03",
+ "count": 46,
+ "questions": [
+  {
+   "id": "q03001",
+   "slide": 3,
+   "type": "recall",
+   "q": "ليه بنحتاج array أو list بدل متغيرات عادية؟",
+   "q_en": "Why do we need an array or list instead of plain variables?",
+   "options": [
+    "لأنها أسرع في الطباعة",
+    "لأن البيانات الحقيقية مجموعات مش قيمة واحدة",
+    "لأن المتغير العادي مش بياخد نصوص",
+    "لأنها بتشيل أرقام بس"
+   ],
+   "options_en": [
+    "Because it prints faster",
+    "Because real data is a collection, not one value",
+    "Because a plain variable cannot hold text",
+    "Because it holds numbers only"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتقول إن البرامج بتشتغل على بيانات من الحياة الحقيقية، والبيانات دي مش بتتّمثل بمتغير واحد: درجات الطلبة، أرقام الجلوس.",
+   "why_en": "The slide says programs work on real-life data that cannot be represented by a single variable: grades, IDs.",
+   "src": "Slide 3: Arrays."
+  },
+  {
+   "id": "q03002",
+   "slide": 3,
+   "type": "recall",
+   "q": "رقم أول موقع في القائمة أو النص كام؟",
+   "q_en": "What is the first index of a list or a string?",
+   "options": [
+    "1",
+    "0",
+    "حسب الطول",
+    "-1"
+   ],
+   "options_en": [
+    "1",
+    "0",
+    "Depends on the length",
+    "-1"
+   ],
+   "answer": 1,
+   "why": "المواقع بتبدأ من 0: أول عنصر index 0، وتاني عنصر index 1، وآخر عنصر len - 1.",
+   "why_en": "Indexing starts at 0: first item is 0, second is 1, last is len - 1.",
+   "src": "Slide 3: Index."
+  },
+  {
+   "id": "q03003",
+   "slide": 4,
+   "type": "trace",
+   "q": "s = 'abcdef'. len(s) بيساوي كام؟",
+   "q_en": "s = 'abcdef'. What is len(s)?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "'abcdef'"
+   ],
+   "options_en": [
+    "5",
+    "6",
+    "7",
+    "'abcdef'"
+   ],
+   "answer": 1,
+   "why": "len بترجع عدد الحروف: a و b و c و d و e و f = 6 حروف، والمواقع من 0 لـ 5.",
+   "why_en": "len returns the number of characters: a through f, six of them, with indices 0 to 5.",
+   "src": "Slide 4: len(s)."
+  },
+  {
+   "id": "q03004",
+   "slide": 4,
+   "type": "trap",
+   "q": "s = 'abcdef' وبعدها s[0] = 'x'. إيه اللي يحصل؟",
+   "q_en": "s = 'abcdef', then s[0] = 'x'. What happens?",
+   "options": [
+    "أول حرف يبقى x",
+    "TypeError لأن النص مش بيتعدّل",
+    "النص كله يتشال",
+    "مفيش حاجة، البرنامج يتجاهل السطر"
+   ],
+   "options_en": [
+    "The first character becomes x",
+    "TypeError, because a string cannot be changed",
+    "The whole string is cleared",
+    "Nothing, the line is ignored"
+   ],
+   "answer": 1,
+   "why": "النص immutable: مينفعش تغيّر حرف فيه بموقع. لو محتاج تعديل، ابني نص جديد بـ + أو بـ slicing.",
+   "why_en": "Strings are immutable: you cannot assign to a position. To change one, build a new string with + or slicing.",
+   "src": "Slide 4: s[0] = 'a' # not allowed in strings."
+  },
+  {
+   "id": "q03005",
+   "slide": 4,
+   "type": "trace",
+   "q": "s = 'abcdefgh'. اطبع 'xy' + s هيطلع إيه؟",
+   "q_en": "s = 'abcdefgh'. What does 'xy' + s print?",
+   "options": [
+    "xyabcdefgh",
+    "abcdefghxy",
+    "خطأ",
+    "xy abcdefgh"
+   ],
+   "options_en": [
+    "xyabcdefgh",
+    "abcdefghxy",
+    "An error",
+    "xy abcdefgh"
+   ],
+   "answer": 0,
+   "why": "علامة + بين نصين بتلزقهم بالترتيب: 'xy' الأول بعدين s. مفيش مسافة بتتضاف لوحدها.",
+   "why_en": "+ glues two strings in order: 'xy' first, then s. No space is added automatically.",
+   "src": "Slide 4: print('xy' + s)."
+  },
+  {
+   "id": "q03006",
+   "slide": 5,
+   "type": "trace",
+   "q": "s = '012345'. s[0:3] بيساوي إيه؟",
+   "q_en": "s = '012345'. What is s[0:3]?",
+   "options": [
+    "'0123'",
+    "'012'",
+    "'123'",
+    "'01'"
+   ],
+   "options_en": [
+    "'0123'",
+    "'012'",
+    "'123'",
+    "'01'"
+   ],
+   "answer": 1,
+   "why": "s[0:3] زي range(0, 3): المواقع 0 و1 و2، والوقفة 3 مش داخلة. الناتج '012'.",
+   "why_en": "s[0:3] is range(0, 3): indices 0, 1, 2, and 3 is excluded. The result is '012'.",
+   "src": "Slide 5: s[0:3]."
+  },
+  {
+   "id": "q03007",
+   "slide": 5,
+   "type": "trace",
+   "q": "s = '012345'. s[1:6:2] بيساوي إيه؟",
+   "q_en": "s = '012345'. What is s[1:6:2]?",
+   "options": [
+    "'123456'",
+    "'135'",
+    "'024'",
+    "'12345'"
+   ],
+   "options_en": [
+    "'123456'",
+    "'135'",
+    "'024'",
+    "'12345'"
+   ],
+   "answer": 1,
+   "why": "زي range(1, 6, 2): المواقع 1 و3 و5، والحروف '1' و'3' و'5'.",
+   "why_en": "It is range(1, 6, 2): indices 1, 3, 5, giving '1', '3', '5'.",
+   "src": "Slide 5: s[1:6:2]."
+  },
+  {
+   "id": "q03008",
+   "slide": 5,
+   "type": "trace",
+   "q": "s = '012345'. s[5:3:-1] بيساوي إيه؟",
+   "q_en": "s = '012345'. What is s[5:3:-1]?",
+   "options": [
+    "'54'",
+    "'45'",
+    "'543'",
+    "خطأ"
+   ],
+   "options_en": [
+    "'54'",
+    "'45'",
+    "'543'",
+    "An error"
+   ],
+   "answer": 0,
+   "why": "زي range(5, 3, -1): المواقع 5 و4، فوقفة 3 مش داخلة. الحروف '5' بعدين '4'.",
+   "why_en": "It is range(5, 3, -1): indices 5 and 4, stopping before 3, giving '5' then '4'.",
+   "src": "Slide 5: s[5:3:-1]."
+  },
+  {
+   "id": "q03009",
+   "slide": 5,
+   "type": "recall",
+   "q": "s[0:3] كام حرف بيطلّع؟",
+   "q_en": "How many characters does s[0:3] return?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "حسب النص"
+   ],
+   "options_en": [
+    "2",
+    "3",
+    "4",
+    "Depends on the string"
+   ],
+   "answer": 1,
+   "why": "من 0 لـ 2 يعني 3 حروف. الوقفة نفسها مش داخلة، وده الفرق اللي بيخلي الطلبة ياخدوا حرف زيادة.",
+   "why_en": "From 0 to 2 is three characters: the stop itself is excluded, which is where the extra-character mistakes come from.",
+   "src": "Slide 5: 0:3 as range(0, 3)."
+  },
+  {
+   "id": "q03010",
+   "slide": 6,
+   "type": "trace",
+   "q": "s = '012345'. s[2:] بيساوي إيه؟",
+   "q_en": "s = '012345'. What is s[2:]?",
+   "options": [
+    "'01'",
+    "'2345'",
+    "'234'",
+    "'23'"
+   ],
+   "options_en": [
+    "'01'",
+    "'2345'",
+    "'234'",
+    "'23'"
+   ],
+   "answer": 1,
+   "why": "من الموقع 2 لآخر النص: '2' و'3' و'4' و'5'. لما تسيب الوقفة فاضية، معناها لآخر النص.",
+   "why_en": "From index 2 to the end: '2', '3', '4', '5'. An empty stop means 'to the end'.",
+   "src": "Slide 6: s[2:]."
+  },
+  {
+   "id": "q03011",
+   "slide": 6,
+   "type": "trace",
+   "q": "s = '012345'. s[:2] بيساوي إيه؟",
+   "q_en": "s = '012345'. What is s[:2]?",
+   "options": [
+    "'01'",
+    "'012'",
+    "'12'",
+    "'2345'"
+   ],
+   "options_en": [
+    "'01'",
+    "'012'",
+    "'12'",
+    "'2345'"
+   ],
+   "answer": 0,
+   "why": "لما تسيب البداية فاضية، معناها من أول النص، والوقفة 2 مش داخلة، فالناتج '01'.",
+   "why_en": "An empty start means from the beginning, and the stop 2 is excluded, so the result is '01'.",
+   "src": "Slide 6: s[:2]."
+  },
+  {
+   "id": "q03012",
+   "slide": 6,
+   "type": "trace",
+   "q": "s = '012345'. s[-1] بيساوي إيه؟",
+   "q_en": "s = '012345'. What is s[-1]?",
+   "options": [
+    "'0'",
+    "'5'",
+    "'45'",
+    "خطأ"
+   ],
+   "options_en": [
+    "'0'",
+    "'5'",
+    "'45'",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "-1 معناها آخر حرف. القيمة حرف واحد مش قائمة، فالناتج '5'.",
+   "why_en": "-1 means the last character: a single character, not a list, so '5'.",
+   "src": "Slide 6: s[-1]."
+  },
+  {
+   "id": "q03013",
+   "slide": 6,
+   "type": "trace",
+   "q": "s = '012345'. s[-3:-1] بيساوي إيه؟",
+   "q_en": "s = '012345'. What is s[-3:-1]?",
+   "options": [
+    "'345'",
+    "'34'",
+    "'45'",
+    "'234'"
+   ],
+   "options_en": [
+    "'345'",
+    "'34'",
+    "'45'",
+    "'234'"
+   ],
+   "answer": 1,
+   "why": "زي range(-3, -1, 1): من الموقع -3 (اللي هو '3') لحد قبل -1، فالناتج '34' وآخر حرف مش داخل.",
+   "why_en": "It is range(-3, -1, 1): from -3, which is '3', up to but not including -1, giving '34'.",
+   "src": "Slide 6: s[-3:-1]."
+  },
+  {
+   "id": "q03014",
+   "slide": 6,
+   "type": "apply",
+   "q": "لو عايز آخر ٣ حروف من أي نص، تكتب إيه؟",
+   "q_en": "To take the last three characters of any string, what do you write?",
+   "options": [
+    "s[3:]",
+    "s[-3:]",
+    "s[:3]",
+    "s[-1:3]"
+   ],
+   "options_en": [
+    "s[3:]",
+    "s[-3:]",
+    "s[:3]",
+    "s[-1:3]"
+   ],
+   "answer": 1,
+   "why": "s[-3:] معناها من الموقع -3 لآخر النص، وده بيشتغل مع أي طول من غير ما تحسب len بنفسك.",
+   "why_en": "s[-3:] means from index -3 to the end, and it works at any length without computing len.",
+   "src": "Slide 6: s[-3:]."
+  },
+  {
+   "id": "q03015",
+   "slide": 7,
+   "type": "recall",
+   "q": "for i in range(0, len(s)): print(s[i]) بيطبع إيه؟",
+   "q_en": "What does for i in range(0, len(s)): print(s[i]) print?",
+   "options": [
+    "كل حرف في سطر",
+    "النص كله في سطر واحد",
+    "الكلمات في سطور",
+    "عدد الحروف"
+   ],
+   "options_en": [
+    "Each character on its own line",
+    "The whole string on one line",
+    "The words, one per line",
+    "The number of characters"
+   ],
+   "answer": 0,
+   "why": "الحلقة بتمشي على كل موقع من 0 لـ len(s)-1، وبتطبع الحرف اللي في الموقع ده، فكل حرف بيطلع في سطر.",
+   "why_en": "The loop visits every index from 0 to len(s)-1 and prints the character there, so each character gets its own line.",
+   "src": "Slide 7: Looping on Strings."
+  },
+  {
+   "id": "q03016",
+   "slide": 8,
+   "type": "apply",
+   "q": "إمتى تحتاج اللف بالموقع بدل اللف بالقيمة؟",
+   "q_en": "When do you need an index loop instead of a value loop?",
+   "options": [
+    "لما تكون عايز الحرف نفسه بس",
+    "لما تحتاج رقم الموقع أو حاجة بموقعها",
+    "لما النص طويل",
+    "لما النص فيه مسافات"
+   ],
+   "options_en": [
+    "When you only need the character itself",
+    "When you need the position, or something by position",
+    "When the string is long",
+    "When the string has spaces"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتقول: استخدم حلقة بالموقع لو الموقع (والقيمة اللي في s) محتاجين. لو القيم بس هي المطلوبة، اللف بالقيمة أبسط.",
+   "why_en": "The slide says to use the index loop when the index is needed; when only the values matter, the value loop is simpler.",
+   "src": "Slide 8: Use the above loop if the index is needed."
+  },
+  {
+   "id": "q03017",
+   "slide": 8,
+   "type": "trap",
+   "q": "لو استخدمت s[len(s)] هتطلع إيه؟",
+   "q_en": "What does s[len(s)] raise?",
+   "options": [
+    "آخر حرف",
+    "IndexError لأن آخر موقع هو len(s)-1",
+    "None",
+    "أول حرف"
+   ],
+   "options_en": [
+    "The last character",
+    "IndexError, because the last index is len(s)-1",
+    "None",
+    "The first character"
+   ],
+   "answer": 1,
+   "why": "المواقع من 0 لـ len(s)-1، فـ s[len(s)] بره النص. range(len(s)) بيتعامل مع ده لوحده.",
+   "why_en": "Indices run 0 to len(s)-1, so s[len(s)] is out of range; range(len(s)) never produces it.",
+   "src": "Slide 8: range(len(s))."
+  },
+  {
+   "id": "q03018",
+   "slide": 9,
+   "type": "recall",
+   "q": "for c in s بيدي إيه في كل لفة؟",
+   "q_en": "What does for c in s give on each pass?",
+   "options": [
+    "رقم الموقع",
+    "قيمة العنصر",
+    "طول النص",
+    "قائمة العناصر"
+   ],
+   "options_en": [
+    "The index",
+    "The item's value",
+    "The string's length",
+    "A list of items"
+   ],
+   "answer": 1,
+   "why": "اللف بالقيمة بيدي القيمة نفسها (حرف أو كلمة) من غير مواقع. لو محتاج الموقع، اللف ده مش هيكفي.",
+   "why_en": "A value loop gives the value itself, character or word, with no index. If you need the position, this loop is not enough.",
+   "src": "Slide 9: for c in s."
+  },
+  {
+   "id": "q03019",
+   "slide": 10,
+   "type": "trace",
+   "q": "a = ['a', 4, 4.0, 'abc']. len(a) كام؟",
+   "q_en": "a = ['a', 4, 4.0, 'abc']. What is len(a)?",
+   "options": [
+    "3",
+    "4",
+    "10",
+    "خطأ"
+   ],
+   "options_en": [
+    "3",
+    "4",
+    "10",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "القائمة فيها أربع عناصر بأنواع مختلفة، و len بتعد العناصر مش الحروف. فالناتج 4.",
+   "why_en": "The list holds four items of different types, and len counts items, not characters: 4.",
+   "src": "Slide 10: Lists."
+  },
+  {
+   "id": "q03020",
+   "slide": 10,
+   "type": "recall",
+   "q": "القائمة في بايثون بتقبل إيه؟",
+   "q_en": "What can a Python list hold?",
+   "options": [
+    "أرقام بس",
+    "نصوص بس",
+    "أنواع مختلفة في نفس القائمة",
+    "نوع واحد بس زي المصفوفة"
+   ],
+   "options_en": [
+    "Numbers only",
+    "Strings only",
+    "Mixed types in the same list",
+    "One type only, like an array"
+   ],
+   "answer": 2,
+   "why": "الشريحة بتقول إن القوائم بتسمح بأنواع مختلفة جواها: ['a', 4, 4.0, 'abc']. وده الفرق بينها وبين المصفوفة التقليدية.",
+   "why_en": "The slide shows a list mixing types, ['a', 4, 4.0, 'abc'], which is what separates it from a classic array.",
+   "src": "Slide 10: lists allow different types."
+  },
+  {
+   "id": "q03021",
+   "slide": 11,
+   "type": "trace",
+   "q": "a = ['a', 4, 4.0, 'abc'] وبعدها a.append('xyz'). القائمة بقت إيه؟",
+   "q_en": "a = ['a', 4, 4.0, 'abc'], then a.append('xyz'). What is a now?",
+   "options": [
+    "['xyz', 'a', 4, 4.0, 'abc']",
+    "['a', 4, 4.0, 'abc', 'xyz']",
+    "['a', 4, 4.0, 'abc']",
+    "خطأ"
+   ],
+   "options_en": [
+    "['xyz', 'a', 4, 4.0, 'abc']",
+    "['a', 4, 4.0, 'abc', 'xyz']",
+    "['a', 4, 4.0, 'abc']",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "append بتحط العنصر في آخر القائمة، مش في الأول. القائمة الأصلية هي اللي بتتغير.",
+   "why_en": "append adds to the end, not the front, and it changes the original list.",
+   "src": "Slide 11: a.append('xyz')."
+  },
+  {
+   "id": "q03022",
+   "slide": 11,
+   "type": "trace",
+   "q": "'I speak Python'.split() بترجع إيه؟",
+   "q_en": "What does 'I speak Python'.split() return?",
+   "options": [
+    "['I', 'speak', 'Python']",
+    "['I', ' ', 'speak', ' ', 'Python']",
+    "'I speak Python'",
+    "['I speak Python']"
+   ],
+   "options_en": [
+    "['I', 'speak', 'Python']",
+    "['I', ' ', 'speak', ' ', 'Python']",
+    "'I speak Python'",
+    "['I speak Python']"
+   ],
+   "answer": 0,
+   "why": "split من غير وسيط بتقسم عند المسافات وبتشيلهم، فبترجع تلات كلمات في قائمة.",
+   "why_en": "split with no argument splits at the spaces and drops them, returning three words in a list.",
+   "src": "Slide 11: s.split()."
+  },
+  {
+   "id": "q03023",
+   "slide": 11,
+   "type": "trap",
+   "q": "l = l.append('x') بتعمل إيه؟",
+   "q_en": "What does l = l.append('x') do?",
+   "options": [
+    "بتضيف x وتحفظ القائمة",
+    "بتضيف x وبعدين تحط None في l",
+    "بتطلع خطأ",
+    "بتشيل x"
+   ],
+   "options_en": [
+    "Adds x and keeps the list",
+    "Adds x, then sets l to None",
+    "It raises an error",
+    "It removes x"
+   ],
+   "answer": 1,
+   "why": "append بتغيّر القائمة في مكانها وترجع None. فإنت بتضيف العنصر فعلًا، بس بعدين بتمسح المرجع للقائمة.",
+   "why_en": "append changes the list in place and returns None: the item is added, then you overwrite the list with None.",
+   "src": "Slide 11: append."
+  },
+  {
+   "id": "q03024",
+   "slide": 12,
+   "type": "apply",
+   "q": "لو عايز الحلقة تلف على كلمات بدل حروف، تعمل إيه؟",
+   "q_en": "To loop over words instead of characters, what do you do?",
+   "options": [
+    "تستخدم split على الدخل الأول",
+    "تستخدم len على الدخل",
+    "تستخدم range بس",
+    "تستخدم int"
+   ],
+   "options_en": [
+    "Call split on the input first",
+    "Call len on the input",
+    "Use range alone",
+    "Use int"
+   ],
+   "answer": 0,
+   "why": "من غير split النص هيفضل نص والحلقة هتفضل حرف حرف. split بتحوله قائمة كلمات، وبعدها اللف بيلف على الكلمات.",
+   "why_en": "Without split the value stays a string and the loop stays character by character; split makes it a list of words.",
+   "src": "Slide 12: use split to iterate on words."
+  },
+  {
+   "id": "q03025",
+   "slide": 12,
+   "type": "trace",
+   "q": "'Hello World'.split() بعدها len بترجع كام؟",
+   "q_en": "After 'Hello World'.split(), what does len return?",
+   "options": [
+    "11",
+    "2",
+    "1",
+    "10"
+   ],
+   "options_en": [
+    "11",
+    "2",
+    "1",
+    "10"
+   ],
+   "answer": 1,
+   "why": "split بتحول النص لقائمة كلمتين ['Hello', 'World']، فـ len بقت 2 مش 11 حرف.",
+   "why_en": "split turns it into ['Hello', 'World'], so len is 2, not 11 characters.",
+   "src": "Slide 12: Looping on words."
+  },
+  {
+   "id": "q03026",
+   "slide": 14,
+   "type": "trace",
+   "q": "grades = [8, 7, 9, 5, 6]. المجموع والمتوسط كام؟",
+   "q_en": "grades = [8, 7, 9, 5, 6]. What are the sum and average?",
+   "options": [
+    "35 و 7",
+    "30 و 6",
+    "35 و 5",
+    "40 و 8"
+   ],
+   "options_en": [
+    "35 and 7",
+    "30 and 6",
+    "35 and 5",
+    "40 and 8"
+   ],
+   "answer": 0,
+   "why": "8+7+9+5+6 = 35، والقسمة على len(grades) يعني 5، فالمتوسط 7.",
+   "why_en": "8+7+9+5+6 = 35, divided by len(grades), which is 5, so the average is 7.",
+   "src": "Slide 14: Sum 35, Average 7."
+  },
+  {
+   "id": "q03027",
+   "slide": 15,
+   "type": "apply",
+   "q": "إيه الفرق بين for i in range(len(grades)) و for g in grades؟",
+   "q_en": "What differs between for i in range(len(grades)) and for g in grades?",
+   "options": [
+    "مفيش فرق خالص",
+    "الأول بيدي المواقع والتاني بيدي القيم",
+    "التاني أسرع بكتير",
+    "الأول للنصوص بس"
+   ],
+   "options_en": [
+    "No difference",
+    "The first gives indices, the second gives values",
+    "The second is much faster",
+    "The first works on strings only"
+   ],
+   "answer": 1,
+   "why": "الاتنين بيلفوا نفس عدد اللفات، لكن الأول بيدي i (الموقع) والتاني بيدي g (القيمة). اختار حسب اللي محتاجه.",
+   "why_en": "Both make the same number of passes, but the first gives i (the index) and the second gives g (the value).",
+   "src": "Slide 15: value loop."
+  },
+  {
+   "id": "q03028",
+   "slide": 16,
+   "type": "recall",
+   "q": "input('...').split() بترجع قائمة فيها إيه؟",
+   "q_en": "What does input('...').split() return a list of?",
+   "options": [
+    "أرقام جاهزة للجمع",
+    "نصوص، حتى لو المستخدم كتب أرقام",
+    "قيم منطقية",
+    "حروف مفردة"
+   ],
+   "options_en": [
+    "Numbers ready to add",
+    "Strings, even when the user typed numbers",
+    "Booleans",
+    "Single characters"
+   ],
+   "answer": 1,
+   "why": "input بترجع نص، و split بتقسمه لقائمة نصوص. الأرقام جواها نصوص لحد ما تستخدم int.",
+   "why_en": "input returns text and split turns it into a list of strings: the numbers stay text until you use int.",
+   "src": "Slide 16: grades are text."
+  },
+  {
+   "id": "q03029",
+   "slide": 16,
+   "type": "trap",
+   "q": "لو جمعت '8' + '7' في بايثون، الناتج إيه؟",
+   "q_en": "In Python, what is '8' + '7'?",
+   "options": [
+    "15",
+    "'87'",
+    "خطأ",
+    "8 7"
+   ],
+   "options_en": [
+    "15",
+    "'87'",
+    "An error",
+    "8 7"
+   ],
+   "answer": 1,
+   "why": "+ بين نصين بتلزقهم، مش بتجمعهم. عشان تجمع لازم int('8') + int('7') = 15.",
+   "why_en": "+ between two strings glues them: for 15 you need int('8') + int('7').",
+   "src": "Slide 16: text vs number."
+  },
+  {
+   "id": "q03030",
+   "slide": 17,
+   "type": "apply",
+   "q": "ليه بنبني grades_i بقائمة تانية و append؟",
+   "q_en": "Why build a second list grades_i with append?",
+   "options": [
+    "لأن append أسرع من int",
+    "لأن التحويل لرقم والجمع حاجتين، وفصلهم بيوضّح الكود",
+    "لأن القائمة الأصلية مش بتتقري",
+    "لأن بايثون مش بيقبل int في حلقة"
+   ],
+   "options_en": [
+    "Because append is faster than int",
+    "Because converting and summing are separate jobs, and splitting them keeps the code clear",
+    "Because the original list cannot be read",
+    "Because Python rejects int inside a loop"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتعمل قائمة أرقام الأول (بـ int و append) وبعدها تجمعها في حلقة تانية. الفصل بيخلي كل خطوة واضحة وقابلة للتحقق.",
+   "why_en": "The slide builds a list of integers first, then sums it in a second loop: separating the steps makes each one checkable.",
+   "src": "Slide 17: grades_i."
+  },
+  {
+   "id": "q03031",
+   "slide": 17,
+   "type": "trap",
+   "q": "ليه من الأفضل متسميش متغير باسم sum؟",
+   "q_en": "Why is naming a variable sum a bad idea?",
+   "options": [
+    "لأنه اسم طويل",
+    "لأن sum دالة جاهزة في بايثون والاسم بيخفيها",
+    "لأن بايثون مش بيقبل الأسماء الإنجليزية",
+    "لأنه بيبدأ بحرف صغير"
+   ],
+   "options_en": [
+    "Because it is a long name",
+    "Because sum is a built-in function and the name hides it",
+    "Because Python rejects English names",
+    "Because it starts lowercase"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتستخدم sum كاسم متغير. ده شغال، بس بيغطي على دالة sum الجاهزة، فلو احتجتها بعدين هتلاقيها اتغيّرت. summ أو total أوضح.",
+   "why_en": "The slide uses sum as a variable name. It works but shadows the built-in sum; summ or total is safer.",
+   "src": "Slide 17: variable naming."
+  },
+  {
+   "id": "q03032",
+   "slide": 19,
+   "type": "apply",
+   "q": "في برنامج أكبر قيمة، largest لازم تبدأ بإيه؟",
+   "q_en": "In the maximum program, what should largest start at?",
+   "options": [
+    "0",
+    "int(x_arr[0]) — أول عنصر",
+    "len(x_arr)",
+    "-1"
+   ],
+   "options_en": [
+    "0",
+    "int(x_arr[0]), the first element",
+    "len(x_arr)",
+    "-1"
+   ],
+   "answer": 1,
+   "why": "البداية بأول عنصر بتخلي البرنامج صح حتى لو كل القيم سالبة. البداية بـ 0 بتطلع أكبر قيمة 0 لقائمة كلها سالبة.",
+   "why_en": "Starting from the first element keeps it right even when every value is negative; starting at 0 reports a maximum of 0.",
+   "src": "Slide 19: largest = int(x_arr[0])."
+  },
+  {
+   "id": "q03033",
+   "slide": 19,
+   "type": "trace",
+   "q": "المدخل 3 5 -2 7 1. البرنامج بيطبع إيه؟",
+   "q_en": "Input 3 5 -2 7 1. What does the program print?",
+   "options": [
+    "Max 5",
+    "Max 7",
+    "Max 1",
+    "Max 3"
+   ],
+   "options_en": [
+    "Max 5",
+    "Max 7",
+    "Max 1",
+    "Max 3"
+   ],
+   "answer": 1,
+   "why": "largest بتتحدث لما تلاقي أكبر: 3 ثم 5 ثم 7، و -2 و1 مش أكبر، فالناتج 7.",
+   "why_en": "largest updates on each bigger value: 3, then 5, then 7, since -2 and 1 are smaller.",
+   "src": "Slide 19: Max 7."
+  },
+  {
+   "id": "q03034",
+   "slide": 20,
+   "type": "trace",
+   "q": "نفس المدخل 3 5 -2 7 1. الـ Index هيطلع كام؟",
+   "q_en": "Same input 3 5 -2 7 1. What is the printed Index?",
+   "options": [
+    "4",
+    "3",
+    "7",
+    "1"
+   ],
+   "options_en": [
+    "4",
+    "3",
+    "7",
+    "1"
+   ],
+   "answer": 1,
+   "why": "القيمة 7 في الموقع 3 (المواقع: 0،1،2،3،4). الشريحة بتطبع Index 3.",
+   "why_en": "The value 7 sits at index 3 in a list indexed 0 to 4, so the slide prints Index 3.",
+   "src": "Slide 20: Index 3."
+  },
+  {
+   "id": "q03035",
+   "slide": 20,
+   "type": "apply",
+   "q": "ليه الحلقة في برنامج أكبر قيمة وموقعها بقت بالموقع؟",
+   "q_en": "Why is the loop in the max-and-index program an index loop?",
+   "options": [
+    "لأنها أسرع",
+    "لأننا محتاجين i نفسه عشان نسجّل maxi",
+    "لأن القائمة نصوص",
+    "لأن range أوضح"
+   ],
+   "options_en": [
+    "Because it is faster",
+    "Because i itself is needed to record maxi",
+    "Because the list holds strings",
+    "Because range is clearer"
+   ],
+   "answer": 1,
+   "why": "من غير i مفيش طريقة تعرف موقع أكبر قيمة. عشان كده بنلف بالموقع ونحفظ maxi = i جوه الشرط.",
+   "why_en": "Without i there is no way to know where the maximum sits, so the loop goes by index and records maxi = i inside the condition.",
+   "src": "Slide 20: maxi = i."
+  },
+  {
+   "id": "q03036",
+   "slide": 22,
+   "type": "apply",
+   "q": "ترتيب خطوات عد الأصفار؟",
+   "q_en": "What is the order of the zero-counting steps?",
+   "options": [
+    "لف ← count=0 ← اطبع",
+    "count=0 ← لف ← اطبع",
+    "اطبع ← لف ← count=0",
+    "count=0 ← اطبع ← لف"
+   ],
+   "options_en": [
+    "Loop, count=0, print",
+    "count=0, loop, print",
+    "Print, loop, count=0",
+    "count=0, print, loop"
+   ],
+   "answer": 1,
+   "why": "التصفير قبل الحلقة، والعد جوه الحلقة، والطباعة بعد الحلقة. أي ترتيب تاني بيطلع ناتج غلط.",
+   "why_en": "Zero before the loop, count inside it, print after it: any other order gives a wrong answer.",
+   "src": "Slide 22: Counting Zeroes I (Algorithm)."
+  },
+  {
+   "id": "q03037",
+   "slide": 23,
+   "type": "trace",
+   "q": "المدخل 6 0 12 0 12. البرنامج بيطبع إيه؟",
+   "q_en": "Input 6 0 12 0 12. What does the program print?",
+   "options": [
+    "Count 0",
+    "Count 2",
+    "Count 5",
+    "Not found"
+   ],
+   "options_en": [
+    "Count 0",
+    "Count 2",
+    "Count 5",
+    "Not found"
+   ],
+   "answer": 1,
+   "why": "الشرط int(x) == 0 اتحقق في العنصرين '0'، فالعد 2.",
+   "why_en": "The test int(x) == 0 holds for the two '0' items, so the count is 2.",
+   "src": "Slide 23: Count 2."
+  },
+  {
+   "id": "q03038",
+   "slide": 24,
+   "type": "recall",
+   "q": "إيه الجديد في النسخة التانية من مسألة الأصفار؟",
+   "q_en": "What is new in the second version of the zero problem?",
+   "options": [
+    "بتعد الأصفار بسرعة أكبر",
+    "لو مفيش أصفار تطبع Not Found",
+    "بتعد كل الأرقام",
+    "بتطبع القائمة"
+   ],
+   "options_en": [
+    "It counts faster",
+    "It prints Not Found when there are no zeroes",
+    "It counts every number",
+    "It prints the list"
+   ],
+   "answer": 1,
+   "why": "المسألة التانية بتضيف حالة «مفيش»: لو العد صفر، اطبع Not Found بدل الرقم.",
+   "why_en": "The second version adds the empty case: when the count is zero, print Not Found instead of the number.",
+   "src": "Slide 24: Counting Zeroes II (Problem)."
+  },
+  {
+   "id": "q03039",
+   "slide": 26,
+   "type": "apply",
+   "q": "فين مكان if count > 0 في برنامج عد الأصفار؟",
+   "q_en": "Where does if count > 0 belong in the zero-counting program?",
+   "options": [
+    "جوه الحلقة قبل العد",
+    "جوه الحلقة بعد العد",
+    "بعد الحلقة خالص",
+    "قبل الحلقة"
+   ],
+   "options_en": [
+    "Inside the loop, before the count",
+    "Inside the loop, after the count",
+    "After the loop, outside it",
+    "Before the loop"
+   ],
+   "answer": 2,
+   "why": "القرار بيتاخد على النتيجة النهائية، فالشرط بعد الحلقة. جوه الحلقة هيتنفّذ كل لفة ويطبع رسائل كتير.",
+   "why_en": "The decision is about the final result, so the test comes after the loop; inside, it would run on every pass.",
+   "src": "Slide 26: if count > 0 after the loop."
+  },
+  {
+   "id": "q03040",
+   "slide": 27,
+   "type": "trace",
+   "q": "المدخل 6 5 12 4 12 في نسخة Not Found. الناتج؟",
+   "q_en": "Input 6 5 12 4 12 in the Not Found version. Output?",
+   "options": [
+    "Count 0",
+    "Not found",
+    "Count 5",
+    "مفيش طباعة"
+   ],
+   "options_en": [
+    "Count 0",
+    "Not found",
+    "Count 5",
+    "Nothing printed"
+   ],
+   "answer": 1,
+   "why": "مفيش صفر في القائمة، فالعد فضل 0، والشرط count > 0 غلط، فنفّذ else وطبع Not found.",
+   "why_en": "No zero in the list, so the count stays 0, count > 0 is false, and else prints Not found.",
+   "src": "Slide 27: Not found."
+  },
+  {
+   "id": "q03041",
+   "slide": 30,
+   "type": "trace",
+   "q": "المدخل 6 5 12 4 12 و key = 12. الناتج؟",
+   "q_en": "Input 6 5 12 4 12 with key 12. Output?",
+   "options": [
+    "Count 1",
+    "Count 2",
+    "Not found",
+    "Count 12"
+   ],
+   "options_en": [
+    "Count 1",
+    "Count 2",
+    "Not found",
+    "Count 12"
+   ],
+   "answer": 1,
+   "why": "12 ظهر مرتين في القائمة، فالعد 2. المقارنة int(x) == key هي اللي بتشتغل هنا.",
+   "why_en": "12 appears twice, so the count is 2, with the comparison int(x) == key.",
+   "src": "Slide 30: Count 2."
+  },
+  {
+   "id": "q03042",
+   "slide": 31,
+   "type": "trace",
+   "q": "نفس القائمة و key = 7. الناتج؟",
+   "q_en": "Same list with key 7. Output?",
+   "options": [
+    "Count 0",
+    "Not found",
+    "Count 7",
+    "خطأ"
+   ],
+   "options_en": [
+    "Count 0",
+    "Not found",
+    "Count 7",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "7 مش موجود، فالعد 0، والشرط count > 0 غلط، فطبع Not found.",
+   "why_en": "7 is absent, so the count is 0 and count > 0 is false, printing Not found.",
+   "src": "Slide 31: Not found."
+  },
+  {
+   "id": "q03043",
+   "slide": 34,
+   "type": "trace",
+   "q": "المدخل 6 5 12 4 12 و key = 12 في برنامج المواقع. بيطبع إيه؟",
+   "q_en": "Input 6 5 12 4 12 with key 12 in the positions program. What prints?",
+   "options": [
+    "Found at 2 ثم Found at 4",
+    "Found at 3 ثم Found at 5",
+    "Count 2",
+    "Not found"
+   ],
+   "options_en": [
+    "Found at 2 then Found at 4",
+    "Found at 3 then Found at 5",
+    "Count 2",
+    "Not found"
+   ],
+   "answer": 0,
+   "why": "المواقع بتبدأ من 0: القيمة 12 في الموقع 2 والموقع 4، والبرنامج بيطبع موقع كل تطابق.",
+   "why_en": "Indices start at 0: 12 sits at index 2 and index 4, and the program prints each matching position.",
+   "src": "Slide 34: Found at 2, Found at 4."
+  },
+  {
+   "id": "q03044",
+   "slide": 35,
+   "type": "apply",
+   "q": "في برنامج المواقع، إمتى بيطبع Not found؟",
+   "q_en": "In the positions program, when does it print Not found?",
+   "options": [
+    "لما count > 0",
+    "لما count == 0 بعد الحلقة",
+    "جوه الحلقة مع كل عنصر",
+    "لما القائمة فاضية بس"
+   ],
+   "options_en": [
+    "When count > 0",
+    "When count == 0 after the loop",
+    "Inside the loop, on every item",
+    "Only when the list is empty"
+   ],
+   "answer": 1,
+   "why": "الرسالة بعد الحلقة وبشرط معكوس عن مسألة العد: count == 0 معناها مفيش ولا تطابق.",
+   "why_en": "The message comes after the loop with the condition reversed from the counting problem: count == 0 means nothing matched.",
+   "src": "Slide 35: if count == 0: print('Not found')."
+  },
+  {
+   "id": "q03045",
+   "slide": 33,
+   "type": "recall",
+   "q": "في برنامج المواقع، الطباعة بتحصل فين؟",
+   "q_en": "In the positions program, where does the printing happen?",
+   "options": [
+    "بعد الحلقة مرة واحدة",
+    "جوه الحلقة عند كل تطابق",
+    "قبل الحلقة",
+    "في else بس"
+   ],
+   "options_en": [
+    "Once, after the loop",
+    "Inside the loop, at each match",
+    "Before the loop",
+    "Only in the else"
+   ],
+   "answer": 1,
+   "why": "كل تطابق بيطبع موقعه في لحظته جوه الحلقة، والرسالة البديلة بس هي اللي بعد الحلقة.",
+   "why_en": "Each match prints its position at the moment it is found, and only the fallback message comes after the loop.",
+   "src": "Slide 33: display the index inside the loop."
+  },
+  {
+   "id": "q03046",
+   "slide": 32,
+   "type": "trap",
+   "q": "القيمة 12 في القائمة 6 5 12 4 12 طالعة في المواقع 2 و4. ليه مش 3 و5؟",
+   "q_en": "In 6 5 12 4 12 the value 12 reports positions 2 and 4. Why not 3 and 5?",
+   "options": [
+    "لأن البرنامج فيه غلطة",
+    "لأن المواقع في بايثون بتبدأ من 0",
+    "لأن 12 رقم كبير",
+    "لأن القائمة فيها 5 عناصر"
+   ],
+   "options_en": [
+    "Because the program has a bug",
+    "Because Python indices start at 0",
+    "Because 12 is a large number",
+    "Because the list has five items"
+   ],
+   "answer": 1,
+   "why": "أول عنصر موقعه 0، فتالت عنصر موقعه 2 وخامس عنصر موقعه 4. المواقع صح ومش محتاجة تصليح.",
+   "why_en": "The first item is index 0, so the third is 2 and the fifth is 4: the numbers are right as they are.",
+   "src": "Slide 32: output 2 and 4."
+  }
+ ]
+}

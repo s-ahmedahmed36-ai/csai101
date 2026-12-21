@@ -1,0 +1,977 @@
+{
+ "id": "03",
+ "n": 3,
+ "title_ar": "Strings and Lists",
+ "title_en": "",
+ "subtitle_ar": "The first values that hold more than one thing: a string as a sequence of characters, a list as a sequence of values. Slicing, looping, and six programs taken from the lecture itself.",
+ "pdf": "assets/pdf/lectures/L03.pdf",
+ "stats": {
+  "slides": 35,
+  "parts": 8,
+  "terms": 25,
+  "minutes": 48
+ },
+ "outcomes": [
+  "Explain why one variable is not enough for a set of values, and when you need an array or a list.",
+  "Read and write any string slice: s[0:3], s[2:], s[:2], s[-1], s[-3:-1], s[1:6:2].",
+  "Loop over a string by index (range(len(s))) or by value (for c in s), and know when each is needed.",
+  "Tell a string from a list: strings cannot be changed, lists can, and lists may hold mixed types.",
+  "Use split to turn one input line into a list, and append to build a new list inside a loop.",
+  "Solve six full problems: sum and average, maximum and its index, counting zeroes, counting occurrences, and printing match positions."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "Why arrays",
+   "title_en": "",
+   "range": "1–4",
+   "summary_en": "The lecture starts from a practical problem: programs work on real data, and real data is rarely one value. Thirty student grades are not one variable, and nobody writes grades1, grades2, grades3. The answer is one value that holds a sequence, where every item has a position (an index) you can read by number. The simplest example of that is a string: abcdef is a sequence of characters, and every character has a position.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 03: Strings and Lists",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The third lecture: strings and lists. Both are sequences: a string is a sequence of characters, a list is a sequence of values of any type.",
+       "why": "Because everything before this worked with one value per variable. From here a program handles a collection, which is what makes programs useful.",
+       "example": "A whole class of grades in one list: grades = [8, 7, 9, 5, 6], with the third grade read as grades[2].",
+       "trap": "Positions start at 0, not 1: grades[2] is the third item, and this causes half the errors in this lecture."
+      },
+      {
+       "type": "term",
+       "t": "String",
+       "d": "A string: a sequence of characters in quotes. Read by position, sized by len()."
+      },
+      {
+       "type": "term",
+       "t": "List",
+       "d": "A list: a sequence of values in [ ], numbers or strings or mixed, and it can be changed after creation."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: strings, lists, then five complete problems — sum and average of grades, the maximum, counting zeroes, counting occurrences, and printing the positions that match.",
+       "why": "Because the string and the list are the tool; the five problems are what you get asked. The last part is the important one.",
+       "example": "Every problem follows the same order: the problem, the algorithm, the program, then the run.",
+       "trap": "Do not memorise the programs. Learn the pattern: a counter zeroed, a loop, a condition inside it, a print at the end."
+      },
+      {
+       "type": "term",
+       "t": "Array",
+       "d": "An array: a sequence of values of one type with positions. In Python the closest thing is a list."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "Arrays",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Programs work on real-life data, and that data cannot be represented by a single variable: student grades, student IDs, prices. So you need a type that holds a collection.",
+       "why": "One variable holds one value. Twenty grades would mean twenty variables, which is code you cannot loop over or sum.",
+       "example": "One student's five grades: a single list [8, 7, 9, 5, 6] instead of five variables.",
+       "trap": "An array is not 'a big value', it is one value containing positions. Without that, slicing will confuse you."
+      },
+      {
+       "type": "term",
+       "t": "Index",
+       "d": "The position number of an item, starting at 0: the first item is index 0, the second index 1."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "Strings",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A string behaves like an array: len(s) gives the number of characters, s[i] gives the character at i, and + glues two strings. But s[0] = 'a' is not allowed, because a string cannot be changed.",
+       "why": "So you can loop over it character by character, count characters, and take pieces out. All of that rests on the string being an indexed sequence.",
+       "example": "s = 'abcdef', so len(s) = 6, s[0] = 'a', s[5] = 'f', and s + 'gh' = 'abcdefgh'.",
+       "trap": "Strings are immutable: changing one character raises TypeError. To modify, build a new string with + or slicing."
+      },
+      {
+       "type": "code",
+       "lines": [
+        ">>> s = 'abcdef'",
+        ">>> len(s)",
+        "6",
+        ">>> s = s + 'gh'",
+        ">>> print(s)",
+        "abcdefgh",
+        ">>> print('xy' + s)",
+        "xyabcdefgh",
+        ">>> s[0] = 'a'      # not allowed in strings"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "len(s)",
+       "d": "Returns the number of characters in a string (or items in a list). The last index is len(s) - 1."
+      },
+      {
+       "type": "term",
+       "t": "immutable",
+       "d": "Not changeable: once created, a string is not modified; any 'change' builds a new string."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "Slicing",
+   "title_en": "",
+   "range": "5–6",
+   "summary_en": "Slicing is the most important idea in the lecture, and it gets easy once you read it as a range. The slide says it plainly: read s[0:3] as range(0, 3) and s[1:6:2] as range(1, 6, 2). Same rules: the start is included, the stop is not, the step says how far to jump. The next slide adds negative numbers: -1 is the last character and -len is the first, so s[-3:-1] means from the third-from-last up to, but not including, the last.",
+   "slides": [
+    {
+     "n": 5,
+     "title_ar": "Slicing",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "s[start:stop:step] takes a piece of the string. One rule covers it: read it as range(start, stop, step). The start is included, the stop is not.",
+       "why": "Because taking a piece of real data is everyday work: the first three letters of a code, the last four digits of a phone number, every second character.",
+       "example": "s = '012345': s[0:3] is '012', s[1:6:2] is '135', and s[5:3:-1] is '54'.",
+       "trap": "Forget that the stop is excluded and you are one character off. s[0:3] is three characters (0, 1, 2), not four."
+      },
+      {
+       "type": "code",
+       "lines": [
+        ">>> s = '012345'      # it is text, not a number",
+        ">>> s[0:3]            # range(0, 3): 0, 1, 2",
+        "'012'",
+        ">>> s[1:6:2]          # range(1, 6, 2): 1, 3, 5",
+        "'135'",
+        ">>> s[5:3:-1]         # range(5, 3, -1): 5, 4",
+        "'54'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "slice",
+       "d": "The piece taken from a sequence with [start:stop:step]. The result is a new string; the original is untouched."
+      },
+      {
+       "type": "term",
+       "t": "start:stop:step",
+       "d": "The three parts of a slice: where to start, where to stop (exclusive), and the step. Any part can be left out and takes its default."
+      },
+      {
+       "type": "term",
+       "t": "'012345' vs 12345",
+       "d": "Anything in quotes is text even when it looks numeric: '012345' is a string, 12345 is a number."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "Slicing",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Negative numbers count from the end: -1 is the last character, -2 the one before it, and -len(s) the first. So s[-1] is '5', s[-3:-1] is '34', and s[-3:] is '345'.",
+       "why": "So you can take from the end without computing len(s) yourself: the last three characters of any string are s[-3:].",
+       "example": "s = '012345': s[2:] is '2345', s[:2] is '01', and s[-3:] is '345'.",
+       "trap": "s[-1] is one character, not a list, and s[-3:-1] stops before -1, so the last character is not included."
+      },
+      {
+       "type": "code",
+       "lines": [
+        ">>> s = '012345'",
+        ">>> s[2:]     # 2 to the end",
+        "'2345'",
+        ">>> s[:2]     # from the beginning to before 2",
+        "'01'",
+        ">>> s[-1]",
+        "'5'",
+        ">>> s[-3:-1]  # range(-3, -1, 1)",
+        "'34'",
+        ">>> s[-3:]",
+        "'345'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "negative index",
+       "d": "An index counted from the end: -1 is the last item and -len(s) the first, useful for taking from the tail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Looping on strings",
+   "title_en": "",
+   "range": "7–9",
+   "summary_en": "There are two ways to loop over a string and the difference is exactly what gets asked. If you need the index — to print 'Character 3 is l' or to reach a neighbour by position — use for i in range(len(s)) and read s[i]. If you only need the values, use for c in s and stop worrying about numbers. The two slides say this in so many words, and it is the most practical sentence in this part.",
+   "slides": [
+    {
+     "n": 7,
+     "title_ar": "Looping on Strings",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "s = input(...), then for i in range(0, len(s)): print(s[i]). The loop walks the positions from 0 to len(s)-1 and prints the character at each.",
+       "why": "Because looping by position is the base case: from it you can reach a neighbour, count, and compare two characters.",
+       "example": "'Hello World' prints 11 lines, from H to d, and the space at position 5 prints an empty line.",
+       "trap": "range(0, len(s)) is right, and so is range(len(s)). The mistake is range(len(s) - 1), which drops the last character."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = input('Enter string: ')",
+        "for i in range(0, len(s)):",
+        "    print(s[i])"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "range(len(s))",
+       "d": "Generates every valid index of the string, 0 to len(s)-1: the shape every index loop uses."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title_ar": "Looping on Strings (index needed)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same loop, but i is used in the output as well: print('Character', i, 'is', s[i]) prints the position next to the character.",
+       "why": "To see what i buys you: a value-only loop has no idea which position it is on.",
+       "example": "'Hello World': the sixth line reads 'Character 5 is ' because position 5 holds a space.",
+       "trap": "Using len(s) as an index raises IndexError: the last valid index is len(s) - 1, which range already handles."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = input('Enter string: ')",
+        "for i in range(len(s)):",
+        "    print('Character', i, 'is', s[i])"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Looping on Strings (value only)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "for c in s: print(c). No indices here: c takes each character in turn and the loop ends by itself.",
+       "why": "Because it is shorter and clearer when the position is not needed. Less code means fewer errors.",
+       "example": "Counting characters or printing one per line takes two lines with a value loop.",
+       "trap": "Changing c inside the loop does not change the string: c is a copy of the character, not the character in place."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = input('Enter string: ')",
+        "for c in s:",
+        "    print(c)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "for c in s",
+       "d": "A value loop: c takes each item in order, with no indices and no len."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "Lists",
+   "title_en": "",
+   "range": "10–13",
+   "summary_en": "A list is the array that accepts any type: numbers and strings can sit in one list. It has everything a string has — len, positions, loops — plus it can be changed, with append adding to the end. The practical tool here is split: it takes one line of space-separated values and returns a list. That is what lets a loop walk over words instead of characters, which is the difference the last two slides are about.",
+   "slides": [
+    {
+     "n": 10,
+     "title_ar": "Lists",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A list is a sequence in [ ] and it may hold mixed types: ['a', 4, 4.0, 'abc']. len(a) is 4, a[0] is 'a', a[3] is 'abc'.",
+       "why": "Because real records are rarely one type: a student's name and their grade belong in one entry.",
+       "example": "l = [8, 4, 5, 2, 10] is a list of numbers, a = ['a', 4, 4.0, 'abc'] is mixed, and both have len and indices.",
+       "trap": "A list of strings is not a list of numbers: ['8', '7'] differs from [8, 7]. Adding the first glues, the second sums."
+      },
+      {
+       "type": "code",
+       "lines": [
+        ">>> l = [8, 4, 5, 2, 10]",
+        ">>> a = ['a', 4, 4.0, 'abc']",
+        ">>> len(a)",
+        "4",
+        ">>> a[0]",
+        "'a'",
+        ">>> a[3]",
+        "'abc'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "[ ]",
+       "d": "The list brackets. Items are comma-separated, and [] starts empty so you can fill it later."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title_ar": "Lists (append, split)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "a.append('xyz') adds an item to the end of a list. s.split() takes a string and returns a list of words, splitting at spaces (or at whatever separator you pass).",
+       "why": "They complete each other: split breaks the input into a list, and append builds a result list inside a loop.",
+       "example": "'I speak Python'.split() returns ['I', 'speak', 'Python']: three words, not fourteen characters.",
+       "trap": "append returns None, so l = l.append(x) wipes the list. Call l.append(x) on its own line."
+      },
+      {
+       "type": "code",
+       "lines": [
+        ">>> a = ['a', 4, 4.0, 'abc']",
+        ">>> a.append('xyz')      # append to the end of the list",
+        ">>> print(a)",
+        "['a', 4, 4.0, 'abc', 'xyz']",
+        ">>> s = 'I speak Python'",
+        ">>> l = s.split()        # split at spaces; ',', ';' also work",
+        ">>> l",
+        "['I', 'speak', 'Python']"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "append",
+       "d": "The list method that adds an item to the end. It changes the list in place and returns None."
+      },
+      {
+       "type": "term",
+       "t": "split",
+       "d": "The string method that splits into a list: no argument splits at whitespace, an argument such as ',' splits at that separator."
+      },
+      {
+       "type": "term",
+       "t": "method",
+       "d": "A function attached to a type, written after a dot: split for strings, append for lists. What comes before the dot is what changes or returns."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title_ar": "Looping on words (index)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "To loop over words, split first: s = input(...).split() makes it a list, then for i in range(len(s)) prints 'Element i is s[i]'.",
+       "why": "To separate characters from words: split is what converts one into the other, and without it the loop stays character by character.",
+       "example": "'Hello World'.split() becomes ['Hello', 'World'], so the loop runs twice: Element 0 is Hello, Element 1 is World.",
+       "trap": "Forget split and s stays a string, so len(s) is 11 characters, not 2 words."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = input('Enter string: ').split()",
+        "print(s)",
+        "for i in range(len(s)):",
+        "    print('Element', i, 'is', s[i])"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "Looping on words (value)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same idea by value: for c in s after split prints each word on its own line with no numbers.",
+       "why": "Because many problems need only the word: count it, print it, or look for a specific one.",
+       "example": "'Hello World' prints two lines: Hello and World.",
+       "trap": "Here c holds a whole word, not a character: same name, different meaning. Name the variable after what it holds."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = input('Enter string: ').split()",
+        "for c in s:",
+        "    print(c)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Sum and average of grades",
+   "title_en": "",
+   "range": "14–17",
+   "summary_en": "Four slides for one program, each a step closer to real data. First the grades are typed into a list by hand, then the same sum is written with a value loop instead of an index loop. Then the grades arrive from the user on one line through split, which exposes the big difference: split returns strings, so adding them glues text instead of summing numbers. The last slide is the correct version: a second list, append converting each string to an integer, then a sum over the numbers.",
+   "slides": [
+    {
+     "n": 14,
+     "title_ar": "Sum & average (index loop)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "grades = [8, 7, 9, 5, 6], summ = 0, then for i in range(len(grades)): summ = summ + grades[i], and the average is summ / len(grades).",
+       "why": "Because this is the first program working on a whole collection, using the same accumulator pattern as the previous lecture.",
+       "example": "The sum is 35 and the average 7. Note the average divides by len(grades), which is 5, not by a number typed by hand.",
+       "trap": "Divide by len(grades) so the program stays right when the number of grades changes. A hard-coded number breaks on the first edit."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "grades = [8, 7, 9, 5, 6]",
+        "summ = 0",
+        "for i in range(len(grades)):",
+        "    summ = summ + grades[i]",
+        "avg = summ / len(grades)",
+        "print('Sum', summ)",
+        "print('Average', avg)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Sum & average (value loop)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "for g in grades: summ = summ + g. The same result with no index at all.",
+       "why": "Because the index is not needed here. A value loop is shorter and removes the chance of an index mistake.",
+       "example": "The same grades: g takes 8, 7, 9, 5, 6, and the sum is 35.",
+       "trap": "If you need the position of the largest grade, the value loop is not enough: pick the loop shape from what you need."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "grades = [8, 7, 9, 5, 6]",
+        "summ = 0",
+        "for g in grades:",
+        "    summ = summ + g",
+        "avg = summ / len(grades)",
+        "print('Sum', summ)",
+        "print('Average', avg)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title_ar": "Grades from one input line",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Instead of writing the grades in the code, read them from one line: grades = input('Enter student grades: ').split(). The user types 8 7 9 5 6 and the program holds them as a list.",
+       "why": "So the program works more than once, with any number of grades, without editing the code.",
+       "example": "'8 7 9 5 6'.split() returns ['8', '7', '9', '5', '6']: five values, all still text.",
+       "trap": "The slide itself has a typo in the brackets: input(...(.split()) is written inside out. The correct form is input('...').split(): close the bracket, then call .split()."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "grades = input('Enter student grades: ').split()",
+        "print(grades)          # ['8', '7', '9', '5', '6']  <- text, not numbers",
+        "summ = 0",
+        "for g in grades:",
+        "    summ = summ + int(g)     # int() is what makes it a sum",
+        "avg = summ / len(grades)",
+        "print('Sum', summ)",
+        "print('Average', avg)"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "The slide shows g holding '8' and '7' as text. Without int(g) the addition glues them: '8' + '7' is '87'."
+      },
+      {
+       "type": "term",
+       "t": "whitespace",
+       "d": "The spaces and tabs between values. split with no argument splits at any amount of whitespace, so the spacing you type does not matter."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title_ar": "Grades converted with append",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The clean version: an empty list grades_i = [], loop over the strings converting each to an integer and append it, then sum the numbers in a second loop.",
+       "why": "Because converting and summing are two different jobs. Separating them keeps the code readable and lets you check the numbers before summing.",
+       "example": "['8','7','9','5','6'] becomes [8, 7, 9, 5, 6], the sum is 35 and the average 7, the same as the previous slide.",
+       "trap": "The slide names the variable sum, which is a built-in function. It works but hides the original, so name it summ or total."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "grades = input('Enter student grades: ').split()",
+        "grades_i = []",
+        "for g in grades:          # convert each grade from string to integer",
+        "    grades_i.append(int(g))",
+        "summ = 0",
+        "for g in grades_i:        # sum the integers",
+        "    summ = summ + g",
+        "avg = summ / len(grades)",
+        "print('Sum', summ)",
+        "print('Average', avg)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "int(g)",
+       "d": "Converts numeric text to an integer: '8' is text, int('8') is the number 8 you can add."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title_ar": "Maximum and its index",
+   "title_en": "",
+   "range": "18–20",
+   "summary_en": "The maximum is the classic list problem and it has one idea: assume the first element is the largest, then compare every element with it and take over when you find a bigger one. That assumption matters: starting from zero makes an all-negative list report a maximum of zero that is not even in the list. The third slide adds an index variable, maxi, so you get not only the largest value but where it sits.",
+   "slides": [
+    {
+     "n": 18,
+     "title_ar": "Finding Maximum (Problem & Algorithm)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Given N numbers, find the largest. In [3, 5, -2, 7, 1] the maximum is 7.",
+       "why": "Because it is the simplest algorithm that needs a running best value, updated whenever a better one appears.",
+       "example": "Start at 3, then 5 is bigger, -2 is not, 7 is bigger, 1 is not: the answer is 7.",
+       "trap": "Start from 0 instead of the first element and [-5, -9] reports a maximum of 0, a number not in the list."
+      },
+      {
+       "type": "term",
+       "t": "maximum",
+       "d": "The largest value in the set, found by comparing one after another, not by sorting or adding."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "Finding Maximum (Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "x_arr = input(...).split(), then max = int(x_arr[0]), then a loop over every element: if int(x) > max: max = int(x).",
+       "why": "To see the assumption in action: max starts at the first value and changes only when a bigger one appears.",
+       "example": "Input 3 5 -2 7 1: max becomes 3, 5, 5, 7, 7, so it prints Max 7.",
+       "trap": "Forgetting int in max = int(x_arr[0]) compares text with a number. And the name max hides Python's built-in: call it largest."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x_arr = input('Enter elements: ').split()",
+        "largest = int(x_arr[0])",
+        "for x in x_arr:",
+        "    if int(x) > largest:",
+        "        largest = int(x)",
+        "print('Max', largest)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title_ar": "Maximum and index (Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same program plus an index variable maxi holding where the largest value sits. The loop is by position, for i in range(len(x_arr)), so i is available.",
+       "why": "Because sometimes you need the position, not the value: which student topped the class, which row holds the largest number.",
+       "example": "3 5 -2 7 1: the value 7 sits at index 3, so it prints Max 7 and Index 3.",
+       "trap": "maxi starts at 0, the first position, and updates inside the same condition. Update it outside the condition and you record the last position, not the largest."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x_arr = input('Enter elements: ').split()",
+        "largest = int(x_arr[0])",
+        "maxi = 0",
+        "for i in range(len(x_arr)):",
+        "    if int(x_arr[i]) > largest:",
+        "        largest = int(x_arr[i])",
+        "        maxi = i",
+        "print('Max', largest)",
+        "print('Index', maxi)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "maxi",
+       "d": "A variable holding the index of the largest value, updated at the same moment as the value itself."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "title_ar": "Counting zeroes",
+   "title_en": "",
+   "range": "21–27",
+   "summary_en": "The first counting problem, and the same shape shows up in exams. You have a list and want to know how many zeroes it holds: a counter zeroed, a loop over the items, and a condition inside the loop that increments it. The second version adds 'and what if there are none?': after the loop you ask whether the counter is above zero, print the count if it is, and print Not found if it is not. The whole difference is one if after the loop.",
+   "slides": [
+    {
+     "n": 21,
+     "title_ar": "Counting Zeroes I (Problem)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Given a list of values, count the zeroes. Example 1: 6 0 12 0 12 gives 2. Example 2: 6 5 12 14 10 gives 0.",
+       "why": "Because counting is the simplest analysis of data: how many items of this kind are there?",
+       "example": "Example 2 gives 0, not Not found: this version does not ask for an alternative message, the next one does.",
+       "trap": "A count of zero is still an answer: 'no zeroes' means the count is 0 and the program must print 0, not stay silent."
+      },
+      {
+       "type": "term",
+       "t": "count",
+       "d": "The counter: a variable starting at 0 that goes up by one each time the case holds, named count or c in the code."
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "Counting Zeroes I (Algorithm)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Five steps: get the list, set count = 0, loop over the items, increment count when an item equals zero, print count.",
+       "why": "Because the written steps show there is nothing clever here: a counter, a loop, a condition. The program is a literal translation.",
+       "example": "6 0 12 0 12: the loop visits all five, the condition holds twice, so count ends at 2.",
+       "trap": "Zeroing the counter inside the loop resets it every pass, so the answer is always 0 or 1. Zero it before the loop."
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title_ar": "Counting Zeroes I (Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "count = 0, for x in x_arr: if int(x) == 0: count = count + 1, then print('Count', count) after the loop.",
+       "why": "Because the if inside the loop filters, and the print outside it prints once at the end.",
+       "example": "6 0 12 0 12 gives Count 2. The item '0' is text, so the comparison needs int(x) == 0.",
+       "trap": "It is ==, not =. Compare x == 0 without int and you compare the text '0' with the number 0, which is always False."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x_arr = input('Enter elements: ').split()",
+        "count = 0",
+        "for x in x_arr:",
+        "    if int(x) == 0:",
+        "        count = count + 1",
+        "print('Count', count)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title_ar": "Counting Zeroes II (Problem)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same problem with one more requirement: print Not Found when there are no zeroes. Example 1 gives 2, example 2 gives Not Found.",
+       "why": "Because the user must tell 'none' from 'the program did nothing': the message makes that explicit.",
+       "example": "In example 2 the count stays 0, so the program must print Not found instead of Count 0.",
+       "trap": "The message prints after the loop, not inside it: inside, it would print five times."
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "title_ar": "Counting Zeroes II (Algorithm)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same five steps plus a sixth: if count is above zero print count, otherwise print Not found.",
+       "why": "Because this decision comes after the loop, not inside it: filtering items and judging the whole result are different jobs.",
+       "example": "count = 2 prints Count 2; count = 0 prints Not found.",
+       "trap": "The test is count > 0, not count == 0: print the number when there are zeroes, the message when there are none."
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "title_ar": "Counting Zeroes II (Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same counting program, followed by if count > 0: print('Count', count) else: print('Not found'). The run: 6 0 12 0 12 gives Count 2.",
+       "why": "To see the if after the loop read the final result and pick the right message.",
+       "example": "The counter ended at 2, the condition held, so it printed Count 2.",
+       "trap": "Do not put print('Not found') before or inside the loop: it belongs in the else after the loop."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x_arr = input('Enter elements: ').split()",
+        "count = 0",
+        "for x in x_arr:",
+        "    if int(x) == 0:",
+        "        count = count + 1",
+        "if count > 0:",
+        "    print('Count', count)",
+        "else:",
+        "    print('Not found')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "title_ar": "Counting Zeroes II (no zeroes)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The identical program with values that hold no zero: 6 5 12 4 12 gives Not found.",
+       "why": "To exercise the else branch: a program tested in one case only is half verified.",
+       "example": "The counter stayed 0, so count > 0 was False and the else printed Not found.",
+       "trap": "Nothing in the code changed between the two slides: only the input did, which is the evidence the program is right in both cases."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "Enter elements: 6     5     12    4    12",
+        "Not found"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "title_ar": "Occurrences and match positions",
+   "title_en": "",
+   "range": "28–35",
+   "summary_en": "The last part takes the counting problem and grows it twice. First: count how many times a given key appears, the same counter with the condition comparing against the key instead of zero. Second: you no longer want the count, you want the positions that match, which forces an index loop so i itself can be printed. The Not found idea stays, with the condition flipped to count == 0. This part is the summary of the lecture and most exam questions are built on it.",
+   "slides": [
+    {
+     "n": 28,
+     "title_ar": "Counting Occurrences (Problem)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Given a list and a key, count how many times the key appears. Example 1: 6 5 12 4 12 with key 12 gives 2. Example 2: the same list with key 7 gives Not Found.",
+       "why": "Because this is the first program taking two inputs: the list and the value being searched for. Keeping them separate is the idea.",
+       "example": "key 12 appears twice, so the answer is 2; key 7 is absent, so the answer is Not Found.",
+       "trap": "The key is read as an int while the list holds strings: the comparison needs int(x) == key, not x == key."
+      },
+      {
+       "type": "term",
+       "t": "key",
+       "d": "The value you search for in the list, read with int(input(...)) because the list holds numbers."
+      },
+      {
+       "type": "term",
+       "t": "occurrence",
+       "d": "One appearance of the value in the list; counting occurrences means how many times the key appears."
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "title_ar": "Counting Occurrences (Algorithm)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Get the list, get the key, set count = 0, loop and increment when an item equals the key, then after the loop decide: count > 0 prints the number, otherwise Not found.",
+       "why": "Because the same five steps work for 'count something in a list' and only the value you search for changes.",
+       "example": "6 5 12 4 12 with key 12: the condition holds twice, so count is 2.",
+       "trap": "'Get the key' is its own step before the loop; asking inside the loop would prompt the user on every pass."
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "title_ar": "Counting Occurrences (Program, found)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "key = int(input('Enter key: ')), the loop compares int(x) == key, then the same if count > 0. The run with key 12 gives Count 2.",
+       "why": "To see the zero-counter become a general program: change the value you compare against and nothing else.",
+       "example": "In 6 5 12 4 12, the value 12 appears at positions 2 and 4, so the count is 2.",
+       "trap": "Forget int on the key and the comparison is text against number: '12' == 12 is False, so it always says Not found."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x_arr = input('Enter elements: ').split()",
+        "key = int(input('Enter key: '))",
+        "count = 0",
+        "for x in x_arr:",
+        "    if int(x) == key:",
+        "        count = count + 1",
+        "if count > 0:",
+        "    print('Count', count)",
+        "else:",
+        "    print('Not found')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 31,
+     "title_ar": "Counting Occurrences (not found)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same program with key 7 on the same list: the count stayed 0, so it printed Not found.",
+       "why": "Because the 'absent' case is what exposes a reversed condition, a mistake that only shows up in this run.",
+       "example": "7 is not in the list, so the count is 0, count > 0 is false, and else runs.",
+       "trap": "Do not merge the message into the same print as the number: these are two different cases with two different messages."
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "title_ar": "Finding the Matched Elements (Problem)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Given a list and a key, print the positions of every match rather than how many there are. Example 1: 6 5 12 4 12 with key 12 gives 2 and 4; example 2 with key 7 gives Not Found.",
+       "why": "Because a position leads you back to the item: which student, which row, which grade.",
+       "example": "In 6 5 12 4 12 the value 12 sits at index 2 and index 4, and both are printed.",
+       "trap": "Positions start at 0, so the third item prints as 2, not 3. Do not 'fix' the numbers to look natural."
+      },
+      {
+       "type": "term",
+       "t": "match position",
+       "d": "The index of an item equal to the key, printed as i inside an index loop, starting at 0."
+      }
+     ]
+    },
+    {
+     "n": 33,
+     "title_ar": "Finding the Matched Elements (Algorithm)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Get the list, get the key, set count = 0, loop by position printing i on every match while incrementing the count, then print Not found when count == 0.",
+       "why": "Because the print here is inside the loop, each match appearing as it is found, while the message comes after the loop once nothing matched.",
+       "example": "key 12: i = 2 matches and prints Found at 2, then i = 4 matches and prints Found at 4.",
+       "trap": "The closing test is count == 0, not count > 0: the opposite of the previous problem, and the most common slip here."
+      }
+     ]
+    },
+    {
+     "n": 34,
+     "title_ar": "Finding the Matched Elements (Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "for i in range(len(x_arr)): if int(x_arr[i]) == key: print('Found at', i) and increment count, then if count == 0: print('Not found').",
+       "why": "Because the index loop is required here: without i there is no way to say where.",
+       "example": "6 5 12 4 12 with key 12 prints Found at 2 and Found at 4, and no Not found because the count is not zero.",
+       "trap": "The counter exists only to know whether anything matched. Remove it and Not found becomes impossible to decide."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x_arr = input('Enter elements: ').split()",
+        "key = int(input('Enter key: '))",
+        "count = 0",
+        "for i in range(len(x_arr)):",
+        "    if int(x_arr[i]) == key:",
+        "        print('Found at', i)",
+        "        count = count + 1",
+        "if count == 0:",
+        "    print('Not found')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "'Not found'",
+       "d": "The empty-case message meaning nothing matched, printed after the loop when the counter is still zero."
+      }
+     ]
+    },
+    {
+     "n": 35,
+     "title_ar": "Finding the Matched Elements (not found)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same program with key 7: nothing matched, the loop printed nothing, and count == 0 held so it printed Not found.",
+       "why": "To test the other edge: without this case you might ship a program that prints Not found when it should not.",
+       "example": "Input 6 5 12 4 12 with key 7 gives Not found and no Found at line.",
+       "trap": "Put print('Not found') in an else attached to the if inside the loop and it prints on every non-matching item, five times over."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 46
+ },
+ "lab": {
+  "id": "03",
+  "title_ar": "لاب ٠٣: النصوص والقوائم",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و١٠ برامج على النص والقائمة، كل واحد بالحل والتشغيل الحقيقي بتاعه."
+ }
+}

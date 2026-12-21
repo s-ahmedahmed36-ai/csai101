@@ -1,0 +1,802 @@
+{
+ "id": "04",
+ "n": 4,
+ "title_ar": "Advanced Selection",
+ "title_en": "",
+ "subtitle_ar": "Decisions with more than two paths: flowcharts, nested if, elif, and operator precedence. Explained in slide order with the lecture's own code.",
+ "pdf": "assets/pdf/lectures/L04.pdf",
+ "stats": {
+  "slides": 30,
+  "parts": 8,
+  "terms": 18,
+  "minutes": 44
+ },
+ "outcomes": [
+  "Tell the three control structures apart: sequence, branching and looping, and know each one's flowchart shape.",
+  "Read a flowchart and turn it into code, and draw one by the rules: arrows, one entry, two exits for a decision.",
+  "Write a nested if with three cases, and know when elif replaces the nesting and makes the code cleaner.",
+  "Use in and not in to test membership in a string or list, as in the vowel test.",
+  "Solve the three-number ordering problem both ways, and know when the extended equal-case version is needed.",
+  "Evaluate any expression in the right order: parentheses, then **, then multiplication and division, then addition and subtraction, then comparisons, then not, and and or."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "Control structures",
+   "title_en": "",
+   "range": "1–4",
+   "summary_en": "The lecture opens with the big picture: every program, however large, is built from three control structures. Sequence: statement after statement. Branching: a choice between two paths. Looping: a statement repeated. A flowchart draws those three as shapes: a rectangle for a process, a diamond for a decision, and a back arrow for a loop. Read that drawing and any algorithm becomes code.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 04: Advanced Selection",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The fourth lecture: advanced selection, meaning decisions with more than two paths, and drawing them before writing them.",
+       "why": "Because the if / else of the last lecture covers two cases. Real problems usually have three or more: ascending, descending, or equal.",
+       "example": "Ordering two numbers: the first is bigger, the second is bigger, or they are equal — three cases, not two.",
+       "trap": "The problem is not writing many ifs, it is their order: the same conditions in a different order give different results."
+      },
+      {
+       "type": "term",
+       "t": "Advanced selection",
+       "d": "Selection with more than two paths, written with nested if or with elif."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: flowcharts, if-else, nested if-else, if-elif-else, and operator precedence.",
+       "why": "The order runs from drawing to code: first draw the decision, then write it, and finally learn what is evaluated first inside a condition.",
+       "example": "The three-number ordering problem appears four times: nested, with elif, and in the extended version.",
+       "trap": "Operator precedence is last on the agenda and asked about more than anything else. Do not leave it to the last minute."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "Flowchart: Control Structures",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Three types: sequence (statements one after another), branching (a binary decision: one path when the condition is true, the other when it is false), and looping (statements repeated while a condition holds).",
+       "why": "Because every algorithm is built from those three bricks, so knowing their shapes lets you draw anything.",
+       "example": "The max program has sequence (reading both numbers) and branching (the comparison); the sum 1..N has sequence and looping.",
+       "trap": "A loop needs a stopping condition that is reached after a finite number of passes; without one it never ends, the infinite loop."
+      },
+      {
+       "type": "term",
+       "t": "Sequence",
+       "d": "Statements run in order, the one above first. The shape is a process rectangle."
+      },
+      {
+       "type": "term",
+       "t": "Branching",
+       "d": "A binary decision on a condition, drawn as a diamond with two exits: true and false."
+      },
+      {
+       "type": "term",
+       "t": "Looping",
+       "d": "One or more statements repeated while the loop condition holds; the back arrow in the drawing marks it."
+      },
+      {
+       "type": "term",
+       "t": "Infinite loop",
+       "d": "A loop whose end condition never holds, so the program keeps running forever."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "Flowchart: Control Structures (symbols)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The symbols: a rectangle for a process, a diamond for a decision, and a back arrow meaning a loop.",
+       "why": "So the drawing has one language anyone can read: the shape names the kind of step before you read the words.",
+       "example": "A diamond reading X > Y with true/false exits is a decision; a rectangle reading Area = 3.14*R*R is a process.",
+       "trap": "A decision is never a rectangle: drawing the question in a rectangle makes the flowchart wrong even when the logic is right."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "Flowchart rules and symbols",
+   "title_en": "",
+   "range": "5–6",
+   "summary_en": "These two slides are about the drawing, not the programming: the symbols, then the rules that keep a flowchart readable. Three rules matter most: boxes are joined by arrows, not lines; every box has one entry at the top and one exit at the bottom, except the decision which has two exits; and a flowchart starts at Start and ends at End. Break the rules and you have a picture, not a flowchart.",
+   "slides": [
+    {
+     "n": 5,
+     "title_ar": "Flowchart Symbols",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The standard symbol set: terminal for start and end, process, decision, input/output, and connectors.",
+       "why": "So the drawing reads the same for anyone anywhere: the standard shape saves the explanation.",
+       "example": "Start, Read R, Area = 3.14*R*R, Print Area, End — one symbol per step.",
+       "trap": "Do not invent symbols: a flowchart with your own shapes will not be marked correct even if the logic is right."
+      },
+      {
+       "type": "term",
+       "t": "Terminal",
+       "d": "The start/end symbol holding Start or End. Every flowchart begins and ends with one."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "General Rules for Flowcharts",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The rules: boxes are joined by arrows; each box has one entry at the top and one exit at the bottom except the decision, which has two exits; connectors join broken parts; and the chart starts and ends with a terminal.",
+       "why": "Because these rules make the direction of execution obvious; without them the drawing is crossing lines with no entry point.",
+       "example": "In the circle-area example: Start, then Read R, then the process, then the print, then End, all connected by downward arrows.",
+       "trap": "The diamond's two exits are what make it a decision: one exit and it is a process."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Flowchart examples",
+   "title_en": "",
+   "range": "7–11",
+   "summary_en": "Five examples that build the skill in order. The first two are pure sequence: the area of a circle and a Fahrenheit to Celsius conversion. The third brings in looping: printing even numbers from 0 up to under 100 using the back arrow. The fourth sums the first 50 counting numbers. The fifth combines everything: read n, print the odd numbers below it, accumulate their sum and count, and print both at the end. Turn these five into code and flowcharts stop being a problem.",
+   "slides": [
+    {
+     "n": 7,
+     "title_ar": "Flowcharts: Example (area of a circle)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Start, Read R, Area = 3.14 * R * R, Print Area, End. Five steps of pure sequence: no decision, no loop.",
+       "why": "To see the simplest possible flowchart: if you cannot draw this, the problem is the drawing, not the problem.",
+       "example": "R = 5 gives Area = 3.14 × 25 = 78.5, and the program prints 78.5.",
+       "trap": "The slide uses 3.14 rather than math.pi: both work, but 3.14 is less precise, which matters when a result is compared."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "R = float(input('Enter R: '))",
+        "Area = 3.14 * R * R",
+        "print('Area', Area)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title_ar": "Flowcharts: Example (F to C)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Start, Read F, C = 5/9 * (F - 32), Print C, End: the same shape as before with a longer formula.",
+       "why": "Because the brackets protect the subtraction: without them 5/9 * F - 32 gives a different number entirely.",
+       "example": "F = 212 gives C = 5/9 × (212 - 32) = 5/9 × 180 = 100.",
+       "trap": "In Python 5/9 is a float (0.5555...), not zero. Some languages give 0 for integer division; Python does not."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "F = float(input('Enter F: '))",
+        "C = 5 / 9 * (F - 32)",
+        "print('C', C)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Branching and Looping: Example (even numbers)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Start, set I = 0, print I, set I = I + 2, go back to the print while I <= 98, then End. The back arrow is the loop.",
+       "why": "Because this is the first example showing how a loop is drawn: a process changing the variable, and a decision sending you back up.",
+       "example": "It prints 0, 2, 4, ... 98: fifty numbers, the last being 98 because 100 is not under 100.",
+       "trap": "The test is I <= 98 rather than I < 100 because the step is 2; change the step to 3 and that test misses values."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "I = 0",
+        "while I <= 98:",
+        "    print(I)",
+        "    I = I + 2"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "This code is the direct translation of the back arrow and uses while. The lecture names while alongside for among the loop types, and the full treatment comes in the looping lecture. What matters here is that the condition is what sends you back up."
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "Branching and Looping: Example (sum of first 50)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Start, SUM = 0, N = 0, N = N + 1, SUM = SUM + N, then when N = 50 print SUM and End, otherwise go back to increment N.",
+       "why": "Because this is the first example with two moving variables: the counter N and the accumulator SUM.",
+       "example": "The sum 1+2+...+50 is 1275, and the counter reaches 50 on the last pass.",
+       "trap": "The order matters: increment before adding, or you sum 0 to 49 instead of 1 to 50."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "SUM = 0",
+        "N = 0",
+        "while N < 50:",
+        "    N = N + 1",
+        "    SUM = SUM + N",
+        "print(SUM)      # 1275"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "The same idea: a condition that stops the loop at N = 50. The same program with for i in range(1, 51) gives 1275."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title_ar": "Branching and Looping: Example (odd numbers)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Read n, then loop over the odd numbers below it: print each, add it to S, count it in C, and print S and C at the end.",
+       "why": "Because it combines everything: input, loop, condition, counter, accumulator and a final print.",
+       "example": "n = 10 gives 1, 3, 5, 7, 9: five numbers summing to 25, so it prints 25 and 5.",
+       "trap": "'Below n' is not 'up to n': with <= you add one extra number when n itself is odd."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "n = int(input('Enter n: '))",
+        "S = 0",
+        "C = 0",
+        "for i in range(1, n, 2):",
+        "    print(i)",
+        "    S = S + i",
+        "    C = C + 1",
+        "print('Sum', S)",
+        "print('Count', C)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "if-else and membership",
+   "title_en": "",
+   "range": "12–13",
+   "summary_en": "A quick review of the if-else shape, then something new in Python: you can ask whether a value sits inside a string or a list using in, and the opposite with not in. That test saves whole loops: instead of looping over a word to see whether it holds a vowel, you write one character and in. The slide gives three examples: a number in a list, a number not in a list, and a character in a set of vowels.",
+   "slides": [
+    {
+     "n": 12,
+     "title_ar": "If-Else Statement",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The familiar shape: if with a condition, a colon and an indented block, then else with a colon and its block. The condition uses comparison operators or the logical ones and, or, not.",
+       "why": "Because everything in this lecture builds on that shape: elif and nesting are not new forms, just if-else arranged differently.",
+       "example": "if X > Y: print('Desc') else: print('Asc') is a two-case decision.",
+       "trap": "The slide lists <> among the operators; in Python 3 write != because <> is rejected."
+      },
+      {
+       "type": "term",
+       "t": "and / or / not",
+       "d": "Logical operators joining conditions: and (both), or (at least one), not (negate)."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "Python Specific Conditions (in / not in)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "in asks whether a value sits inside a sequence or list: with x = 3 and l = [1, 2, 3], x in l is True; not in asks the opposite. The same works on strings: c = 'a' and c in 'aeiou' is True.",
+       "why": "Because it replaces a whole loop with one question: checking a vowel is one line instead of a loop over the vowels.",
+       "example": "c in 'aeiou' is True for a and False for b, and 4 not in [1, 2] is True.",
+       "trap": "in looks for a match: 'a' in 'aeiou' is true, but so is 'ae' in 'aeiou' because it is a substring. In lists, 3 in ['1','3'] is false: text is not a number."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = 3",
+        "l = [1, 2, 3]",
+        "if x in l:",
+        "    print('Found x')",
+        "if 4 not in [1, 2]:",
+        "    print('4 not inside list')",
+        "c = 'a'",
+        "if c in 'aeiou':",
+        "    print('Found a vowel')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "in",
+       "d": "A membership operator: it asks whether a value is inside a sequence or list and returns True or False."
+      },
+      {
+       "type": "term",
+       "t": "not in",
+       "d": "The opposite of in: True when the value is absent, cleaner than not (x in l)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Nested if-else",
+   "title_en": "",
+   "range": "14–17",
+   "summary_en": "This is where advanced selection really starts. First case: two numbers, is the first larger? if / else covers two cases only — descending and ascending — and the third case, equality, is missing. The lecture's fix is an if inside the else. The next slides show the full nesting shape and draw it as a flowchart with two exits at each decision. The takeaway: nesting works, but every level inside another adds indentation and makes the code harder to read.",
+   "slides": [
+    {
+     "n": 14,
+     "title_ar": "Asc or Desc (two cases)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "X and Y are read, then if X > Y: print('Desc') else: print('Asc'), covering two cases: descending or ascending.",
+       "why": "Because this is the simplest decision and the base the third case is built on.",
+       "example": "1 and 2: the condition is false, so it prints Asc. 3 and 2: true, so Desc.",
+       "trap": "The slide asks about equality: for 2 and 2 the program prints Asc, which is wrong, because else covers everything that is not greater, equality included."
+      },
+      {
+       "type": "term",
+       "t": "case",
+       "d": "A set of values handled the same way. A correct program covers every possible case."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Asc, Desc or Equal (nested if)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The else now holds another if: if X > Y prints Desc, else if X < Y prints Asc, else prints Equal. Three cases are covered.",
+       "why": "Because equality is a real case: when the first condition fails it does not follow that the first is smaller — they may be equal.",
+       "example": "1 and 2 gives Asc, 3 and 2 gives Desc, 2 and 2 gives Equal.",
+       "trap": "The second if must sit inside the else one level deeper; at the outer level it runs in every case and is no longer an alternative."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = int(input('Enter num1: '))",
+        "Y = int(input('Enter num2: '))",
+        "if X > Y:",
+        "    print('Desc')",
+        "else:",
+        "    if X < Y:",
+        "        print('Asc')",
+        "    else:",
+        "        print('Equal')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "nested if",
+       "d": "An if inside an if: the inner decision is only reached when the outer one takes a given path, one indent deeper."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title_ar": "Nested If-Else Statement",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The general shape: if condition1 with an inner if condition2 and else, and the outer else holding if condition3 and else. Four possible outcomes, each with its own place.",
+       "why": "Because it covers four distinct outcomes, each tied to the path that reached it, which is what makes the decision precise.",
+       "example": "In the two-number problem condition1 is X > Y and condition2 is X < Y: when both fail, the numbers are equal.",
+       "trap": "Indentation decides which else belongs to which if; get it wrong and Python binds the else to the nearest if, not the one you meant."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title_ar": "Branching Example (flowchart)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The drawing shows every diamond with two exits and the path walking the tree from the top: Condition1, then Condition2 or Condition3 depending on the result, each leading to a different statement.",
+       "why": "To tie code to drawing: every else in the code is the second branch of a diamond.",
+       "example": "Statement1 runs when both hold, Statement2 when the first holds and the second does not, Statement3 when the first fails and the third holds.",
+       "trap": "No arrow goes back up: this is not a loop. A back arrow would mean repetition, and there is none here."
+      },
+      {
+       "type": "term",
+       "t": "endif",
+       "d": "The end-of-if marker in a drawing. Python has no endif: the block ends where the indentation ends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title_ar": "Sorting three numbers",
+   "title_en": "",
+   "range": "18–20",
+   "summary_en": "The problem grows from two numbers to three: X, Y and Z, and the answer is ascending, descending or not sorted. The solution uses two compound conditions: X > Y and Y > Z for descending, X < Y and Y < Z for ascending, and everything else is not sorted. One slide maps the written steps to code line by line, the next runs it on all three cases: 1,2,3, 3,2,1 and 2,1,3.",
+   "slides": [
+    {
+     "n": 18,
+     "title_ar": "Three numbers sorted (Algorithm)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Take X, Y and Z: print Desc when X > Y > Z, otherwise Asc when X < Y < Z, otherwise Not sorted.",
+       "why": "Because ordering three values needs two comparisons, not one, and a compound condition covers both in one line.",
+       "example": "1, 2, 3 gives Asc, 3, 2, 1 gives Desc, and 2, 1, 3 gives Not sorted because 2 > 1 but 1 < 3.",
+       "trap": "X > Y > Z in words means two conditions together: X > Y and Y > Z. Python accepts the short form, but and is clearer."
+      },
+      {
+       "type": "term",
+       "t": "compound condition",
+       "d": "A condition combining more than one comparison with and or or, where every comparison is written in full."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "Three numbers sorted (Algorithm → Program)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Each step becomes a line: the input steps become int(input(...)), X > Y > Z becomes if X > Y and Y > Z, the second branch becomes else with an inner if, and the last otherwise becomes else: print('Not sorted').",
+       "why": "To see nesting as a literal translation of the word 'otherwise' in the steps.",
+       "example": "The indentation shows the second if sits inside the else: it is one level deeper.",
+       "trap": "else: if X < Y and Y < Z: appears on two lines on the slide; squeezing it onto one line the way it reads is rejected. Put else on its own line and the if on the next, indented."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = int(input('Enter num1: '))",
+        "Y = int(input('Enter num2: '))",
+        "Z = int(input('Enter num3: '))",
+        "if X > Y and Y > Z:",
+        "    print('Desc')",
+        "else:",
+        "    if X < Y and Y < Z:",
+        "        print('Asc')",
+        "    else:",
+        "        print('Not sorted')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title_ar": "Three numbers sorted (Program and Testing)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same program run on three cases: 1,2,3 gives Asc, 3,2,1 gives Desc, and 2,1,3 gives Not sorted.",
+       "why": "Because each case takes a different path through the program: without all three, one path stays unverified.",
+       "example": "2,1,3: the first condition fails (2 > 1 but 1 is not above 3), the second fails too, so it prints Not sorted.",
+       "trap": "Also try a case with equality, 2,2,1: it falls to else and prints Not sorted, which this version accepts; the next slides deal with equality."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "title_ar": "elif instead of nesting",
+   "title_en": "",
+   "range": "21–24",
+   "summary_en": "Nesting works, but each level inside another adds indentation and makes the code hard to read. One slide shows the worst shape: else holding if holding else holding if, a pyramid. The next introduces the fix: elif, meaning 'else if', letting the conditions sit side by side at one level. The same three-number problem then fits in four lines instead of ten. The last slide handles equality with widened conditions that allow two equal values in the middle.",
+   "slides": [
+    {
+     "n": 21,
+     "title_ar": "Special Nested If statement",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A chain: if cond1, else holding if cond2, else holding if cond3, and a final else. Four outcomes, each level deeper than the one before.",
+       "why": "Because this is what you get translating 'else if' literally: it works, but the indentation grows with every condition.",
+       "example": "Three conditions mean three indent levels; six conditions make the code hard to follow.",
+       "trap": "A single indentation slip changes which branch belongs to which: the code runs while being wrong, the worst kind of bug."
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "If-Elif-Else statement",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "if cond1, elif cond2, elif cond3, else: each condition is tried only when the previous failed, and all sit at the same indent level.",
+       "why": "Because elif removes the pyramid: same logic, a flat readable shape, and no nested indentation to get wrong.",
+       "example": "Instead of else: if ... else: if ..., you write if ... elif ... else: the same result with fewer lines and one level.",
+       "trap": "elif is not else if on two lines: it is one word, and writing else if is rejected."
+      },
+      {
+       "type": "term",
+       "t": "elif",
+       "d": "Short for else if: its condition is tested only when every earlier one failed, and the first success runs its block and skips the rest."
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title_ar": "Three numbers sorted (elif)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same problem: if X > Y and Y > Z prints Desc, elif X < Y and Y < Z prints Asc, else prints Not sorted. Four lines of logic instead of ten.",
+       "why": "Because elif makes the order of the conditions the priority: the first that holds wins and the rest are never tested.",
+       "example": "2,2,1: the first condition fails (2 > 2 is false), the second fails, so it prints Not sorted: equality is still not covered.",
+       "trap": "The slide asks about 2,2,1, 2,1,1, 1,2,2, 1,1,2 and 2,2,2: every one contains equality, and all print Not sorted, which is wrong if equality should still count as sorted."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = int(input('Enter num1: '))",
+        "Y = int(input('Enter num2: '))",
+        "Z = int(input('Enter num3: '))",
+        "if X > Y and Y > Z:",
+        "    print('Desc')",
+        "elif X < Y and Y < Z:",
+        "    print('Asc')",
+        "else:",
+        "    print('Not sorted')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title_ar": "Three numbers sorted (extended case)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The conditions widen: descending is (X >= Y and Y > Z) or (X > Y and Y >= Z), ascending is (X < Y and Y <= Z) or (X <= Y and Y < Z): equality is allowed in at least one place.",
+       "why": "Because 2,2,1 really is descending and 1,1,2 really is ascending: a program that rejects them rejects a correct order.",
+       "example": "2,2,1 gives Desc, 1,2,2 gives Asc, and 2,2,2 gives Not sorted because each condition needs at least one strict difference.",
+       "trap": "This is the lecture's most-asked case: > rejects equality, and 2,2,1 has equality at the front, which is why the simple condition fails."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "if (X >= Y and Y > Z) or (X > Y and Y >= Z):",
+        "    print('Desc')",
+        "elif (X < Y and Y <= Z) or (X <= Y and Y < Z):",
+        "    print('Asc')",
+        "else:",
+        "    print('Not sorted')"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "title_ar": "Menu program and precedence",
+   "title_en": "",
+   "range": "25–30",
+   "summary_en": "The last part closes the lecture with two things. First a menu program: print options, read a number, and use if / elif / else to run the choice, the most common real use of elif. Second, operator precedence: what gets evaluated first. The order is parentheses, then **, then negation, then multiplication and division, then addition and subtraction, then comparisons, then not, then and, then or, and finally assignment. That order is the difference between 5 + 5 / 10 = 5.5 and (5 + 5) / 10 = 1.",
+   "slides": [
+    {
+     "n": 25,
+     "title_ar": "What does this program do?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The program prints a menu (1.Square, 2.Circle), reads s, then if s == 1 computes a square's area, elif s == 2 computes a circle's area with math.pi, and else tells the user to pick from the range.",
+       "why": "Because this is the classic elif use: a menu where each number runs something. Every app on a phone works on that logic.",
+       "example": "s = 2 with r = 5 prints the circle's area, 78.53..., computed with math.pi rather than 3.14.",
+       "trap": "The slide asks what happens for 3: the else covers it with an error message. Without the else the program would silently do nothing."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "import math",
+        "print('1.Square')",
+        "print('2.Circle')",
+        "s = int(input('Select a shape (1-2): '))",
+        "if s == 1:",
+        "    print('Calculating area of a square')",
+        "    l = int(input('Enter length: '))",
+        "    a = l**2",
+        "    print(a)",
+        "elif s == 2:",
+        "    print('Calculating area of a circle')",
+        "    r = int(input('Enter radius: '))",
+        "    a = math.pi * (r**2)",
+        "    print(a)",
+        "else:",
+        "    print('Select only from the range (1-2)')"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "The slide suggests two extensions: add more shapes, and make the program repeat N times. The second wraps the whole thing in a loop, joining this lecture to the previous one."
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "title_ar": "Operators Precedence",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Highest to lowest: parentheses, then **, then negation, then * / // %, then + and -, then comparisons and in, then not, then and, then or, and finally =.",
+       "why": "Because an expression is evaluated in that order whatever you intended: without it you read an expression correctly and compute it wrongly.",
+       "example": "2 + 3 * 4 is 14, not 20, because * comes before +; (2 + 3) * 4 is 20 because parentheses come first.",
+       "trap": "not binds tighter than and and or, so not x > 4 means not (x > 4). in sits at the comparison level."
+      },
+      {
+       "type": "term",
+       "t": "precedence",
+       "d": "The order in which operations in one expression are evaluated; parentheses always override it."
+      },
+      {
+       "type": "term",
+       "t": "//",
+       "d": "Floor division: the whole part of the division, 7 // 2 = 3."
+      },
+      {
+       "type": "term",
+       "t": "%",
+       "d": "The remainder (modulus): 7 % 2 = 1, used for even tests and cycling through lists."
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "title_ar": "Operators Precedence (Summary)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Three rules: parentheses from the inside out; unary operators evaluate with ** before -; and operators at the same level evaluate left to right.",
+       "why": "Because these rules cover any expression however long: you do not need the table, you need the three rules.",
+       "example": "-2**2 is -4, not 4, because ** runs before negation; and 2 + 2 - 3 is 1 because addition and subtraction share a level and run left to right.",
+       "trap": "-2**2 is the classic trap: people read it as (-2)**2 = 4, while Python computes -(2**2) = -4."
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "title_ar": "Evaluating Arithmetic Operations Examples",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Five expressions, same numbers, different answers: 5 + 5/10 = 5.5, (5+5)/10 = 1, 5 + 5/10*2 = 6, 5 + 5/(10*2) = 5.25, and ((5+5)/((3+2)*2)) = 1.",
+       "why": "To prove parentheses are not decoration: the same numbers in a different order give completely different answers.",
+       "example": "5 + 5/10*2: division first (0.5), then multiplication (1), then addition (6).",
+       "trap": "Divide by 10*2, not by 10 then multiply: the brackets around 10*2 are what make the divisor 20."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "5 + 5 / 10            # 5 + 0.5        = 5.5",
+        "(5 + 5) / 10          # 10 / 10        = 1.0",
+        "5 + 5 / 10 * 2        # 5 + 0.5 * 2    = 6.0",
+        "5 + 5 / (10 * 2)      # 5 + 5 / 20     = 5.25",
+        "((5 + 5) / ((3 + 2) * 2))   # 10 / 10 = 1.0"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "title_ar": "Arithmetic/Logical Operations: Examples",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Each expression has an evaluation order: Z = x + y*3/x**2 runs **, then * and /, then +, then =. Add parentheses and the order changes.",
+       "why": "Because the exam question is 'write the order of evaluation', not 'compute': you need to know what runs before what.",
+       "example": "x - 2 > y + 3 and x * 2 < y**3 evaluates **, then the products and sums, then the comparisons, then and.",
+       "trap": "and combines comparisons after each comparison has been evaluated: never evaluate and first."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "Z = x + y * 3 / x**2      # **, *, /, +, =",
+        "Z = (x + y) * 3 / x**2    # +, **, *, /, =",
+        "Z = x + y * (3 / x)**2    # /, **, *, +, =",
+        "x - 2 > y + 3 and x * 2 < y**3 or x * y > 1",
+        "# ** and * first, then + and -, then comparisons, then and, then or"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "title_ar": "Arithmetic Operations Examples",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same mathematical formula has several code translations, each giving a different value: x**2 + y**2/3*z, (x**2 + y**2)/3*z, and (x**2 + y**2)/(3*z).",
+       "why": "Because a fraction is visible in handwriting, while in code you must bracket what is numerator and what is denominator.",
+       "example": "a = 3x + 4yz + 5 over (x+y) is written (3*x + 4*y*z + 5)/(x+y): one bracket for the whole numerator, one for the denominator.",
+       "trap": "5/x+y is not 5/(x+y): without brackets the addition happens after the division and the value is completely different."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "a = x**2 + y**2/3*z",
+        "a = (x**2 + y**2)/3*z",
+        "a = (x**2 + y**2)/(3*z)",
+        "a = 3*x + 4*y*z + 5/x + y",
+        "a = (3*x + 4*y*z + 5)/(x + y)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "=",
+       "d": "Assignment: evaluates the right side and stores it in the variable on the left. Lowest precedence, evaluated last."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 40
+ },
+ "lab": {
+  "id": "04",
+  "title_ar": "لاب ٠٤: الانتقاء المتقدم",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و١٠ برامج على القرار المتعدد، كل واحد بالحل والتشغيل الحقيقي بتاعه."
+ }
+}

@@ -1,0 +1,926 @@
+{
+ "lecture": "04",
+ "count": 40,
+ "questions": [
+  {
+   "id": "q04001",
+   "slide": 3,
+   "type": "recall",
+   "q": "أنواع التحكم في المسار كام نوع؟",
+   "q_en": "How many control structures are there?",
+   "options": [
+    "اتنين: قرار وتكرار",
+    "تلاتة: تتابع، تفرّع، تكرار",
+    "أربعة",
+    "حسب البرنامج"
+   ],
+   "options_en": [
+    "Two: decision and loop",
+    "Three: sequence, branching, looping",
+    "Four",
+    "It depends on the program"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتقسم كل حاجة لتلاتة: sequence (تتابع)، branching (تفرّع)، looping (تكرار). أي برنامج مبني منهم.",
+   "why_en": "The slide classifies everything into three: sequence, branching and looping, and every program is built from them.",
+   "src": "Slide 3: Flowchart: Control Structures."
+  },
+  {
+   "id": "q04002",
+   "slide": 3,
+   "type": "recall",
+   "q": "التفرّع (branching) معناه إيه؟",
+   "q_en": "What does branching mean?",
+   "options": [
+    "جملة بتتعاد أكتر من مرة",
+    "قرار ثنائي مبني على شرط",
+    "ترتيب الجمل واحدة ورا التانية",
+    "قراءة دخل من المستخدم"
+   ],
+   "options_en": [
+    "A statement repeated several times",
+    "A binary decision based on a condition",
+    "Statements in order, one after another",
+    "Reading input from the user"
+   ],
+   "answer": 1,
+   "why": "التفرّع قرار ثنائي: لو الشرط صح بيتمشي في فرع، ولو غلط بيتمشي في الفرع التاني. في الفلوشارت بيترسم معيّن.",
+   "why_en": "Branching is a binary decision: one branch when the condition is true, the other when it is false, drawn as a diamond.",
+   "src": "Slide 3: Branching (Selection)."
+  },
+  {
+   "id": "q04003",
+   "slide": 3,
+   "type": "trap",
+   "q": "إيه اللي بيحصل لو شرط نهاية الحلقة مش بيتحقق أبدًا؟",
+   "q_en": "What happens when a loop's end condition is never satisfied?",
+   "options": [
+    "الحلقة بتلف مرة واحدة",
+    "حلقة لا نهائية",
+    "البرنامج بيطلع خطأ",
+    "الحلقة بتتخطى"
+   ],
+   "options_en": [
+    "The loop runs once",
+    "An infinite loop",
+    "The program raises an error",
+    "The loop is skipped"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتحذر: لازم تضمن إن شرط التوقف بيتحقق بعد عدد لفات محدود، وإلا الحلقة مش هتخلص (infinite loop).",
+   "why_en": "The slide warns that the stop condition must be reached after a finite number of passes, otherwise the loop never ends.",
+   "src": "Slide 3: infinite loop warning."
+  },
+  {
+   "id": "q04004",
+   "slide": 4,
+   "type": "recall",
+   "q": "القرار في الفلوشارت بيترسم بإيه؟",
+   "q_en": "Which shape is a decision in a flowchart?",
+   "options": [
+    "مستطيل",
+    "معيّن (diamond)",
+    "دايرة",
+    "سهم"
+   ],
+   "options_en": [
+    "A rectangle",
+    "A diamond",
+    "A circle",
+    "An arrow"
+   ],
+   "answer": 1,
+   "why": "المعيّن هو شكل القرار، وليه مخرجين. المستطيل للعملية، والسهم الراجع علامة التكرار.",
+   "why_en": "The diamond is the decision with two exits; the rectangle is a process and a back arrow marks a loop.",
+   "src": "Slide 4: Flowchart symbols."
+  },
+  {
+   "id": "q04005",
+   "slide": 6,
+   "type": "recall",
+   "q": "كل صندوق في الفلوشارت ليه كام مخرج؟",
+   "q_en": "How many exits does each flowchart box have?",
+   "options": [
+    "مخرج واحد دايمًا",
+    "مخرجين دايمًا",
+    "مخرج واحد، إلا المعيّن فليه مخرجين",
+    "حسب عدد الأسهم"
+   ],
+   "options_en": [
+    "Always one",
+    "Always two",
+    "One, except the decision which has two",
+    "Depends on the arrows"
+   ],
+   "answer": 2,
+   "why": "القاعدة: مدخل واحد من فوق ومخرج واحد من تحت، ما عدا القرار فليه مخرجين (صح وغلط).",
+   "why_en": "The rule: one entry at the top and one exit at the bottom, except the decision which has two exits, true and false.",
+   "src": "Slide 6: General Rules for Flowcharts."
+  },
+  {
+   "id": "q04006",
+   "slide": 6,
+   "type": "recall",
+   "q": "الفلوشارت بيبدأ وينتهي بإيه؟",
+   "q_en": "How does a flowchart start and end?",
+   "options": [
+    "بعملية حسابية",
+    "بـ terminal (Start و End)",
+    "بقرار",
+    "بسهم"
+   ],
+   "options_en": [
+    "With a process box",
+    "With a terminal (Start and End)",
+    "With a decision",
+    "With an arrow"
+   ],
+   "answer": 1,
+   "why": "القاعدة الأخيرة في الشريحة: كل فلوشارت بيبدأ بـ terminal وينتهي بـ terminal.",
+   "why_en": "The last rule on the slide: every flowchart starts and ends with a terminal.",
+   "src": "Slide 6: General Rules for Flowcharts."
+  },
+  {
+   "id": "q04007",
+   "slide": 7,
+   "type": "trace",
+   "q": "مساحة دايرة نصف قطرها 5 بـ 3.14 = كام؟",
+   "q_en": "Area of a circle with radius 5 using 3.14?",
+   "options": [
+    "31.4",
+    "78.5",
+    "15.7",
+    "25"
+   ],
+   "options_en": [
+    "31.4",
+    "78.5",
+    "15.7",
+    "25"
+   ],
+   "answer": 1,
+   "why": "Area = 3.14 * R * R = 3.14 × 25 = 78.5، وده نفس اللي البرنامج بيطبعه.",
+   "why_en": "Area = 3.14 × R × R = 3.14 × 25 = 78.5, which is what the program prints.",
+   "src": "Slide 7: Area = 3.14 * R * R."
+  },
+  {
+   "id": "q04008",
+   "slide": 8,
+   "type": "apply",
+   "q": "تحويل 212 فهرنهايت لسيلزيوس؟",
+   "q_en": "Convert 212 Fahrenheit to Celsius?",
+   "options": [
+    "100",
+    "0",
+    "212",
+    "32"
+   ],
+   "options_en": [
+    "100",
+    "0",
+    "212",
+    "32"
+   ],
+   "answer": 0,
+   "why": "C = 5/9 * (F - 32) = 5/9 × 180 = 100. القوسين حوالين الطرح هما اللي بيحفظوا المعادلة.",
+   "why_en": "C = 5/9 × (F - 32) = 5/9 × 180 = 100: the brackets around the subtraction are what keep the formula right.",
+   "src": "Slide 8: C = 5/9 * (F-32)."
+  },
+  {
+   "id": "q04009",
+   "slide": 9,
+   "type": "trace",
+   "q": "آخر عدد بيطبعه برنامج الأعداد الزوجية من 0 لأقل من 100؟",
+   "q_en": "What is the last number printed by the even-numbers program?",
+   "options": [
+    "100",
+    "98",
+    "99",
+    "96"
+   ],
+   "options_en": [
+    "100",
+    "98",
+    "99",
+    "96"
+   ],
+   "answer": 1,
+   "why": "الشرط I <= 98، فالطباعة بتوقف عند 98 لأن 100 مش أقل من 100. المجموع 50 رقم.",
+   "why_en": "The test is I <= 98, so printing stops at 98 because 100 is not under 100: fifty numbers in all.",
+   "src": "Slide 9: If (I <= 98) then go to line 3."
+  },
+  {
+   "id": "q04010",
+   "slide": 9,
+   "type": "apply",
+   "q": "الزيادة I = I + 2 في الفلوشارت بتعمل إيه؟",
+   "q_en": "What does I = I + 2 do in that flowchart?",
+   "options": [
+    "بتوقف الحلقة",
+    "بتغيّر المتغير اللي القرار بيسأل عليه",
+    "بتطبع قيمة",
+    "بتصفّر I"
+   ],
+   "options_en": [
+    "It stops the loop",
+    "It changes the variable the decision tests",
+    "It prints a value",
+    "It resets I"
+   ],
+   "answer": 1,
+   "why": "الزيادة هي اللي بتحرك الحلقة ناحية النهاية. من غيرها I هيفضل 0 والشرط يفضل صح للأبد.",
+   "why_en": "The increment is what moves the loop toward its end; without it I stays 0 and the condition stays true forever.",
+   "src": "Slide 9: Set I = I + 2."
+  },
+  {
+   "id": "q04011",
+   "slide": 10,
+   "type": "trace",
+   "q": "مجموع أول 50 عدد طبيعي = ؟",
+   "q_en": "Sum of the first 50 counting numbers?",
+   "options": [
+    "1250",
+    "1275",
+    "2550",
+    "50"
+   ],
+   "options_en": [
+    "1250",
+    "1275",
+    "2550",
+    "50"
+   ],
+   "answer": 1,
+   "why": "1+2+...+50 = 1275. البرنامج بيوصلها بالتكرار: N بيزيد واحد و SUM بيجمعه كل لفة.",
+   "why_en": "1+2+...+50 = 1275, reached by incrementing N and adding it to SUM each pass.",
+   "src": "Slide 10: sum of the first 50 counting numbers."
+  },
+  {
+   "id": "q04012",
+   "slide": 11,
+   "type": "trace",
+   "q": "n = 10 في برنامج الأعداد الفردية: المجموع والعدد؟",
+   "q_en": "n = 10 in the odd-numbers program: sum and count?",
+   "options": [
+    "25 و 5",
+    "30 و 5",
+    "25 و 6",
+    "20 و 4"
+   ],
+   "options_en": [
+    "25 and 5",
+    "30 and 5",
+    "25 and 6",
+    "20 and 4"
+   ],
+   "answer": 0,
+   "why": "الأعداد الفردية الأقل من 10: 1، 3، 5، 7، 9 — خمسة أعداد مجموعهم 25.",
+   "why_en": "The odd numbers below 10 are 1, 3, 5, 7, 9: five of them summing to 25.",
+   "src": "Slide 11: odd numbers with sum and count."
+  },
+  {
+   "id": "q04013",
+   "slide": 12,
+   "type": "recall",
+   "q": "الشرط في if بيتكتب بإيه؟",
+   "q_en": "What is a condition written with?",
+   "options": [
+    "معاملات المقارنة والمنطقية",
+    "معاملات حسابية بس",
+    "أسماء متغيرات بس",
+    "أقواس مربعة"
+   ],
+   "options_en": [
+    "Comparison and logical operators",
+    "Arithmetic operators only",
+    "Variable names only",
+    "Square brackets"
+   ],
+   "answer": 0,
+   "why": "الشريحة بتحدد: معاملات المقارنة > < >= <= == != ومعاملات منطقية and, or, not.",
+   "why_en": "The slide lists comparison operators and the logical ones and, or, not.",
+   "src": "Slide 12: If-Else Statement."
+  },
+  {
+   "id": "q04014",
+   "slide": 13,
+   "type": "trace",
+   "q": "x = 3 و l = [1, 2, 3]. x in l بترجع إيه؟",
+   "q_en": "x = 3, l = [1, 2, 3]. What is x in l?",
+   "options": [
+    "True",
+    "False",
+    "3",
+    "خطأ"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "3",
+    "An error"
+   ],
+   "answer": 0,
+   "why": "in بتسأل إذا كانت القيمة موجودة في القائمة، و 3 موجودة، فالناتج True.",
+   "why_en": "in asks whether the value is in the list; 3 is there, so True.",
+   "src": "Slide 13: if x in l."
+  },
+  {
+   "id": "q04015",
+   "slide": 13,
+   "type": "trace",
+   "q": "c = 'a'. c in 'aeiou' بترجع إيه؟",
+   "q_en": "c = 'a'. What is c in 'aeiou'?",
+   "options": [
+    "True",
+    "False",
+    "'a'",
+    "خطأ"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "'a'",
+    "An error"
+   ],
+   "answer": 0,
+   "why": "in على النص بتدور على الحرف جوه الحروف، و a موجودة في الحروف المتحركة، فالناتج True.",
+   "why_en": "in on a string searches for the character inside it; a is a vowel, so True.",
+   "src": "Slide 13: if c in 'aeiou'."
+  },
+  {
+   "id": "q04016",
+   "slide": 13,
+   "type": "trap",
+   "q": "3 in ['1', '3'] بترجع إيه؟",
+   "q_en": "What is 3 in ['1', '3']?",
+   "options": [
+    "True",
+    "False لأن القائمة نصوص والرقم مش نص",
+    "خطأ",
+    "'3'"
+   ],
+   "options_en": [
+    "True",
+    "False, because the list holds text and 3 is a number",
+    "An error",
+    "'3'"
+   ],
+   "answer": 1,
+   "why": "in بتقارن تطابق كامل، والنص '3' مش الرقم 3. لازم تحوّل بـ int قبل المقارنة.",
+   "why_en": "in needs an exact match and the text '3' is not the number 3: convert with int before comparing.",
+   "src": "Slide 13: membership on lists."
+  },
+  {
+   "id": "q04017",
+   "slide": 14,
+   "type": "trap",
+   "q": "X = 2 و Y = 2 في برنامج if X > Y: Desc else: Asc. هيطبع إيه؟",
+   "q_en": "X = 2 and Y = 2 with if X > Y: Desc else: Asc. What prints?",
+   "options": [
+    "Equal",
+    "Asc",
+    "Desc",
+    "مفيش حاجة"
+   ],
+   "options_en": [
+    "Equal",
+    "Asc",
+    "Desc",
+    "Nothing"
+   ],
+   "answer": 1,
+   "why": "الشرط 2 > 2 غلط، فبيروح لـ else اللي بيطبع Asc — والتساوي مش مغطى في النسخة دي. ده بالظبط اللي الشريحة بتسأل عنه.",
+   "why_en": "2 > 2 is false, so else prints Asc, and equality is not covered in this version: exactly what the slide is asking.",
+   "src": "Slide 14: What about the equal case?"
+  },
+  {
+   "id": "q04018",
+   "slide": 15,
+   "type": "trace",
+   "q": "نفس المدخل 2 و 2 لكن بالـ if المتداخلة (X > Y، وإلا X < Y، وإلا Equal). الناتج؟",
+   "q_en": "Same 2 and 2 with the nested version. Output?",
+   "options": [
+    "Asc",
+    "Desc",
+    "Equal",
+    "خطأ"
+   ],
+   "options_en": [
+    "Asc",
+    "Desc",
+    "Equal",
+    "An error"
+   ],
+   "answer": 2,
+   "why": "الأولى 2 > 2 غلط، فدخل else؛ والتانية 2 < 2 غلط، فدخل else التانية وطبع Equal.",
+   "why_en": "2 > 2 fails, so it enters else; 2 < 2 fails too, so the inner else prints Equal.",
+   "src": "Slide 15: nested if, three cases."
+  },
+  {
+   "id": "q04019",
+   "slide": 16,
+   "type": "recall",
+   "q": "في if المتداخلة، إمتى بيتنفّذ البلوك اللي جوه if التانية؟",
+   "q_en": "In a nested if, when does the inner block run?",
+   "options": [
+    "لما الشرط الأول يبقى غلط",
+    "لما الشرطين يبقوا صح",
+    "دايمًا",
+    "لما الشرط التاني يبقى غلط"
+   ],
+   "options_en": [
+    "When the first condition is false",
+    "When both conditions are true",
+    "Always",
+    "When the second condition is false"
+   ],
+   "answer": 1,
+   "why": "if الداخلية بتتجرب بس لو إحنا أصلًا جوّه مسارها، وبلوكها بيتنفّذ لما شرطها هو كمان يبقى صح.",
+   "why_en": "The inner if is only reached inside its branch, and its block runs when its own condition is also true.",
+   "src": "Slide 16: Nested If-Else Statement."
+  },
+  {
+   "id": "q04020",
+   "slide": 17,
+   "type": "recall",
+   "q": "في فلوشارت القرار المتداخل، كل معيّن ليه كام مخرج؟",
+   "q_en": "In the nested decision flowchart, how many exits per diamond?",
+   "options": [
+    "مخرج واحد",
+    "مخرجين: True و False",
+    "تلاتة",
+    "حسب الحالة"
+   ],
+   "options_en": [
+    "One",
+    "Two: true and false",
+    "Three",
+    "Depends"
+   ],
+   "answer": 1,
+   "why": "القرار دايمًا ليه مخرجين. الرسم بيوضح إن كل معيّن بياخدك لفرع، والفرع ممكن يبقى فيه معيّن تاني.",
+   "why_en": "A decision always has two exits: each diamond leads to a branch, and a branch may hold another diamond.",
+   "src": "Slide 17: Branching Example."
+  },
+  {
+   "id": "q04021",
+   "slide": 18,
+   "type": "apply",
+   "q": "إزاي بتكتب «X أكبر من Y و Y أكبر من Z» في بايثون؟",
+   "q_en": "How do you write 'X greater than Y and Y greater than Z' in Python?",
+   "options": [
+    "if X > Y > Z and:",
+    "if X > Y and Y > Z:",
+    "if X > Y and Z:",
+    "if X > Y or Y > Z:"
+   ],
+   "options_en": [
+    "if X > Y > Z and:",
+    "if X > Y and Y > Z:",
+    "if X > Y and Z:",
+    "if X > Y or Y > Z:"
+   ],
+   "answer": 1,
+   "why": "كل مقارنة لازم تتكتب كاملة والاتنين متوصلين بـ and. or معناها واحد على الأقل، وده مش المطلوب.",
+   "why_en": "Both comparisons are written in full and joined with and; or would mean at least one, which is not the requirement.",
+   "src": "Slide 18: If X > Y > Z."
+  },
+  {
+   "id": "q04022",
+   "slide": 19,
+   "type": "recall",
+   "q": "في مسألة التلات أرقام، else الأخيرة معناها إيه؟",
+   "q_en": "In the three-number problem, what does the final else mean?",
+   "options": [
+    "الأرقام متساوية",
+    "مش مرتبين",
+    "تنازلي",
+    "خطأ في الدخل"
+   ],
+   "options_en": [
+    "The numbers are equal",
+    "They are not sorted",
+    "Descending",
+    "The input is invalid"
+   ],
+   "answer": 1,
+   "why": "لو لا تنازلي ولا تصاعدي، يبقى مش مرتب. الشريحة بتطبع Not sorted في else الأخيرة.",
+   "why_en": "Neither descending nor ascending means not sorted, which is what the final else prints.",
+   "src": "Slide 19: else: print('Not sorted')."
+  },
+  {
+   "id": "q04023",
+   "slide": 20,
+   "type": "trace",
+   "q": "2 و 1 و 3 في برنامج التلات أرقام (النسخة البسيطة). الناتج؟",
+   "q_en": "2, 1, 3 in the simple three-number program. Output?",
+   "options": [
+    "Asc",
+    "Desc",
+    "Not sorted",
+    "خطأ"
+   ],
+   "options_en": [
+    "Asc",
+    "Desc",
+    "Not sorted",
+    "An error"
+   ],
+   "answer": 2,
+   "why": "الشرط الأول: 2 > 1 صح بس 1 > 3 غلط. الشرط التاني: 2 < 1 غلط. فطبع Not sorted.",
+   "why_en": "The first condition: 2 > 1 is true but 1 > 3 is false. The second: 2 < 1 is false. So Not sorted.",
+   "src": "Slide 20: 2, 1, 3 → Not sorted."
+  },
+  {
+   "id": "q04024",
+   "slide": 21,
+   "type": "recall",
+   "q": "إيه عيب التداخل الهرمي (if جوه else جوه if)؟",
+   "q_en": "What is the downside of the pyramid of nested ifs?",
+   "options": [
+    "بيشتغلش في بايثون",
+    "المسافات بتزيد وبيبقى صعب يتقري",
+    "بياخد وقت أطول في التنفيذ",
+    "بيطبع نتايج غلط دايمًا"
+   ],
+   "options_en": [
+    "It does not run in Python",
+    "The indentation grows and it becomes hard to read",
+    "It runs slower",
+    "It always prints wrong results"
+   ],
+   "answer": 1,
+   "why": "التداخل شغال، بس كل مستوى بياخد مسافة، والكود بيبقى صعب تتابعه وأسهل تغلط في مين بيتبع مين.",
+   "why_en": "Nesting works, but each level adds indentation and the code gets harder to follow and easier to mis-bind.",
+   "src": "Slide 21: Special Nested If statement."
+  },
+  {
+   "id": "q04025",
+   "slide": 22,
+   "type": "recall",
+   "q": "elif معناها إيه؟",
+   "q_en": "What does elif mean?",
+   "options": [
+    "else if",
+    "else end",
+    "end if",
+    "for else"
+   ],
+   "options_en": [
+    "else if",
+    "else end",
+    "end if",
+    "for else"
+   ],
+   "answer": 0,
+   "why": "elif اختصار else if: بتجرب شرطها بس لو كل اللي قبلها فشل. أول شرط ينجح بينفّذ بلوكه والباقي بيتخطى.",
+   "why_en": "elif is short for else if: its condition is tested only when all earlier ones failed, and the first success wins.",
+   "src": "Slide 22: If-Elif-Else statement."
+  },
+  {
+   "id": "q04026",
+   "slide": 22,
+   "type": "trap",
+   "q": "لو كتبت else if بدل elif في بايثون؟",
+   "q_en": "What if you write else if instead of elif in Python?",
+   "options": [
+    "بيشتغل عادي",
+    "SyntaxError لأنها كلمتين مش كلمة",
+    "بيشتغل بس أبطأ",
+    "بيتحول لـ elif لوحده"
+   ],
+   "options_en": [
+    "It works fine",
+    "SyntaxError, because it is two words, not one",
+    "It works but slower",
+    "Python converts it to elif"
+   ],
+   "answer": 1,
+   "why": "بايثون بيعرف elif ككلمة واحدة. else if لازم تتكتب else في سطر و if في السطر اللي بعده بمسافة، أو تستخدم elif.",
+   "why_en": "Python knows elif as one word: else if must be written as else on one line and an indented if on the next, or you use elif.",
+   "src": "Slide 22: elif."
+  },
+  {
+   "id": "q04027",
+   "slide": 23,
+   "type": "apply",
+   "q": "في مسألة التلات أرقام بـ elif، إمتى بيوصل للشرط التاني؟",
+   "q_en": "In the elif version, when is the second condition tested?",
+   "options": [
+    "دايمًا",
+    "بس لو الأول فشل",
+    "بس لو الأول نجح",
+    "بعد else"
+   ],
+   "options_en": [
+    "Always",
+    "Only when the first failed",
+    "Only when the first succeeded",
+    "After else"
+   ],
+   "answer": 1,
+   "why": "elif بتتجرب بالترتيب، وبتقف عند أول شرط ينجح. عشان كده ترتيب الشروط هو ترتيب الأولوية.",
+   "why_en": "elif is tried in order and stops at the first success, which is why the order of conditions is the priority order.",
+   "src": "Slide 23: elif."
+  },
+  {
+   "id": "q04028",
+   "slide": 24,
+   "type": "trace",
+   "q": "2 و 2 و 1 في النسخة الموسّعة (بالتساوي). الناتج؟",
+   "q_en": "2, 2, 1 in the extended version. Output?",
+   "options": [
+    "Not sorted",
+    "Desc",
+    "Asc",
+    "خطأ"
+   ],
+   "options_en": [
+    "Not sorted",
+    "Desc",
+    "Asc",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "الشرط الأول: (2 >= 2 and 2 > 1) صح، فطبع Desc. القائمة 2،2،1 تنازلية فعلًا.",
+   "why_en": "The first condition (2 >= 2 and 2 > 1) holds, so it prints Desc: 2,2,1 really is descending.",
+   "src": "Slide 24: extended case."
+  },
+  {
+   "id": "q04029",
+   "slide": 24,
+   "type": "trace",
+   "q": "2 و 2 و 2 في النسخة الموسّعة؟",
+   "q_en": "2, 2, 2 in the extended version?",
+   "options": [
+    "Desc",
+    "Asc",
+    "Not sorted",
+    "Equal"
+   ],
+   "options_en": [
+    "Desc",
+    "Asc",
+    "Not sorted",
+    "Equal"
+   ],
+   "answer": 2,
+   "why": "كل الشروط بتطلب اختلاف حقيقي في مكان واحد على الأقل (>) أو (<)، و 2,2,2 مفيهاش اختلاف، فطبع Not sorted.",
+   "why_en": "Every condition needs at least one strict difference, and 2,2,2 has none, so it prints Not sorted.",
+   "src": "Slide 24: extended case."
+  },
+  {
+   "id": "q04030",
+   "slide": 25,
+   "type": "recall",
+   "q": "في برنامج القائمة، لو المستخدم كتب 3؟",
+   "q_en": "In the menu program, what if the user types 3?",
+   "options": [
+    "البرنامج يطبع رسالة إن الاختيار بره المدى",
+    "البرنامج يقع",
+    "يحسب مساحة مربع",
+    "يسكت وخلاص"
+   ],
+   "options_en": [
+    "It prints a message that the choice is out of range",
+    "It crashes",
+    "It computes a square",
+    "It does nothing"
+   ],
+   "answer": 0,
+   "why": "الـ else الأخيرة بتغطي أي اختيار غير 1 و 2، وبتطبع Select only from the range (1-2).",
+   "why_en": "The final else covers anything other than 1 and 2 and prints the range message.",
+   "src": "Slide 25: else message."
+  },
+  {
+   "id": "q04031",
+   "slide": 25,
+   "type": "apply",
+   "q": "في برنامج القائمة، ليه elif أنسب من if تانية لوحدها؟",
+   "q_en": "Why is elif better than a second standalone if in the menu?",
+   "options": [
+    "لأنها أسرع",
+    "لأن الاختيارات بدائل: واحد بس بيتنفّذ",
+    "لأن if التانية مش مسموحة",
+    "لأنها تطبع أحسن"
+   ],
+   "options_en": [
+    "Because it is faster",
+    "Because the choices are alternatives: only one runs",
+    "Because a second if is not allowed",
+    "Because it prints better"
+   ],
+   "answer": 1,
+   "why": "الاختيار رقم واحد بس، فإحنا عايزين بدائل مش شروط مستقلة. elif بتضمن إن واحد بس يتنفّذ.",
+   "why_en": "Only one choice applies, so these are alternatives rather than independent tests, and elif guarantees a single run.",
+   "src": "Slide 25: menu with elif."
+  },
+  {
+   "id": "q04032",
+   "slide": 26,
+   "type": "recall",
+   "q": "مين بيتحسب الأول في 2 + 3 * 4؟",
+   "q_en": "What is evaluated first in 2 + 3 * 4?",
+   "options": [
+    "الجمع",
+    "الضرب",
+    "اللي على الشمال",
+    "الاتنين مع بعض"
+   ],
+   "options_en": [
+    "The addition",
+    "The multiplication",
+    "The leftmost",
+    "Both together"
+   ],
+   "answer": 1,
+   "why": "الضرب قبل الجمع في جدول الأولوية، فـ 3*4 = 12 ثم 2+12 = 14.",
+   "why_en": "Multiplication outranks addition, so 3*4 = 12 then 2+12 = 14.",
+   "src": "Slide 26: Operators Precedence."
+  },
+  {
+   "id": "q04033",
+   "slide": 26,
+   "type": "recall",
+   "q": "مين أعلى أولوية: ** ولا *؟",
+   "q_en": "Which has higher precedence: ** or *?",
+   "options": [
+    "*",
+    "**",
+    "زي بعض",
+    "حسب الأرقام"
+   ],
+   "options_en": [
+    "*",
+    "**",
+    "They are equal",
+    "Depends on the numbers"
+   ],
+   "answer": 1,
+   "why": "الترتيب في الشريحة: الأقواس، ثم **، ثم السالب، ثم * و / و // و %، ثم + و -.",
+   "why_en": "The slide's order is parentheses, **, negation, then * / // %, then + and -.",
+   "src": "Slide 26: precedence table."
+  },
+  {
+   "id": "q04034",
+   "slide": 26,
+   "type": "trace",
+   "q": "-2**2 بتساوي كام في بايثون؟",
+   "q_en": "What is -2**2 in Python?",
+   "options": [
+    "4",
+    "-4",
+    "2",
+    "خطأ"
+   ],
+   "options_en": [
+    "4",
+    "-4",
+    "2",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "** أقوى من السالب، فبتتحسب الأول: 2**2 = 4، وبعدين السالب: -4. لو عايز 4 اكتب (-2)**2.",
+   "why_en": "** binds tighter than negation: 2**2 is 4, then the minus gives -4. For 4 you write (-2)**2.",
+   "src": "Slide 27: Try -2**2."
+  },
+  {
+   "id": "q04035",
+   "slide": 27,
+   "type": "recall",
+   "q": "المعاملات اللي على نفس المستوى بتتحسب بأي ترتيب؟",
+   "q_en": "In what order are operators at the same level evaluated?",
+   "options": [
+    "من اليمين للشمال",
+    "من الشمال لليمين",
+    "الأكبر الأول",
+    "عشوائي"
+   ],
+   "options_en": [
+    "Right to left",
+    "Left to right",
+    "Largest first",
+    "Randomly"
+   ],
+   "answer": 1,
+   "why": "القاعدة: نفس المستوى بيتحسب من الشمال لليمين. عشان كده 2 + 2 - 3 = 1 مش 2 + (2-3).",
+   "why_en": "Same-level operators run left to right, which is why 2 + 2 - 3 is 1 rather than 2 + (2-3).",
+   "src": "Slide 27: left to right."
+  },
+  {
+   "id": "q04036",
+   "slide": 28,
+   "type": "trace",
+   "q": "5 + 5 / 10 = ؟",
+   "q_en": "What is 5 + 5 / 10?",
+   "options": [
+    "1",
+    "5.5",
+    "6",
+    "10"
+   ],
+   "options_en": [
+    "1",
+    "5.5",
+    "6",
+    "10"
+   ],
+   "answer": 1,
+   "why": "القسمة الأول: 5/10 = 0.5، ثم الجمع: 5 + 0.5 = 5.5. عشان تحصل على 1 لازم (5+5)/10.",
+   "why_en": "Division first: 5/10 = 0.5, then 5 + 0.5 = 5.5. For 1 you need (5+5)/10.",
+   "src": "Slide 28: a = 5 + 5 / 10."
+  },
+  {
+   "id": "q04037",
+   "slide": 28,
+   "type": "trace",
+   "q": "5 + 5 / (10 * 2) = ؟",
+   "q_en": "What is 5 + 5 / (10 * 2)?",
+   "options": [
+    "5.25",
+    "6",
+    "1",
+    "5.5"
+   ],
+   "options_en": [
+    "5.25",
+    "6",
+    "1",
+    "5.5"
+   ],
+   "answer": 0,
+   "why": "الأقواس الأول: 10*2 = 20، ثم القسمة: 5/20 = 0.25، ثم الجمع: 5.25.",
+   "why_en": "Brackets first: 10*2 = 20, then 5/20 = 0.25, then 5 + 0.25 = 5.25.",
+   "src": "Slide 28: a = 5 + 5 / (10 * 2)."
+  },
+  {
+   "id": "q04038",
+   "slide": 28,
+   "type": "trace",
+   "q": "5 + 5 / 10 * 2 = ؟",
+   "q_en": "What is 5 + 5 / 10 * 2?",
+   "options": [
+    "5.5",
+    "6.0",
+    "2",
+    "1"
+   ],
+   "options_en": [
+    "5.5",
+    "6.0",
+    "2",
+    "1"
+   ],
+   "answer": 1,
+   "why": "القسمة والضرب نفس المستوى فبيتحسبوا شمال لليمين: 5/10 = 0.5 ثم 0.5*2 = 1، ثم 5 + 1 = 6.",
+   "why_en": "Division and multiplication share a level and run left to right: 0.5, then 1, then 5 + 1 = 6.",
+   "src": "Slide 28: a = 5 + 5 / 10 * 2."
+  },
+  {
+   "id": "q04039",
+   "slide": 29,
+   "type": "apply",
+   "q": "في Z = x + y * 3 / x**2، إيه أول عملية بتتنفّذ؟",
+   "q_en": "In Z = x + y * 3 / x**2, what runs first?",
+   "options": [
+    "الضرب y*3",
+    "الأس x**2",
+    "الجمع x + ...",
+    "الإسناد ="
+   ],
+   "options_en": [
+    "The multiplication y*3",
+    "The exponent x**2",
+    "The addition",
+    "The assignment"
+   ],
+   "answer": 1,
+   "why": "الترتيب اللي الشريحة بتقوله: **، بعدها * و /، بعدها +، وأخيرًا =. فـ x**2 الأول.",
+   "why_en": "The slide's order is **, then * and /, then +, then =. So x**2 comes first.",
+   "src": "Slide 29: Z = x + y * 3 / x**2."
+  },
+  {
+   "id": "q04040",
+   "slide": 30,
+   "type": "apply",
+   "q": "إزاي تكتب الكسر (3x + 4yz + 5) على (x+y) في بايثون؟",
+   "q_en": "How do you write the fraction (3x + 4yz + 5) over (x+y) in Python?",
+   "options": [
+    "3*x + 4*y*z + 5 / x + y",
+    "(3*x + 4*y*z + 5) / (x + y)",
+    "3*x + 4*y*z + 5 / (x + y)",
+    "(3*x + 4*y*z) + 5 / x + y"
+   ],
+   "options_en": [
+    "3*x + 4*y*z + 5 / x + y",
+    "(3*x + 4*y*z + 5) / (x + y)",
+    "3*x + 4*y*z + 5 / (x + y)",
+    "(3*x + 4*y*z) + 5 / x + y"
+   ],
+   "answer": 1,
+   "why": "البسط كله في قوس، والمقام كله في قوس، والقسمة بينهم. من غير كده القسمة بتحصل على آخر حد بس.",
+   "why_en": "One bracket for the whole numerator, one for the whole denominator, divided: otherwise only the last term is divided.",
+   "src": "Slide 30: Arithmetic Operations Examples."
+  }
+ ]
+}

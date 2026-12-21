@@ -30,7 +30,7 @@ function rich(text) {
   // backticked fragments stay code; everything else is prose and gets its
   // Latin runs isolated so English phrases inside Arabic read correctly
   return unentity(text).split("`").map((part, i) =>
-    i % 2 ? `<code dir="ltr" class="inline-code">${esc(part)}</code>` : dirify(esc(part))
+    i % 2 ? `<code dir="ltr" class="inline-code">${esc(part)}</code>` : esc(dirify(part))
   ).join("");
 }
 

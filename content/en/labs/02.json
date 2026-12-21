@@ -1,0 +1,197 @@
+{
+ "id": "02",
+ "n": 2,
+ "lecture": "02",
+ "title_ar": "Lab 02 — Selection and Looping",
+ "title_en": "",
+ "intro_ar": "The second lab sheet in lecture order: first three pieces of broken code to fix, then nine programs you write yourself. Every program comes with the full solution and its real terminal run, with the values that were typed and the output that came back.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "Fix the errors",
+   "title_en": "",
+   "sub_ar": "Three broken programs: one will not run at all, one runs and gives the wrong answer, and one gives a right-looking answer from the wrong number of passes. Try to find them before opening the solution.",
+   "items": [
+    {
+     "n": 1,
+     "code": "x = int(input(\"Enter a number: \"))\nif x % 2 = 0:\nprint(\"even\")\nelse\n    print(\"odd\")",
+     "answer": "x = int(input(\"Enter a number: \"))\nif x % 2 == 0:\n    print(\"even\")\nelse:\n    print(\"odd\")",
+     "errors": [
+      {
+       "bad": "x % 2 = 0",
+       "fix": "x % 2 == 0",
+       "why_ar": "One = stores a value; a comparison needs ==. Here you are asking whether the remainder equals zero."
+      },
+      {
+       "bad": "print(\"even\")",
+       "fix": "    print(\"even\")",
+       "why_ar": "The line after if must be indented, otherwise Python raises 'expected an indented block' and refuses the file."
+      },
+      {
+       "bad": "else",
+       "fix": "else:",
+       "why_ar": "The colon after else is missing. Every if/else/for line must end with a colon, or you get a SyntaxError."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "N = int(input(\"Enter N: \"))\nfor i in range(1, N):\n    total = 0\n    total = total + i\nprint(total)",
+     "answer": "N = int(input(\"Enter N: \"))\ntotal = 0\nfor i in range(1, N + 1):\n    total = total + i\nprint(total)",
+     "errors": [
+      {
+       "bad": "range(1, N)",
+       "fix": "range(1, N + 1)",
+       "why_ar": "A range never reaches its stop value, so range(1, N) stops at N-1. To include N write range(1, N+1)."
+      },
+      {
+       "bad": "total = 0 جوه الحلقة",
+       "fix": "total = 0 قبل الحلقة",
+       "why_ar": "Zeroing inside the loop wipes the total every pass, so you print the last counter value instead of the sum. Zero it before the loop."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "N = int(input(\"Enter N: \"))\nf = 0\nfor i in range(1, N):\n    f = f * i\n    print(f)",
+     "answer": "N = int(input(\"Enter N: \"))\nf = 1\nfor i in range(1, N + 1):\n    f = f * i\nprint(f)",
+     "errors": [
+      {
+       "bad": "f = 0",
+       "fix": "f = 1",
+       "why_ar": "The identity for multiplication is 1, not 0: starting at zero makes every product zero."
+      },
+      {
+       "bad": "range(1, N)",
+       "fix": "range(1, N + 1)",
+       "why_ar": "The loop stops before N, so 5! would come out as 4! = 24 instead of 120. Use N+1."
+      },
+      {
+       "bad": "print(f) متزحزح جوه الحلقة",
+       "fix": "print(f) برّه الحلقة",
+       "why_ar": "Printing inside the loop shows a running factorial each pass. You want one result, so print after the loop ends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "Write the programs",
+   "title_en": "",
+   "sub_ar": "Nine programs from the lab sheet. Write them before opening the solution, then compare your run with the one below.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Take a number from the user and print whether it is odd or even.",
+     "hint_ar": "Even means the remainder after dividing by 2 is zero. You need int to divide, and if / else for the two paths.",
+     "code": "n = int(input(\"Enter a number: \"))\nif n % 2 == 0:\n    print(n, \"is even\")\nelse:\n    print(n, \"is odd\")",
+     "inputs": [
+      "7"
+     ],
+     "run": "Enter a number: 7\n7 is odd"
+    },
+    {
+     "n": 2,
+     "en": "Read N and print the sum of the series 1² + 2² + 3² + ... + N².",
+     "hint_ar": "Inside the loop square the counter and add it: s = s + i * i. The square is computed first, then added.",
+     "code": "N = int(input(\"Enter N: \"))\ns = 0\nfor i in range(1, N + 1):\n    s = s + i * i\nprint(\"Sum =\", s)",
+     "inputs": [
+      "4"
+     ],
+     "run": "Enter N: 4\nSum = 30"
+    },
+    {
+     "n": 3,
+     "en": "Read N. If it is negative print that it is negative; otherwise print the sum from 1 to N.",
+     "hint_ar": "The if guards the loop: a negative N cannot be summed from 1, so the message prints and the loop never runs.",
+     "code": "N = int(input(\"Enter a number: \"))\nif N < 0:\n    print(\"The number is negative\")\nelse:\n    s = 0\n    for i in range(1, N + 1):\n        s = s + i\n    print(\"Sum =\", s)",
+     "inputs": [
+      "-5"
+     ],
+     "run": "Enter a number: -5\nThe number is negative"
+    },
+    {
+     "n": 4,
+     "en": "Read two integers N1 and N2 and print the sum of the numbers between them and their average.",
+     "hint_ar": "The sheet gives two examples: (3, 7) and (10, 7). The second has N1 larger than N2, so use min and max for the loop bounds instead of assuming the order.",
+     "code": "N1 = int(input(\"N1: \"))\nN2 = int(input(\"N2: \"))\nlo = min(N1, N2)\nhi = max(N1, N2)\ns = 0\nc = 0\nfor i in range(lo, hi + 1):\n    s = s + i\n    c = c + 1\nprint(\"sum =\", s)\nprint(\"average =\", s / c)",
+     "inputs": [
+      "3",
+      "7"
+     ],
+     "run": "N1: 3\nN2: 7\nsum = 25\naverage = 5.0"
+    },
+    {
+     "n": 5,
+     "en": "Read N numbers and print the average of the values greater than 6.",
+     "hint_ar": "The counter c is essential: divide by how many values passed the test, not by N. If none passed, avoid dividing by zero.",
+     "code": "N = int(input(\"How many numbers? \"))\ns = 0\nc = 0\nfor i in range(N):\n    x = float(input(\"value: \"))\n    if x > 6:\n        s = s + x\n        c = c + 1\nif c > 0:\n    print(\"average =\", s / c)\nelse:\n    print(\"No value is greater than 6\")",
+     "inputs": [
+      "4",
+      "10",
+      "5",
+      "8",
+      "3"
+     ],
+     "run": "How many numbers? 4\nvalue: 10\nvalue: 5\nvalue: 8\nvalue: 3\naverage = 9.0"
+    },
+    {
+     "n": 6,
+     "en": "Read N numbers and print the sum of the odd ones and the sum of the even ones.",
+     "hint_ar": "Two accumulators, not one: odd_sum and even_sum, with if / else sending each number to one of them.",
+     "code": "N = int(input(\"How many numbers? \"))\nodd_sum = 0\neven_sum = 0\nfor i in range(N):\n    x = int(input(\"value: \"))\n    if x % 2 == 0:\n        even_sum = even_sum + x\n    else:\n        odd_sum = odd_sum + x\nprint(\"sum of odd =\", odd_sum)\nprint(\"sum of even =\", even_sum)",
+     "inputs": [
+      "5",
+      "3",
+      "4",
+      "7",
+      "10",
+      "1"
+     ],
+     "run": "How many numbers? 5\nvalue: 3\nvalue: 4\nvalue: 7\nvalue: 10\nvalue: 1\nsum of odd = 11\nsum of even = 14"
+    },
+    {
+     "n": 7,
+     "en": "Read two positive integers X and Y and compute X^Y using a loop of multiplications.",
+     "hint_ar": "Start r at 1 and loop Y times doing r = r * X. Do not use **: the loop is the exercise.",
+     "code": "X = int(input(\"X: \"))\nY = int(input(\"Y: \"))\nr = 1\nfor i in range(Y):\n    r = r * X\nprint(X, \"^\", Y, \"=\", r)",
+     "inputs": [
+      "2",
+      "10"
+     ],
+     "run": "X: 2\nY: 10\n2 ^ 10 = 1024"
+    },
+    {
+     "n": 8,
+     "en": "Read a train's departure time and arrival time (hours and minutes) and print the trip time.",
+     "hint_ar": "Turn both times into minutes (hours × 60 + minutes) and subtract, then convert back with // for hours and % for minutes. The sheet's case is 10:50 → 12:10, which is 1 hr and 20 min.",
+     "code": "dh = int(input(\"Departure hour: \"))\ndm = int(input(\"Departure minute: \"))\nah = int(input(\"Arrival hour: \"))\nam = int(input(\"Arrival minute: \"))\nt = (ah * 60 + am) - (dh * 60 + dm)\nif t < 0:\n    t = t + 24 * 60\nprint(\"trip time:\", t // 60, \"hr and\", t % 60, \"min\")",
+     "inputs": [
+      "10",
+      "50",
+      "12",
+      "10"
+     ],
+     "run": "Departure hour: 10\nDeparture minute: 50\nArrival hour: 12\nArrival minute: 10\ntrip time: 1 hr and 20 min"
+    },
+    {
+     "n": 9,
+     "en": "Guess game: generate a random number from 10 to 20, give the user 5 chances, print \"Try again\" or \"Well Done\".",
+     "hint_ar": "random.randint(10, 20) gives the secret. You need break to stop the loop as soon as the guess is right, or it keeps asking for all five passes.",
+     "code": "import random\nsecret = random.randint(10, 20)\nfor i in range(5):\n    g = int(input(\"Guess: \"))\n    if g == secret:\n        print(\"Well Done\")\n        break\n    print(\"Try again\")",
+     "inputs": [
+      "14",
+      "13",
+      "11",
+      "12",
+      "19"
+     ],
+     "run": "Guess: 14\nTry again\nGuess: 13\nWell Done"
+    }
+   ]
+  }
+ ]
+}

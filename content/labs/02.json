@@ -1,0 +1,197 @@
+{
+ "id": "02",
+ "n": 2,
+ "lecture": "02",
+ "title_ar": "لاب ٠٢: الانتقاء والتكرار",
+ "title_en": "Lab 02 — Selection and Looping",
+ "intro_ar": "شيت اللاب التاني بنفس ترتيب المحاضرة: الأول تلات أكواد فيها أخطاء تتصلّح، وبعدها تسعة برامج تكتبهم بنفسك. كل برنامج جنبه الحل الكامل، والتشغيل الحقيقي بتاعه زي ما بيظهر في الترمنال — بالأرقام اللي إنت هتكتبها والقيم اللي هتدخلها.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "الكود ده فيه أخطاء متعمّدة: واحد مش هيشتغل خالص (SyntaxError)، وواحد هيشتغل وينتج غلط، وواحد هيطلع ناتج صح بس بعدد لفات غلط. جرّب تلاقيهم بنفسك الأول.",
+   "items": [
+    {
+     "n": 1,
+     "code": "x = int(input(\"Enter a number: \"))\nif x % 2 = 0:\nprint(\"even\")\nelse\n    print(\"odd\")",
+     "answer": "x = int(input(\"Enter a number: \"))\nif x % 2 == 0:\n    print(\"even\")\nelse:\n    print(\"odd\")",
+     "errors": [
+      {
+       "bad": "x % 2 = 0",
+       "fix": "x % 2 == 0",
+       "why_ar": "علامة = واحدة بتخزّن قيمة، والمقارنة بتحتاج ==. هنا إنت عايز تسأل: الباقي بيساوي صفر؟"
+      },
+      {
+       "bad": "print(\"even\")",
+       "fix": "    print(\"even\")",
+       "why_ar": "السطر اللي بعد if لازم يكون متزحزح للداخل، وإلا بايثون بيقول expected an indented block ويرفض الملف كله."
+      },
+      {
+       "bad": "else",
+       "fix": "else:",
+       "why_ar": "النقطتين ناقصة بعد else. كل سطر if/else/for لازم ينتهي بنقطتين، وإلا SyntaxError."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "N = int(input(\"Enter N: \"))\nfor i in range(1, N):\n    total = 0\n    total = total + i\nprint(total)",
+     "answer": "N = int(input(\"Enter N: \"))\ntotal = 0\nfor i in range(1, N + 1):\n    total = total + i\nprint(total)",
+     "errors": [
+      {
+       "bad": "range(1, N)",
+       "fix": "range(1, N + 1)",
+       "why_ar": "آخر قيمة في range مش بتتنفّذ، فـ range(1, N) بيجمع لـ N-1 بس. عشان تجمع لـ N اكتب range(1, N+1)."
+      },
+      {
+       "bad": "total = 0 جوه الحلقة",
+       "fix": "total = 0 قبل الحلقة",
+       "why_ar": "التصفير جوه الحلقة بيمسح المجموع كل لفة، فالناتج بيطلع آخر قيمة للعداد بس (N-1). التصفير لازم يكون قبل الحلقة."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "N = int(input(\"Enter N: \"))\nf = 0\nfor i in range(1, N):\n    f = f * i\n    print(f)",
+     "answer": "N = int(input(\"Enter N: \"))\nf = 1\nfor i in range(1, N + 1):\n    f = f * i\nprint(f)",
+     "errors": [
+      {
+       "bad": "f = 0",
+       "fix": "f = 1",
+       "why_ar": "عنصر محايد الضرب هو ١ مش ٠. لو بدأت من صفر، أي ضرب هيطلع صفر مهما لفّيت."
+      },
+      {
+       "bad": "range(1, N)",
+       "fix": "range(1, N + 1)",
+       "why_ar": "الحلقة بتقف قبل N، فمضروب 5 هيطلع مضروب 4 = 24 بدل 120. لازم N+1."
+      },
+      {
+       "bad": "print(f) متزحزح جوه الحلقة",
+       "fix": "print(f) برّه الحلقة",
+       "why_ar": "الطباعة جوه الحلقة بتطبع مضروب جاري بعد كل لفة. المطلوب ناتج واحد، فالطباعة تكون بعد ما الحلقة تخلص."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "اكتب البرامج",
+   "title_en": "Write the programs",
+   "sub_ar": "تسعة برامج من شيت اللاب. جرّب تكتبهم قبل ما تفتح الحل، وبعد كده قارن تشغيلك بالتشغيل اللي تحت.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Take a number from the user and print whether it is odd or even.",
+     "hint_ar": "الزوجي: الباقي من القسمة على ٢ بصفر. محتاج int عشان تقدر تقسم، ومحتاج if / else للطريقين.",
+     "code": "n = int(input(\"Enter a number: \"))\nif n % 2 == 0:\n    print(n, \"is even\")\nelse:\n    print(n, \"is odd\")",
+     "inputs": [
+      "7"
+     ],
+     "run": "Enter a number: 7\n7 is odd"
+    },
+    {
+     "n": 2,
+     "en": "Read N and print the sum of the series 1² + 2² + 3² + ... + N².",
+     "hint_ar": "جوه الحلقة اضرب i في نفسه واجمعه على المجموع: s = s + i * i. لاحظ إن i*i بتتحسب الأول بعدين بتتجمع.",
+     "code": "N = int(input(\"Enter N: \"))\ns = 0\nfor i in range(1, N + 1):\n    s = s + i * i\nprint(\"Sum =\", s)",
+     "inputs": [
+      "4"
+     ],
+     "run": "Enter N: 4\nSum = 30"
+    },
+    {
+     "n": 3,
+     "en": "Read N. If it is negative print that it is negative; otherwise print the sum from 1 to N.",
+     "hint_ar": "الـ if هنا بتحمي الحلقة: لو الرقم سالب منفعش ندخل حلقة من ١ لرقم سالب، فالرسالة بتطلع والحلقة مش بتشتغل.",
+     "code": "N = int(input(\"Enter a number: \"))\nif N < 0:\n    print(\"The number is negative\")\nelse:\n    s = 0\n    for i in range(1, N + 1):\n        s = s + i\n    print(\"Sum =\", s)",
+     "inputs": [
+      "-5"
+     ],
+     "run": "Enter a number: -5\nThe number is negative"
+    },
+    {
+     "n": 4,
+     "en": "Read two integers N1 and N2 and print the sum of the numbers between them and their average.",
+     "hint_ar": "الشيت بيديك مثالين: (3, 7) و (10, 7). التاني فيه N1 أكبر من N2، فاستخدم min و max تحدد بيهم بداية ونهاية الحلقة بدل ما تفترض الترتيب.",
+     "code": "N1 = int(input(\"N1: \"))\nN2 = int(input(\"N2: \"))\nlo = min(N1, N2)\nhi = max(N1, N2)\ns = 0\nc = 0\nfor i in range(lo, hi + 1):\n    s = s + i\n    c = c + 1\nprint(\"sum =\", s)\nprint(\"average =\", s / c)",
+     "inputs": [
+      "3",
+      "7"
+     ],
+     "run": "N1: 3\nN2: 7\nsum = 25\naverage = 5.0"
+    },
+    {
+     "n": 5,
+     "en": "Read N numbers and print the average of the values greater than 6.",
+     "hint_ar": "عدّاد c ضروري: المتوسط بيتقسم على عدد القيم اللي عدّت الشرط، مش على N. ولو مفيش ولا قيمة أكبر من ٦ لازم تتجنب القسمة على صفر.",
+     "code": "N = int(input(\"How many numbers? \"))\ns = 0\nc = 0\nfor i in range(N):\n    x = float(input(\"value: \"))\n    if x > 6:\n        s = s + x\n        c = c + 1\nif c > 0:\n    print(\"average =\", s / c)\nelse:\n    print(\"No value is greater than 6\")",
+     "inputs": [
+      "4",
+      "10",
+      "5",
+      "8",
+      "3"
+     ],
+     "run": "How many numbers? 4\nvalue: 10\nvalue: 5\nvalue: 8\nvalue: 3\naverage = 9.0"
+    },
+    {
+     "n": 6,
+     "en": "Read N numbers and print the sum of the odd ones and the sum of the even ones.",
+     "hint_ar": "عدّادين مش عدّاد واحد: odd_sum و even_sum، والـ if / else هي اللي بتوزّل كل رقم على واحد فيهم.",
+     "code": "N = int(input(\"How many numbers? \"))\nodd_sum = 0\neven_sum = 0\nfor i in range(N):\n    x = int(input(\"value: \"))\n    if x % 2 == 0:\n        even_sum = even_sum + x\n    else:\n        odd_sum = odd_sum + x\nprint(\"sum of odd =\", odd_sum)\nprint(\"sum of even =\", even_sum)",
+     "inputs": [
+      "5",
+      "3",
+      "4",
+      "7",
+      "10",
+      "1"
+     ],
+     "run": "How many numbers? 5\nvalue: 3\nvalue: 4\nvalue: 7\nvalue: 10\nvalue: 1\nsum of odd = 11\nsum of even = 14"
+    },
+    {
+     "n": 7,
+     "en": "Read two positive integers X and Y and compute X^Y using a loop of multiplications.",
+     "hint_ar": "ابدأ بـ r = 1 ولف Y مرة، وفي كل لفة r = r * X. متستخدمش ** — المطلوب الحلقة نفسها.",
+     "code": "X = int(input(\"X: \"))\nY = int(input(\"Y: \"))\nr = 1\nfor i in range(Y):\n    r = r * X\nprint(X, \"^\", Y, \"=\", r)",
+     "inputs": [
+      "2",
+      "10"
+     ],
+     "run": "X: 2\nY: 10\n2 ^ 10 = 1024"
+    },
+    {
+     "n": 8,
+     "en": "Read a train's departure time and arrival time (hours and minutes) and print the trip time.",
+     "hint_ar": "حوّل الاتنين لدقائق: الساعات × 60 + الدقايق، واطرح. بعد كده ارجع تقسم: // للـ ساعات و % للـ دقايق. الشيت بيطلب 10:50 → 12:10 تطلع ساعة و20 دقيقة.",
+     "code": "dh = int(input(\"Departure hour: \"))\ndm = int(input(\"Departure minute: \"))\nah = int(input(\"Arrival hour: \"))\nam = int(input(\"Arrival minute: \"))\nt = (ah * 60 + am) - (dh * 60 + dm)\nif t < 0:\n    t = t + 24 * 60\nprint(\"trip time:\", t // 60, \"hr and\", t % 60, \"min\")",
+     "inputs": [
+      "10",
+      "50",
+      "12",
+      "10"
+     ],
+     "run": "Departure hour: 10\nDeparture minute: 50\nArrival hour: 12\nArrival minute: 10\ntrip time: 1 hr and 20 min"
+    },
+    {
+     "n": 9,
+     "en": "Guess game: generate a random number from 10 to 20, give the user 5 chances, print \"Try again\" or \"Well Done\".",
+     "hint_ar": "random.randint(10, 20) بيجيب رقم عشوائي. محتاج break عشان توقف الحلقة أول ما التخمين يبقى صح، وإلا هيفضل يسأل لخمس لفات.",
+     "code": "import random\nsecret = random.randint(10, 20)\nfor i in range(5):\n    g = int(input(\"Guess: \"))\n    if g == secret:\n        print(\"Well Done\")\n        break\n    print(\"Try again\")",
+     "inputs": [
+      "14",
+      "13",
+      "11",
+      "12",
+      "19"
+     ],
+     "run": "Guess: 14\nTry again\nGuess: 13\nWell Done"
+    }
+   ]
+  }
+ ]
+}

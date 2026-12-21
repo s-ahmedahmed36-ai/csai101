@@ -32,24 +32,30 @@
    "n": 2,
    "title_ar": "Selection and Looping",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L02.pdf"
+   "status": "published",
+   "file": "content/en/lectures/02.json",
+   "summary_ar": "How a program picks between two paths, and how it repeats the same work N times without you writing it N times.",
+   "meta": "24 slides · 5 parts · Lab 02"
   },
   {
    "id": "03",
    "n": 3,
    "title_ar": "Strings and Lists",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L03.pdf"
+   "status": "published",
+   "file": "content/en/lectures/03.json",
+   "summary_ar": "A string and a list as indexed sequences: slicing, looping, and the first programs that work on real data.",
+   "meta": "35 slides · 8 parts · Lab 03"
   },
   {
    "id": "04",
    "n": 4,
    "title_ar": "Advanced Selection",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L04.pdf"
+   "status": "published",
+   "file": "content/en/lectures/04.json",
+   "summary_ar": "More than two paths for a decision: elif instead of nesting, flowcharts, and which operator is evaluated first.",
+   "meta": "30 slides · 8 parts · Lab 04"
   },
   {
    "id": "05",

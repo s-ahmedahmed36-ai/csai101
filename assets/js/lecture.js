@@ -23,7 +23,7 @@ const isolateParens = (s) => s.replace(/\(([A-Za-z][A-Za-z0-9 _.,+\-*/&'’]*)\)
 const dirify = (s) => isolateParens(String(s == null ? "" : s)).replace(
   /[A-Za-z][A-Za-z0-9_.+\-*/=()'"#%:;,\[\]{}]*(?:[ \u00A0]+[A-Za-z0-9_.+\-*/=()'"#%:;,\[\]{}]+)*/g,
   (m) => "\u2066" + m + "\u2069");
-const prose = (s) => dirify(esc(s));
+const prose = (s) => esc(dirify(s));  /* isolate first, escape second: entities must not be split */
 const en = (s) => esc(s);
 
 function idFromURL() {
@@ -49,7 +49,7 @@ function renderBlocks(arBlocks, enBlocks) {
     if (b.type === "term") {
       if (!openTerms) { out += '<dl class="terms">'; openTerms = true; }
       out += `<div class="term">
-        <dt>${dirify(esc(b.t))}</dt>
+        <dt>${esc(dirify(b.t))}</dt>
         <dd>${prose(b.d)}</dd>
         ${e && e.d ? `<dd class="en">${en(e.d)}</dd>` : ""}
       </div>`;

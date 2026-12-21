@@ -32,24 +32,30 @@
    "n": 2,
    "title_ar": "الانتقاء والتكرار",
    "title_en": "Selection and Looping",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L02.pdf"
+   "status": "published",
+   "file": "content/lectures/02.json",
+   "summary_ar": "إزاي البرنامج يختار بين طريقين، وإزاي يعيد نفس الشغل N مرة من غير ما تكتبه N مرة.",
+   "meta": "٢٤ شريحة · ٥ أجزاء · لاب ٠٢"
   },
   {
    "id": "03",
    "n": 3,
    "title_ar": "النصوص والقوائم",
    "title_en": "Strings and Lists",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L03.pdf"
+   "status": "published",
+   "file": "content/lectures/03.json",
+   "summary_ar": "النص والقائمة كسلسلة بتتقرى بالموقع: تقطيع، لف، وأول برامج بتشتغل على بيانات حقيقية.",
+   "meta": "٣٥ شريحة · ٨ أجزاء · لاب ٠٣"
   },
   {
    "id": "04",
    "n": 4,
    "title_ar": "الانتقاء المتقدم",
    "title_en": "Advanced Selection",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L04.pdf"
+   "status": "published",
+   "file": "content/lectures/04.json",
+   "summary_ar": "أكتر من طريقين للقرار: elif بدل التداخل، وفلوشارت، ومين بيتحسب الأول في التعبير.",
+   "meta": "٣٠ شريحة · ٨ أجزاء · لاب ٠٤"
   },
   {
    "id": "05",
