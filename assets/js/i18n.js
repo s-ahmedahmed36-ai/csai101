@@ -256,7 +256,7 @@ Object.assign(STR.en, {
   open_word: "Open", see_slides_word: "See the slides of",
   deck_lede: "The original lecture slides, exactly as they came from the course.",
   bank_kicker: "Question bank",
-  portrait_name: "Ahmed",
+  portrait_name: "Ahmed Gamea",
   portrait_line: "Computer Science and Artificial Intelligence — Zewail City of Science and Technology",
   slide_word: "Slide"
 });
