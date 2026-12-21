@@ -1,0 +1,136 @@
+{
+ "id": "06",
+ "n": 6,
+ "lecture": "06",
+ "title_ar": "Lab 06 — Advanced Output",
+ "title_en": "",
+ "intro_ar": "The sixth lab sheet on formatting, string functions and files: three broken programs to fix, then nine to write. They cover the lecture: f-strings, conversion characters, width and alignment, escape sequences, a table, split, strip, find, count, join, reading from a file and writing to one. Every program comes with its solution and its real run.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "Fix the errors",
+   "title_en": "",
+   "sub_ar": "Three broken programs: one prints double-spaced lines, one shows every decimal because the format is missing, and one opens the file for writing when it means to read.",
+   "items": [
+    {
+     "n": 1,
+     "code": "file = open(\"grades.txt\", \"r\")\nfor line in file:\n    print(line)\nfile.close()",
+     "answer": "file = open(\"grades.txt\", \"r\")\nfor line in file:\n    print(line, end=\"\")\nfile.close()",
+     "errors": [
+      {
+       "bad": "print(line)",
+       "fix": "print(line, end=\"\")",
+       "why_ar": "Each line already ends with a newline and print adds another, leaving blank lines between them: use end='' or strip."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "radius = 10 / 3\narea = 3.14 * radius ** 2\nprint(f\"Radius = {radius}, Area = {area}\")",
+     "answer": "radius = 10 / 3\narea = 3.14 * radius ** 2\nprint(f\"Radius = {radius:.2f}, Area = {area:.2f}\")",
+     "errors": [
+      {
+       "bad": "{radius} و {area}",
+       "fix": "{radius:.2f} و {area:.2f}",
+       "why_ar": "Without formatting the values arrive with every decimal; the colon and 2 inside the braces limit them to two places."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "file = open(\"grades.txt\", \"w\")\nfor line in file:\n    print(line.strip())\nfile.close()",
+     "answer": "file = open(\"grades.txt\", \"r\")\nfor line in file:\n    print(line.strip())\nfile.close()",
+     "errors": [
+      {
+       "bad": "open(\"grades.txt\", \"w\")",
+       "fix": "open(\"grades.txt\", \"r\")",
+       "why_ar": "Mode 'w' opens for writing and empties the file, so the loop has nothing to read and the data is lost: reading needs 'r'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "Write the programs",
+   "title_en": "",
+   "sub_ar": "Nine programs on formatting, string functions and files. Write them first, then compare your run with the one below.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Compute the area of a circle with radius 10/3 and print both values with two decimals using an f-string.",
+     "hint_ar": "Inside the braces add :.2f after the variable name: {radius:.2f} sets two decimals without using %.",
+     "code": "radius = 10 / 3\narea = 3.14 * radius ** 2\nprint(f'Radius = {radius:.2f}, Area = {area:.2f}')",
+     "inputs": [],
+     "run": "Radius = 3.33, Area = 34.89"
+    },
+    {
+     "n": 2,
+     "en": "Print the number 10.12345678 three ways: as %f, as %d, and as %e.",
+     "hint_ar": "%f gives six decimals with rounding, %d cuts the fraction (10.9 becomes 10), and %e gives scientific notation.",
+     "code": "print('%f' % 10.12345678)\nprint('%d' % 10.9)\nprint('%e' % 10.12345678)",
+     "inputs": [],
+     "run": "10.123457\n10\n1.012346e+01"
+    },
+    {
+     "n": 3,
+     "en": "Print the same number in four fields: two decimals, width 8, zero-padded width 8, and left aligned width 8.",
+     "hint_ar": "Wrap each print in square brackets so the padding is visible: the difference is entirely in the flags between % and f.",
+     "code": "x = 10.12345678\nprint('[%.2f]' % x)\nprint('[%8.2f]' % x)\nprint('[%08.2f]' % x)\nprint('[%-8.2f]' % x)",
+     "inputs": [],
+     "run": "[10.12]\n[   10.12]\n[00010.12]\n[10.12   ]"
+    },
+    {
+     "n": 4,
+     "en": "Print a two-line block: a header ID and Name separated by a tab, then 123 and a quoted A\\B\\C.",
+     "hint_ar": "\\t is a tab, \\n a newline, \\' a quote inside the text, and \\\\ a single backslash, all in one string.",
+     "code": "print('ID\\tName\\n123\\t\\'A\\\\B\\\\C\\'')",
+     "inputs": [],
+     "run": "ID\tName\n123\t'A\\B\\C'"
+    },
+    {
+     "n": 5,
+     "en": "Print a table of Angle and Sin for -90 to 90 in steps of 30, aligned in two columns.",
+     "hint_ar": "A header with %-10s and rows with %-10d and %-10.2f; convert degrees to radians before math.sin.",
+     "code": "import math\nprint('%-10s%-10s' % ('Angle', 'Sin'))\nfor d in range(-90, 91, 30):\n    r = d * math.pi / 180\n    s = math.sin(r)\n    print('%-10d%-10.2f' % (d, s))",
+     "inputs": [],
+     "run": "Angle     Sin       \n-90       -1.00     \n-60       -0.87     \n-30       -0.50     \n0         0.00      \n30        0.50      \n60        0.87      \n90        1.00      "
+    },
+    {
+     "n": 6,
+     "en": "From the string 'Zewail, Ahmed.' print the name without spaces, the position of Ahm, the count of e, and whether '12' and '12 ' are digits.",
+     "hint_ar": "split(',')[1] takes the second part and strip removes the space; isdigit is strict about spaces, so '12 ' is False.",
+     "code": "s = 'Zewail, Ahmed.'\npart = s.split(',')[1].strip()\nprint(part)\nprint(s.find('Ahm'))\nprint(s.count('e'))\nprint('12'.isdigit(), '12 '.isdigit())",
+     "inputs": [],
+     "run": "Ahmed.\n8\n2\nTrue False"
+    },
+    {
+     "n": 7,
+     "en": "Join the list ['I', 'love', 'programming'] once with spaces and once with dashes.",
+     "hint_ar": "The separator is the string before .join: ' '.join(l) for spaces, '-'.join(l) for dashes.",
+     "code": "l = ['I', 'love', 'programming']\nprint(' '.join(l))\nprint('-'.join(l))",
+     "inputs": [],
+     "run": "I love programming\nI-love-programming"
+    },
+    {
+     "n": 8,
+     "en": "Read grades.txt, split every line on the comma, and print the average grade with two decimals.",
+     "hint_ar": "strip().split(',') per line, storing the second column in a list; sum from grades[1:] because the first line is a header, and divide by len(grades) - 1.",
+     "code": "file = open('grades.txt', 'r')\nIDs = []\ngrades = []\nfor line in file:\n    x = line.strip().split(',')\n    IDs.append(x[0])\n    grades.append(x[1])\ntotal = 0\nfor g in grades[1:]:\n    total += int(g)\naverage = total / (len(grades) - 1)\nprint('Grades average = %.2f' % average)\nfile.close()",
+     "inputs": [],
+     "run": "Grades average = 9.67"
+    },
+    {
+     "n": 9,
+     "en": "Write three lines to myfile.txt with writelines, close it, then open it and print the lines back.",
+     "hint_ar": "Each list item needs its own \\n because writelines does not add one, and close the file before reading it back.",
+     "code": "file = open('myfile.txt', 'w')\nL = ['First line\\n', 'Second line\\n', 'Third line\\n']\nfile.writelines(L)\nfile.close()\nfile = open('myfile.txt', 'r')\nfor line in file:\n    print(line.strip())\nfile.close()",
+     "inputs": [],
+     "run": "First line\nSecond line\nThird line"
+    }
+   ]
+  }
+ ]
+}

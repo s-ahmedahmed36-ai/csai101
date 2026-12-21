@@ -62,24 +62,30 @@
    "n": 5,
    "title_ar": "Advanced Looping",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L05.pdf"
+   "status": "published",
+   "file": "content/en/lectures/05.json",
+   "summary_ar": "while, loops inside loops, and break — plus how to remove duplicates from a list.",
+   "meta": "15 slides · 4 parts · Lab 05"
   },
   {
    "id": "06",
    "n": 6,
    "title_ar": "Advanced Output",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L06.pdf"
+   "status": "published",
+   "file": "content/en/lectures/06.json",
+   "summary_ar": "Output formatting, string functions, and files — reading from one and writing to one.",
+   "meta": "22 slides · 5 parts · Lab 06"
   },
   {
    "id": "07",
    "n": 7,
    "title_ar": "Algorithms I",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L07.pdf"
+   "status": "published",
+   "file": "content/en/lectures/07.json",
+   "summary_ar": "Nested loops that build tables and shapes, sorting a list by swapping, and five complete solved problems.",
+   "meta": "15 slides · 4 parts · Lab 07"
   },
   {
    "id": "08",

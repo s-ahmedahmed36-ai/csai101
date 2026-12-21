@@ -62,24 +62,30 @@
    "n": 5,
    "title_ar": "التكرار المتقدم",
    "title_en": "Advanced Looping",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L05.pdf"
+   "status": "published",
+   "file": "content/lectures/05.json",
+   "summary_ar": "while، والحلقة جوه الحلقة، وbreak — وإزاي تشيل المتكرر من قائمة.",
+   "meta": "١٥ شريحة · ٤ أجزاء · لاب ٠٥"
   },
   {
    "id": "06",
    "n": 6,
    "title_ar": "العرض المتقدم",
    "title_en": "Advanced Output",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L06.pdf"
+   "status": "published",
+   "file": "content/lectures/06.json",
+   "summary_ar": "تنسيق الطباعة، دوال النص، والملفات — إزاي تقرا من ملف وتكتب فيه.",
+   "meta": "٢٢ شريحة · ٥ أجزاء · لاب ٠٦"
   },
   {
    "id": "07",
    "n": 7,
    "title_ar": "الخوارزميات ١",
    "title_en": "Algorithms I",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L07.pdf"
+   "status": "published",
+   "file": "content/lectures/07.json",
+   "summary_ar": "حلقات متداخلة بتبني جداول وأشكال، وترتيب قائمة بالتبديل، وخمس مسائل كاملة بالحل.",
+   "meta": "١٥ شريحة · ٤ أجزاء · لاب ٠٧"
   },
   {
    "id": "08",

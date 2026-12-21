@@ -1,0 +1,558 @@
+{
+ "lecture": "05",
+ "count": 24,
+ "questions": [
+  {
+   "id": "q05001",
+   "slide": 1,
+   "type": "recall",
+   "q": "إيه الفرق الأساسي بين for و while؟",
+   "q_en": "What is the core difference between for and while?",
+   "options": [
+    "مفيش فرق",
+    "for لعدد لفات معروف، و while لشرط بيتحقق",
+    "while أسرع",
+    "for بتشتغل على النصوص بس"
+   ],
+   "options_en": [
+    "No difference",
+    "for runs a known count, while runs while a condition holds",
+    "while is faster",
+    "for works on strings only"
+   ],
+   "answer": 1,
+   "why": "for بتلف عدد مرات محدد سلفًا بـ range، و while بتلف طول ما الشرط صح — يعني عدد اللفات مش معروف وقت الكتابة.",
+   "why_en": "for runs a count fixed by range; while runs as long as its condition holds, so the count is unknown when written.",
+   "src": "Slide 1: Advanced Looping."
+  },
+  {
+   "id": "q05002",
+   "slide": 2,
+   "type": "recall",
+   "q": "ترتيب الأجندة في المحاضرة؟",
+   "q_en": "What is the agenda order?",
+   "options": [
+    "while ← for ← nested",
+    "مراجعة for ← while ← nested loops",
+    "nested ← while ← for",
+    "break ← while ← for"
+   ],
+   "options_en": [
+    "while, for, nested",
+    "for review, while, nested loops",
+    "nested, while, for",
+    "break, while, for"
+   ],
+   "answer": 1,
+   "why": "الأجندة: مراجعة for، بعدها while، بعدها الحلقات المتداخلة — من الأسهل للأصعب.",
+   "why_en": "The agenda goes from for, to while, to nested loops: easiest to hardest.",
+   "src": "Slide 2: Agenda."
+  },
+  {
+   "id": "q05003",
+   "slide": 3,
+   "type": "trace",
+   "q": "range(1, 6, 1) هتلف كام مرة؟",
+   "q_en": "How many times does range(1, 6, 1) run?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "1"
+   ],
+   "options_en": [
+    "5",
+    "6",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "why": "القيم 1, 2, 3, 4, 5 — خمس لفات، و6 هي الوقفة ومش داخلة.",
+   "why_en": "The values are 1 to 5: five passes, and 6 is the excluded stop.",
+   "src": "Slide 3: Review: for loop."
+  },
+  {
+   "id": "q05004",
+   "slide": 4,
+   "type": "recall",
+   "q": "while بتتحقق من الشرط إمتى؟",
+   "q_en": "When does while test its condition?",
+   "options": [
+    "بعد كل لفة بس",
+    "قبل كل لفة، ولو غلط من الأول الحلقة مش بتتنفّذ",
+    "مرة واحدة قبل الحلقة",
+    "بعد ما الحلقة تخلص"
+   ],
+   "options_en": [
+    "Only after each pass",
+    "Before each pass, and if false at the start the loop never runs",
+    "Once before the loop",
+    "After the loop ends"
+   ],
+   "answer": 1,
+   "why": "الشرط بيتحقق قبل كل لفة. لو غلط من الأول، البلوك مش بيتنفّذ ولا مرة — while مش do-while.",
+   "why_en": "The condition is tested before each pass: if it is false at the start the block never runs, since while is not do-while.",
+   "src": "Slide 4: while Loop."
+  },
+  {
+   "id": "q05005",
+   "slide": 4,
+   "type": "trap",
+   "q": "إيه اللي بيحصل لو مفيش حاجة جوه while بتغيّر الشرط؟",
+   "q_en": "What happens if nothing inside the while changes the condition?",
+   "options": [
+    "الحلقة بتلف مرة",
+    "حلقة لا نهائية",
+    "البرنامج بيطلع خطأ",
+    "الحلقة بتتخطى"
+   ],
+   "options_en": [
+    "The loop runs once",
+    "An infinite loop",
+    "The program raises an error",
+    "The loop is skipped"
+   ],
+   "answer": 1,
+   "why": "لو الشرط فضل صح ومفيش حاجة بتغيّره، الحلقة مش هتوقف. لازم سطر جوه الحلقة يحرك المتغير اللي الشرط بيسأل عليه.",
+   "why_en": "If the condition stays true with nothing changing it, the loop never ends: a line inside must move the variable being tested.",
+   "src": "Slide 4: while Loop."
+  },
+  {
+   "id": "q05006",
+   "slide": 5,
+   "type": "trace",
+   "q": "المدخل -7 ثم 110 ثم 70 في برنامج التحقق من الدرجة. الحلقة سألت كام مرة زيادة؟",
+   "q_en": "Inputs -7, 110, 70 in the grade validator. How many extra prompts?",
+   "options": [
+    "مرة",
+    "مرتين",
+    "تلاتة",
+    "ولا مرة"
+   ],
+   "options_en": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "answer": 1,
+   "why": "-7 مرفوضة فسأل تاني، 110 مرفوضة فسأل تاني، 70 مقبولة فخرجت. يعني سؤالين زيادة.",
+   "why_en": "-7 is rejected so it asks again, 110 is rejected so it asks again, 70 is accepted and it leaves: two extra prompts.",
+   "src": "Slide 5: Enter grade: -7 ... Error! enter grade: 70."
+  },
+  {
+   "id": "q05007",
+   "slide": 5,
+   "type": "apply",
+   "q": "ليه سطر input مكتوب مرتين في برنامج التحقق؟",
+   "q_en": "Why is the input line written twice in the validator?",
+   "options": [
+    "غلطة في الشريحة",
+    "مرة قبل الحلقة عشان الشرط يبقى عنده قيمة، ومرة جواها عشان القيمة تتغير",
+    "مرة للأرقام ومرة للنصوص",
+    "عشان يطبع مرتين"
+   ],
+   "options_en": [
+    "A mistake on the slide",
+    "Once before the loop so the condition has a value, once inside so the value changes",
+    "Once for numbers, once for text",
+    "To print twice"
+   ],
+   "answer": 1,
+   "why": "من غير السطر اللي قبل الحلقة، الشرط هيسأل عن متغير مش موجود. ومن غير اللي جواها، القيمة مش هتتغير والحلقة مش هتخلص.",
+   "why_en": "Without the line before the loop the condition has no variable; without the one inside the value never changes and the loop never ends.",
+   "src": "Slide 5: while Loop Example."
+  },
+  {
+   "id": "q05008",
+   "slide": 6,
+   "type": "trace",
+   "q": "برنامج while f < 10000 بيطبع كام؟",
+   "q_en": "What does the while f < 10000 program print?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "40320"
+   ],
+   "options_en": [
+    "7",
+    "8",
+    "9",
+    "40320"
+   ],
+   "answer": 1,
+   "why": "f بتوصل 40320 بعد 8 ضربات، والحلقة بتقف و i بقى 9، فبتطبع i-1 يعني 8. (شغّلته: Passes 8، f 40320.)",
+   "why_en": "f reaches 40320 after eight multiplications, the loop stops with i at 9, and it prints i-1, which is 8.",
+   "src": "Slide 6: What do these programs do?"
+  },
+  {
+   "id": "q05009",
+   "slide": 7,
+   "type": "apply",
+   "q": "F = 'y' قبل الحلقة ليه؟",
+   "q_en": "Why is F = 'y' set before the loop?",
+   "options": [
+    "عشان الشرط يبقى صح أول مرة والحلقة تبدأ",
+    "عشان يطبع y",
+    "عشان يوقف الحلقة",
+    "مفيش لازمة ليه"
+   ],
+   "options_en": [
+    "So the condition is true the first time and the loop starts",
+    "To print y",
+    "To stop the loop",
+    "It has no purpose"
+   ],
+   "answer": 0,
+   "why": "لو F مكنتش 'y' من الأول، الشرط F == 'y' هيكون غلط والحلقة مش هتتنفّذ ولا مرة.",
+   "why_en": "Without F being 'y' at the start the condition is false and the loop never runs.",
+   "src": "Slide 7: initialize F so the condition is true."
+  },
+  {
+   "id": "q05010",
+   "slide": 7,
+   "type": "trap",
+   "q": "لو نسيت سؤال «تحب تكمل؟» جوه الحلقة؟",
+   "q_en": "What if you forget the continue question inside the loop?",
+   "options": [
+    "الحلقة تلف مرة",
+    "F يفضل 'y' والحلقة تلف للأبد",
+    "البرنامج يطلع خطأ",
+    "الحلقة توقف لوحدها"
+   ],
+   "options_en": [
+    "The loop runs once",
+    "F stays 'y' and the loop runs forever",
+    "The program errors",
+    "The loop stops by itself"
+   ],
+   "answer": 1,
+   "why": "السؤال هو اللي بيغيّر F. من غيره الشرط F == 'y' يفضل صح للأبد.",
+   "why_en": "That question is what changes F: without it the condition stays true forever.",
+   "src": "Slide 7: F = input(...)."
+  },
+  {
+   "id": "q05011",
+   "slide": 8,
+   "type": "trace",
+   "q": "for i in range(1,3) جوه for j in range(1,4): عدد لفات الداخلية الكلي؟",
+   "q_en": "for i in range(1,3) holding for j in range(1,4): total inner passes?",
+   "options": [
+    "5",
+    "6",
+    "9",
+    "2"
+   ],
+   "options_en": [
+    "5",
+    "6",
+    "9",
+    "2"
+   ],
+   "answer": 1,
+   "why": "الخارجية لفتين، والداخلية تلات لفات في كل مرة: 2×3 = 6.",
+   "why_en": "The outer runs twice and the inner three times each: 2×3 = 6.",
+   "src": "Slide 8: Nested Loop Example."
+  },
+  {
+   "id": "q05012",
+   "slide": 10,
+   "type": "apply",
+   "q": "تلات حلقات L و M و N: الجملة في العمق بتتنفّذ كام مرة؟",
+   "q_en": "Three loops L, M and N: how many times does the innermost statement run?",
+   "options": [
+    "L+M+N",
+    "L×M×N",
+    "N بس",
+    "L×N"
+   ],
+   "options_en": [
+    "L+M+N",
+    "L×M×N",
+    "N only",
+    "L×N"
+   ],
+   "answer": 1,
+   "why": "عدد اللفات بيتضرب مش بيتجمع. حلقتين 4×4 = 16، وتلاتة 4×4×4 = 64.",
+   "why_en": "The counts multiply rather than add: two loops of 4 give 16, three give 64.",
+   "src": "Slide 10: Nested Loops."
+  },
+  {
+   "id": "q05013",
+   "slide": 9,
+   "type": "trace",
+   "q": "N = 3 و for j in range(i, N+1). عدد لفات الداخلية الكلي؟",
+   "q_en": "N = 3 with for j in range(i, N+1). Total inner passes?",
+   "options": [
+    "9",
+    "6",
+    "3",
+    "12"
+   ],
+   "options_en": [
+    "9",
+    "6",
+    "3",
+    "12"
+   ],
+   "answer": 1,
+   "why": "i=1 بتدي 3 لفات، i=2 بتدي 2، i=3 بتدي 1: المجموع 6. مش 9 لأن البداية بتتحرك مع i.",
+   "why_en": "i=1 gives 3 passes, i=2 gives 2, i=3 gives 1: six in total, not nine, because the start moves with i.",
+   "src": "Slide 9: for j in range(i, N+1)."
+  },
+  {
+   "id": "q05014",
+   "slide": 11,
+   "type": "recall",
+   "q": "end='' في print بتعمل إيه؟",
+   "q_en": "What does end='' do in print?",
+   "options": [
+    "بتنزل سطر جديد",
+    "بتمنع نزول السطر فالتطبع يكمل على نفس السطر",
+    "بتطبع مسافة",
+    "بتشيل آخر حرف"
+   ],
+   "options_en": [
+    "Starts a new line",
+    "Prevents the newline so printing continues on the same line",
+    "Prints a space",
+    "Removes the last character"
+   ],
+   "answer": 1,
+   "why": "print بتنزل سطر جديد تلقائيًا، و end='' بتلغي ده. عشان كده النجوم بتطلع في سطر واحد.",
+   "why_en": "print adds a newline by default and end='' cancels it, which is how the stars stay on one line.",
+   "src": "Slide 11: end=''."
+  },
+  {
+   "id": "q05015",
+   "slide": 11,
+   "type": "trace",
+   "q": "for i in range(1,5) جوه for j in range(1,5) مع print('*', end='') و print(i). الناتج؟",
+   "q_en": "range(1,5) inside range(1,5) with print('*', end='') then print(i). Output?",
+   "options": [
+    "أربع سطور، كل سطر أربع نجوم وبعده الرقم",
+    "16 سطر فيه نجمة",
+    "سطر واحد فيه 16 نجمة",
+    "أربع نجوم بس"
+   ],
+   "options_en": [
+    "Four lines, each with four stars then the number",
+    "Sixteen lines with one star",
+    "One line with sixteen stars",
+    "Four stars only"
+   ],
+   "answer": 0,
+   "why": "الداخلية بتبني أربع نجوم على نفس السطر، والخارجية بعدها بتطبع رقم الصف وتنزل سطر. أربع لفات خارجية = أربع سطور.",
+   "why_en": "The inner loop builds four stars on one line, then the outer prints the row number and moves on: four outer passes, four lines.",
+   "src": "Slide 11: star pattern."
+  },
+  {
+   "id": "q05016",
+   "slide": 12,
+   "type": "recall",
+   "q": "break بتعمل إيه؟",
+   "q_en": "What does break do?",
+   "options": [
+    "بتخرج من الحلقة فورًا",
+    "بتوقف البرنامج كله",
+    "بتتخطى اللفة الحالية بس",
+    "بتعيد الحلقة من الأول"
+   ],
+   "options_en": [
+    "Leaves the loop immediately",
+    "Stops the whole program",
+    "Skips only the current pass",
+    "Restarts the loop"
+   ],
+   "answer": 0,
+   "why": "break بتوقف الحلقة وتنقل التنفيذ لأول سطر بعدها. اللفات الباقية مش بتتنفّذ.",
+   "why_en": "break stops the loop and continues after it: the remaining passes never run.",
+   "src": "Slide 12: break."
+  },
+  {
+   "id": "q05017",
+   "slide": 12,
+   "type": "trace",
+   "q": "البحث عن جذر 49 بـ for i in range(1, 49): إمتى الحلقة تقف؟",
+   "q_en": "Searching for the root of 49 with for i in range(1, 49): when does it stop?",
+   "options": [
+    "عند i = 7 بعد الطباعة",
+    "بعد 49 لفة",
+    "عند i = 49",
+    "مش بتوقف"
+   ],
+   "options_en": [
+    "At i = 7, right after printing",
+    "After 49 passes",
+    "At i = 49",
+    "It never stops"
+   ],
+   "answer": 0,
+   "why": "عند i = 7 الشرط 7**2 == 49 يبقى صح، فبيطبع 7 و break يخرج. من غير break كانت هتلف لحد 48.",
+   "why_en": "At i = 7 the test 7**2 == 49 holds, so it prints 7 and breaks; without break it would run to 48.",
+   "src": "Slide 12: square root with break."
+  },
+  {
+   "id": "q05018",
+   "slide": 12,
+   "type": "trap",
+   "q": "break جوه حلقتين متداخلتين بتخرج من أنهي واحدة؟",
+   "q_en": "Inside two nested loops, which one does break exit?",
+   "options": [
+    "من الاتنين",
+    "من الداخلية بس",
+    "من الخارجية بس",
+    "من البرنامج كله"
+   ],
+   "options_en": [
+    "Both",
+    "The innermost only",
+    "The outer only",
+    "The whole program"
+   ],
+   "answer": 1,
+   "why": "break بتخرج من الحلقة اللي هي جواها مباشرة. الحلقة الخارجية بتكمل لفتها الجاية عادي.",
+   "why_en": "break exits the loop it sits in directly; the outer loop continues with its next pass.",
+   "src": "Slide 12: break in nested loops."
+  },
+  {
+   "id": "q05019",
+   "slide": 13,
+   "type": "trap",
+   "q": "في عد المتكرر، لو الداخلية كانت range(i, len(X)) بدل range(i+1, len(X))؟",
+   "q_en": "In the duplicate counter, if the inner loop were range(i, len(X)) instead of range(i+1, ...)?",
+   "options": [
+    "الناتج يبقى صح",
+    "كل عنصر يقارن نفسه بنفسه فيتحسب متكرر",
+    "الحلقة متشتغلش",
+    "يطلع خطأ"
+   ],
+   "options_en": [
+    "The result stays right",
+    "Each item compares with itself and counts as duplicated",
+    "The loop never runs",
+    "It raises an error"
+   ],
+   "answer": 1,
+   "why": "البداية من i بتخلي X[i] == X[i] صح دايمًا، فكل عنصر بيتحسب متكرر. لازم تبدأ من i+1.",
+   "why_en": "Starting at i makes X[i] == X[i] always true, so every item counts as a duplicate: the inner loop must start at i+1.",
+   "src": "Slide 13: for j in range(i+1, len(X))."
+  },
+  {
+   "id": "q05020",
+   "slide": 13,
+   "type": "trace",
+   "q": "المدخل 1 2 4 1 2 في برنامج عد المتكرر. الناتج؟",
+   "q_en": "Input 1 2 4 1 2 in the duplicate counter. Output?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "No duplicates"
+   ],
+   "options_en": [
+    "4",
+    "2",
+    "3",
+    "No duplicates"
+   ],
+   "answer": 1,
+   "why": "1 اتكرر مرة و2 اتكرر مرة، فالناتج 2. كل زوج بيتحسب مرة واحدة بسبب break.",
+   "why_en": "1 repeats once and 2 repeats once, so the count is 2: each pair is counted once because of break.",
+   "src": "Slide 13: Enter an array: 1 2 4 1 2 → 2."
+  },
+  {
+   "id": "q05021",
+   "slide": 14,
+   "type": "trace",
+   "q": "نفس المدخل في برنامج شيل المتكرر الطويل. الناتج؟",
+   "q_en": "Same input in the long duplicate-remover. Output?",
+   "options": [
+    "[1, 2, 4]",
+    "[4, 1, 2]",
+    "[4]",
+    "[1, 2, 4, 1, 2]"
+   ],
+   "options_en": [
+    "[1, 2, 4]",
+    "[4, 1, 2]",
+    "[4]",
+    "[1, 2, 4, 1, 2]"
+   ],
+   "answer": 1,
+   "why": "الطريقة دي بتحتفظ بالقيم اللي مفيش بعدها تكرار، فالـ 4 بتتحفظ الأول، وبعدها آخر 1 وآخر 2: [4, 1, 2].",
+   "why_en": "It keeps the values with no duplicate after them: 4 first, then the last 1 and the last 2, giving [4, 1, 2].",
+   "src": "Slide 14: [4, 1, 2]."
+  },
+  {
+   "id": "q05022",
+   "slide": 15,
+   "type": "trace",
+   "q": "نفس المدخل في الطريقة القصيرة بـ not in. الناتج؟",
+   "q_en": "Same input with the short not in version. Output?",
+   "options": [
+    "[4, 1, 2]",
+    "[1, 2, 4]",
+    "[1, 2]",
+    "No duplicates"
+   ],
+   "options_en": [
+    "[4, 1, 2]",
+    "[1, 2, 4]",
+    "[1, 2]",
+    "No duplicates"
+   ],
+   "answer": 1,
+   "why": "not in بتضيف أول ظهور لكل قيمة، فالناتج بالترتيب الأصلي: [1, 2, 4].",
+   "why_en": "not in adds the first occurrence of each value, so the original order is kept: [1, 2, 4].",
+   "src": "Slide 15: [1, 2, 4]."
+  },
+  {
+   "id": "q05023",
+   "slide": 15,
+   "type": "apply",
+   "q": "إيه الفرق بين الطريقتين في شيل المتكرر؟",
+   "q_en": "What differs between the two duplicate removers?",
+   "options": [
+    "مفيش فرق",
+    "الطويلة بتحتفظ بآخر ظهور، والقصيرة بأول ظهور",
+    "القصيرة أبطأ",
+    "الطويلة بتشيل الترتيب"
+   ],
+   "options_en": [
+    "No difference",
+    "The long one keeps the last occurrence, the short one the first",
+    "The short one is slower",
+    "The long one removes the order"
+   ],
+   "answer": 1,
+   "why": "الطويلة بتسأل: فيه تكرار بعد العنصر؟ فبتحتفظ بآخر واحد. والقصيرة بتضيف أول مرة تشوف القيمة، فبتحتفظ بالأول.",
+   "why_en": "The long version asks whether a duplicate follows and keeps the last; the short one adds a value the first time it appears.",
+   "src": "Slide 14 and 15: [4, 1, 2] vs [1, 2, 4]."
+  },
+  {
+   "id": "q05024",
+   "slide": 5,
+   "type": "apply",
+   "q": "إيه أنسب استخدام لـ while؟",
+   "q_en": "What is the best use of while?",
+   "options": [
+    "لما عدد اللفات معروف",
+    "لما الحلقة تلف لحد ما شرط يتحقق، وعدد اللفات مش معروف",
+    "للطباعة بس",
+    "للقوائم بس"
+   ],
+   "options_en": [
+    "When the count is known",
+    "When the loop runs until a condition holds and the count is unknown",
+    "For printing only",
+    "For lists only"
+   ],
+   "answer": 1,
+   "why": "while مصممة للحالة اللي عدد اللفات فيها مش معروف وقت الكتابة: تحقق دخل، أو تكرار لحد ما المستخدم يقول وقف.",
+   "why_en": "while fits cases where the count is unknown when writing: validating input, or repeating until the user stops.",
+   "src": "Slide 5 and 7: while use cases."
+  }
+ ]
+}

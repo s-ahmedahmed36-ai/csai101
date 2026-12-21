@@ -1,0 +1,642 @@
+{
+ "id": "06",
+ "n": 6,
+ "title_ar": "Advanced Output",
+ "title_en": "",
+ "subtitle_ar": "Formatting output with decimals and alignment, then string functions, then files: reading from them and writing to them.",
+ "pdf": "assets/pdf/lectures/L06.pdf",
+ "stats": {
+  "slides": 22,
+  "parts": 5,
+  "terms": 18,
+  "minutes": 40
+ },
+ "outcomes": [
+  "Print a value inside text two ways: the comma in print, and an f-string with braces.",
+  "Control decimals and field width with %.2f, %8.2f, %08.2f and %-8.2f, and tell %d, %f and %e apart.",
+  "Use escape sequences such as \\n and \\t for multi-line or column output, and print a literal % with %%.",
+  "Print a table with aligned columns using one loop and fixed-width formatting.",
+  "Use string functions split, strip, find, count, isdigit and join, and know what each returns.",
+  "Open a file for reading or writing, read it line by line, close it, and turn the lines into data you can compute with."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "Putting values inside text",
+   "title_en": "",
+   "range": "1–4",
+   "summary_en": "The lecture starts from a simple problem: you have a number and want it inside a sentence. There are two ways: commas in print, which put values side by side with a space, or an f-string, which places the value inside the text itself in braces. The fourth slide shows the catch with the second: the value arrives with all its decimals (3.3333333333333335), which is unreadable, and that is what leads into formatting.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 06: Advanced Output",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The sixth lecture: advanced output, meaning printing the result in a form a reader can read, not just printing it.",
+       "why": "Because a program printing 34.90658503988659 communicates nothing: formatting is the difference between a correct result and a useful one.",
+       "example": "Radius = 3.33, Area = 34.91 is far clearer than the full-precision version.",
+       "trap": "Formatting does not change the value, only how it is displayed: the computation keeps full precision."
+      },
+      {
+       "type": "term",
+       "t": "formatting",
+       "d": "Deciding decimals, field width and alignment before printing."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: string formatting (substitution and type conversions), then string functions, then files for reading and writing.",
+       "why": "Because the three connect: you read a file, format the lines, and print a table. Each part serves the others.",
+       "example": "The average-grades program at the end uses all three: a file, split, and %.2f.",
+       "trap": "Files come last and are the part most used in the lab: do not leave them for the last minute."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "String Formatting: Substitution",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Two ways: commas in print, or print(f'Radius = {radius}, Area = {area}') with an f-string, where the braces mean 'put the value here'.",
+       "why": "Because an f-string makes the text one unit, so you control every character and can format inside it.",
+       "example": "With radius = 10/3 the first form prints the full decimals for both values.",
+       "trap": "The f must come before the quote: without it the braces print literally instead of the value."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "radius = 10 / 3",
+        "area = 3.14 * radius ** 2",
+        "print('Radius =', radius, ', Area =', area)",
+        "print(f'Radius = {radius}, Area = {area}')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "f-string",
+       "d": "A string prefixed with f whose braces are replaced by the variables inside: easier to read than commas."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "String Formatting: Type Conversions",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The f-string printed full precision for both values, which is unreadable. The slide asks how to show two decimal places instead.",
+       "why": "Because full precision helps the computation and hurts the report: two decimals read well while the arithmetic keeps its precision.",
+       "example": "34.90658503988659 displays as 34.91, which is what %.2f produces.",
+       "trap": "Rounding happens in the display only: the variable still holds 34.90658..., so later arithmetic uses full precision."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "Conversion characters and field width",
+   "title_en": "",
+   "range": "5–7",
+   "summary_en": "This is the practical core of the lecture: conversion characters. %f shows six decimals by default and rounds, %d converts to an integer by cutting the fraction, and %e shows scientific notation. Then you control the whole field: %.2f for two decimals, %8.2f reserves eight characters, %08.2f pads with zeros instead of spaces, and %-8.2f aligns left. The rule to take away: formatting does not change the value, it only fills the field.",
+   "slides": [
+    {
+     "n": 5,
+     "title_ar": "String Formatting: Type Conversions",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "'%f' % 10.12345678 gives '10.123457' (six decimals, rounded); '%d' % 10.9 gives '10' (the fraction is cut, not rounded); '%e' % 10.12345678 gives '1.012346e+01' (scientific).",
+       "why": "Because each kind of number has its own character: integer, decimal or scientific, and the choice decides the shape of the output.",
+       "example": "0.0000123456 is 1.234560e-05 in scientific notation, which is what %e produces.",
+       "trap": "%d truncates rather than rounds (10.9 becomes 10), while %f rounds: the two treat the fraction differently."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "'%f' % 10.12345678    # '10.123457'  (6 decimals, rounded)",
+        "'%d' % 10.9           # '10'         (cut, no rounding)",
+        "'%e' % 10.12345678    # '1.012346e+01'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "%d",
+       "d": "The integer conversion: keeps the whole part and cuts the fraction without rounding."
+      },
+      {
+       "type": "term",
+       "t": "%f",
+       "d": "The float conversion: six decimals by default, with rounding; control the count with %.2f."
+      },
+      {
+       "type": "term",
+       "t": "%e",
+       "d": "Scientific notation: one digit before the point, six after, then e and the power of ten."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "String Formatting: anatomy",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The shape %-8.2f has four parts: % starts it, - is an optional alignment flag, 8 is the field width, .2 the decimal count, and f the conversion character.",
+       "why": "Because once you know the parts you can build any format you need without memorising examples.",
+       "example": "%8.2f means a field of eight characters holding a number with two decimals.",
+       "trap": "Order matters: width before the dot, decimals after it. %2.8f means width 2 and eight decimals, something else entirely."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "String Formatting: width and flags",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "'%.2f' gives '10.12'; '%8.2f' gives '   10.12' (eight characters); '%08.2f' gives '00010.12'; '%-8.2f' gives '10.12   ' (left aligned).",
+       "why": "Because this is what lines columns up: a table of numbers of different lengths aligns through a fixed width.",
+       "example": "'%2d. %8.2f %8.2f %8.2f' % (X, Y, Z, N): a row number then three columns, each eight wide with two decimals.",
+       "trap": "If the number is longer than the field, Python prints it in full rather than cutting it: the width is a minimum, not a maximum."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "'%.2f' % 10.12345678     # '10.12'",
+        "'%8.2f' % 10.12345678    # '   10.12'",
+        "'%08.2f' % 10.12345678   # '00010.12'",
+        "'%-8.2f' % 10.12345678   # '10.12   '",
+        "'%2d. %8.2f %8.2f %8.2f' % (X, Y, Z, N)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "field width",
+       "d": "The number of characters reserved for a value: shorter values are padded with spaces or zeros, longer ones print in full."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Escape sequences and tables",
+   "title_en": "",
+   "range": "8–10",
+   "summary_en": "One slide introduces the special characters inside a string: \\n for a new line, \\t for a tab, \\\\ for a backslash and \\' for a quote inside a string. The next applies them with %% to print a literal percent sign. The last brings it together: a table of sine values from -90 to 90 in two aligned columns using %-10s, %-10d and %-10.2f, with one loop computing each sine through math.sin.",
+   "slides": [
+    {
+     "n": 8,
+     "title_ar": "Escape Sequences",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "\\t is a tab, \\n a new line, \\' a quote inside a string, and \\\\ a single backslash.",
+       "why": "Because you need to print text with lines or columns without several print calls.",
+       "example": "print('ID\\tName\\n123\\t\\'A\\\\B\\\\C\\'') prints two lines: ID and Name, then 123 and 'A\\B\\C'.",
+       "trap": "A lone backslash at the end of a line continues the code line; it does not print a newline. For a newline use \\n."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "print('ID\\tName\\n123\\t\\'A\\\\B\\\\C\\'')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "\\n",
+       "d": "A newline inside the text: the effect of another print without writing one."
+      },
+      {
+       "type": "term",
+       "t": "\\t",
+       "d": "A tab: a wide space that lines columns up, useful for quick output without full formatting."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Examples",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "With x = 3.1253 the format prints X=, the number in ten characters with three decimals, the number with no decimals, and a literal percent sign.",
+       "why": "Because %% is the only way to print a percent sign inside a formatted string, since a lone % starts a format.",
+       "example": "'%.0f' of 3.1253 gives '3': zero decimals means rounding to a whole number.",
+       "trap": "The number of values after % must match the number of conversion marks: a mismatch raises TypeError."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = 3.1253",
+        "print('X=%10.3f,%.0f,%%' % (x, x))",
+        "print('x=%-10.3f,%.0f,\\n%%' % (x, x))",
+        "print('x=%-10.2f,%f' % (x, x))"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "Printing a table",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A two-column table: a header line with %-10s, then a loop over angles from -90 to 90 in steps of 10, computing each sine with math.sin after converting degrees to radians.",
+       "why": "Because this is the first program printing data as a readable table, which is what any report does.",
+       "example": "At 30 degrees: r = 30 × π / 180 and sin(r) = 0.50, so the table prints 30 then 0.50.",
+       "trap": "math.sin takes radians, not degrees: passing 30 directly gives a wrong value, so convert with d * math.pi / 180 first."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "import math",
+        "print('%-10s%-10s' % ('Angle', 'Sin'))",
+        "for d in range(-90, 91, 10):",
+        "    r = d * math.pi / 180",
+        "    s = math.sin(r)",
+        "    print('%-10d%-10.2f' % (d, s))"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "%-10s",
+       "d": "A string in a ten-character field, left aligned, so the header sits above its column."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "String functions",
+   "title_en": "",
+   "range": "11–14",
+   "summary_en": "This part is the toolkit for text: split separates, strip removes characters from the ends, find gives the position of the first match, count counts occurrences, isdigit asks whether it is all digits, and join glues a list into one string. One slide shows the working order — split, take the piece you need, clean it — which is what you do with any line coming from a file or a user. Another shows isdigit is strict about spaces: '12' is True, '12 ' is False.",
+   "slides": [
+    {
+     "n": 11,
+     "title_ar": "Strings: Functions",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "This slide is only a pointer: there are many string functions, and the next slides demonstrate the important ones. The lecture says to read about them and try them.",
+       "why": "Because the file section depends on them: read a line, split it, clean it, convert it.",
+       "example": "A grades line '202012345,9': split(',') separates it, strip removes spaces, int converts it.",
+       "trap": "Do not memorise them as a list: learn what each returns, since that is what matters in code."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title_ar": "split, then strip",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "With s = 'Zewail, Ahmed. ': split(',') gives two parts, [1] takes the second, .strip(' ') removes the spaces, and .strip('. ') removes dots and spaces instead.",
+       "why": "Because input arrives with extra spaces and punctuation: cleaning is a required step before comparing or converting.",
+       "example": "' Ahmed. '.strip('. ') removes dots and spaces from the ends, giving ' Ahmed': it only strips the characters you name.",
+       "trap": "strip works only at the ends, not inside the string: a space in the middle stays."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = 'Zewail, Ahmed. '",
+        "s.split(',')                  # ['Zewail', ' Ahmed. ']",
+        "s.split(',')[1]               # ' Ahmed. '",
+        "s.split(',')[1].strip(' ')    # 'Ahmed.'",
+        "s.split(',')[1].strip('. ')   # ' Ahmed'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "strip",
+       "d": "Removes the given characters from both ends; with no argument it removes whitespace, and it never touches the middle."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "find, count, isdigit",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "find returns 8, the index of the first match; count returns 2, the number of occurrences; '12'.isdigit() is True while '12 ' is False.",
+       "why": "Because find replaces a whole search loop, and isdigit protects you before converting user input to a number.",
+       "example": "'1/2/1990'.split('/') gives three parts, splitting the date.",
+       "trap": "find returns -1 when there is no match, not an error: test the result before using it as an index."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = 'Zewail, Ahmed.'",
+        "s.find('Ahm')     # 8",
+        "s.count('e')      # 2",
+        "'1/2/1990'.split('/')   # ['1', '2', '1990.']",
+        "'12'.isdigit()    # True",
+        "'12 '.isdigit()   # False"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "find",
+       "d": "Returns the index of the first match, or -1 when absent: it never raises."
+      },
+      {
+       "type": "term",
+       "t": "isdigit",
+       "d": "True when the whole string is digits: any space, sign or letter makes it False."
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title_ar": "join",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "' '.join([...]) produces 'I love programming' and '-'.join(l) produces 'I-love-programming': the separator is the string before the dot.",
+       "why": "Because it is the inverse of split: split breaks a string into a list, join builds a string from a list.",
+       "example": "Turning a list of names into one comma-separated line: ','.join(names).",
+       "trap": "join works only on a list of strings: convert numbers to text first."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "l = ['I', 'love', 'programming']",
+        "' '.join(l)    # 'I love programming'",
+        "'-'.join(l)    # 'I-love-programming'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "join",
+       "d": "Glues list items into one string using the separator it is called on: the inverse of split."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Files",
+   "title_en": "",
+   "range": "15–22",
+   "summary_en": "The last and most practical part: files. Two kinds first — text, readable by any editor, and binary, which needs the program that made it. Then reading: open with mode 'r', loop over the file line by line, close at the end. One slide shows that every line carries its newline so output doubles up, and the next two fix it with end='' and strip. Then split turns each line into columns stored in lists, and the average is computed. The last two slides cover writing: open with 'w', then write or writelines, then close.",
+   "slides": [
+    {
+     "n": 15,
+     "title_ar": "Files",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The extension is organisational: change it and the content must match. Two kinds: text (txt, csv, code files) readable by any editor, and binary (pdf, exe, mp4) which needs the program that produced it.",
+       "why": "Because Python reads text files here; binary files need dedicated tools, not a text open.",
+       "example": "grades.txt and grades.csv are text, so open with 'r' works; opening an image the same way gives you nothing readable.",
+       "trap": "Renaming does not change the kind: rename an exe to txt and the content is still binary."
+      },
+      {
+       "type": "term",
+       "t": "text file",
+       "d": "A file of readable characters that any text editor can open: txt, csv, py."
+      },
+      {
+       "type": "term",
+       "t": "binary file",
+       "d": "A file written in a specific program's format, not readable as text: pdf, exe, mp4, jpeg."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title_ar": "Files: Reading",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Open the file with mode 'r', loop over it line by line printing each, then close it.",
+       "why": "Because a file reads line by line like a list of lines: no need to hold it all in memory.",
+       "example": "With a header and three grade lines the loop runs four times and prints four lines.",
+       "trap": "close is not optional: an open file stays locked and writes may not be flushed without it."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "file = open('grades.txt', 'r')",
+        "for line in file:",
+        "    print(line)",
+        "file.close()"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "open(filename, mode)",
+       "d": "Opens a file and returns an object you can read line by line; 'r' reads, 'w' writes."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title_ar": "Files: Reading (end='')",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "print(line, end='') instead of print(line): each line already ends with a newline and print adds another, producing blank lines between them.",
+       "why": "Because this is the first symptom anyone sees when reading a file: output with gaps between lines.",
+       "example": "A four-line file prints eight lines with plain print: four with text and four blank.",
+       "trap": "end='' fixes only the display: if you will use the line in calculations you need strip to remove the newline from the value."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "file = open('grades.txt', 'r')",
+        "for line in file:",
+        "    print(line, end='')",
+        "file.close()"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title_ar": "Files: Reading (strip)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "print(line.strip()) removes whitespace and the newline from both ends before printing; the slide says strip is better when you are going to parse the line.",
+       "why": "Because a line with a trailing newline will not compare or convert correctly: strip cleans it first.",
+       "example": "'202012345,9\\n'.strip() becomes '202012345,9', and split(',') then gives two clean parts.",
+       "trap": "Stripping only inside print is not enough for calculation: apply it to the value you keep."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "file = open('grades.txt', 'r')",
+        "for line in file:",
+        "    print(line.strip())",
+        "file.close()"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "Files: Reading into lists",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "For each line strip().split(',') gives two parts, each appended to its own list: IDs and grades.",
+       "why": "Because this is what turns a file into data you can compute on: every report starts here.",
+       "example": "With a header plus three students, IDs holds the header too and grades holds ' Grade', ' 9', and so on.",
+       "trap": "The header line is read like any other and stored with the data, which is why the sum starts at grades[1:]."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "file = open('grades.txt', 'r')",
+        "IDs = []",
+        "grades = []",
+        "for line in file:",
+        "    x = line.strip().split(',')",
+        "    IDs.append(x[0])",
+        "    grades.append(x[1])",
+        "print(IDs)",
+        "print(grades)",
+        "file.close()"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title_ar": "Average Grades in File",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Once the lists are filled: sum over grades[1:] converting each with int, average over len(grades) - 1, printed with %.2f.",
+       "why": "Because this is a complete program: read a file, clean, convert, compute and format, the whole lecture in one example.",
+       "example": "Grades 9, 10, 10 sum to 29 and average 9.67 with %.2f.",
+       "trap": "Divide by len(grades) - 1, not len(grades), because the first item is the header rather than a grade."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "file = open('grades.txt', 'r')",
+        "IDs = []",
+        "grades = []",
+        "for line in file:",
+        "    x = line.strip().split(',')",
+        "    IDs.append(x[0])",
+        "    grades.append(x[1])",
+        "sum = 0",
+        "for g in grades[1:]:",
+        "    sum += int(g)",
+        "average = sum / (len(grades) - 1)",
+        "print('Grades average = %.2f' % average)",
+        "file.close()"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "title_ar": "Files: Writing",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Open with mode 'w', write each line, then close to flush and release.",
+       "why": "Because writing produces a file you can open later or hand over, not just text on screen.",
+       "example": "write writes exactly what you give it: the \\n is what moves to the next line.",
+       "trap": "Mode 'w' empties the file as soon as you open it; to add to what is there use 'a'."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "file = open('myfile.txt', 'w')",
+        "file.write('It is easy to write to a file.\\n')",
+        "file.write('Again, it is easy.\\n')",
+        "file.close()"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "'w'",
+       "d": "Write mode: opens for writing and empties existing content on open, creating the file if it is missing."
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "Files: Writing (writelines)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "writelines writes a whole list of strings in one call, with each item's own newline.",
+       "why": "Because when the lines are already a list, writelines saves you the loop.",
+       "example": "Three items in L become three lines in the file, in order.",
+       "trap": "writelines does not add newlines: forget the \\n in each item and every line glues into one."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "file = open('myfile.txt', 'w')",
+        "L = ['First line\\n', 'Second line\\n', 'Third line\\n']",
+        "file.writelines(L)",
+        "file.close()"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "writelines",
+       "d": "Writes a list of strings to the file in order without adding any separators or newlines."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 29
+ },
+ "lab": {
+  "id": "06",
+  "title_ar": "لاب ٠٦: العرض المتقدم",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و٨ برامج على التنسيق ودوال النص والملفات، كل واحد بالحل والتشغيل الحقيقي."
+ }
+}

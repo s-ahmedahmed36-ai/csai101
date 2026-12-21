@@ -1,0 +1,673 @@
+{
+ "lecture": "06",
+ "count": 29,
+ "questions": [
+  {
+   "id": "q06001",
+   "slide": 1,
+   "type": "recall",
+   "q": "إيه فايدة تنسيق العرض؟",
+   "q_en": "What is output formatting for?",
+   "options": [
+    "بيخلي الحساب أدق",
+    "بيخلي الناتج مقروء ومفهوم",
+    "بيخلي البرنامج أسرع",
+    "بيقلل عدد الأسطر"
+   ],
+   "options_en": [
+    "It makes the arithmetic more precise",
+    "It makes the output readable",
+    "It makes the program faster",
+    "It reduces the number of lines"
+   ],
+   "answer": 1,
+   "why": "التنسيق بيغيّر شكل العرض مش القيمة. البرنامج اللي بيطبع 34.90658503988659 مش بيوصّل معلومة، والتنسيق بيخليها 34.91.",
+   "why_en": "Formatting changes the display, not the value: the full-precision number communicates nothing, and formatting shows 34.91.",
+   "src": "Slide 1: Advanced Output."
+  },
+  {
+   "id": "q06002",
+   "slide": 3,
+   "type": "apply",
+   "q": "إزاي تطبع قيمة جوه نص بـ f-string؟",
+   "q_en": "How do you put a value inside text with an f-string?",
+   "options": [
+    "print('Radius = {radius}')",
+    "print(f'Radius = {radius}')",
+    "print('Radius = ' + radius)",
+    "print(f'Radius = radius')"
+   ],
+   "options_en": [
+    "print('Radius = {radius}')",
+    "print(f'Radius = {radius}')",
+    "print('Radius = ' + radius)",
+    "print(f'Radius = radius')"
+   ],
+   "answer": 1,
+   "why": "الـ f قبل علامة التنصيص هي اللي بتخلي الأقواس { } تتحول لقيمة. من غيرها الأقواس بتتطبع حرفيًا.",
+   "why_en": "The f before the quote is what turns the braces into the value; without it they print literally.",
+   "src": "Slide 3: print(f'Radius = {radius}, Area = {area}')."
+  },
+  {
+   "id": "q06003",
+   "slide": 4,
+   "type": "apply",
+   "q": "إزاي تعرض خانتين عشريتين بس؟",
+   "q_en": "How do you show only two decimal places?",
+   "options": [
+    "'%.2f' % value",
+    "'%2f' % value",
+    "'%d' % value",
+    "'%e' % value"
+   ],
+   "options_en": [
+    "'%.2f' % value",
+    "'%2f' % value",
+    "'%d' % value",
+    "'%e' % value"
+   ],
+   "answer": 0,
+   "why": "النقطة والرقم بعدها هما عدد الكسور: %.2f يعني خانتين عشريتين. %2f معناها عرض 2 وست كسور.",
+   "why_en": "The dot and the number after it give the decimals: %.2f is two places, while %2f is a width of 2 with six decimals.",
+   "src": "Slide 4 and 7: %.2f."
+  },
+  {
+   "id": "q06004",
+   "slide": 5,
+   "type": "trace",
+   "q": "'%f' % 10.12345678 بيدي إيه؟",
+   "q_en": "What does '%f' % 10.12345678 give?",
+   "options": [
+    "'10.12'",
+    "'10.123457'",
+    "'10'",
+    "'1.012346e+01'"
+   ],
+   "options_en": [
+    "'10.12'",
+    "'10.123457'",
+    "'10'",
+    "'1.012346e+01'"
+   ],
+   "answer": 1,
+   "why": "%f بتعرض ست كسور افتراضيًا وبتقرّب، فـ 10.12345678 بتبقى 10.123457.",
+   "why_en": "%f shows six decimals by default with rounding, so 10.12345678 becomes 10.123457.",
+   "src": "Slide 5: '%f' % 10.12345678."
+  },
+  {
+   "id": "q06005",
+   "slide": 5,
+   "type": "trace",
+   "q": "'%d' % 10.9 بيدي إيه؟",
+   "q_en": "What does '%d' % 10.9 give?",
+   "options": [
+    "'11'",
+    "'10'",
+    "'10.9'",
+    "'10.900000'"
+   ],
+   "options_en": [
+    "'11'",
+    "'10'",
+    "'10.9'",
+    "'10.900000'"
+   ],
+   "answer": 1,
+   "why": "%d بتحول لعدد صحيح بـ القطع مش التقريب: الكسر بيتشال، فـ 10.9 بتبقى 10 مش 11.",
+   "why_en": "%d converts by cutting rather than rounding: the fraction is dropped, so 10.9 is 10, not 11.",
+   "src": "Slide 5: '%d' % 10.9."
+  },
+  {
+   "id": "q06006",
+   "slide": 5,
+   "type": "recall",
+   "q": "%e بتعرض الرقم بأي شكل؟",
+   "q_en": "What form does %e produce?",
+   "options": [
+    "عدد صحيح",
+    "صيغة علمية",
+    "نص عادي",
+    "نسبة مئوية"
+   ],
+   "options_en": [
+    "An integer",
+    "Scientific notation",
+    "Plain text",
+    "A percentage"
+   ],
+   "answer": 1,
+   "why": "%e بتعرض الصيغة العلمية: رقم قبل العلامة وستة بعدها، وبعدهم e وأس العشرة، زي 1.012346e+01.",
+   "why_en": "%e gives scientific notation: one digit before the point, six after, then e and the power, as in 1.012346e+01.",
+   "src": "Slide 5: '%e' % 10.12345678."
+  },
+  {
+   "id": "q06007",
+   "slide": 7,
+   "type": "trace",
+   "q": "'%8.2f' % 10.12345678 بيدي إيه؟",
+   "q_en": "What does '%8.2f' % 10.12345678 give?",
+   "options": [
+    "'10.12'",
+    "'   10.12'",
+    "'00010.12'",
+    "'10.12   '"
+   ],
+   "options_en": [
+    "'10.12'",
+    "'   10.12'",
+    "'00010.12'",
+    "'10.12   '"
+   ],
+   "answer": 1,
+   "why": "8 عرض الخانة و .2 عدد الكسور، فالناتج 10.12 وبعده ولا قبله مسافات لحد ما الخانة توصل 8 حروف.",
+   "why_en": "8 is the field width and .2 the decimals: 10.12 is padded with spaces until the field is eight characters.",
+   "src": "Slide 7: '%8.2f'."
+  },
+  {
+   "id": "q06008",
+   "slide": 7,
+   "type": "trace",
+   "q": "'%08.2f' % 10.12345678 بيدي إيه؟",
+   "q_en": "What does '%08.2f' % 10.12345678 give?",
+   "options": [
+    "'   10.12'",
+    "'00010.12'",
+    "'10.12000'",
+    "'10.12'"
+   ],
+   "options_en": [
+    "'   10.12'",
+    "'00010.12'",
+    "'10.12000'",
+    "'10.12'"
+   ],
+   "answer": 1,
+   "why": "الصفر قبل العرض معناه احشو بأصفار بدل مسافات. العرض 8، فالناتج 00010.12.",
+   "why_en": "A leading zero pads with zeros instead of spaces: with width 8 the result is 00010.12.",
+   "src": "Slide 7: '%08.2f'."
+  },
+  {
+   "id": "q06009",
+   "slide": 7,
+   "type": "trace",
+   "q": "'%-8.2f' % 10.12345678 بيدي إيه؟",
+   "q_en": "What does '%-8.2f' % 10.12345678 give?",
+   "options": [
+    "'10.12   '",
+    "'   10.12'",
+    "'-10.12'",
+    "'00010.12'"
+   ],
+   "options_en": [
+    "'10.12   '",
+    "'   10.12'",
+    "'-10.12'",
+    "'00010.12'"
+   ],
+   "answer": 0,
+   "why": "العلامة - معناها محاذاة شمال، فالمسافات بتيجي بعد الرقم مش قبله.",
+   "why_en": "The minus means left alignment, so the padding goes after the number rather than before it.",
+   "src": "Slide 7: '%-8.2f'."
+  },
+  {
+   "id": "q06010",
+   "slide": 7,
+   "type": "trap",
+   "q": "لو الرقم أطول من عرض الخانة، إيه اللي يحصل؟",
+   "q_en": "What happens when the number is longer than the field width?",
+   "options": [
+    "الرقم بيتقص",
+    "الرقم بيطبع كامل والخانة بتتوسّع",
+    "بيطلع خطأ",
+    "بيتحول لصفر"
+   ],
+   "options_en": [
+    "The number is cut",
+    "The number prints in full and the field widens",
+    "It raises an error",
+    "It becomes zero"
+   ],
+   "answer": 1,
+   "why": "العرض حد أدنى مش حد أقصى. بايثون بيحشو لو الرقم أقصر، لكنه مش بيقص لو أطول.",
+   "why_en": "Width is a minimum, not a maximum: Python pads short values but never truncates long ones.",
+   "src": "Slide 7: field width."
+  },
+  {
+   "id": "q06011",
+   "slide": 8,
+   "type": "recall",
+   "q": "\\n بتعمل إيه جوه النص؟",
+   "q_en": "What does \\n do inside a string?",
+   "options": [
+    "مسافة عريضة",
+    "سطر جديد",
+    "علامة مائلة",
+    "علامة تنصيص"
+   ],
+   "options_en": [
+    "A wide space",
+    "A new line",
+    "A backslash",
+    "A quote"
+   ],
+   "answer": 1,
+   "why": "\\n بتنزل سطر جديد، و \\t بتعمل تاب (مسافة عريضة).",
+   "why_en": "\\n starts a new line while \\t inserts a tab.",
+   "src": "Slide 8: Escape Sequences."
+  },
+  {
+   "id": "q06012",
+   "slide": 9,
+   "type": "recall",
+   "q": "إزاي تطبع علامة % نفسها جوه نص بيتنسّق؟",
+   "q_en": "How do you print a literal percent sign inside a formatted string?",
+   "options": [
+    "%",
+    "%%",
+    "\\%",
+    "%p"
+   ],
+   "options_en": [
+    "%",
+    "%%",
+    "\\%",
+    "%p"
+   ],
+   "answer": 1,
+   "why": "% لوحدها بتبدأ تنسيق، فعلامة النسبة نفسها بتتكتب %%.",
+   "why_en": "A lone % starts a format, so a literal percent sign is written %%.",
+   "src": "Slide 9: %%, in the examples."
+  },
+  {
+   "id": "q06013",
+   "slide": 9,
+   "type": "trap",
+   "q": "لو عدد القيم بعد % مش قد عدد الرموز جوه النص؟",
+   "q_en": "What if the number of values after % does not match the format marks?",
+   "options": [
+    "بايثون بيطبع اللي موجود",
+    "TypeError",
+    "القيم الزيادة بتتطبع في الآخر",
+    "مفيش مشكلة"
+   ],
+   "options_en": [
+    "Python prints what it has",
+    "TypeError",
+    "Extra values print at the end",
+    "Nothing happens"
+   ],
+   "answer": 1,
+   "why": "كل رمز محتاج قيمة. لو العدد مش متساوي، بايثون بيرمي TypeError: not enough arguments for format string أو العكس.",
+   "why_en": "Each mark needs a value: a mismatch raises TypeError (not enough arguments for format string, or the reverse).",
+   "src": "Slide 9: formatted examples."
+  },
+  {
+   "id": "q06014",
+   "slide": 10,
+   "type": "apply",
+   "q": "ليه math.sin محتاجة تحويل من درجات لراديان؟",
+   "q_en": "Why does math.sin need degrees converted to radians?",
+   "options": [
+    "لأنها بتشتغل بالدرجات",
+    "لأنها بتشتغل بالراديان",
+    "لأنها بتشتغل بالنسب",
+    "مفيش تحويل مطلوب"
+   ],
+   "options_en": [
+    "Because it works in degrees",
+    "Because it works in radians",
+    "Because it works in percentages",
+    "No conversion is needed"
+   ],
+   "answer": 1,
+   "why": "math.sin بتاخد راديان. عشان كده البرنامج بيحسب r = d * math.pi / 180 الأول، وبعدها sin(r).",
+   "why_en": "math.sin takes radians, which is why the program computes r = d * math.pi / 180 first.",
+   "src": "Slide 10: r = d * math.pi / 180."
+  },
+  {
+   "id": "q06015",
+   "slide": 10,
+   "type": "trace",
+   "q": "sin(30°) بيساوي كام؟",
+   "q_en": "What is sin(30 degrees)?",
+   "options": [
+    "0.87",
+    "0.50",
+    "1.00",
+    "0.00"
+   ],
+   "options_en": [
+    "0.87",
+    "0.50",
+    "1.00",
+    "0.00"
+   ],
+   "answer": 1,
+   "why": "30 درجة = π/6 راديان، و sin(π/6) = 0.5، وده اللي الجدول بيطبعه 0.50.",
+   "why_en": "30 degrees is π/6 radians and sin(π/6) is 0.5, printed as 0.50 in the table.",
+   "src": "Slide 10: the sine table."
+  },
+  {
+   "id": "q06016",
+   "slide": 12,
+   "type": "trace",
+   "q": "s = 'Zewail, Ahmed. '. s.split(',')[1].strip(' ') بيدي إيه؟",
+   "q_en": "s = 'Zewail, Ahmed. '. What does s.split(',')[1].strip(' ') give?",
+   "options": [
+    "' Ahmed. '",
+    "'Ahmed.'",
+    "'Zewail'",
+    "'Ahmed'"
+   ],
+   "options_en": [
+    "' Ahmed. '",
+    "'Ahmed.'",
+    "'Zewail'",
+    "'Ahmed'"
+   ],
+   "answer": 1,
+   "why": "split(',') بتدي جزئين، [1] بياخد التاني ' Ahmed. '، و strip(' ') بتشيل المسافات من الطرفين فتبقى 'Ahmed.'.",
+   "why_en": "split gives two parts, [1] takes ' Ahmed. ', and strip(' ') removes the end spaces, leaving 'Ahmed.'.",
+   "src": "Slide 12: split then strip."
+  },
+  {
+   "id": "q06017",
+   "slide": 12,
+   "type": "apply",
+   "q": "strip بتشيل من فين؟",
+   "q_en": "Where does strip remove characters from?",
+   "options": [
+    "من أول النص بس",
+    "من آخر النص بس",
+    "من أول وآخر النص",
+    "من أي مكان في النص"
+   ],
+   "options_en": [
+    "Only the start",
+    "Only the end",
+    "Both ends",
+    "Anywhere in the string"
+   ],
+   "answer": 2,
+   "why": "strip بتشتغل على الأطراف بس. المسافات اللي في الوسط بتفضل زي ما هي.",
+   "why_en": "strip works on the ends only: spaces in the middle stay.",
+   "src": "Slide 12: strip."
+  },
+  {
+   "id": "q06018",
+   "slide": 13,
+   "type": "trace",
+   "q": "s = 'Zewail, Ahmed.'. s.find('Ahm') بترجع إيه؟",
+   "q_en": "s = 'Zewail, Ahmed.'. What does s.find('Ahm') return?",
+   "options": [
+    "2",
+    "8",
+    "7",
+    "True"
+   ],
+   "options_en": [
+    "2",
+    "8",
+    "7",
+    "True"
+   ],
+   "answer": 1,
+   "why": "find بترجع موقع أول ظهور. A في 'Ahmed' عند الموقع 8 (المواقع بتبدأ من 0).",
+   "why_en": "find returns the first index: the A of Ahmed sits at index 8, counting from 0.",
+   "src": "Slide 13: s.find('Ahm') → 8."
+  },
+  {
+   "id": "q06019",
+   "slide": 13,
+   "type": "trap",
+   "q": "لو find مش لاقية النص، بترجع إيه؟",
+   "q_en": "What does find return when the text is absent?",
+   "options": [
+    "0",
+    "-1",
+    "None",
+    "بتطلع خطأ"
+   ],
+   "options_en": [
+    "0",
+    "-1",
+    "None",
+    "It raises an error"
+   ],
+   "answer": 1,
+   "why": "find بترجع -1 لو مش لاقية، ومش بترمي خطأ. لازم تختبر النتيجة قبل ما تستخدمها كموقع.",
+   "why_en": "find returns -1 when absent and does not raise: test the result before using it as an index.",
+   "src": "Slide 13: find."
+  },
+  {
+   "id": "q06020",
+   "slide": 13,
+   "type": "trace",
+   "q": "'12 '.isdigit() بترجع إيه؟",
+   "q_en": "What does '12 '.isdigit() return?",
+   "options": [
+    "True",
+    "False",
+    "خطأ",
+    "12"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "An error",
+    "12"
+   ],
+   "answer": 1,
+   "why": "isdigit بترجع True بس لو النص كله أرقام. المسافة في الآخر بتخليها False، وده فرق مهم قبل تحويل الدخل لرقم.",
+   "why_en": "isdigit is true only when every character is a digit: the trailing space makes it False, which matters before converting input.",
+   "src": "Slide 13: '12 '.isdigit() → False."
+  },
+  {
+   "id": "q06021",
+   "slide": 14,
+   "type": "trace",
+   "q": "' '.join(['I', 'love', 'programming']) بيدي إيه؟",
+   "q_en": "What does ' '.join([...]) give?",
+   "options": [
+    "'I love programming'",
+    "['I love programming']",
+    "'Iloveprogramming'",
+    "'I, love, programming'"
+   ],
+   "options_en": [
+    "'I love programming'",
+    "['I love programming']",
+    "'Iloveprogramming'",
+    "'I, love, programming'"
+   ],
+   "answer": 0,
+   "why": "join بتلزق العناصر بالفاصل اللي قبل النقطة — هنا مسافة، فبترجع نص واحد.",
+   "why_en": "join glues the items with the separator before the dot, here a space, returning one string.",
+   "src": "Slide 14: ' '.join(l)."
+  },
+  {
+   "id": "q06022",
+   "slide": 14,
+   "type": "apply",
+   "q": "إيه عكس split؟",
+   "q_en": "What is the inverse of split?",
+   "options": [
+    "find",
+    "join",
+    "strip",
+    "count"
+   ],
+   "options_en": [
+    "find",
+    "join",
+    "strip",
+    "count"
+   ],
+   "answer": 1,
+   "why": "split بتفكك نص لقائمة، و join بتجمع قائمة في نص. دول عكس بعض.",
+   "why_en": "split breaks a string into a list and join builds a string from a list: they are inverses.",
+   "src": "Slide 14: join."
+  },
+  {
+   "id": "q06023",
+   "slide": 15,
+   "type": "recall",
+   "q": "إيه الفرق بين ملف نصي وملف بايناري؟",
+   "q_en": "What is the difference between a text and a binary file?",
+   "options": [
+    "النصي أكبر",
+    "النصي محتواه حروف يتقري بأي محرر، والبايناري محتاج البرنامج اللي عمله",
+    "البايناري أسرع",
+    "مفيش فرق"
+   ],
+   "options_en": [
+    "Text files are bigger",
+    "A text file holds characters any editor can read; a binary file needs the program that made it",
+    "Binary files are faster",
+    "No difference"
+   ],
+   "answer": 1,
+   "why": "الامتداد تنظيمي، والنوع بيتحدد من المحتوى: نص زي csv و py، وبايناري زي pdf و exe و mp4.",
+   "why_en": "The extension is organisational: the kind comes from the content, text such as csv and py versus binary such as pdf and exe.",
+   "src": "Slide 15: Files."
+  },
+  {
+   "id": "q06024",
+   "slide": 16,
+   "type": "recall",
+   "q": "open('grades.txt', 'r') بترجع إيه؟",
+   "q_en": "What does open('grades.txt', 'r') return?",
+   "options": [
+    "نص فيه كل الملف",
+    "كائن ملف بيتقري سطر سطر",
+    "قائمة سطور",
+    "عدد السطور"
+   ],
+   "options_en": [
+    "A string with the whole file",
+    "A file object you read line by line",
+    "A list of lines",
+    "The number of lines"
+   ],
+   "answer": 1,
+   "why": "open بترجع كائن ملف، والحلقة for line in file بتقرا سطر في كل لفة. بعد ما تخلص لازم close.",
+   "why_en": "open returns a file object and for line in file reads one line per pass; close it when done.",
+   "src": "Slide 16: Files: Reading."
+  },
+  {
+   "id": "q06025",
+   "slide": 17,
+   "type": "trap",
+   "q": "ليه print(line) على ملف بيطلع سطور مضاعفة؟",
+   "q_en": "Why does print(line) on a file produce double-spaced output?",
+   "options": [
+    "لأن الملف فيه سطور فاضية",
+    "لأن كل سطر فيه newline و print بتضيف واحدة كمان",
+    "لأن الملف كبير",
+    "لأن بايثون بتطبع مرتين"
+   ],
+   "options_en": [
+    "Because the file has blank lines",
+    "Because each line already ends with a newline and print adds another",
+    "Because the file is large",
+    "Because Python prints twice"
+   ],
+   "answer": 1,
+   "why": "كل سطر في الملف بينتهي بـ \\n، و print بتضيف \\n تانية، فبيبقى فيه سطر فاضي بين كل سطرين. الحل end='' أو strip.",
+   "why_en": "Every line ends with a newline and print adds another, leaving a blank line between them; fix it with end='' or strip.",
+   "src": "Slide 17: end='' to avoid double newlines."
+  },
+  {
+   "id": "q06026",
+   "slide": 19,
+   "type": "apply",
+   "q": "ليه بنعمل strip().split(',') لكل سطر؟",
+   "q_en": "Why strip().split(',') on every line?",
+   "options": [
+    "لأنه أسرع",
+    "عشان نشيل الـ newline الأول وبعدين نفصل الأعمدة",
+    "عشان نحول لرقم",
+    "عشان نطبع"
+   ],
+   "options_en": [
+    "Because it is faster",
+    "To remove the newline first, then separate the columns",
+    "To convert to a number",
+    "To print"
+   ],
+   "answer": 1,
+   "why": "strip بتشيل الـ newline والمسافات من الأطراف، وبعدها split بتفصل على الفاصلة. الترتيب مهم لأن الـ newline بيفضل ملزوق في آخر عمود.",
+   "why_en": "strip removes the newline and end spaces, then split separates on the comma: order matters because the newline sticks to the last column.",
+   "src": "Slide 19: x = line.strip().split(',')."
+  },
+  {
+   "id": "q06027",
+   "slide": 20,
+   "type": "trace",
+   "q": "درجات 9 و10 و10 في الملف. المتوسط بـ %.2f؟",
+   "q_en": "Grades 9, 10, 10 in the file. Average with %.2f?",
+   "options": [
+    "9.67",
+    "9.66",
+    "10.00",
+    "29.00"
+   ],
+   "options_en": [
+    "9.67",
+    "9.66",
+    "10.00",
+    "29.00"
+   ],
+   "answer": 0,
+   "why": "المجموع 29 على 3 = 9.6666... و %.2f بتقرّب لـ 9.67. القسمة على 3 لأن العنوان مش درجة.",
+   "why_en": "29 over 3 is 9.6666..., which %.2f rounds to 9.67; the divisor is 3 because the header is not a grade.",
+   "src": "Slide 20: Grades average = 9.67."
+  },
+  {
+   "id": "q06028",
+   "slide": 21,
+   "type": "trap",
+   "q": "open('myfile.txt', 'w') على ملف موجود بيعمل إيه؟",
+   "q_en": "What does open('myfile.txt', 'w') do to an existing file?",
+   "options": [
+    "بيضيف في آخره",
+    "بيمسح محتواه",
+    "بيقراه",
+    "بيعمل نسخة"
+   ],
+   "options_en": [
+    "Appends to it",
+    "Empties it",
+    "Reads it",
+    "Copies it"
+   ],
+   "answer": 1,
+   "why": "مود 'w' بيمسح المحتوى أول ما يتفتح. للإضافة على الموجود استخدم 'a'.",
+   "why_en": "Mode 'w' empties the file as soon as it opens; use 'a' to add to what is there.",
+   "src": "Slide 21: Files: Writing."
+  },
+  {
+   "id": "q06029",
+   "slide": 22,
+   "type": "apply",
+   "q": "writelines(L) بتضيف \\n بين العناصر؟",
+   "q_en": "Does writelines(L) add \\n between the items?",
+   "options": [
+    "آه دايمًا",
+    "لأ، لازم كل عنصر يكون فيه \\n بنفسه",
+    "بس لو العناصر نصوص",
+    "بس في المود 'a'"
+   ],
+   "options_en": [
+    "Always",
+    "No: each item must carry its own \\n",
+    "Only for string items",
+    "Only in mode 'a'"
+   ],
+   "answer": 1,
+   "why": "writelines بتكتب العناصر زي ما هي. الشريحة بتحط \\n في آخر كل عنصر، ومن غيرها كل السطور بتلزق في سطر واحد.",
+   "why_en": "writelines writes the items as they are: the slide puts \\n at the end of each, and without it every line glues together.",
+   "src": "Slide 22: writelines."
+  }
+ ]
+}

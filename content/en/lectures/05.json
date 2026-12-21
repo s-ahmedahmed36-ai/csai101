@@ -1,0 +1,465 @@
+{
+ "id": "05",
+ "n": 5,
+ "title_ar": "Advanced Looping",
+ "title_en": "",
+ "subtitle_ar": "while for when the number of passes is unknown, loops inside loops, and break to stop a loop from inside. Explained in slide order with the lecture's own code.",
+ "pdf": "assets/pdf/lectures/L05.pdf",
+ "stats": {
+  "slides": 15,
+  "parts": 4,
+  "terms": 8,
+  "minutes": 34
+ },
+ "outcomes": [
+  "Tell for from while: for when the count is known, while when a condition decides.",
+  "Write a safe while: a condition that eventually fails, and an update inside the loop that prevents an infinite loop.",
+  "Use while to validate input until it is valid, and to repeat a program an unknown number of times.",
+  "Write a loop inside a loop and predict the output: the total pass count and each counter's values.",
+  "Use break to exit as soon as a condition holds, and know how it behaves in nested loops.",
+  "Count duplicates in a list and remove them two ways: the double loop, and the shorter not in version."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "The while loop",
+   "title_en": "",
+   "range": "1–5",
+   "summary_en": "This part reviews for quickly and then moves to while. The real difference: for runs a number of times you know in advance, while runs as long as a condition holds, so the count is unknown when you write it. The shape is while expression: followed by an indented block. The most useful slide is the last: input validation, where the loop keeps asking until the grade is between 0 and 100. If the condition never fails the loop never ends, which is why every while needs something inside it that changes the condition.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 05: Advanced Looping",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The fifth lecture: advanced looping — while, a loop inside a loop, and break.",
+       "why": "Because for covers cases with a known count, while many real programs run until something happens, not for a fixed number.",
+       "example": "A program that asks until the input is valid cannot know how many times it will ask, so for does not fit.",
+       "trap": "Do not convert every for into a while: with a known count, for is shorter and safer because it manages the counter."
+      },
+      {
+       "type": "term",
+       "t": "while",
+       "d": "A loop that runs while its condition holds. The condition is tested before each pass, and if it is false at the start the loop never runs."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: a review of for, then while, then nested loops.",
+       "why": "Because while is for with a condition instead of a counter, and nested loops are the same idea inside itself.",
+       "example": "That order is also the order of difficulty: one loop, then a condition loop, then a loop inside a loop.",
+       "trap": "Nested loops are where exams confuse people most, because two variables move at once."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "Review: for loop",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "for i in range(1, 6, 1): start 1, stop 6 (excluded), step 1. The body runs five times.",
+       "why": "So you can compare it with while: here the counter i does the walking; in a while you move the condition yourself.",
+       "example": "The max-of-two program inside the loop runs five times, asking the user each time.",
+       "trap": "range(1, 6, 1) is five passes, not six: for six write range(1, 7)."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "while Loop",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "while expression: with a block under it. While the expression is true the block runs again from the top; the first time it is false, execution continues after the loop.",
+       "why": "Because it is like an if that keeps repeating: an if asks once, a while asks before every pass.",
+       "example": "while x < 0 asks whether x is still negative: if yes it runs the block, if no it leaves.",
+       "trap": "If the condition is false at the start the block never runs: while is not do-while, nothing is guaranteed to run."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "while expression:",
+        "    ...",
+        "    ...",
+        "    ..."
+       ]
+      },
+      {
+       "type": "term",
+       "t": "loop condition",
+       "d": "The expression tested before each pass. Something inside the loop must change it, or the loop never ends."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "while Loop Example",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Read the grade, then while x < 0 or x > 100 keep reading with an error prompt: the loop asks until the grade is between 0 and 100.",
+       "why": "Because users type mistakes, and the program must stop a bad value from reaching the rest of the calculation: the most common real use of while.",
+       "example": "-7, then 110, then 70: the loop asked twice more, and on the third the condition failed so it left and printed the thank-you line.",
+       "trap": "The prompt must be inside the loop as well as before it: with only the outer prompt the value never changes and the condition stays true forever."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = int(input('Enter grade: '))",
+        "while x < 0 or x > 100:",
+        "    x = int(input('Error! enter grade: '))",
+        "print('Finally, you entered a valid grade. Thank you')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "input validation",
+       "d": "A loop that repeats the question until the value is allowed, keeping bad values out of the calculation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "while for an unknown count",
+   "title_en": "",
+   "range": "6–7",
+   "summary_en": "These two slides show while in its real setting: an unknown number of passes. The first holds two programs doing the same thing two ways — one multiplies until the result passes 10000 and prints how many passes it took, the other multiplies up to N. The second repeats a whole program, asking 'do you want to continue?' at the end. The shared idea: the variable the condition tests changes inside the loop, and the loop stops when it stops being true.",
+   "slides": [
+    {
+     "n": 6,
+     "title_ar": "What do these programs do?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The first multiplies f by i while f is under 10000, then prints i-1: how many multiplications it took. The second does the same while i <= N and prints f, the factorial.",
+       "why": "Because both answer the same question two ways: stop at a result value, or stop at a pass count.",
+       "example": "The first multiplies f by i until it passes 10000 (it reaches 40320), the loop stops with i at 9, and it prints i-1, which is 8.",
+       "trap": "Note i = i + 1 inside the loop: without it f keeps multiplying by the same number and the condition never fails."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "f = 1",
+        "i = 1",
+        "while f < 10000:",
+        "    f = f * i",
+        "    i = i + 1",
+        "print(i - 1)",
+        "",
+        "N = int(input('Enter a number: '))",
+        "f = 1",
+        "i = 1",
+        "while i <= N:",
+        "    f = f * i",
+        "    i = i + 1",
+        "print(f)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "Repeating a program unknown number of times",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "F starts as 'y' so the condition is true the first time; then while F == 'y' runs the whole program and ends by asking whether to continue, storing the answer in F.",
+       "why": "Because this is how a program runs more than once without restarting: any 'continue?' prompt is built this way.",
+       "example": "The user typed y three times and n the fourth: the program ran four times and stopped.",
+       "trap": "The question must be the last thing inside the loop: forget it and F stays 'y' forever."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "F = 'y'      # so the condition is true the first time",
+        "while F == 'y':",
+        "    X = int(input('Enter num1: '))",
+        "    Y = int(input('Enter num2: '))",
+        "    if X > Y:",
+        "        print(X)",
+        "    else:",
+        "        print(Y)",
+        "    F = input('do you want to continue (y/n)? ')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "sentinel value",
+       "d": "The value that ends the loop, here 'n': the user decides when it stops."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Nested loops",
+   "title_en": "",
+   "range": "8–11",
+   "summary_en": "A nested loop is a loop inside a loop: the outer runs once, and the inner runs all of its passes inside that. The total is the product of the two counts, not the sum. One slide shows the shape, the next changes the inner start to i so the output becomes a triangle, another states the general rule (three loops give L×M×N passes), and the last uses end='' so printing stays on one line instead of starting a new one.",
+   "slides": [
+    {
+     "n": 8,
+     "title_ar": "Nested Loop Example",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "for i in range(1, 3) holds for j in range(1, 4): the outer runs twice (i = 1, 2) and the inner runs three times inside each (j = 1, 2, 3).",
+       "why": "To print tables and shapes: rows and columns. Every multiplication table or star pattern is two loops.",
+       "example": "The output is i = 1, then j = 1, 2, 3, a separator, then i = 2, then j = 1, 2, 3: six inner passes in total.",
+       "trap": "The inner loop restarts from its beginning on every outer pass; starting it at i instead of 1 changes the shape, which is the next slide."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(1, 3):        # i = 1, 2",
+        "    print('i =', i)",
+        "    for j in range(1, 4):    # j = 1, 2, 3",
+        "        print('j =', j)",
+        "    print('------')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "nested loop",
+       "d": "A loop inside a loop: the outer drives the rows, the inner the columns, and the total passes are their product."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "What is the output of this program?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The inner loop is now for j in range(i, N+1), starting at i rather than 1. With N = 3: i = 1 gives j = 1, 2, 3; i = 2 gives 2, 3; i = 3 gives 3.",
+       "why": "Because the inner start moves, its pass count shrinks with each outer pass, which is what makes the triangle shape.",
+       "example": "With N = 3 the total is 3+2+1 = 6, not 9 as it would be if the inner loop started at 1.",
+       "trap": "The pass count is not a fixed product here: count them on paper before running."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter a number: '))",
+        "for i in range(1, N + 1):",
+        "    print('i =', i)",
+        "    for j in range(i, N + 1):",
+        "        print('j =', j)",
+        "    print('------')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "Nested Loops",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Three loops with L, M and N passes: the innermost statement runs L×M×N times. With two loops it is L×M.",
+       "why": "So you know the cost before running: two loops of 1000 each mean a million passes, which matters for speed.",
+       "example": "range(1,5) inside range(1,5) is 4×4 = 16 passes; a third loop of 4 makes it 64.",
+       "trap": "It multiplies, it does not add: 4+4 = 8 is wrong, the answer is 16."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title_ar": "Nested Loop Example (end='')",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "print('*', end='') prints a star without a newline, so the inner loop builds one full line and the outer prints the row number after it.",
+       "why": "Because print adds a newline by default: end='' cancels that and keeps printing on the same line.",
+       "example": "range(1,5) inside range(1,5) gives four lines, each with four stars followed by the row number.",
+       "trap": "end='' is not end=' ': without a space the stars stick together, and without end at all each star takes a line."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(1, 5):",
+        "    for j in range(1, 5):",
+        "        print('*', end='')",
+        "    print(i)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "end=''",
+       "d": "A print argument setting what goes at the end of the output: a newline by default, nothing with end=''."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "break and duplicates",
+   "title_en": "",
+   "range": "12–15",
+   "summary_en": "The last part gives two tools. break exits a loop immediately once you find what you are looking for, as in the square-root search that prints and leaves the moment it finds i. Then the duplicates problem: count the repeated values in a list, or remove them. The lecture shows the long way — two loops comparing each item with the ones after it, with break — and then the short way with not in, which builds a clean list in four lines.",
+   "slides": [
+    {
+     "n": 12,
+     "title_ar": "break",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "break leaves the loop immediately, without finishing the remaining passes: for i in range(1, N), when i**2 == N print the root and break.",
+       "why": "Because once you find it there is nothing left to do: break saves passes and prevents repeated output.",
+       "example": "N = 49: the loop reaches i = 7, prints 7 and leaves; without break it would run on to 48.",
+       "trap": "Inside nested loops break exits only the innermost loop; leaving both needs a different approach."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter number to find its square root: '))",
+        "for i in range(1, N):",
+        "    if i**2 == N:",
+        "        print('Square root of', N, 'is', i)",
+        "        break"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "break",
+       "d": "A statement that stops the loop at once and continues after it; it works with for and while."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "Counting Duplicate Elements",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "First every element is converted to an integer. Then two loops: the outer over each item, the inner over the ones after it; a match increments the counter and breaks. At the end, print the count or No duplicates.",
+       "why": "Because each item is compared only with the ones after it: comparing backwards too would count the same duplicate twice.",
+       "example": "1 2 4 1 2: both 1 and 2 repeat, so the count is 2, not 4, because each pair is counted once.",
+       "trap": "range(i+1, len(X)) rather than range(i, len(X)): starting at i compares each item with itself and counts everything as duplicated."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = input('Enter an array: ').split()",
+        "for i in range(len(X)):",
+        "    X[i] = int(X[i])",
+        "c = 0",
+        "for i in range(len(X)):",
+        "    for j in range(i + 1, len(X)):",
+        "        if X[i] == X[j]:",
+        "            c = c + 1",
+        "            break",
+        "if c > 0:",
+        "    print(c)",
+        "else:",
+        "    print('No duplicates')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title_ar": "Removing Duplicate Elements",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same double loop, but instead of counting, an item with no duplicate after it is appended to a new list Y: Y holds the unique items in their original order.",
+       "why": "Because the loop does not delete from the original list, it builds a clean one: building is easier and safer than deleting.",
+       "example": "1 2 4 1 2 gives [4, 1, 2]: the 4 comes first because the first 1 and 2 had duplicates after them and the 4 did not.",
+       "trap": "The order changes: this keeps the last occurrence of each value, so for the original order use the next version."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = input('Enter an array: ').split()",
+        "for i in range(len(X)):",
+        "    X[i] = int(X[i])",
+        "Y = []",
+        "for i in range(len(X)):",
+        "    c = 0",
+        "    for j in range(i + 1, len(X)):",
+        "        if X[i] == X[j]:",
+        "            c = c + 1",
+        "            break",
+        "    if c == 0:",
+        "        Y.append(X[i])",
+        "print(Y)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Removing Duplicate Elements (short)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Four lines: Y = [], then for a in X: if a not in Y: Y.append(a): add the item only when it is not already there.",
+       "why": "Because not in does the whole comparison in one line: clearer, shorter, and the original order is kept.",
+       "example": "1 2 4 1 2 gives [1, 2, 4]: the first occurrence of each value, in order.",
+       "trap": "This keeps the first occurrence and the previous version keeps the last: pick according to what the question asks."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = input('Enter an array: ').split()",
+        "for i in range(len(X)):",
+        "    X[i] = int(X[i])",
+        "Y = []",
+        "for a in X:",
+        "    if a not in Y:",
+        "        Y.append(a)",
+        "print(Y)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "not in",
+       "d": "The absence test: true when the value is not in the list, used here to add only what is new."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 24
+ },
+ "lab": {
+  "id": "05",
+  "title_ar": "لاب ٠٥: التكرار المتقدم",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و٨ برامج على while والحلقات المتداخلة، كل واحد بالحل والتشغيل الحقيقي."
+ }
+}

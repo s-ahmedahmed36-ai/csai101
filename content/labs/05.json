@@ -1,0 +1,147 @@
+{
+ "id": "05",
+ "n": 5,
+ "lecture": "05",
+ "title_ar": "لاب ٠٥: التكرار المتقدم",
+ "title_en": "Lab 05 — Advanced Looping",
+ "intro_ar": "شيت اللاب الخامس على while والحلقات المتداخلة: تلات أكواد فيها أخطاء تتصلّح، وبعدهم تمانية برامج. البرامج بتغطي المحاضرة: تحقق من الدخل، while بعدد لفات مش معروف، حلقة جوه حلقة، break، وعد المتكرر وشيله. كل برنامج بالحل والتشغيل الحقيقي بتاعه.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "تلات برامج بايظة: واحد بيلف للأبد لأن مفيش حاجة بتغيّر الشرط، وواحد بيقارن كل عنصر بنفسه، وواحد الـ break فيه برّه الـ if فبيخرج بعد أول لفة.",
+   "items": [
+    {
+     "n": 1,
+     "code": "i = 1\nwhile i <= 5:\n    print(i)",
+     "answer": "i = 1\nwhile i <= 5:\n    print(i)\n    i = i + 1",
+     "errors": [
+      {
+       "bad": "مفيش i = i + 1 جوه الحلقة",
+       "fix": "i = i + 1 جوه الحلقة",
+       "why_ar": "الشرط i <= 5 بيفضل صح للأبد لأن i مش بيتغير. الحلقة بتطبع 1 لمالا نهاية. لازم سطر جوه الحلقة يحرك المتغير اللي الشرط بيسأل عليه."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nc = 0\nfor i in range(len(X)):\n    for j in range(i, len(X)):\n        if X[i] == X[j]:\n            c = c + 1\n            break\nprint(c)",
+     "answer": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nc = 0\nfor i in range(len(X)):\n    for j in range(i + 1, len(X)):\n        if X[i] == X[j]:\n            c = c + 1\n            break\nprint(c)",
+     "errors": [
+      {
+       "bad": "range(i, len(X))",
+       "fix": "range(i + 1, len(X))",
+       "why_ar": "لما j تبدأ من i، أول مقارنة بتكون العنصر مع نفسه (X[i] == X[i]) ودي صح دايمًا، فكل عنصر بيتحسب متكرر والعد بيطلع مساوي لعدد العناصر."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "N = int(input(\"Enter number to find its square root: \"))\nfor i in range(1, N):\n    if i**2 == N:\n        print(\"Square root of\", N, \"is\", i)\n    break",
+     "answer": "N = int(input(\"Enter number to find its square root: \"))\nfor i in range(1, N):\n    if i**2 == N:\n        print(\"Square root of\", N, \"is\", i)\n        break",
+     "errors": [
+      {
+       "bad": "break في مستوى الـ if مش جواها",
+       "fix": "break متزحزح جوه الـ if",
+       "why_ar": "الـ break مكتوب على نفس مستوى الـ if، يعني بيتنفّذ في أول لفة مهما كان الشرط. النتيجة: الحلقة بتقف بعد i = 1 والبرنامج مش بيلاقي الجذر. لازم يكون جوه بلوك الـ if."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "اكتب البرامج",
+   "title_en": "Write the programs",
+   "sub_ar": "تمانِية برامج على while والحلقات المتداخلة. جرّب تكتبهم الأول، وبعدين قارن تشغيلك بالتشغيل اللي تحت.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Keep asking for a grade until the user enters a value between 0 and 100.",
+     "hint_ar": "سؤال قبل الحلقة عشان الشرط يبقى عنده قيمة، وسؤال جواها عشان القيمة تتغير. الشرط x < 0 or x > 100.",
+     "code": "x = int(input(\"Enter grade: \"))\nwhile x < 0 or x > 100:\n    x = int(input(\"Error! enter grade: \"))\nprint(\"Finally, you entered a valid grade. Thank you\")",
+     "inputs": [
+      "-7",
+      "110",
+      "70"
+     ],
+     "run": "Enter grade: -7\nError! enter grade: 110\nError! enter grade: 70\nFinally, you entered a valid grade. Thank you"
+    },
+    {
+     "n": 2,
+     "en": "Multiply 1×1×2×3… until the product passes 10000, then print how many multiplications it took.",
+     "hint_ar": "while f < 10000: اضرب f في i وزوّد i. بعد الحلقة i بقى أكبر بواحد من عدد الضربات، فاطبع i - 1.",
+     "code": "f = 1\ni = 1\nwhile f < 10000:\n    f = f * i\n    i = i + 1\nprint(\"Passes\", i - 1)\nprint(\"f\", f)",
+     "inputs": [],
+     "run": "Passes 8\nf 40320"
+    },
+    {
+     "n": 3,
+     "en": "Read N and compute N! using while instead of for.",
+     "hint_ar": "نفس مضروب المحاضرة اللي فاتت بس بـ while: f = 1 و i = 1، ولف طول ما i <= N.",
+     "code": "N = int(input(\"Enter a number: \"))\nf = 1\ni = 1\nwhile i <= N:\n    f = f * i\n    i = i + 1\nprint(f)",
+     "inputs": [
+      "5"
+     ],
+     "run": "Enter a number: 5\n120"
+    },
+    {
+     "n": 4,
+     "en": "Repeat the max-of-two program until the user answers n to \"do you want to continue?\".",
+     "hint_ar": "F = 'y' قبل الحلقة، والسؤال في آخر الحلقة. متحطش السؤال في أولها وإلا مش هيتنفّذ غير بعد أول لفة.",
+     "code": "F = \"y\"\nwhile F == \"y\":\n    X = int(input(\"Enter num1: \"))\n    Y = int(input(\"Enter num2: \"))\n    if X > Y:\n        print(X)\n    else:\n        print(Y)\n    F = input(\"do you want to continue (y/n)? \")",
+     "inputs": [
+      "5",
+      "3",
+      "y",
+      "8",
+      "9",
+      "n"
+     ],
+     "run": "Enter num1: 5\nEnter num2: 3\n5\ndo you want to continue (y/n)? y\nEnter num1: 8\nEnter num2: 9\n9\ndo you want to continue (y/n)? n"
+    },
+    {
+     "n": 5,
+     "en": "Print four rows of four stars, each row ending with its row number.",
+     "hint_ar": "حلقة خارجية للصفوف وداخلية للنجوم. print('*', end='') بتمنع نزول السطر، و print(i) بعد الداخلية بتنزل السطر وبتطبع الرقم.",
+     "code": "for i in range(1, 5):\n    for j in range(1, 5):\n        print(\"*\", end=\"\")\n    print(i)",
+     "inputs": [],
+     "run": "****1\n****2\n****3\n****4"
+    },
+    {
+     "n": 6,
+     "en": "Read N and find its integer square root by searching with a loop; stop as soon as you find it.",
+     "hint_ar": "لف من 1 لـ N، ولو i**2 == N اطبع و break. من غير break الحلقة هتكمل لحد N ولو كانت لقيت الجذر.",
+     "code": "N = int(input(\"Enter number to find its square root: \"))\nfor i in range(1, N):\n    if i**2 == N:\n        print(\"Square root of\", N, \"is\", i)\n        break",
+     "inputs": [
+      "49"
+     ],
+     "run": "Enter number to find its square root: 49\nSquare root of 49 is 7"
+    },
+    {
+     "n": 7,
+     "en": "Read a list of numbers and print how many of them are duplicated.",
+     "hint_ar": "حوّل القائمة لأرقام الأول، وبعدين حلقتين: الخارجية على كل عنصر والداخلية من i+1. لو لقيت تساوي زوّد العد و break.",
+     "code": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nc = 0\nfor i in range(len(X)):\n    for j in range(i + 1, len(X)):\n        if X[i] == X[j]:\n            c = c + 1\n            break\nif c > 0:\n    print(c)\nelse:\n    print(\"No duplicates\")",
+     "inputs": [
+      "1 2 4 1 2"
+     ],
+     "run": "Enter an array: 1 2 4 1 2\n2"
+    },
+    {
+     "n": 8,
+     "en": "Read a list of numbers and print it with the duplicates removed, keeping the original order.",
+     "hint_ar": "قائمة فاضية Y، ولف على القيم: لو القيمة مش في Y ضيفها. not in هي اللي بتشيل التكرار، والترتيب بيتحفظ لوحده.",
+     "code": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nY = []\nfor a in X:\n    if a not in Y:\n        Y.append(a)\nprint(Y)",
+     "inputs": [
+      "1 2 4 1 2"
+     ],
+     "run": "Enter an array: 1 2 4 1 2\n[1, 2, 4]"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "lecture": "07",
+ "count": 22,
+ "questions": [
+  {
+   "id": "q07001",
+   "slide": 3,
+   "type": "trace",
+   "q": "حلقتين range(1,6) متداخلتين: الجدول كام صف وكام عمود؟",
+   "q_en": "Two nested range(1,6) loops: how many rows and columns?",
+   "options": [
+    "5 صفوف و5 أعمدة",
+    "5 صفوف و25 عمود",
+    "25 صف و25 عمود",
+    "6 صفوف و6 أعمدة"
+   ],
+   "options_en": [
+    "5 rows and 5 columns",
+    "5 rows and 25 columns",
+    "25 rows and 25 columns",
+    "6 rows and 6 columns"
+   ],
+   "answer": 0,
+   "why": "الخارجية خمس لفات = خمس صفوف، والداخلية خمس لفات في كل صف = خمس أعمدة. الإجمالي 25 خانة.",
+   "why_en": "The outer loop gives five rows and the inner five columns each: twenty-five cells.",
+   "src": "Slide 3: multiplication table."
+  },
+  {
+   "id": "q07002",
+   "slide": 3,
+   "type": "apply",
+   "q": "ليه end='' في طباعة الجدول؟",
+   "q_en": "Why end='' when printing the table?",
+   "options": [
+    "عشان تنزل سطر جديد",
+    "عشان الأرقام تفضل على نفس السطر وتتراص",
+    "عشان تطبع مسافة",
+    "عشان تشيل آخر رقم"
+   ],
+   "options_en": [
+    "To start a new line",
+    "To keep the numbers on one line and aligned",
+    "To print a space",
+    "To drop the last number"
+   ],
+   "answer": 1,
+   "why": "من غير end='' كل print بتنزل سطر، والجدول يبقى عمود طويل. و print('') بعد الداخلية هي اللي بتنزل السطر.",
+   "why_en": "Without end='' every print starts a new line and the table becomes one long column; print('') after the inner loop starts the next row.",
+   "src": "Slide 3: end='' then print('')."
+  },
+  {
+   "id": "q07003",
+   "slide": 4,
+   "type": "apply",
+   "q": "إيه اللي اتغير بين الجدول الكامل والمعدّل؟",
+   "q_en": "What changed between the full and the modified table?",
+   "options": [
+    "عدد لفات الخارجية",
+    "بداية الداخلية بقت i بدل 1",
+    "التنسيق بقى %d",
+    "اتشال print('')"
+   ],
+   "options_en": [
+    "The outer pass count",
+    "The inner start became i instead of 1",
+    "The format became %d",
+    "print('') was removed"
+   ],
+   "answer": 1,
+   "why": "الداخلية بقت range(i, 6) فبتلف أقل كل صف، فبيطلع شكل مثلث. مفيش أي تغيير تاني.",
+   "why_en": "The inner loop became range(i, 6) so it runs less each row, producing the triangle: nothing else changed.",
+   "src": "Slide 4: for j in range(i, 6)."
+  },
+  {
+   "id": "q07004",
+   "slide": 5,
+   "type": "trace",
+   "q": "N = 5 في برنامج النجوم: كام نجمة في الصف الأخير؟",
+   "q_en": "N = 5 in the star program: how many stars in the last row?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "1"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "6",
+    "1"
+   ],
+   "answer": 1,
+   "why": "الداخلية range(i+1)، و i في آخر لفة بيساوي 4، فـ range(5) يعني خمس نجوم.",
+   "why_en": "The inner loop is range(i+1); on the last pass i is 4, so range(5) gives five stars.",
+   "src": "Slide 5: star triangle."
+  },
+  {
+   "id": "q07005",
+   "slide": 5,
+   "type": "trap",
+   "q": "لو الداخلية كانت range(i) بدل range(i+1)؟",
+   "q_en": "What if the inner loop were range(i) instead of range(i+1)?",
+   "options": [
+    "الشكل يبقى زي ما هو",
+    "الصف الأول يطلع فاضي والشكل يبدأ بنجمتين",
+    "يطلع خطأ",
+    "يطلع مثلث مقلوب"
+   ],
+   "options_en": [
+    "The shape stays the same",
+    "The first row is empty and the shape starts with two stars",
+    "It raises an error",
+    "It becomes an inverted triangle"
+   ],
+   "answer": 1,
+   "why": "مع i = 0، range(0) مش بتطبع حاجة، فالصف الأول يطلع فاضي وبعده نجمة واحدة... الشكل بيبقى مزحلق لتحت.",
+   "why_en": "With i = 0, range(0) prints nothing, so the first row is empty and the whole shape shifts down.",
+   "src": "Slide 5: for j in range(i+1)."
+  },
+  {
+   "id": "q07006",
+   "slide": 6,
+   "type": "recall",
+   "q": "شرط الترتيب التصاعدي في المحاضرة؟",
+   "q_en": "What is the ascending sort's condition?",
+   "options": [
+    "A[i] < A[j]",
+    "A[i] > A[j]",
+    "A[i] == A[j]",
+    "A[i] != A[j]"
+   ],
+   "options_en": [
+    "A[i] < A[j]",
+    "A[i] > A[j]",
+    "A[i] == A[j]",
+    "A[i] != A[j]"
+   ],
+   "answer": 1,
+   "why": "لو العنصر اللي قبل أكبر من اللي بعده، بدّلهم. التبديل ده بيرفع الأصغر لفوق في كل لفة.",
+   "why_en": "When the earlier item is larger than the later one they swap, which lifts the smaller value forward each pass.",
+   "src": "Slide 6: if A[i] > A[j]."
+  },
+  {
+   "id": "q07007",
+   "slide": 7,
+   "type": "trap",
+   "q": "لو التبديل اتعمل من غير متغير مؤقت؟",
+   "q_en": "What happens if the swap is done without a temporary variable?",
+   "options": [
+    "بيشتغل عادي",
+    "القيمتين بيبقوا نفس القيمة",
+    "بيطلع خطأ",
+    "القائمة بتتفضى"
+   ],
+   "options_en": [
+    "It works fine",
+    "Both values become the same",
+    "It raises an error",
+    "The list empties"
+   ],
+   "answer": 1,
+   "why": "X[i] = X[j] بتمسح قيمة X[i] الأول، فالسطر اللي بعده بيحط نفس القيمة في X[j]. لازم t يحفظ القيمة قبل المسح.",
+   "why_en": "X[i] = X[j] overwrites X[i] first, so the next line stores the same value back: t must save the value before it is lost.",
+   "src": "Slide 7: swapping with t."
+  },
+  {
+   "id": "q07008",
+   "slide": 7,
+   "type": "trace",
+   "q": "المدخل 5 4 2 1 6 في برنامج الترتيب. الناتج؟",
+   "q_en": "Input 5 4 2 1 6 in the sorting program. Output?",
+   "options": [
+    "[5, 4, 2, 1, 6]",
+    "[1, 2, 4, 5, 6]",
+    "[6, 5, 4, 2, 1]",
+    "[1, 2, 4, 6, 5]"
+   ],
+   "options_en": [
+    "[5, 4, 2, 1, 6]",
+    "[1, 2, 4, 5, 6]",
+    "[6, 5, 4, 2, 1]",
+    "[1, 2, 4, 6, 5]"
+   ],
+   "answer": 1,
+   "why": "التبديل المتتابع بيرتّب القائمة تصاعدي. نفس ناتج الشريحة بالظبط.",
+   "why_en": "The repeated swapping sorts the list ascending, exactly the slide's output.",
+   "src": "Slide 7: [1, 2, 4, 5, 6]."
+  },
+  {
+   "id": "q07009",
+   "slide": 7,
+   "type": "recall",
+   "q": "[int(X[i]) for i in range(len(X))] دي إيه؟",
+   "q_en": "What is [int(X[i]) for i in range(len(X))]?",
+   "options": [
+    "حلقة عادية",
+    "list comprehension بتحول كل عنصر لرقم في سطر واحد",
+    "دالة جاهزة",
+    "شرط"
+   ],
+   "options_en": [
+    "An ordinary loop",
+    "A list comprehension converting every item to a number in one line",
+    "A built-in function",
+    "A condition"
+   ],
+   "answer": 1,
+   "why": "list comprehension بتبني قائمة جديدة في سطر: بتلف على العناصر وبتطبّق int على كل واحد.",
+   "why_en": "A list comprehension builds a new list in one line, applying int to every item.",
+   "src": "Slide 7: list comprehension."
+  },
+  {
+   "id": "q07010",
+   "slide": 9,
+   "type": "trace",
+   "q": "N = 10 في مسألة مضاعفات 3 أو 5: مجموع الأرقام؟",
+   "q_en": "N = 10 in the multiples problem: the sum?",
+   "options": [
+    "33",
+    "23",
+    "45",
+    "30"
+   ],
+   "options_en": [
+    "33",
+    "23",
+    "45",
+    "30"
+   ],
+   "answer": 0,
+   "why": "الأرقام 3, 5, 6, 9, 10 ومجموعهم 33 — نفس ناتج نموذج الشريحة.",
+   "why_en": "The numbers are 3, 5, 6, 9, 10 summing to 33, as in the slide's sample.",
+   "src": "Slide 9: sum = 33."
+  },
+  {
+   "id": "q07011",
+   "slide": 9,
+   "type": "trap",
+   "q": "لو الشرط بقى i % 3 == 0 and i % 5 == 0؟",
+   "q_en": "What if the condition became i % 3 == 0 and i % 5 == 0?",
+   "options": [
+    "نفس الناتج",
+    "بس المضاعفات المشتركة، والقائمة تطلع فاضية لـ N = 10",
+    "كل الأرقام تدخل",
+    "خطأ"
+   ],
+   "options_en": [
+    "The same result",
+    "Only common multiples, so the list is empty for N = 10",
+    "Every number passes",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "and بتطلب الشرطين مع بعض، يعني أرقام بتتقسم على 15. أول واحد 15، فقائمة N = 10 تطلع فاضية.",
+   "why_en": "and requires both, meaning multiples of 15: the first is 15, so the list is empty for N = 10.",
+   "src": "Slide 9: or, not and."
+  },
+  {
+   "id": "q07012",
+   "slide": 10,
+   "type": "trace",
+   "q": "المدخلات 1 و -2 و 4 و 5 و 3 في مسألة الآيس كريم. المجموع؟",
+   "q_en": "Inputs 1, -2, 4, 5, 3 in the ice-cream problem. The total?",
+   "options": [
+    "15",
+    "13",
+    "12",
+    "10"
+   ],
+   "options_en": [
+    "15",
+    "13",
+    "12",
+    "10"
+   ],
+   "answer": 1,
+   "why": "الـ -2 اترفض واتطلب بدله 4، فالمجموع 1+4+5+3 = 13. ولو حسبت -2 كان المجموع اتحسب غلط.",
+   "why_en": "The -2 is rejected and replaced by 4, so the total is 1+4+5+3 = 13; counting the -2 would corrupt it.",
+   "src": "Slide 10: total = 13."
+  },
+  {
+   "id": "q07013",
+   "slide": 10,
+   "type": "apply",
+   "q": "إزاي تعرف مين الطفل اللي أكل أكتر؟",
+   "q_en": "How do you find which child ate the most?",
+   "options": [
+    "بتحسب المتوسط",
+    "بتسجّل رقم الطفل مع أكبر قيمة في نفس الشرط",
+    "بترتب القائمة",
+    "بتعد الأطفال"
+   ],
+   "options_en": [
+    "By averaging",
+    "By recording the child's number with the maximum in the same condition",
+    "By sorting the list",
+    "By counting the children"
+   ],
+   "answer": 1,
+   "why": "كل ما تلاقي قيمة أكبر، حدّث القيمة ورقم الطفل مع بعض. لو حدّثت القيمة بس، هتعرف الرقم ومش هتعرف مين.",
+   "why_en": "Whenever a bigger value appears, update both the value and the child: updating only the value loses who it was.",
+   "src": "Slide 10: most and child."
+  },
+  {
+   "id": "q07014",
+   "slide": 11,
+   "type": "trace",
+   "q": "سعر 170 في مسألة الخصم: السعر النهائي؟",
+   "q_en": "A price of 170 in the discount problem: the final price?",
+   "options": [
+    "153.00",
+    "136.00",
+    "161.50",
+    "170.00"
+   ],
+   "options_en": [
+    "153.00",
+    "136.00",
+    "161.50",
+    "170.00"
+   ],
+   "answer": 1,
+   "why": "170 أكبر من 160، فالخصم 20%: 170 × 0.8 = 136.00. (شغّلته وطلع 136.00.)",
+   "why_en": "170 is above 160 so the discount is 20%: 170 × 0.8 = 136.00.",
+   "src": "Slide 11: discount rules."
+  },
+  {
+   "id": "q07015",
+   "slide": 11,
+   "type": "trap",
+   "q": "نموذج الشريحة بيقول 210 بتطلع 159.00. إيه الصح حسب القاعدة؟",
+   "q_en": "The slide's sample shows 159.00 for 210. What does the rule give?",
+   "options": [
+    "159.00",
+    "168.00",
+    "189.00",
+    "210.00"
+   ],
+   "options_en": [
+    "159.00",
+    "168.00",
+    "189.00",
+    "210.00"
+   ],
+   "answer": 1,
+   "why": "210 أكبر من 160 فخصمها 20%: 210 × 0.8 = 168.00. الرقم في النموذج مش مطابق للقاعدة المكتوبة، والقاعدة هي الأصل.",
+   "why_en": "210 is above 160, so 20% off gives 168.00: the sample's number does not follow the stated rule, and the rule wins.",
+   "src": "Slide 11: rules versus sample."
+  },
+  {
+   "id": "q07016",
+   "slide": 14,
+   "type": "trace",
+   "q": "المصفوفة 2 3 55 88 65 57 99 78: العد والأكبر والمتوسط؟",
+   "q_en": "The array 2 3 55 88 65 57 99 78: count, max and average?",
+   "options": [
+    "5 و 88 و 68.6",
+    "5 و 88 و 68",
+    "6 و 88 و 57.2",
+    "4 و 88 و 68.6"
+   ],
+   "options_en": [
+    "5, 88 and 68.6",
+    "5, 88 and 68",
+    "6, 88 and 57.2",
+    "4, 88 and 68.6"
+   ],
+   "answer": 0,
+   "why": "الأرقام في المدى: 55، 88، 65، 57، 78 — خمسة، أكبرهم 88، ومجموعهم 343 على 5 = 68.6.",
+   "why_en": "In range: 55, 88, 65, 57, 78. Five values, maximum 88, and 343 over 5 is 68.6.",
+   "src": "Slide 14: sample output."
+  },
+  {
+   "id": "q07017",
+   "slide": 14,
+   "type": "trap",
+   "q": "لو الشرط اتكتب 50 <= v or v <= 90؟",
+   "q_en": "What if the condition were written 50 <= v or v <= 90?",
+   "options": [
+    "نفس الناتج",
+    "كل الأرقام هتتحسب لأن أي رقم بيحقق واحد منهم",
+    "مفيش رقم هيدخل",
+    "خطأ"
+   ],
+   "options_en": [
+    "The same result",
+    "Every number passes because any number satisfies one of them",
+    "No number passes",
+    "An error"
+   ],
+   "answer": 1,
+   "why": "or معناها واحد على الأقل. أي رقم إما أكبر من 50 أو أصغر من 90، فالشرط صح دايمًا. الصح 50 <= v <= 90 أو 50 <= v and v <= 90.",
+   "why_en": "or means at least one side, and any number is either above 50 or below 90, so it always passes: the correct form is 50 <= v <= 90.",
+   "src": "Slide 14: 50 <= v <= 90."
+  },
+  {
+   "id": "q07018",
+   "slide": 13,
+   "type": "trace",
+   "q": "abc421mwe72811ko231: أطول رقم؟",
+   "q_en": "abc421mwe72811ko231: the longest number?",
+   "options": [
+    "421",
+    "72811",
+    "231",
+    "72811231"
+   ],
+   "options_en": [
+    "421",
+    "72811",
+    "231",
+    "72811231"
+   ],
+   "answer": 1,
+   "why": "السلاسل المتتالية هي 421 و72811 و231. أطولهم 72811 بخمس أرقام.",
+   "why_en": "The consecutive runs are 421, 72811 and 231: the longest is 72811 with five digits.",
+   "src": "Slide 13: 72811."
+  },
+  {
+   "id": "q07019",
+   "slide": 13,
+   "type": "trap",
+   "q": "ليه بنفحص السلسلة بعد الحلقة كمان؟",
+   "q_en": "Why check the run again after the loop?",
+   "options": [
+    "لتسريع البرنامج",
+    "لأن سلسلة الأرقام اللي في آخر النص مش بتتفحص جوه الحلقة",
+    "لطباعة النتيجة",
+    "عشان نمسح المتغيرات"
+   ],
+   "options_en": [
+    "To speed it up",
+    "Because a run ending at the end of the string is never checked inside the loop",
+    "To print the result",
+    "To clear the variables"
+   ],
+   "answer": 1,
+   "why": "التفحص جوه الحلقة بيحصل لما تلاقي حرف مش رقم. لو النص خلص وهو في وسط أرقام، مفيش حرف بعدهم يفعّل التفحص.",
+   "why_en": "The check inside the loop fires on a non-digit; if the string ends mid-run, no such character ever triggers it.",
+   "src": "Slide 13: check after the loop."
+  },
+  {
+   "id": "q07020",
+   "slide": 15,
+   "type": "trace",
+   "q": "أسعار 2800 و2780 و2930 و2855: المتوسط والمحل الأرخص؟",
+   "q_en": "Prices 2800, 2780, 2930, 2855: average and cheapest store?",
+   "options": [
+    "2841.25 والمحل 2",
+    "2841.25 والمحل 1",
+    "2841.00 والمحل 2",
+    "2830.00 والمحل 2"
+   ],
+   "options_en": [
+    "2841.25 and store 2",
+    "2841.25 and store 1",
+    "2841.00 and store 2",
+    "2830.00 and store 2"
+   ],
+   "answer": 0,
+   "why": "المجموع 11365 على 4 = 2841.25، وأقل سعر 2780 وهو في المحل التاني.",
+   "why_en": "The total 11365 over 4 is 2841.25, and the lowest price 2780 is in the second store.",
+   "src": "Slide 15: sample output."
+  },
+  {
+   "id": "q07021",
+   "slide": 15,
+   "type": "apply",
+   "q": "إزاي تبدأ أقل سعر في مسألة التلفزيون؟",
+   "q_en": "How should the minimum start in the TV problem?",
+   "options": [
+    "بـ 0",
+    "بأول سعر تقراه",
+    "بـ 1000",
+    "بأكبر سعر"
+   ],
+   "options_en": [
+    "At 0",
+    "At the first price read",
+    "At 1000",
+    "At the largest price"
+   ],
+   "answer": 1,
+   "why": "لو بدأت بـ 0، مش هتلاقي سعر أقل من صفر في الأسعار الموجبة والنتيجة غلط. البداية الصح أول سعر.",
+   "why_en": "Starting at 0 never finds a smaller positive price and the answer is wrong: start from the first price.",
+   "src": "Slide 15: least and store."
+  },
+  {
+   "id": "q07022",
+   "slide": 12,
+   "type": "recall",
+   "q": "مسألة الشريحة ١٤ بتطلب إيه؟",
+   "q_en": "What does the slide-14 problem ask for?",
+   "options": [
+    "ترتيب المصفوفة",
+    "عد الأرقام بين 50 و90 مع أكبرهم ومتوسطهم",
+    "حذف المتكرر",
+    "عكس المصفوفة"
+   ],
+   "options_en": [
+    "Sorting the array",
+    "Counting the values between 50 and 90 with their max and average",
+    "Removing duplicates",
+    "Reversing the array"
+   ],
+   "answer": 1,
+   "why": "عدّ الأرقام في المدى، وأكبر قيمة فيهم، ومتوسطهم، ورسالة لو مفيش ولا رقم في المدى.",
+   "why_en": "Count the in-range values, their maximum, their average, and a message when none qualify.",
+   "src": "Slide 14: Problem 4."
+  }
+ ]
+}

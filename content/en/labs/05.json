@@ -1,0 +1,147 @@
+{
+ "id": "05",
+ "n": 5,
+ "lecture": "05",
+ "title_ar": "Lab 05 — Advanced Looping",
+ "title_en": "",
+ "intro_ar": "The fifth lab sheet on while and nested loops: three broken programs to fix, then eight to write. They cover the lecture: input validation, while with an unknown count, a loop inside a loop, break, and counting and removing duplicates. Every program comes with its solution and its real run.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "Fix the errors",
+   "title_en": "",
+   "sub_ar": "Three broken programs: one loops forever because nothing changes the condition, one compares each item with itself, and one has its break outside the if so it exits after the first pass.",
+   "items": [
+    {
+     "n": 1,
+     "code": "i = 1\nwhile i <= 5:\n    print(i)",
+     "answer": "i = 1\nwhile i <= 5:\n    print(i)\n    i = i + 1",
+     "errors": [
+      {
+       "bad": "مفيش i = i + 1 جوه الحلقة",
+       "fix": "i = i + 1 جوه الحلقة",
+       "why_ar": "The condition stays true forever because i never changes, so it prints 1 endlessly. Something inside the loop must move the variable being tested."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nc = 0\nfor i in range(len(X)):\n    for j in range(i, len(X)):\n        if X[i] == X[j]:\n            c = c + 1\n            break\nprint(c)",
+     "answer": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nc = 0\nfor i in range(len(X)):\n    for j in range(i + 1, len(X)):\n        if X[i] == X[j]:\n            c = c + 1\n            break\nprint(c)",
+     "errors": [
+      {
+       "bad": "range(i, len(X))",
+       "fix": "range(i + 1, len(X))",
+       "why_ar": "When j starts at i the first comparison is the item with itself, which is always true, so every item counts as a duplicate and the count equals the list length."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "N = int(input(\"Enter number to find its square root: \"))\nfor i in range(1, N):\n    if i**2 == N:\n        print(\"Square root of\", N, \"is\", i)\n    break",
+     "answer": "N = int(input(\"Enter number to find its square root: \"))\nfor i in range(1, N):\n    if i**2 == N:\n        print(\"Square root of\", N, \"is\", i)\n        break",
+     "errors": [
+      {
+       "bad": "break في مستوى الـ if مش جواها",
+       "fix": "break متزحزح جوه الـ if",
+       "why_ar": "The break sits at the same level as the if, so it runs on the first pass whatever the condition says: the loop stops at i = 1 and never finds the root. It must be inside the if block."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "Write the programs",
+   "title_en": "",
+   "sub_ar": "Eight programs on while and nested loops. Write them first, then compare your run with the one below.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Keep asking for a grade until the user enters a value between 0 and 100.",
+     "hint_ar": "One prompt before the loop so the condition has a value, one inside so it changes; the test is x < 0 or x > 100.",
+     "code": "x = int(input(\"Enter grade: \"))\nwhile x < 0 or x > 100:\n    x = int(input(\"Error! enter grade: \"))\nprint(\"Finally, you entered a valid grade. Thank you\")",
+     "inputs": [
+      "-7",
+      "110",
+      "70"
+     ],
+     "run": "Enter grade: -7\nError! enter grade: 110\nError! enter grade: 70\nFinally, you entered a valid grade. Thank you"
+    },
+    {
+     "n": 2,
+     "en": "Multiply 1×1×2×3… until the product passes 10000, then print how many multiplications it took.",
+     "hint_ar": "while f < 10000: multiply f by i and increment i. After the loop i is one ahead of the multiplication count, so print i - 1.",
+     "code": "f = 1\ni = 1\nwhile f < 10000:\n    f = f * i\n    i = i + 1\nprint(\"Passes\", i - 1)\nprint(\"f\", f)",
+     "inputs": [],
+     "run": "Passes 8\nf 40320"
+    },
+    {
+     "n": 3,
+     "en": "Read N and compute N! using while instead of for.",
+     "hint_ar": "The factorial from the previous lecture with while: f = 1, i = 1, loop while i <= N.",
+     "code": "N = int(input(\"Enter a number: \"))\nf = 1\ni = 1\nwhile i <= N:\n    f = f * i\n    i = i + 1\nprint(f)",
+     "inputs": [
+      "5"
+     ],
+     "run": "Enter a number: 5\n120"
+    },
+    {
+     "n": 4,
+     "en": "Repeat the max-of-two program until the user answers n to \"do you want to continue?\".",
+     "hint_ar": "F = 'y' before the loop and the question at the end of it; put the question first and it never runs before the first pass.",
+     "code": "F = \"y\"\nwhile F == \"y\":\n    X = int(input(\"Enter num1: \"))\n    Y = int(input(\"Enter num2: \"))\n    if X > Y:\n        print(X)\n    else:\n        print(Y)\n    F = input(\"do you want to continue (y/n)? \")",
+     "inputs": [
+      "5",
+      "3",
+      "y",
+      "8",
+      "9",
+      "n"
+     ],
+     "run": "Enter num1: 5\nEnter num2: 3\n5\ndo you want to continue (y/n)? y\nEnter num1: 8\nEnter num2: 9\n9\ndo you want to continue (y/n)? n"
+    },
+    {
+     "n": 5,
+     "en": "Print four rows of four stars, each row ending with its row number.",
+     "hint_ar": "An outer loop for rows and an inner for stars: print('*', end='') stays on the line, and print(i) after the inner loop ends it with the number.",
+     "code": "for i in range(1, 5):\n    for j in range(1, 5):\n        print(\"*\", end=\"\")\n    print(i)",
+     "inputs": [],
+     "run": "****1\n****2\n****3\n****4"
+    },
+    {
+     "n": 6,
+     "en": "Read N and find its integer square root by searching with a loop; stop as soon as you find it.",
+     "hint_ar": "Loop from 1 to N, print when i**2 == N and break: without break the loop keeps going to N even after finding the root.",
+     "code": "N = int(input(\"Enter number to find its square root: \"))\nfor i in range(1, N):\n    if i**2 == N:\n        print(\"Square root of\", N, \"is\", i)\n        break",
+     "inputs": [
+      "49"
+     ],
+     "run": "Enter number to find its square root: 49\nSquare root of 49 is 7"
+    },
+    {
+     "n": 7,
+     "en": "Read a list of numbers and print how many of them are duplicated.",
+     "hint_ar": "Convert the list to integers first, then two loops: outer over each item, inner from i+1. On a match increment and break.",
+     "code": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nc = 0\nfor i in range(len(X)):\n    for j in range(i + 1, len(X)):\n        if X[i] == X[j]:\n            c = c + 1\n            break\nif c > 0:\n    print(c)\nelse:\n    print(\"No duplicates\")",
+     "inputs": [
+      "1 2 4 1 2"
+     ],
+     "run": "Enter an array: 1 2 4 1 2\n2"
+    },
+    {
+     "n": 8,
+     "en": "Read a list of numbers and print it with the duplicates removed, keeping the original order.",
+     "hint_ar": "An empty list Y, then loop the values: append only when the value is not already in Y. not in does the deduplication and the order keeps itself.",
+     "code": "X = input(\"Enter an array: \").split()\nfor i in range(len(X)):\n    X[i] = int(X[i])\nY = []\nfor a in X:\n    if a not in Y:\n        Y.append(a)\nprint(Y)",
+     "inputs": [
+      "1 2 4 1 2"
+     ],
+     "run": "Enter an array: 1 2 4 1 2\n[1, 2, 4]"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "id": "07",
+ "n": 7,
+ "title_ar": "Algorithms I",
+ "title_en": "",
+ "subtitle_ar": "Multiplication tables and shapes with nested loops, sorting by comparing and swapping, and five solved problems with their input and output.",
+ "pdf": "assets/pdf/lectures/L07.pdf",
+ "stats": {
+  "slides": 15,
+  "parts": 4,
+  "terms": 3,
+  "minutes": 36
+ },
+ "outcomes": [
+  "Print a full and a modified multiplication table with two nested loops, controlling the columns with %-8d and end=''.",
+  "Predict any star shape from the inner loop's pass count, and build it yourself.",
+  "Sort a list of numbers ascending by comparing each item with the ones after it and swapping, and see why the swap needs a temporary variable.",
+  "Solve a problem from its input and output spec: select items that meet a condition, sum them, and average them.",
+  "Validate user input inside a loop until it is valid, as in rejecting a negative number of scoops.",
+  "Work through a mixed string and pull out the longest run of digits in a single loop."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "Tables and shapes",
+   "title_en": "",
+   "range": "1–5",
+   "summary_en": "This part uses nested loops for something visible. The outer loop is the rows, the inner the columns, printing stays on one line with end='' until the row ends, and print('') starts the next row. One slide produces a full 5×5 table, the next changes the inner start to i so the table becomes a triangle, and the last flips the idea: the inner loop runs i+1 times and the stars form a triangle. Once you can connect the inner pass count to the shape, you can draw anything.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 07: Algorithms",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The seventh lecture: algorithms. The first part builds tables and shapes with loops, then sorting, then five complete problems.",
+       "why": "Because the nested loop from the last lecture becomes a tool for real problems here, not just an example.",
+       "example": "A 5×5 multiplication table, a star triangle and a sorted list are all two loops.",
+       "trap": "Every shape here is controlled by the inner loop's pass count: change the number and the shape changes."
+      },
+      {
+       "type": "term",
+       "t": "Algorithm",
+       "d": "An ordered set of unambiguous steps that reaches a solution: this lecture turns such steps into complete programs."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: the multiplication table, sorting, and practice problems.",
+       "why": "Because it moves from the visible shape to the logical idea to a full problem.",
+       "example": "The five problems at the end matter most, and each one has its input and output written out.",
+       "trap": "Sorting is the hardest logical step because it changes the list while working on it."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "Displaying the Multiplication Table",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Two loops from 1 to 5: outer for rows, inner for columns. print('%-8d' % (i*j), end='') prints the product in an eight-character field without a newline, and print('') after the inner loop starts the next row.",
+       "why": "Because this is the clearest example of nested loops building a grid: row by column.",
+       "example": "The third row is 3, 6, 9, 12, 15: each cell is 3 times the column number.",
+       "trap": "Without end='' every number takes its own line, and without %-8d the columns do not line up."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(1, 6):",
+        "    for j in range(1, 6):",
+        "        print('%-8d' % (i * j), end='')",
+        "    print('')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "Displaying a Modified Multiplication Table",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same program with one change: the inner loop is range(i, 6), starting at i. The first row has five numbers, the second four, the third three, down to one.",
+       "why": "To see that the inner start decides the triangle: no new lines, only a different start.",
+       "example": "The second row is 4, 6, 8, 10 because i = 2 and j starts at 2.",
+       "trap": "Starting at i+1 instead of i removes the diagonal and leaves a triangle without its edge."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(1, 6):",
+        "    for j in range(i, 6):",
+        "        print('%-8d' % (i * j), end='')",
+        "    print('')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "What is the output of this program?",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Read N; the outer loop runs N times and the inner range(i+1) runs 1, 2, 3... stars per row, with print('') ending each row.",
+       "why": "Because it shows the direct relation: the row number is the number of stars in that row.",
+       "example": "N = 5 prints five rows: one star, two, three, four, five.",
+       "trap": "The inner loop is range(i+1), not range(i): with i = 0 the first row needs one star, and range(0) would print none."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter a number: '))",
+        "for i in range(N):",
+        "    for j in range(i + 1):",
+        "        print('*', end='')",
+        "    print('')"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "Sorting",
+   "title_en": "",
+   "range": "6–7",
+   "summary_en": "Sorting is the first real algorithm in the course. The idea: compare each item with every item after it, and swap when the later one is smaller. When the loops finish, every item sits in its place. The part the slide highlights is the swap: exchanging two values needs a temporary variable, or the first value is lost. The code also converts the input to numbers with a list comprehension in one line.",
+   "slides": [
+    {
+     "n": 6,
+     "title_ar": "Sorting",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Given N numbers, sort them ascending: for each i, and each j after i, swap when A[i] > A[j]. The smallest value bubbles to the front and so on.",
+       "why": "Because it is the simplest sort you can write without a library: every sort you meet later builds on the same idea.",
+       "example": "5 4 2 1 6: the first pass compares 5 with everything after it and brings 1 to the front.",
+       "trap": "The test A[i] > A[j] sorts ascending; flip it to < for descending."
+      },
+      {
+       "type": "term",
+       "t": "swap",
+       "d": "Exchanging two values: it needs a temporary variable t, because the first assignment overwrites the original."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "Array Sorting",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The input becomes numbers in one line with a list comprehension, then two loops, and the swap uses three assignments through t: t = X[i], X[i] = X[j], X[j] = t.",
+       "why": "To see the swap plainly: without t, X[i] = X[j] destroys X[i] before it can be stored in X[j].",
+       "example": "5 4 2 1 6 gives [1, 2, 4, 5, 6], exactly the lecture's output.",
+       "trap": "Writing X[i] = X[j] then X[j] = X[i] without t leaves both equal: the list ends up with duplicates."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = input('Enter an array: ').split()",
+        "X = [int(X[i]) for i in range(len(X))]",
+        "for i in range(len(X)):",
+        "    for j in range(i + 1, len(X)):",
+        "        if X[i] > X[j]:",
+        "            t = X[i]",
+        "            X[i] = X[j]",
+        "            X[j] = t",
+        "print(X)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "list comprehension",
+       "d": "Building a list in one line: the expression converts every item and returns a new list."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Solved problems 1",
+   "title_en": "",
+   "range": "8–11",
+   "summary_en": "The problems here have the exam shape: an input and output spec, and you write the program. First: the numbers from 1 to N divisible by 3 or 5, plus their sum. Second: ice-cream scoops for N children, rejecting negatives and asking again, and finding who ate the most. Third: a ticket discount with several rules (20% above 160, 5% below 100, 10% otherwise). All three reuse earlier lectures: loops, conditions, input validation and multi-way rules.",
+   "slides": [
+    {
+     "n": 8,
+     "title_ar": "Practice Problems",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "This slide is a marker: five problems follow, each with a description and a sample input and output, and your job is the program.",
+       "why": "Because this is the exam format: practising the spec matters more than memorising code.",
+       "example": "Treat the sample as a test: your program must produce exactly that output, formatting included.",
+       "trap": "The key step is writing the input, the output and the relationship before the code, as in lecture 1."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Problem 1",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Read N and print the numbers from 1 to N divisible by 3 or 5, plus their sum. For N = 10: 3, 5, 6, 9, 10 with sum 33.",
+       "why": "Because it combines a range loop, a compound condition with or, and a list built with append.",
+       "example": "The test is i % 3 == 0 or i % 5 == 0: a zero remainder means divisible, and or accepts either.",
+       "trap": "With and instead of or you only get common multiples (15, 30...), and the list is empty for N = 10."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "N = int(input('Enter number: '))",
+        "arr = []",
+        "for i in range(1, N + 1):",
+        "    if i % 3 == 0 or i % 5 == 0:",
+        "        arr.append(i)",
+        "total = 0",
+        "for x in arr:",
+        "    total = total + x",
+        "print('The array that has multiples of 3 or 5  =', arr)",
+        "print('The sum of the multiples of 3 or 5 =', total)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "Problem 2",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "N children each enter a scoop count; a negative number is rejected and re-asked. At the end: the total and the child who ate the most.",
+       "why": "Because it is the first problem with validation inside a loop plus tracking the largest value and where it happened.",
+       "example": "Inputs 1, -2, 4, 5, 3: the -2 is rejected, the total is 13, and the third child ate the most with 5.",
+       "trap": "Record the child's number at the same moment as the maximum, or you get the value without the child."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "n = int(input('Enter the number of children: '))",
+        "total = 0",
+        "most = 0",
+        "for i in range(1, n + 1):",
+        "    s = int(input('Enter number of scoops/ child: '))",
+        "    while s < 0:",
+        "        s = int(input('Error! Enter Positive Number: '))",
+        "    total = total + s",
+        "    if s > most:",
+        "        most = s",
+        "        child = i",
+        "print('Number of ice cream scoops all children ate:', total)",
+        "print('Child ate more ice scoops:', child)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title_ar": "Problem 3",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The ticket price gets a discount by rule: 20% above 160, 5% below 100, 10% otherwise, and the program runs three times.",
+       "why": "Because it combines elif with a repetition loop, and the order of the rules matters: each covers a different range.",
+       "example": "150 gives 135.00 (10%), 170 gives 136.00 (20%), and 50 gives 47.50 (5%).",
+       "trap": "The slide's sample shows 159.00 for a 210 price, which does not follow the stated rule (20% off 210 is 168): the rule is the source of truth and the sample has a slip."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(3):",
+        "    price = float(input('Enter tickets price/station: '))",
+        "    if price > 160:",
+        "        final = price * 0.8",
+        "    elif price < 100:",
+        "        final = price * 0.95",
+        "    else:",
+        "        final = price * 0.9",
+        "    print('Discounted price = %.2f' % final)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "Solved problems 2",
+   "title_en": "",
+   "range": "12–15",
+   "summary_en": "Three bigger problems close the lecture. First: from an array, count the numbers between 50 and 90, find their maximum and average, and print a message when there are none. Second: from a mixed string, find the longest consecutive run of digits — consecutive, not just any digits. Third: the average TV price across a number of stores and which store has the lowest. All three rely on the same tools: a loop, a condition, a counter or accumulator, and a variable for the best value.",
+   "slides": [
+    {
+     "n": 12,
+     "title_ar": "Problem 4",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "This slide marks the fourth problem, whose text is on slide 14: count the numbers between 50 and 90 in an array, with their maximum and average, and a message when none fall in the range.",
+       "why": "Because the original deck's slide order is jumbled; what matters is finding the problem text and working from it.",
+       "example": "The array 2 3 55 88 65 57 99 78 has five values in range, a maximum of 88 and an average of 68.6.",
+       "trap": "The average divides by how many values fell in range, not by the array length, and dividing by zero when none did would crash the program."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "Problem 5",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "From a string of letters and digits, find the longest consecutive run of digits. For abc421mwe72811ko231 the answer is 72811.",
+       "why": "Because it needs state tracking: am I inside a run of digits, and what was the previous character.",
+       "example": "72811 is longer than 421 and 231 even though 231 comes last: length decides, not position.",
+       "trap": "You must also check the final run after the loop: skip that and a run at the end of the string is lost."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "s = input('Enter string: ')",
+        "best = ''",
+        "cur = ''",
+        "for c in s:",
+        "    if c.isdigit():",
+        "        cur = cur + c",
+        "    else:",
+        "        if len(cur) > len(best):",
+        "            best = cur",
+        "        cur = ''",
+        "if len(cur) > len(best):",
+        "    best = cur",
+        "print('Longest number is:', best)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title_ar": "Problem 4 (array in range)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A complete program: read an array, count the values between 50 and 90, print their maximum and average, and print the message when there are none.",
+       "why": "Because it is the maximum problem from lecture 4 with an extra filter and an average.",
+       "example": "The count is 5, the maximum 88, and the average 343/5 = 68.6.",
+       "trap": "The test 50 <= v <= 90 means both bounds at once; written as 50 <= v or v <= 90 every number passes."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "X = input('Enter your array of numbers: ').split()",
+        "count = 0",
+        "total = 0",
+        "mx = None",
+        "for x in X:",
+        "    v = int(x)",
+        "    if 50 <= v <= 90:",
+        "        count = count + 1",
+        "        total = total + v",
+        "        if mx is None or v > mx:",
+        "            mx = v",
+        "if count > 0:",
+        "    print('Count of numbers between 50, 90 is:', count)",
+        "    print('Max is:', mx)",
+        "    print('Avg is:', total / count)",
+        "else:",
+        "    print('there are no numbers between 50, 90 in the array')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Problem 5 (TV prices)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Read the number of stores, then the TV price in each. The output is the average and the store with the lowest price.",
+       "why": "Because it computes two things in one loop: a total for everything and a minimum with its position.",
+       "example": "2800, 2780, 2930, 2855 average to 2841.25, with the lowest price in the second store.",
+       "trap": "Starting the minimum at 0 fails for positive prices: start from the first price you read."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "n = int(input('Enter the number of stores have the required TV: '))",
+        "total = 0",
+        "least = None",
+        "store = 0",
+        "for i in range(1, n + 1):",
+        "    price = int(input('Enter the price of the TV in this store: '))",
+        "    total = total + price",
+        "    if least is None or price < least:",
+        "        least = price",
+        "        store = i",
+        "print('The average price of TV in all stores:', total / n)",
+        "print('The store have the least TV price:', store)"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 22
+ },
+ "lab": {
+  "id": "07",
+  "title_ar": "لاب ٠٧: الخوارزميات ١",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و١٠ برامج: الجدولين، الأشكال، الترتيب، وخمس مسائل المحاضرة بالدخل والناتج بتاعهم."
+ }
+}

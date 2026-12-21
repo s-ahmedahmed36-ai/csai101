@@ -1,0 +1,136 @@
+{
+ "id": "06",
+ "n": 6,
+ "lecture": "06",
+ "title_ar": "لاب ٠٦: العرض المتقدم",
+ "title_en": "Lab 06 — Advanced Output",
+ "intro_ar": "شيت اللاب السادس على التنسيق ودوال النص والملفات: تلات أكواد فيها أخطاء تتصلّح، وبعدهم تسعة برامج. البرامج بتغطي المحاضرة كلها — f-string، رموز التحويل، العرض والمحاذاة، الأسطر الخاصة، جدول، split و strip و find و count و join، والقراءة من ملف والكتابة فيه. كل برنامج بالحل والتشغيل الحقيقي.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "تلات برامج بايظة: واحد بيطبع سطور مضاعفة، وواحد بيعرض الكسور كلها لأن التنسيق ناقص، وواحد بيفتح الملف بمود الكتابة وهو عايز يقرا.",
+   "items": [
+    {
+     "n": 1,
+     "code": "file = open(\"grades.txt\", \"r\")\nfor line in file:\n    print(line)\nfile.close()",
+     "answer": "file = open(\"grades.txt\", \"r\")\nfor line in file:\n    print(line, end=\"\")\nfile.close()",
+     "errors": [
+      {
+       "bad": "print(line)",
+       "fix": "print(line, end=\"\")",
+       "why_ar": "كل سطر في الملف بينتهي بـ newline، و print بتضيف newline تانية، فبيطلع سطر فاضي بين كل سطرين. الحل end='' أو strip."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "radius = 10 / 3\narea = 3.14 * radius ** 2\nprint(f\"Radius = {radius}, Area = {area}\")",
+     "answer": "radius = 10 / 3\narea = 3.14 * radius ** 2\nprint(f\"Radius = {radius:.2f}, Area = {area:.2f}\")",
+     "errors": [
+      {
+       "bad": "{radius} و {area}",
+       "fix": "{radius:.2f} و {area:.2f}",
+       "why_ar": "من غير التنسيق القيمة بتطلع بكل كسورها: 3.3333333333333335 و 34.888888888888886. النقطتين و2 جوه الأقواس بتحددوا خانتين عشريتين."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "file = open(\"grades.txt\", \"w\")\nfor line in file:\n    print(line.strip())\nfile.close()",
+     "answer": "file = open(\"grades.txt\", \"r\")\nfor line in file:\n    print(line.strip())\nfile.close()",
+     "errors": [
+      {
+       "bad": "open(\"grades.txt\", \"w\")",
+       "fix": "open(\"grades.txt\", \"r\")",
+       "why_ar": "مود 'w' بيفتح للكتابة وبيمسح محتوى الملف أول ما يتفتح، فالحلقة مش هتلاقي حاجة تقراها والملف بيضيع. للقراءة لازم 'r'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "اكتب البرامج",
+   "title_en": "Write the programs",
+   "sub_ar": "تسعة برامج على التنسيق ودوال النص والملفات. جرّب تكتبهم الأول، وبعدين قارن تشغيلك بالتشغيل اللي تحت.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Compute the area of a circle with radius 10/3 and print both values with two decimals using an f-string.",
+     "hint_ar": "جوه الأقواس اكتب :.2f بعد اسم المتغير: {radius:.2f}. ده بيحدد خانتين عشريتين من غير ما تستخدم %.",
+     "code": "radius = 10 / 3\narea = 3.14 * radius ** 2\nprint(f'Radius = {radius:.2f}, Area = {area:.2f}')",
+     "inputs": [],
+     "run": "Radius = 3.33, Area = 34.89"
+    },
+    {
+     "n": 2,
+     "en": "Print the number 10.12345678 three ways: as %f, as %d, and as %e.",
+     "hint_ar": "%f ست كسور وبتقرّب، و %d بتقطع الكسر (10.9 بتطلع 10)، و %e صيغة علمية.",
+     "code": "print('%f' % 10.12345678)\nprint('%d' % 10.9)\nprint('%e' % 10.12345678)",
+     "inputs": [],
+     "run": "10.123457\n10\n1.012346e+01"
+    },
+    {
+     "n": 3,
+     "en": "Print the same number in four fields: two decimals, width 8, zero-padded width 8, and left aligned width 8.",
+     "hint_ar": "حط الأقواس المربعة حوالين كل طباعة عشان تشوف المسافات. الفروق كلها في الأجزاء اللي بين % و f.",
+     "code": "x = 10.12345678\nprint('[%.2f]' % x)\nprint('[%8.2f]' % x)\nprint('[%08.2f]' % x)\nprint('[%-8.2f]' % x)",
+     "inputs": [],
+     "run": "[10.12]\n[   10.12]\n[00010.12]\n[10.12   ]"
+    },
+    {
+     "n": 4,
+     "en": "Print a two-line block: a header ID and Name separated by a tab, then 123 and a quoted A\\B\\C.",
+     "hint_ar": "\\t تاب، \\n سطر جديد، \\' تنصيص جوه النص، و \\\\ مائلة واحدة. كلهم جوه نفس النص.",
+     "code": "print('ID\\tName\\n123\\t\\'A\\\\B\\\\C\\'')",
+     "inputs": [],
+     "run": "ID\tName\n123\t'A\\B\\C'"
+    },
+    {
+     "n": 5,
+     "en": "Print a table of Angle and Sin for -90 to 90 in steps of 30, aligned in two columns.",
+     "hint_ar": "عنوان بـ %-10s، وكل صف بـ %-10d و %-10.2f. وحوّل الدرجات لراديان قبل math.sin.",
+     "code": "import math\nprint('%-10s%-10s' % ('Angle', 'Sin'))\nfor d in range(-90, 91, 30):\n    r = d * math.pi / 180\n    s = math.sin(r)\n    print('%-10d%-10.2f' % (d, s))",
+     "inputs": [],
+     "run": "Angle     Sin       \n-90       -1.00     \n-60       -0.87     \n-30       -0.50     \n0         0.00      \n30        0.50      \n60        0.87      \n90        1.00      "
+    },
+    {
+     "n": 6,
+     "en": "From the string 'Zewail, Ahmed.' print the name without spaces, the position of Ahm, the count of e, and whether '12' and '12 ' are digits.",
+     "hint_ar": "split(',')[1] بتاخد الجزء التاني، و strip بتشيل المسافة. و isdigit حساسة للمسافة: '12 ' بترجع False.",
+     "code": "s = 'Zewail, Ahmed.'\npart = s.split(',')[1].strip()\nprint(part)\nprint(s.find('Ahm'))\nprint(s.count('e'))\nprint('12'.isdigit(), '12 '.isdigit())",
+     "inputs": [],
+     "run": "Ahmed.\n8\n2\nTrue False"
+    },
+    {
+     "n": 7,
+     "en": "Join the list ['I', 'love', 'programming'] once with spaces and once with dashes.",
+     "hint_ar": "الفاصل هو النص اللي قبل .join: ' '.join(l) بمسافة، و '-'.join(l) بشرطة.",
+     "code": "l = ['I', 'love', 'programming']\nprint(' '.join(l))\nprint('-'.join(l))",
+     "inputs": [],
+     "run": "I love programming\nI-love-programming"
+    },
+    {
+     "n": 8,
+     "en": "Read grades.txt, split every line on the comma, and print the average grade with two decimals.",
+     "hint_ar": "strip().split(',') لكل سطر، وخزّن العمود التاني في قائمة. الحساب يبدأ من grades[1:] لأن أول سطر عنوان، والقسمة على len(grades) - 1.",
+     "code": "file = open('grades.txt', 'r')\nIDs = []\ngrades = []\nfor line in file:\n    x = line.strip().split(',')\n    IDs.append(x[0])\n    grades.append(x[1])\ntotal = 0\nfor g in grades[1:]:\n    total += int(g)\naverage = total / (len(grades) - 1)\nprint('Grades average = %.2f' % average)\nfile.close()",
+     "inputs": [],
+     "run": "Grades average = 9.67"
+    },
+    {
+     "n": 9,
+     "en": "Write three lines to myfile.txt with writelines, close it, then open it and print the lines back.",
+     "hint_ar": "كل عنصر في القائمة لازم يكون فيه \\n، لأن writelines مش بتضيفه. وبعد الكتابة اقفل الملف قبل ما تقراه.",
+     "code": "file = open('myfile.txt', 'w')\nL = ['First line\\n', 'Second line\\n', 'Third line\\n']\nfile.writelines(L)\nfile.close()\nfile = open('myfile.txt', 'r')\nfor line in file:\n    print(line.strip())\nfile.close()",
+     "inputs": [],
+     "run": "First line\nSecond line\nThird line"
+    }
+   ]
+  }
+ ]
+}

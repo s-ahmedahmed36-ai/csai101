@@ -1,0 +1,176 @@
+{
+ "id": "07",
+ "n": 7,
+ "lecture": "07",
+ "title_ar": "لاب ٠٧: الخوارزميات ١",
+ "title_en": "Lab 07 — Algorithms I",
+ "intro_ar": "شيت اللاب السابع: تلات أكواد فيها أخطاء تتصلّح، وبعدهم عشرة برامج. البرامج هي برامج المحاضرة نفسها بترتيبها: الجدولين، مثلث النجوم، الترتيب، وخمس مسائل المحاضرة بالنموذج بتاعها — مضاعفات 3 أو 5، الآيس كريم، خصم التذاكر، المدى 50-90، أطول رقم في نص، وأسعار التلفزيون. كل برنامج بالحل والتشغيل الحقيقي، وبنفس الأرقام اللي في نموذج المحاضرة.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "تلات برامج بايظة: واحد بيطبع الجدول كعمود، وواحد بيبدّل من غير متغير مؤقت، وواحد بيبدأ أقل سعر من صفر.",
+   "items": [
+    {
+     "n": 1,
+     "code": "for i in range(1, 6):\n    for j in range(1, 6):\n        print('%-8d' % (i * j))\n    print('')",
+     "answer": "for i in range(1, 6):\n    for j in range(1, 6):\n        print('%-8d' % (i * j), end='')\n    print('')",
+     "errors": [
+      {
+       "bad": "print('%-8d' % (i * j))",
+       "fix": "print('%-8d' % (i * j), end='')",
+       "why_ar": "من غير end='' كل طباعة بتنزل سطر، فالجدول بيطلع عمود طويل بدل شبكة. end='' بتخلي الأرقام تكمل على نفس السطر."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "X = input('Enter an array: ').split()\nX = [int(X[i]) for i in range(len(X))]\nfor i in range(len(X)):\n    for j in range(i + 1, len(X)):\n        if X[i] > X[j]:\n            X[i] = X[j]\n            X[j] = X[i]\nprint(X)",
+     "answer": "X = input('Enter an array: ').split()\nX = [int(X[i]) for i in range(len(X))]\nfor i in range(len(X)):\n    for j in range(i + 1, len(X)):\n        if X[i] > X[j]:\n            t = X[i]\n            X[i] = X[j]\n            X[j] = t\nprint(X)",
+     "errors": [
+      {
+       "bad": "X[i] = X[j] ثم X[j] = X[i]",
+       "fix": "t = X[i] ثم X[i] = X[j] ثم X[j] = t",
+       "why_ar": "السطر الأول بيمسح قيمة X[i] ويحط مكانها X[j]، فالسطر التاني بيحط نفس القيمة في X[j]. النتيجة إن العنصرين بقوا نفس القيمة والقيمة الأصلية ضاعت. التبديل محتاج متغير مؤقت."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "n = int(input('Enter the number of stores have the required TV: '))\ntotal = 0\nleast = 0\nstore = 0\nfor i in range(1, n + 1):\n    price = int(input('Enter the price of the TV in this store: '))\n    total = total + price\n    if price < least:\n        least = price\n        store = i\nprint('The average price of TV in all stores:', total / n)\nprint('The store have the least TV price:', store)",
+     "answer": "n = int(input('Enter the number of stores have the required TV: '))\ntotal = 0\nleast = None\nstore = 0\nfor i in range(1, n + 1):\n    price = int(input('Enter the price of the TV in this store: '))\n    total = total + price\n    if least is None or price < least:\n        least = price\n        store = i\nprint('The average price of TV in all stores:', total / n)\nprint('The store have the least TV price:', store)",
+     "errors": [
+      {
+       "bad": "least = 0",
+       "fix": "least = None (أو أول سعر تقراه)",
+       "why_ar": "الأسعار كلها موجبة، فمفيش سعر أقل من صفر، والشرط price < least مش بيتحقق ولا مرة، فالمحل بيطلع 0 والقيمة غلط. لازم تبدأ من أول سعر."
+      },
+      {
+       "bad": "if price < least",
+       "fix": "if least is None or price < least",
+       "why_ar": "مع least = None لازم تتأكد إنها لسه فاضية الأول، وإلا المقارنة بين None ورقم بتطلع TypeError في بايثون ٣."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "اكتب البرامج",
+   "title_en": "Write the programs",
+   "sub_ar": "عشرة برامج: أشكال وجداول، الترتيب، ومسائل المحاضرة بنماذجها. جرّب تكتبهم الأول، وبعدين قارن تشغيلك بالتشغيل اللي تحت.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Print the 5×5 multiplication table with aligned columns.",
+     "hint_ar": "حلقتين من 1 لـ 5، و end='' عشان الأرقام تفضل في الصف، و print('') بعد الداخلية عشان تنزل سطر.",
+     "code": "for i in range(1, 6):\n    for j in range(1, 6):\n        print('%-8d' % (i * j), end='')\n    print('')",
+     "inputs": [],
+     "run": "1       2       3       4       5       \n2       4       6       8       10      \n3       6       9       12      15      \n4       8       12      16      20      \n5       10      15      20      25      "
+    },
+    {
+     "n": 2,
+     "en": "Print the modified table: each row starts at its own row number.",
+     "hint_ar": "نفس البرنامج، والداخلية range(i, 6) بدل range(1, 6). البداية هي اللي بتعمل المثلث.",
+     "code": "for i in range(1, 6):\n    for j in range(i, 6):\n        print('%-8d' % (i * j), end='')\n    print('')",
+     "inputs": [],
+     "run": "1       2       3       4       5       \n4       6       8       10      \n9       12      15      \n16      20      \n25      "
+    },
+    {
+     "n": 3,
+     "en": "Read N and print a star triangle with N rows.",
+     "hint_ar": "الداخلية range(i+1) بتطبع نجمة لكل عمود في الصف، و print('') في آخر كل صف.",
+     "code": "N = int(input('Enter a number: '))\nfor i in range(N):\n    for j in range(i + 1):\n        print('*', end='')\n    print('')",
+     "inputs": [
+      "5"
+     ],
+     "run": "Enter a number: 5\n*\n**\n***\n****\n*****"
+    },
+    {
+     "n": 4,
+     "en": "Read an array and sort it ascending by comparing and swapping.",
+     "hint_ar": "حوّل الدخل لأرقام، وبعدها حلقتين، والتبديل بمتغير مؤقت t. الشرط X[i] > X[j] للتصاعدي.",
+     "code": "X = input('Enter an array: ').split()\nX = [int(X[i]) for i in range(len(X))]\nfor i in range(len(X)):\n    for j in range(i + 1, len(X)):\n        if X[i] > X[j]:\n            t = X[i]\n            X[i] = X[j]\n            X[j] = t\nprint(X)",
+     "inputs": [
+      "5 4 2 1 6"
+     ],
+     "run": "Enter an array: 5 4 2 1 6\n[1, 2, 4, 5, 6]"
+    },
+    {
+     "n": 5,
+     "en": "Read N and print the numbers from 1 to N divisible by 3 or 5, with their sum.",
+     "hint_ar": "الشرط i % 3 == 0 or i % 5 == 0. خزّن الأرقام في قائمة بـ append، وبعدين اجمعها في حلقة تانية.",
+     "code": "N = int(input('Enter number: '))\narr = []\nfor i in range(1, N + 1):\n    if i % 3 == 0 or i % 5 == 0:\n        arr.append(i)\ntotal = 0\nfor x in arr:\n    total = total + x\nprint('The array that has multiples of 3 or 5  =', arr)\nprint('The sum of the multiples of 3 or 5 =', total)",
+     "inputs": [
+      "10"
+     ],
+     "run": "Enter number: 10\nThe array that has multiples of 3 or 5  = [3, 5, 6, 9, 10]\nThe sum of the multiples of 3 or 5 = 33"
+    },
+    {
+     "n": 6,
+     "en": "N children enter their ice-cream scoops; reject negatives and print the total and who ate the most.",
+     "hint_ar": "while s < 0 بيعيد السؤال لحد ما الرقم يبقى موجب. وسجّل رقم الطفل مع أكبر قيمة في نفس الشرط.",
+     "code": "n = int(input('Enter the number of children: '))\ntotal = 0\nmost = 0\nfor i in range(1, n + 1):\n    s = int(input('Enter number of scoops/ child: '))\n    while s < 0:\n        s = int(input('Error! Enter Positive Number: '))\n    total = total + s\n    if s > most:\n        most = s\n        child = i\nprint('Number of ice cream scoops all children ate:', total)\nprint('Child ate more ice scoops:', child)",
+     "inputs": [
+      "4",
+      "1",
+      "-2",
+      "4",
+      "5",
+      "3"
+     ],
+     "run": "Enter the number of children: 4\nEnter number of scoops/ child: 1\nEnter number of scoops/ child: -2\nError! Enter Positive Number: 4\nEnter number of scoops/ child: 5\nEnter number of scoops/ child: 3\nNumber of ice cream scoops all children ate: 13\nChild ate more ice scoops: 3"
+    },
+    {
+     "n": 7,
+     "en": "Read a ticket price three times and print the discounted price: 20% above 160, 5% below 100, 10% otherwise.",
+     "hint_ar": "elif بالترتيب: الأول price > 160، وبعده price < 100، و else للباقي. وطباعة بخانتين عشريتين.",
+     "code": "for i in range(3):\n    price = float(input('Enter tickets price/station: '))\n    if price > 160:\n        final = price * 0.8\n    elif price < 100:\n        final = price * 0.95\n    else:\n        final = price * 0.9\n    print('Discounted price = %.2f' % final)",
+     "inputs": [
+      "150",
+      "170",
+      "50"
+     ],
+     "run": "Enter tickets price/station: 150\nDiscounted price = 135.00\nEnter tickets price/station: 170\nDiscounted price = 136.00\nEnter tickets price/station: 50\nDiscounted price = 47.50"
+    },
+    {
+     "n": 8,
+     "en": "Read an array, count the values between 50 and 90, and print their max and average, or a message when there are none.",
+     "hint_ar": "الشرط 50 <= v <= 90، وعدّاد ومجموع وأكبر قيمة. والقسمة على العدّاد مش على طول المصفوفة.",
+     "code": "X = input('Enter your array of numbers: ').split()\ncount = 0\ntotal = 0\nmx = None\nfor x in X:\n    v = int(x)\n    if 50 <= v <= 90:\n        count = count + 1\n        total = total + v\n        if mx is None or v > mx:\n            mx = v\nif count > 0:\n    print('Count of numbers between 50, 90 is:', count)\n    print('Max is:', mx)\n    print('Avg is:', total / count)\nelse:\n    print('there are no numbers between 50, 90 in the array')",
+     "inputs": [
+      "2 3 55 88 65 57 99 78"
+     ],
+     "run": "Enter your array of numbers: 2 3 55 88 65 57 99 78\nCount of numbers between 50, 90 is: 5\nMax is: 88\nAvg is: 68.6"
+    },
+    {
+     "n": 9,
+     "en": "From a string of letters and digits, find the longest consecutive number.",
+     "hint_ar": "اجمع الأرقام في cur، ولما تلاقي حرف مش رقم قارن الطول بـ best وصفّر cur. وافحص بعد الحلقة كمان.",
+     "code": "s = input('Enter string: ')\nbest = ''\ncur = ''\nfor c in s:\n    if c.isdigit():\n        cur = cur + c\n    else:\n        if len(cur) > len(best):\n            best = cur\n        cur = ''\nif len(cur) > len(best):\n    best = cur\nprint('Longest number is:', best)",
+     "inputs": [
+      "abc421mwe72811ko231"
+     ],
+     "run": "Enter string: abc421mwe72811ko231\nLongest number is: 72811"
+    },
+    {
+     "n": 10,
+     "en": "Read the number of stores and the price in each, then print the average price and the store with the lowest.",
+     "hint_ar": "accumulator للمجموع، وأقل سعر مع رقمه في نفس الشرط. ابدأ أقل سعر من أول سعر تقراه.",
+     "code": "n = int(input('Enter the number of stores have the required TV: '))\ntotal = 0\nleast = None\nstore = 0\nfor i in range(1, n + 1):\n    price = int(input('Enter the price of the TV in this store: '))\n    total = total + price\n    if least is None or price < least:\n        least = price\n        store = i\nprint('The average price of TV in all stores:', total / n)\nprint('The store have the least TV price:', store)",
+     "inputs": [
+      "4",
+      "2800",
+      "2780",
+      "2930",
+      "2855"
+     ],
+     "run": "Enter the number of stores have the required TV: 4\nEnter the price of the TV in this store: 2800\nEnter the price of the TV in this store: 2780\nEnter the price of the TV in this store: 2930\nEnter the price of the TV in this store: 2855\nThe average price of TV in all stores: 2841.25\nThe store have the least TV price: 2"
+    }
+   ]
+  }
+ ]
+}
