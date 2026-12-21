@@ -89,9 +89,9 @@ function renderLab(data, dataEn) {
   const enSec = (id) => (dataEn && dataEn.sections || []).find((s) => s.id === id) || null;
   const counts = data.sections.map((s) => s.items.length);
   const meta = [
-    `${t("lab_meta_fix")}: ${num(counts[0])}`,
-    `${t("lab_meta_prog")}: ${num(counts[1] || 0)}`,
-    t("lab_meta_tested"),
+    `<bdi>${t("lab_meta_fix")}: ${num(counts[0])}</bdi>`,
+    `<bdi>${t("lab_meta_prog")}: ${num(counts[1] || 0)}</bdi>`,
+    `<bdi>${t("lab_meta_tested")}</bdi>`,
   ].join(" · ");
 
   const sections = data.sections.map((s, i) => {

@@ -65,10 +65,10 @@ function topBar(st, total, score) {
   return `
   <div class="prac-top">
     <div class="prac-top-in">
-      <div class="prac-count">${t("prac_question")} <b>${num(Math.min(done + 1, total))}</b> ${t("prac_of")} ${num(total)}</div>
+      <div class="prac-count"><bdi>${t("prac_question")} <b>${num(Math.min(done + 1, total))}</b> ${t("prac_of")} ${num(total)}</bdi></div>
       <div class="prac-score">
-        <span class="ok">${t("prac_right")} ${num(score.right)}</span>
-        <span class="bad">${t("prac_wrong")} ${num(score.wrong)}</span>
+        <span class="ok"><bdi>${t("prac_right")} ${num(score.right)}</bdi></span>
+        <span class="bad"><bdi>${t("prac_wrong")} ${num(score.wrong)}</bdi></span>
       </div>
     </div>
     <div class="prac-bar"><i style="width:${pct}%"></i></div>

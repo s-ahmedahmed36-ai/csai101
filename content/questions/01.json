@@ -1794,7 +1794,7 @@
    "answer": 3,
    "why": "XCube = XSquare * X محتاج XSquare موجود. الاعتماديات هي اللي بتحدد الترتيب (شريحة 7).",
    "why_en": "XCube = XSquare * X needs XSquare to already exist. Swapping the steps means using a value before it is computed, which is why dependencies fix the order.",
-   "src": "XCube = XSquare * X needs XSquare to exist. Dependencies determine the order ()."
+   "src": "XCube = XSquare * X needs XSquare to exist. Dependencies determine the order (slide 16)."
   },
   {
    "id": "q079",
@@ -2920,7 +2920,7 @@
    ],
    "answer": 0,
    "why": "الناتج 'Area=4.2' — والـ str هي اللي خلت الجمع ممكن.",
-   "why_en": "The str() call turns the number into text, so + can join the two texts and the result is 'Area=4.2'.",
+   "why_en": "The str(slide 25) call turns the number into text, so + can join the two texts and the result is 'Area=4.2'.",
    "src": "the result is 'Area=4.2' — str is what made the addition possible."
   },
   {
@@ -3081,7 +3081,7 @@
    ],
    "answer": 1,
    "why": "int('5') = 5 — الـ int بتحوّل النص اللي رجع من الـ input.",
-   "why_en": "The int() around it converts the string that input returns into an integer, so the value can be used in arithmetic.",
+   "why_en": "The int(slide 27) around it converts the string that input returns into an integer, so the value can be used in arithmetic.",
    "src": "int('5') = 5 — int converts the string that input returned."
   },
   {
@@ -3104,7 +3104,7 @@
    ],
    "answer": 0,
    "why": "الـ int حوّلت النص، فـ h بقت عدد صحيح 5.",
-   "why_en": "Because int() converted the text, h now holds the whole number 5, so its type is int.",
+   "why_en": "Because int(slide 27) converted the text, h now holds the whole number 5, so its type is int.",
    "src": "int converted the string, so h now holds the integer 5."
   },
   {
@@ -3127,7 +3127,7 @@
    ],
    "answer": 0,
    "why": "زي بالظبط: تخزين في مكان اسمه R وتحويل بـ int. الاختيار التاني بيخزن نص.",
-   "why_en": "It stores the value in R and converts with int() so R is a number. Storing the raw input would leave R as text.",
+   "why_en": "It stores the value in R and converts with int(slide 27) so R is a number. Storing the raw input would leave R as text.",
    "src": "Exactly pattern: store in R and convert with int. The second choice stores a string."
   },
   {
@@ -3150,7 +3150,7 @@
    ],
    "answer": 1,
    "why": "نفس بس بـ float بدل int، عشان تقبل الكسر العشري.",
-   "why_en": "float() accepts a decimal, so 2.5 works. int() would reject it with a ValueError.",
+   "why_en": "float(slide 27) accepts a decimal, so 2.5 works. int(slide 27) would reject it with a ValueError.",
    "src": "The pattern with float instead of int, so a decimal fraction is accepted."
   },
   {
@@ -3197,7 +3197,7 @@
    "answer": 3,
    "why": "print() هي دالة العرض: بتطبع اللي جواها على الشاشة.",
    "why_en": "print displays values on the screen.",
-   "src": "Slide 28: print() displays to the screen."
+   "src": "Slide 28: print(slide 28) displays to the screen."
   },
   {
    "id": "q140",
@@ -3288,7 +3288,7 @@
    ],
    "answer": 3,
    "why": "«No type conversion needed» مع الفاصلة.",
-   "why_en": "With a comma, print handles the conversion itself, so no str() call is needed.",
+   "why_en": "With a comma, print handles the conversion itself, so no str(slide 29) call is needed.",
    "src": "\"No type conversion needed\" with the comma."
   },
   {
@@ -3863,8 +3863,8 @@
    ],
    "answer": 2,
    "why": "بالنص، * معناها تكرار: '5'*'' مش حساب. عشان كده بتستخدم int().",
-   "why_en": "Without int(), h and w stay strings, and multiplying strings repeats them instead of multiplying numbers.",
-   "src": "With strings, * means repetition, not arithmetic. That is why the slide uses int()."
+   "why_en": "Without int(slide 33), h and w stay strings, and multiplying strings repeats them instead of multiplying numbers.",
+   "src": "With strings, * means repetition, not arithmetic. That is why the slide uses int(slide 33)."
   },
   {
    "id": "q169",
@@ -3886,7 +3886,7 @@
    ],
    "answer": 0,
    "why": "من غير التحويل القيم بتفضل نصوص، والضرب هيبقى تكرار نص.",
-   "why_en": "int() turns what the user typed into numbers, so h * w multiplies. Without it the values stay text and the multiplication repeats text.",
+   "why_en": "int(slide 33) turns what the user typed into numbers, so h * w multiplies. Without it the values stay text and the multiplication repeats text.",
    "src": "Without the conversion the values stay strings, and * would repeat text."
   },
   {
@@ -4185,7 +4185,7 @@
    ],
    "answer": 0,
    "why": "الـ int بتحوّل الإدخال لعدد صحيح، فالكسر العشري مش مقبول. ده قيد نفسها.",
-   "why_en": "int() makes the radius a whole number, so a decimal input like 5.5 is rejected. That is a limit the slide imposes, not something the problem requires.",
+   "why_en": "int(slide 35) makes the radius a whole number, so a decimal input like 5.5 is rejected. That is a limit the slide imposes, not something the problem requires.",
    "src": "int converts the input to a whole number, so a decimal is not accepted. That is a limit of the slide's own program."
   },
   {

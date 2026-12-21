@@ -841,3 +841,7 @@ a { color: inherit; text-decoration: none; }
   .prac-q-en, .wrong-q.en, .fb-why.en, .lab-hint.en { font-size: 13.4px; }
   .opt-en { font-size: 12.2px; }
 }
+
+/* numbers and short labels stay in their own direction */
+bdi { unicode-bidi: isolate; }
+.prac-count bdi, .prac-score bdi, .lec-meta span { white-space: nowrap; }
