@@ -56,16 +56,37 @@ function lectureCard(lec) {
   return el;
 }
 
+function introStrip(lec) {
+  const el = document.createElement("a");
+  el.className = "intro-strip";
+  el.href = "lecture.html?id=" + lec.id;
+  el.innerHTML = `
+    <div class="intro-strip-main">
+      <span class="intro-kicker">ابدأ من هنا</span>
+      <h3>${lec.title_ar}</h3>
+      <div class="en">${lec.title_en || ""}</div>
+      <p>${lec.summary_ar || ""}</p>
+    </div>
+    <span class="intro-strip-go">افتح المقدمة <span aria-hidden="true">←</span></span>`;
+  return el;
+}
+
 async function renderHub() {
   const course = await loadJSON("content/course.json");
   const grid = document.getElementById("lectureGrid");
+  const strip = document.getElementById("introStrip");
+  const intro = course.lectures.find((l) => l.kind === "intro");
+  const numbered = course.lectures.filter((l) => l.kind !== "intro");
+  if (strip) {
+    strip.innerHTML = "";
+    if (intro) strip.appendChild(introStrip(intro));
+  }
   if (grid) {
     grid.innerHTML = "";
-    course.lectures.forEach((lec) => grid.appendChild(lectureCard(lec)));
+    numbered.forEach((lec) => grid.appendChild(lectureCard(lec)));
   }
 
   const published = course.lectures.filter((l) => l.status === "published");
-  const numbered = course.lectures.filter((l) => l.kind !== "intro");
   let slides = 0, terms = 0;
   for (const lec of published) {
     if (!lec.file) continue;
