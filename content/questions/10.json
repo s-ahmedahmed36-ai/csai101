@@ -1,9 +1,9 @@
 {
  "lecture": "10",
- "count": 463,
+ "count": 500,
  "questions": [
   {
-   "id": "L11-001",
+   "id": "q100001",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `a[1]`؟",
@@ -26,7 +26,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-002",
+   "id": "q100002",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `a[1][0:2]`؟",
@@ -49,7 +49,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-003",
+   "id": "q100003",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `a[2][1]`؟",
@@ -72,7 +72,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-004",
+   "id": "q100004",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `a[0][0]`؟",
@@ -95,7 +95,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-005",
+   "id": "q100005",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `a[-1]`؟",
@@ -118,7 +118,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-006",
+   "id": "q100006",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `a[1][-1]`؟",
@@ -141,7 +141,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-007",
+   "id": "q100007",
    "slide": 7,
    "type": "trace",
    "q": "بعد الكود ده، قيمة a؟\n`a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\ndel a[0]`",
@@ -164,7 +164,7 @@
    "src": "Slide 5/7: edit and delete."
   },
   {
-   "id": "L11-008",
+   "id": "q100008",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `len(a)`؟",
@@ -187,7 +187,7 @@
    "src": "Slide 6: walking with indices."
   },
   {
-   "id": "L11-009",
+   "id": "q100009",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. ناتج `len(a[0])`؟",
@@ -210,7 +210,7 @@
    "src": "Slide 6: walking with indices."
   },
   {
-   "id": "L11-010",
+   "id": "q100010",
    "slide": 12,
    "type": "trace",
    "q": "ID_grades = {20201234: 9, 20204321: 8.5}. ناتج `ID_grades[20201234]`؟",
@@ -233,7 +233,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-011",
+   "id": "q100011",
    "slide": 12,
    "type": "trace",
    "q": "ID_grades = {20201234: 9, 20204321: 8.5}. ناتج `len(ID_grades)`؟",
@@ -256,7 +256,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-012",
+   "id": "q100012",
    "slide": 14,
    "type": "trace",
    "q": "ID_grades = {20201234: 9, 20204321: 8.5}. ناتج `list(ID_grades.keys())`؟",
@@ -279,7 +279,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-013",
+   "id": "q100013",
    "slide": 14,
    "type": "trace",
    "q": "ID_grades = {20201234: 9, 20204321: 8.5}. ناتج `list(ID_grades.values())`؟",
@@ -302,7 +302,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-014",
+   "id": "q100014",
    "slide": 14,
    "type": "trace",
    "q": "ID_grades = {20201234: 9, 20204321: 8.5}. ناتج `list(ID_grades.items())`؟",
@@ -325,7 +325,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-015",
+   "id": "q100015",
    "slide": 12,
    "type": "trace",
    "q": "بعد الكود ده، ناتج `ID_grades[20201234]`؟\n`ID_grades = {20201234: 9, 20204321: 8.5}\nID_grades[20201234] = 10`",
@@ -348,7 +348,7 @@
    "src": "Slide 12: update and delete."
   },
   {
-   "id": "L11-016",
+   "id": "q100016",
    "slide": 12,
    "type": "trace",
    "q": "بعد الكود ده، ناتج `list(ID_grades.keys())`؟\n`ID_grades = {20201234: 9, 20204321: 8.5}\ndel ID_grades[20204321]`",
@@ -371,7 +371,7 @@
    "src": "Slide 12: update and delete."
   },
   {
-   "id": "L11-017",
+   "id": "q100017",
    "slide": 12,
    "type": "trace",
    "q": "بعد الكود ده، ناتج `len(ID_grades)`؟\n`ID_grades = {20201234: 9, 20204321: 8.5}\ndel ID_grades[20204321]`",
@@ -394,7 +394,7 @@
    "src": "Slide 12: update and delete."
   },
   {
-   "id": "L11-018",
+   "id": "q100018",
    "slide": 23,
    "type": "trace",
    "q": "shapes = ('circle', 'square', 'triangle')\nnew_shapes = shapes + ('pentagon', 'rectangle'). ناتج `new_shapes[0]`؟",
@@ -417,7 +417,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-019",
+   "id": "q100019",
    "slide": 23,
    "type": "trace",
    "q": "shapes = ('circle', 'square', 'triangle')\nnew_shapes = shapes + ('pentagon', 'rectangle'). ناتج `new_shapes[-1]`؟",
@@ -440,7 +440,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-020",
+   "id": "q100020",
    "slide": 23,
    "type": "trace",
    "q": "shapes = ('circle', 'square', 'triangle')\nnew_shapes = shapes + ('pentagon', 'rectangle'). ناتج `new_shapes[1:3]`؟",
@@ -463,7 +463,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-021",
+   "id": "q100021",
    "slide": 23,
    "type": "trace",
    "q": "shapes = ('circle', 'square', 'triangle')\nnew_shapes = shapes + ('pentagon', 'rectangle'). ناتج `len(new_shapes)`؟",
@@ -486,7 +486,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-022",
+   "id": "q100022",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4, 5}. ناتج `s1.union(s2)`؟",
@@ -509,7 +509,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-023",
+   "id": "q100023",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4, 5}. ناتج `s1.intersection(s2)`؟",
@@ -532,7 +532,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-024",
+   "id": "q100024",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4, 5}. ناتج `s1.difference(s2)`؟",
@@ -555,7 +555,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-025",
+   "id": "q100025",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4, 5}. ناتج `set([1, 2, 1, 3, 2])`؟",
@@ -578,7 +578,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-026",
+   "id": "q100026",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4, 5}. ناتج `set('awarw')`؟",
@@ -601,7 +601,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-027",
+   "id": "q100027",
    "slide": 25,
    "type": "trace",
    "q": "def safe_int(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\nsafe_int('42') بترجع إيه؟",
@@ -624,7 +624,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-028",
+   "id": "q100028",
    "slide": 25,
    "type": "trace",
    "q": "def safe_int(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\nsafe_int('7') بترجع إيه؟",
@@ -647,7 +647,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-029",
+   "id": "q100029",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `len(a)`؟",
@@ -670,7 +670,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-030",
+   "id": "q100030",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `len(a[0])`؟",
@@ -693,7 +693,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-031",
+   "id": "q100031",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `sum(a[0])`؟",
@@ -716,7 +716,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-032",
+   "id": "q100032",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `a[0]`؟",
@@ -739,7 +739,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-033",
+   "id": "q100033",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `a[-1]`؟",
@@ -762,7 +762,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-034",
+   "id": "q100034",
    "slide": 6,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `len(a)`؟",
@@ -785,7 +785,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-035",
+   "id": "q100035",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `len(a[0])`؟",
@@ -808,7 +808,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-036",
+   "id": "q100036",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `sum(a[0])`؟",
@@ -831,7 +831,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-037",
+   "id": "q100037",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `a[0]`؟",
@@ -854,7 +854,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-038",
+   "id": "q100038",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `a[-1]`؟",
@@ -877,7 +877,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-039",
+   "id": "q100039",
    "slide": 6,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `len(a)`؟",
@@ -900,7 +900,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-040",
+   "id": "q100040",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `len(a[0])`؟",
@@ -923,7 +923,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-041",
+   "id": "q100041",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `sum(a[0])`؟",
@@ -946,7 +946,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-042",
+   "id": "q100042",
    "slide": 6,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `len(a)`؟",
@@ -969,7 +969,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-043",
+   "id": "q100043",
    "slide": 3,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `len(a[0])`؟",
@@ -992,7 +992,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-044",
+   "id": "q100044",
    "slide": 3,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `sum(a[0])`؟",
@@ -1015,7 +1015,7 @@
    "src": "Slide 3/6: indexing and aggregates."
   },
   {
-   "id": "L11-045",
+   "id": "q100045",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33, 5: 55}. ناتج `list(d.keys())`؟",
@@ -1038,7 +1038,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-046",
+   "id": "q100046",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33, 5: 55}. ناتج `list(d)`؟",
@@ -1061,7 +1061,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-047",
+   "id": "q100047",
    "slide": 14,
    "type": "trace",
    "q": "d = {'a': 1, 'b': 2}. ناتج `list(d.keys())`؟",
@@ -1084,7 +1084,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-048",
+   "id": "q100048",
    "slide": 14,
    "type": "trace",
    "q": "d = {'a': 1, 'b': 2}. ناتج `list(d)`؟",
@@ -1107,7 +1107,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-049",
+   "id": "q100049",
    "slide": 14,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y', 300: 'z'}. ناتج `list(d.keys())`؟",
@@ -1130,7 +1130,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-050",
+   "id": "q100050",
    "slide": 14,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y', 300: 'z'}. ناتج `list(d)`؟",
@@ -1153,7 +1153,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-051",
+   "id": "q100051",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8}. ناتج `list(d.keys())`؟",
@@ -1176,7 +1176,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-052",
+   "id": "q100052",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8}. ناتج `list(d)`؟",
@@ -1199,7 +1199,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-056",
+   "id": "q100053",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4, 5}. ناتج `len(s1.union(s2))`؟",
@@ -1222,7 +1222,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-057",
+   "id": "q100054",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2} و s2 = {2, 3}. ناتج `s1.union(s2)`؟",
@@ -1245,7 +1245,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-058",
+   "id": "q100055",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2} و s2 = {2, 3}. ناتج `s1.intersection(s2)`؟",
@@ -1268,7 +1268,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-059",
+   "id": "q100056",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2} و s2 = {2, 3}. ناتج `s1.difference(s2)`؟",
@@ -1291,7 +1291,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-060",
+   "id": "q100057",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2} و s2 = {2, 3}. ناتج `len(s1.union(s2))`؟",
@@ -1314,7 +1314,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-061",
+   "id": "q100058",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a', 'b'} و s2 = {'b', 'c'}. ناتج `s1.union(s2)`؟",
@@ -1337,7 +1337,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-062",
+   "id": "q100059",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a', 'b'} و s2 = {'b', 'c'}. ناتج `s1.intersection(s2)`؟",
@@ -1360,7 +1360,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-063",
+   "id": "q100060",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a', 'b'} و s2 = {'b', 'c'}. ناتج `s1.difference(s2)`؟",
@@ -1383,7 +1383,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-064",
+   "id": "q100061",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a', 'b'} و s2 = {'b', 'c'}. ناتج `len(s1.union(s2))`؟",
@@ -1406,7 +1406,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-065",
+   "id": "q100062",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3, 4} و s2 = {3, 4}. ناتج `s1.union(s2)`؟",
@@ -1429,7 +1429,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-066",
+   "id": "q100063",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3, 4} و s2 = {3, 4}. ناتج `s1.intersection(s2)`؟",
@@ -1452,7 +1452,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-067",
+   "id": "q100064",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3, 4} و s2 = {3, 4}. ناتج `s1.difference(s2)`؟",
@@ -1475,7 +1475,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-068",
+   "id": "q100065",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3, 4} و s2 = {3, 4}. ناتج `len(s1.union(s2))`؟",
@@ -1498,7 +1498,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-069",
+   "id": "q100066",
    "slide": 23,
    "type": "trace",
    "q": "t = ('a', 'b', 'c'). ناتج `t[0]`؟",
@@ -1521,7 +1521,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-070",
+   "id": "q100067",
    "slide": 23,
    "type": "trace",
    "q": "t = ('a', 'b', 'c'). ناتج `t[-1]`؟",
@@ -1544,7 +1544,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-071",
+   "id": "q100068",
    "slide": 23,
    "type": "trace",
    "q": "t = ('a', 'b', 'c'). ناتج `t[1:]`؟",
@@ -1567,7 +1567,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-072",
+   "id": "q100069",
    "slide": 23,
    "type": "trace",
    "q": "t = ('a', 'b', 'c'). ناتج `len(t)`؟",
@@ -1590,7 +1590,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-073",
+   "id": "q100070",
    "slide": 23,
    "type": "trace",
    "q": "t = ('x', 'y'). ناتج `t[0]`؟",
@@ -1613,7 +1613,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-074",
+   "id": "q100071",
    "slide": 23,
    "type": "trace",
    "q": "t = ('x', 'y'). ناتج `t[-1]`؟",
@@ -1636,7 +1636,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-075",
+   "id": "q100072",
    "slide": 23,
    "type": "trace",
    "q": "t = ('x', 'y'). ناتج `t[1:]`؟",
@@ -1659,7 +1659,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-076",
+   "id": "q100073",
    "slide": 23,
    "type": "trace",
    "q": "t = ('x', 'y'). ناتج `len(t)`؟",
@@ -1682,7 +1682,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-077",
+   "id": "q100074",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `a[1]`؟",
@@ -1705,7 +1705,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-078",
+   "id": "q100075",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `a[-1]`؟",
@@ -1728,7 +1728,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-079",
+   "id": "q100076",
    "slide": 6,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `a[1]`؟",
@@ -1751,7 +1751,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-082",
+   "id": "q100077",
    "slide": 6,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `a[1]`؟",
@@ -1774,7 +1774,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-084",
+   "id": "q100078",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `a[0][0]`؟",
@@ -1797,7 +1797,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-085",
+   "id": "q100079",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `a[0][-1]`؟",
@@ -1820,7 +1820,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-089",
+   "id": "q100080",
    "slide": 6,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `sum(a[-1])`؟",
@@ -1843,7 +1843,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-090",
+   "id": "q100081",
    "slide": 6,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `sum(a[0]) + sum(a[-1])`؟",
@@ -1866,7 +1866,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-091",
+   "id": "q100082",
    "slide": 6,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `a[1]`؟",
@@ -1889,7 +1889,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-092",
+   "id": "q100083",
    "slide": 6,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `a[-1]`؟",
@@ -1912,7 +1912,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-093",
+   "id": "q100084",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `a[0]`؟",
@@ -1935,7 +1935,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-094",
+   "id": "q100085",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `a[1]`؟",
@@ -1958,7 +1958,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-095",
+   "id": "q100086",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `a[-1]`؟",
@@ -1981,7 +1981,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-096",
+   "id": "q100087",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `a[0][0]`؟",
@@ -2004,7 +2004,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-097",
+   "id": "q100088",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `a[0][-1]`؟",
@@ -2027,7 +2027,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-098",
+   "id": "q100089",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `len(a)`؟",
@@ -2050,7 +2050,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-099",
+   "id": "q100090",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `len(a[0])`؟",
@@ -2073,7 +2073,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-100",
+   "id": "q100091",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `sum(a[0])`؟",
@@ -2096,7 +2096,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-101",
+   "id": "q100092",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `sum(a[-1])`؟",
@@ -2119,7 +2119,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-102",
+   "id": "q100093",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4], [6, 8], [10, 12]]. ناتج `sum(a[0]) + sum(a[-1])`؟",
@@ -2142,7 +2142,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-103",
+   "id": "q100094",
    "slide": 6,
    "type": "trace",
    "q": "a = [[3, 1, 4], [1, 5, 9]]. ناتج `a[1]`؟",
@@ -2165,7 +2165,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-104",
+   "id": "q100095",
    "slide": 6,
    "type": "trace",
    "q": "a = [[3, 1, 4], [1, 5, 9]]. ناتج `a[-1]`؟",
@@ -2188,7 +2188,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-105",
+   "id": "q100096",
    "slide": 6,
    "type": "trace",
    "q": "a = [[-1, 0], [0, 1]]. ناتج `a[1]`؟",
@@ -2211,7 +2211,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-106",
+   "id": "q100097",
    "slide": 6,
    "type": "trace",
    "q": "a = [[-1, 0], [0, 1]]. ناتج `a[-1]`؟",
@@ -2234,7 +2234,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-107",
+   "id": "q100098",
    "slide": 6,
    "type": "trace",
    "q": "a = [[100, 200, 300]]. ناتج `a[0]`؟",
@@ -2257,7 +2257,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-108",
+   "id": "q100099",
    "slide": 6,
    "type": "trace",
    "q": "a = [[100, 200, 300]]. ناتج `a[-1]`؟",
@@ -2280,7 +2280,7 @@
    "src": "Slide 3/6: 2D indexing."
   },
   {
-   "id": "L11-110",
+   "id": "q100100",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33, 5: 55}. ناتج `list(d.values())`؟",
@@ -2303,7 +2303,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-111",
+   "id": "q100101",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33, 5: 55}. ناتج `list(d.items())`؟",
@@ -2326,7 +2326,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-112",
+   "id": "q100102",
    "slide": 12,
    "type": "trace",
    "q": "d = {1: 11, 3: 33, 5: 55}. ناتج `len(d)`؟",
@@ -2349,7 +2349,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-115",
+   "id": "q100103",
    "slide": 14,
    "type": "trace",
    "q": "d = {'a': 1, 'b': 2}. ناتج `list(d.values())`؟",
@@ -2372,7 +2372,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-116",
+   "id": "q100104",
    "slide": 14,
    "type": "trace",
    "q": "d = {'a': 1, 'b': 2}. ناتج `list(d.items())`؟",
@@ -2395,7 +2395,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-117",
+   "id": "q100105",
    "slide": 12,
    "type": "trace",
    "q": "d = {'a': 1, 'b': 2}. ناتج `len(d)`؟",
@@ -2418,7 +2418,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-120",
+   "id": "q100106",
    "slide": 14,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y', 300: 'z'}. ناتج `list(d.values())`؟",
@@ -2441,7 +2441,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-121",
+   "id": "q100107",
    "slide": 14,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y', 300: 'z'}. ناتج `list(d.items())`؟",
@@ -2464,7 +2464,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-122",
+   "id": "q100108",
    "slide": 12,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y', 300: 'z'}. ناتج `len(d)`؟",
@@ -2487,7 +2487,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-125",
+   "id": "q100109",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8}. ناتج `list(d.values())`؟",
@@ -2510,7 +2510,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-126",
+   "id": "q100110",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8}. ناتج `list(d.items())`؟",
@@ -2533,7 +2533,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-127",
+   "id": "q100111",
    "slide": 12,
    "type": "trace",
    "q": "d = {2: 4, 4: 8}. ناتج `len(d)`؟",
@@ -2556,7 +2556,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-129",
+   "id": "q100112",
    "slide": 14,
    "type": "trace",
    "q": "d = {'red': 1, 'green': 2, 'blue': 3}. ناتج `list(d.keys())`؟",
@@ -2579,7 +2579,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-130",
+   "id": "q100113",
    "slide": 14,
    "type": "trace",
    "q": "d = {'red': 1, 'green': 2, 'blue': 3}. ناتج `list(d.values())`؟",
@@ -2602,7 +2602,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-131",
+   "id": "q100114",
    "slide": 14,
    "type": "trace",
    "q": "d = {'red': 1, 'green': 2, 'blue': 3}. ناتج `list(d.items())`؟",
@@ -2625,7 +2625,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-132",
+   "id": "q100115",
    "slide": 12,
    "type": "trace",
    "q": "d = {'red': 1, 'green': 2, 'blue': 3}. ناتج `len(d)`؟",
@@ -2648,7 +2648,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-133",
+   "id": "q100116",
    "slide": 14,
    "type": "trace",
    "q": "d = {'red': 1, 'green': 2, 'blue': 3}. ناتج `list(d)`؟",
@@ -2671,7 +2671,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-134",
+   "id": "q100117",
    "slide": 14,
    "type": "trace",
    "q": "d = {10: 'ten'}. ناتج `list(d.keys())`؟",
@@ -2694,7 +2694,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-135",
+   "id": "q100118",
    "slide": 14,
    "type": "trace",
    "q": "d = {10: 'ten'}. ناتج `list(d.values())`؟",
@@ -2717,7 +2717,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-136",
+   "id": "q100119",
    "slide": 14,
    "type": "trace",
    "q": "d = {10: 'ten'}. ناتج `list(d.items())`؟",
@@ -2740,7 +2740,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-137",
+   "id": "q100120",
    "slide": 12,
    "type": "trace",
    "q": "d = {10: 'ten'}. ناتج `len(d)`؟",
@@ -2763,7 +2763,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-138",
+   "id": "q100121",
    "slide": 14,
    "type": "trace",
    "q": "d = {10: 'ten'}. ناتج `list(d)`؟",
@@ -2786,7 +2786,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-139",
+   "id": "q100122",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5, 'y': 2.5}. ناتج `list(d.keys())`؟",
@@ -2809,7 +2809,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-140",
+   "id": "q100123",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5, 'y': 2.5}. ناتج `list(d.values())`؟",
@@ -2832,7 +2832,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-141",
+   "id": "q100124",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5, 'y': 2.5}. ناتج `list(d.items())`؟",
@@ -2855,7 +2855,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-142",
+   "id": "q100125",
    "slide": 12,
    "type": "trace",
    "q": "d = {'x': 1.5, 'y': 2.5}. ناتج `len(d)`؟",
@@ -2878,7 +2878,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-143",
+   "id": "q100126",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5, 'y': 2.5}. ناتج `list(d)`؟",
@@ -2901,7 +2901,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-144",
+   "id": "q100127",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {10, 20} و s2 = {20, 30}. ناتج `s1.union(s2)`؟",
@@ -2924,7 +2924,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-145",
+   "id": "q100128",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {10, 20} و s2 = {20, 30}. ناتج `s1.intersection(s2)`؟",
@@ -2947,7 +2947,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-146",
+   "id": "q100129",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {10, 20} و s2 = {20, 30}. ناتج `s1.difference(s2)`؟",
@@ -2970,7 +2970,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-147",
+   "id": "q100130",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {10, 20} و s2 = {20, 30}. ناتج `len(s1.union(s2))`؟",
@@ -2993,7 +2993,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-148",
+   "id": "q100131",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'x'} و s2 = {'y'}. ناتج `s1.union(s2)`؟",
@@ -3016,7 +3016,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-149",
+   "id": "q100132",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'x'} و s2 = {'y'}. ناتج `s1.intersection(s2)`؟",
@@ -3039,7 +3039,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-150",
+   "id": "q100133",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'x'} و s2 = {'y'}. ناتج `s1.difference(s2)`؟",
@@ -3062,7 +3062,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-151",
+   "id": "q100134",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'x'} و s2 = {'y'}. ناتج `len(s1.union(s2))`؟",
@@ -3085,7 +3085,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-152",
+   "id": "q100135",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {5, 6, 7, 8} و s2 = {7, 8, 9, 10}. ناتج `s1.union(s2)`؟",
@@ -3108,7 +3108,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-153",
+   "id": "q100136",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {5, 6, 7, 8} و s2 = {7, 8, 9, 10}. ناتج `s1.intersection(s2)`؟",
@@ -3131,7 +3131,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-154",
+   "id": "q100137",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {5, 6, 7, 8} و s2 = {7, 8, 9, 10}. ناتج `s1.difference(s2)`؟",
@@ -3154,7 +3154,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-155",
+   "id": "q100138",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {5, 6, 7, 8} و s2 = {7, 8, 9, 10}. ناتج `len(s1.union(s2))`؟",
@@ -3177,7 +3177,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-156",
+   "id": "q100139",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return int(t)\n    except ValueError:\n        return None\n\nf('42') بترجع إيه؟",
@@ -3200,7 +3200,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-157",
+   "id": "q100140",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return int(t)\n    except ValueError:\n        return None\n\nf('abc') بترجع إيه؟",
@@ -3223,7 +3223,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-158",
+   "id": "q100141",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return int(t)\n    except ValueError:\n        return None\n\nf('7') بترجع إيه؟",
@@ -3246,7 +3246,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-159",
+   "id": "q100142",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return int(t)\n    except ValueError:\n        return None\n\nf('1.5') بترجع إيه؟",
@@ -3269,7 +3269,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-160",
+   "id": "q100143",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return int(t)\n    except ValueError:\n        return None\n\nf('  12  ') بترجع إيه؟",
@@ -3292,7 +3292,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-161",
+   "id": "q100144",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return int(t)\n    except ValueError:\n        return None\n\nf('') بترجع إيه؟",
@@ -3315,7 +3315,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-162",
+   "id": "q100145",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return float(t)\n    except ValueError:\n        return None\n\nf('3.5') بترجع إيه؟",
@@ -3338,7 +3338,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-163",
+   "id": "q100146",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return float(t)\n    except ValueError:\n        return None\n\nf('abc') بترجع إيه؟",
@@ -3361,7 +3361,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-164",
+   "id": "q100147",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return float(t)\n    except ValueError:\n        return None\n\nf('2') بترجع إيه؟",
@@ -3384,7 +3384,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-165",
+   "id": "q100148",
    "slide": 25,
    "type": "trace",
    "q": "def f(t):\n    try:\n        return float(t)\n    except ValueError:\n        return None\n\nf('1,5') بترجع إيه؟",
@@ -3407,7 +3407,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-166",
+   "id": "q100149",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2], [3, 4]]\nfor row in a:\n    print(sum(row))`",
@@ -3430,7 +3430,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-167",
+   "id": "q100150",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2, 3], [4, 5, 6]]\nfor row in a:\n    print(len(row))`",
@@ -3453,7 +3453,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-168",
+   "id": "q100151",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2], [3, 4], [5, 6]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -3476,7 +3476,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-169",
+   "id": "q100152",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[2, 3], [4, 5]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -3499,7 +3499,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-170",
+   "id": "q100153",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[2, 3], [4, 5]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -3522,7 +3522,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-171",
+   "id": "q100154",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2], [3, 4]]\nb = [[5, 6], [7, 8]]\nc = []\nfor i in range(len(a)):\n    row = []\n    for j in range(len(a[i])):\n        row.append(a[i][j] + b[i][j])\n    c.append(row)\nprint(c)`",
@@ -3545,7 +3545,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-172",
+   "id": "q100155",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2], [3, 4]]\nprint([row[0] for row in a])`",
@@ -3568,7 +3568,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-173",
+   "id": "q100156",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2], [3, 4]]\nt = []\nfor j in range(len(a[0])):\n    row = []\n    for i in range(len(a)):\n        row.append(a[i][j])\n    t.append(row)\nprint(t)`",
@@ -3591,7 +3591,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-174",
+   "id": "q100157",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2], [3, 4]]\na[0].append(5)\nprint(a)`",
@@ -3614,7 +3614,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-175",
+   "id": "q100158",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`a = [[1, 2], [3, 4]]\nprint(a[0][1], a[1][0])`",
@@ -3637,7 +3637,7 @@
    "src": "Slide 20: nested loops over a matrix."
   },
   {
-   "id": "L11-176",
+   "id": "q100159",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`d = {'a': 1, 'b': 2}\ntotal = 0\nfor k in d:\n    total = total + d[k]\nprint(total)`",
@@ -3660,7 +3660,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-177",
+   "id": "q100160",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`d = {'a': 1, 'b': 2, 'c': 3}\nprint(len(d))`",
@@ -3683,7 +3683,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-178",
+   "id": "q100161",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`d = {'a': 1, 'b': 2}\nfor k in d:\n    print(k)`",
@@ -3706,7 +3706,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-179",
+   "id": "q100162",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`d = {'a': 1, 'b': 2}\nfor v in d.values():\n    print(v)`",
@@ -3729,7 +3729,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-180",
+   "id": "q100163",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`d = {'a': 1, 'b': 2}\nd['c'] = 3\nprint(len(d))`",
@@ -3752,7 +3752,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-181",
+   "id": "q100164",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`d = {}\nfor w in ['red', 'blue', 'red']:\n    if w in d:\n        d[w] = d[w] + 1\n    else:\n        d[w] = 1\nprint(d)`",
@@ -3775,7 +3775,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-182",
+   "id": "q100165",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`grades = {'ali': 9, 'sara': 8}\nfor name in grades:\n    print(name, grades[name])`",
@@ -3798,7 +3798,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-183",
+   "id": "q100166",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي الكود ده بيطبعه؟\n`d = {'x': 1, 'y': 2}\ndel d['x']\nprint(d)`",
@@ -3821,7 +3821,7 @@
    "src": "Slide 16: dict in practice."
   },
   {
-   "id": "L11-184",
+   "id": "q100167",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\nfor row in a:\n    print(sum(row))`",
@@ -3844,7 +3844,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-185",
+   "id": "q100168",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -3867,7 +3867,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-186",
+   "id": "q100169",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -3890,7 +3890,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-187",
+   "id": "q100170",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[5, 6], [7, 8]]\nfor row in a:\n    print(sum(row))`",
@@ -3913,7 +3913,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-188",
+   "id": "q100171",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[5, 6], [7, 8]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -3936,7 +3936,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-189",
+   "id": "q100172",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[5, 6], [7, 8]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -3959,7 +3959,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-190",
+   "id": "q100173",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2, 3], [4, 5, 6]]\nfor row in a:\n    print(sum(row))`",
@@ -3982,7 +3982,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-191",
+   "id": "q100174",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2, 3], [4, 5, 6]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -4005,7 +4005,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-192",
+   "id": "q100175",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2, 3], [4, 5, 6]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -4028,7 +4028,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-193",
+   "id": "q100176",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[2, 0], [0, 2]]\nfor row in a:\n    print(sum(row))`",
@@ -4051,7 +4051,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-194",
+   "id": "q100177",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[2, 0], [0, 2]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -4074,7 +4074,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-195",
+   "id": "q100178",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[2, 0], [0, 2]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -4097,7 +4097,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-196",
+   "id": "q100179",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[10, 20], [30, 40]]\nfor row in a:\n    print(sum(row))`",
@@ -4120,7 +4120,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-197",
+   "id": "q100180",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[10, 20], [30, 40]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -4143,7 +4143,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-198",
+   "id": "q100181",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[10, 20], [30, 40]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -4166,7 +4166,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-199",
+   "id": "q100182",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1], [2], [3]]\nfor row in a:\n    print(sum(row))`",
@@ -4189,7 +4189,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-200",
+   "id": "q100183",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1], [2], [3]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -4212,7 +4212,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-201",
+   "id": "q100184",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1], [2], [3]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -4235,7 +4235,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-202",
+   "id": "q100185",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[4, 5], [6, 7], [8, 9]]\nfor row in a:\n    print(sum(row))`",
@@ -4258,7 +4258,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-203",
+   "id": "q100186",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[4, 5], [6, 7], [8, 9]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -4281,7 +4281,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-204",
+   "id": "q100187",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[4, 5], [6, 7], [8, 9]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -4304,7 +4304,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-205",
+   "id": "q100188",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [1, 9]]\nfor row in a:\n    print(sum(row))`",
@@ -4327,7 +4327,7 @@
    "src": "Slide 20: walking a matrix."
   },
   {
-   "id": "L11-206",
+   "id": "q100189",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [1, 9]]\nfor i in range(len(a)):\n    print(a[i][0])`",
@@ -4350,7 +4350,7 @@
    "src": "Slide 6: first column."
   },
   {
-   "id": "L11-207",
+   "id": "q100190",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [1, 9]]\ntotal = 0\nfor row in a:\n    total = total + sum(row)\nprint(total)`",
@@ -4373,7 +4373,7 @@
    "src": "Slide 20: matrix total."
   },
   {
-   "id": "L11-208",
+   "id": "q100191",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`d = {'a': 1, 'b': 2}\ntotal = 0\nfor k in d:\n    total = total + d[k]\nprint(total)`",
@@ -4391,12 +4391,12 @@
     "6"
    ],
    "answer": 0,
-   "why": "مجموع القيم.",
-   "why_en": "Computed by running the code.",
+   "why": "الكود بيلف على المفاتيح ويجمع القيم، والناتج اللي بيظهر هو المجموع بعد آخر دورة.",
+   "why_en": "The loop walks the keys and adds their values, so the number shown is the total after the last pass.",
    "src": "Slide 16: dict practice."
   },
   {
-   "id": "L11-209",
+   "id": "q100192",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`d = {'x': 3, 'y': 4, 'z': 5}\ntotal = 0\nfor k in d:\n    total = total + d[k]\nprint(total)`",
@@ -4414,12 +4414,12 @@
     "5"
    ],
    "answer": 0,
-   "why": "مجموع القيم.",
-   "why_en": "Computed by running the code.",
+   "why": "الكود بيلف على المفاتيح ويجمع القيم، والناتج اللي بيظهر هو المجموع بعد آخر دورة.",
+   "why_en": "The loop walks the keys and adds their values, so the number shown is the total after the last pass.",
    "src": "Slide 16: dict practice."
   },
   {
-   "id": "L11-210",
+   "id": "q100193",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`d = {'p': 2, 'q': 2}\nprint(len(d))`",
@@ -4437,12 +4437,12 @@
     "5"
    ],
    "answer": 0,
-   "why": "عدد المفاتيح.",
-   "why_en": "Computed by running the code.",
+   "why": "الكود بيلف على المفاتيح ويجمع القيم، والناتج اللي بيظهر هو المجموع بعد آخر دورة.",
+   "why_en": "The loop walks the keys and adds their values, so the number shown is the total after the last pass.",
    "src": "Slide 16: dict practice."
   },
   {
-   "id": "L11-211",
+   "id": "q100194",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`d = {'a': 1}\nd['b'] = 2\nprint(len(d))`",
@@ -4460,12 +4460,12 @@
     "5"
    ],
    "answer": 0,
-   "why": "مفتاح جديد بضيف عنصر.",
-   "why_en": "Computed by running the code.",
+   "why": "الكود بيلف على المفاتيح ويجمع القيم، والناتج اللي بيظهر هو المجموع بعد آخر دورة.",
+   "why_en": "The loop walks the keys and adds their values, so the number shown is the total after the last pass.",
    "src": "Slide 16: dict practice."
   },
   {
-   "id": "L11-212",
+   "id": "q100195",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`d = {'k1': 'v1', 'k2': 'v2'}\nfor k in d:\n    print(k)`",
@@ -4483,12 +4483,12 @@
     "5"
    ],
    "answer": 0,
-   "why": "المفاتيح.",
-   "why_en": "Computed by running the code.",
+   "why": "الكود بيلف على المفاتيح ويجمع القيم، والناتج اللي بيظهر هو المجموع بعد آخر دورة.",
+   "why_en": "The loop walks the keys and adds their values, so the number shown is the total after the last pass.",
    "src": "Slide 16: dict practice."
   },
   {
-   "id": "L11-213",
+   "id": "q100196",
    "slide": 16,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`d = {'n1': 10, 'n2': 20}\nfor v in d.values():\n    print(v)`",
@@ -4506,12 +4506,12 @@
     "5"
    ],
    "answer": 0,
-   "why": "القيم.",
-   "why_en": "Computed by running the code.",
+   "why": "الكود بيلف على المفاتيح ويجمع القيم، والناتج اللي بيظهر هو المجموع بعد آخر دورة.",
+   "why_en": "The loop walks the keys and adds their values, so the number shown is the total after the last pass.",
    "src": "Slide 16: dict practice."
   },
   {
-   "id": "L11-214",
+   "id": "q100197",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -4534,7 +4534,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-215",
+   "id": "q100198",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\nprint(a[0])\nprint(a[-1])`",
@@ -4557,7 +4557,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-216",
+   "id": "q100199",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -4580,7 +4580,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-217",
+   "id": "q100200",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[5, 6], [7, 8]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -4603,7 +4603,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-218",
+   "id": "q100201",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[5, 6], [7, 8]]\nprint(a[0])\nprint(a[-1])`",
@@ -4626,7 +4626,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-219",
+   "id": "q100202",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[5, 6], [7, 8]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -4649,7 +4649,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-220",
+   "id": "q100203",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2, 3], [4, 5, 6]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -4672,7 +4672,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-221",
+   "id": "q100204",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2, 3], [4, 5, 6]]\nprint(a[0])\nprint(a[-1])`",
@@ -4695,7 +4695,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-222",
+   "id": "q100205",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[1, 2, 3], [4, 5, 6]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -4718,7 +4718,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-223",
+   "id": "q100206",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[2, 0], [0, 2]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -4741,7 +4741,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-224",
+   "id": "q100207",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[2, 0], [0, 2]]\nprint(a[0])\nprint(a[-1])`",
@@ -4764,7 +4764,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-225",
+   "id": "q100208",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[2, 0], [0, 2]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -4787,7 +4787,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-226",
+   "id": "q100209",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[10, 20], [30, 40]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -4810,7 +4810,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-227",
+   "id": "q100210",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[10, 20], [30, 40]]\nprint(a[0])\nprint(a[-1])`",
@@ -4833,7 +4833,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-228",
+   "id": "q100211",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[10, 20], [30, 40]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -4856,7 +4856,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-229",
+   "id": "q100212",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[4, 5], [6, 7], [8, 9]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -4879,7 +4879,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-230",
+   "id": "q100213",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[4, 5], [6, 7], [8, 9]]\nprint(a[0])\nprint(a[-1])`",
@@ -4902,7 +4902,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-231",
+   "id": "q100214",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[4, 5], [6, 7], [8, 9]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -4925,7 +4925,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-232",
+   "id": "q100215",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [1, 9]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -4948,7 +4948,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-233",
+   "id": "q100216",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [1, 9]]\nprint(a[0])\nprint(a[-1])`",
@@ -4971,7 +4971,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-234",
+   "id": "q100217",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [1, 9]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -4994,7 +4994,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-235",
+   "id": "q100218",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[3, 3], [3, 3]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -5017,7 +5017,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-236",
+   "id": "q100219",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[3, 3], [3, 3]]\nprint(a[0])\nprint(a[-1])`",
@@ -5040,7 +5040,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-237",
+   "id": "q100220",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[3, 3], [3, 3]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -5063,7 +5063,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-238",
+   "id": "q100221",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[7, 8, 9], [1, 2, 3]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -5086,7 +5086,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-239",
+   "id": "q100222",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[7, 8, 9], [1, 2, 3]]\nprint(a[0])\nprint(a[-1])`",
@@ -5109,7 +5109,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-240",
+   "id": "q100223",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[7, 8, 9], [1, 2, 3]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -5132,7 +5132,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-241",
+   "id": "q100224",
    "slide": 6,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[0, 5], [5, 0]]\nfor i in range(len(a)):\n    print(a[i][-1])`",
@@ -5155,7 +5155,7 @@
    "src": "Slide 6: last column."
   },
   {
-   "id": "L11-242",
+   "id": "q100225",
    "slide": 3,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[0, 5], [5, 0]]\nprint(a[0])\nprint(a[-1])`",
@@ -5178,7 +5178,7 @@
    "src": "Slide 3: first and last row."
   },
   {
-   "id": "L11-243",
+   "id": "q100226",
    "slide": 20,
    "type": "trace",
    "q": "إيه اللي بيتطبع؟\n`a = [[0, 5], [5, 0]]\nfor row in a:\n    print(row[0] + row[-1])`",
@@ -5201,7 +5201,7 @@
    "src": "Slide 20: row ends."
   },
   {
-   "id": "L11-245",
+   "id": "q100227",
    "slide": 14,
    "type": "trace",
    "q": "d = {'a': 1, 'b': 2}. ناتج `sum(d.values())`؟",
@@ -5224,7 +5224,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-246",
+   "id": "q100228",
    "slide": 12,
    "type": "trace",
    "q": "d = {'x': 3, 'y': 4, 'z': 5}. ناتج `len(d)`؟",
@@ -5247,7 +5247,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-247",
+   "id": "q100229",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 3, 'y': 4, 'z': 5}. ناتج `sum(d.values())`؟",
@@ -5270,7 +5270,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-248",
+   "id": "q100230",
    "slide": 12,
    "type": "trace",
    "q": "d = {'p': 2, 'q': 2}. ناتج `len(d)`؟",
@@ -5293,7 +5293,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-249",
+   "id": "q100231",
    "slide": 14,
    "type": "trace",
    "q": "d = {'p': 2, 'q': 2}. ناتج `sum(d.values())`؟",
@@ -5316,7 +5316,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-250",
+   "id": "q100232",
    "slide": 12,
    "type": "trace",
    "q": "d = {'k1': 'v1', 'k2': 'v2'}. ناتج `len(d)`؟",
@@ -5339,7 +5339,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-251",
+   "id": "q100233",
    "slide": 12,
    "type": "trace",
    "q": "d = {'n1': 10, 'n2': 20, 'n3': 30}. ناتج `len(d)`؟",
@@ -5362,7 +5362,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-252",
+   "id": "q100234",
    "slide": 14,
    "type": "trace",
    "q": "d = {'n1': 10, 'n2': 20, 'n3': 30}. ناتج `sum(d.values())`؟",
@@ -5385,7 +5385,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-253",
+   "id": "q100235",
    "slide": 12,
    "type": "trace",
    "q": "d = {'one': 1}. ناتج `len(d)`؟",
@@ -5408,7 +5408,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-254",
+   "id": "q100236",
    "slide": 14,
    "type": "trace",
    "q": "d = {'one': 1}. ناتج `sum(d.values())`؟",
@@ -5431,7 +5431,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-255",
+   "id": "q100237",
    "slide": 12,
    "type": "trace",
    "q": "d = {'red': 5, 'green': 6}. ناتج `len(d)`؟",
@@ -5454,7 +5454,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-256",
+   "id": "q100238",
    "slide": 14,
    "type": "trace",
    "q": "d = {'red': 5, 'green': 6}. ناتج `sum(d.values())`؟",
@@ -5477,7 +5477,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-257",
+   "id": "q100239",
    "slide": 1,
    "type": "recall",
    "q": "إيه اللي بيميّز القائمة المتداخلة (nested list) عن القائمة العادية؟",
@@ -5500,7 +5500,7 @@
    "src": "Slide 1: nested lists."
   },
   {
-   "id": "L11-258",
+   "id": "q100240",
    "slide": 2,
    "type": "recall",
    "q": "المصفوفة (matrix) في بايثون بتتمثّل إزاي؟",
@@ -5523,7 +5523,7 @@
    "src": "Slide 2: matrix as nested lists."
   },
   {
-   "id": "L11-259",
+   "id": "q100241",
    "slide": 3,
    "type": "apply",
    "q": "عايز قيمة الصف الثاني والعمود الثالث في a. تكتب إيه؟",
@@ -5546,7 +5546,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-260",
+   "id": "q100242",
    "slide": 4,
    "type": "trap",
    "q": "لو كتبت a[2] في مصفوفة من صفين، إيه اللي يحصل؟",
@@ -5569,7 +5569,7 @@
    "src": "Slide 4: index limits."
   },
   {
-   "id": "L11-261",
+   "id": "q100243",
    "slide": 5,
    "type": "recall",
    "q": "إيه معنى إن الصفوف في مصفوفة تكون بأطوال مختلفة؟",
@@ -5592,7 +5592,7 @@
    "src": "Slide 5: ragged rows."
   },
   {
-   "id": "L11-262",
+   "id": "q100244",
    "slide": 8,
    "type": "apply",
    "q": "بعد ما قسمت نص لصفوف وأعمدة، القيم اللي جوه بتبقى إيه؟",
@@ -5615,7 +5615,7 @@
    "src": "Slide 8: strings to numbers."
   },
   {
-   "id": "L11-263",
+   "id": "q100245",
    "slide": 10,
    "type": "trap",
    "q": "إيه الغلطة الشائعة في جمع مصفوفتين بـ +؟",
@@ -5638,7 +5638,7 @@
    "src": "Slide 10: element-wise addition."
   },
   {
-   "id": "L11-264",
+   "id": "q100246",
    "slide": 11,
    "type": "apply",
    "q": "عايز تطبع كل عنصر في مصفوفة سطر بسطر. إيه الشكل الصح؟",
@@ -5661,7 +5661,7 @@
    "src": "Slide 11: nested loops."
   },
   {
-   "id": "L11-265",
+   "id": "q100247",
    "slide": 13,
    "type": "recall",
    "q": "القاموس (dict) بيخزّن البيانات إزاي؟",
@@ -5684,7 +5684,7 @@
    "src": "Slide 13: dicts."
   },
   {
-   "id": "L11-266",
+   "id": "q100248",
    "slide": 15,
    "type": "trap",
    "q": "لو طلبت مفتاح مش موجود في قاموس، إيه اللي يحصل؟",
@@ -5707,7 +5707,7 @@
    "src": "Slide 15: missing keys."
   },
   {
-   "id": "L11-267",
+   "id": "q100249",
    "slide": 17,
    "type": "apply",
    "q": "عايز تعدّل درجة طالب موجود في قاموس الدرجات. تكتب إيه؟",
@@ -5730,7 +5730,7 @@
    "src": "Slide 17: updating a dict."
   },
   {
-   "id": "L11-268",
+   "id": "q100250",
    "slide": 18,
    "type": "apply",
    "q": "إزاي تحذف مفتاح من قاموس؟",
@@ -5753,7 +5753,7 @@
    "src": "Slide 18: deleting a key."
   },
   {
-   "id": "L11-269",
+   "id": "q100251",
    "slide": 19,
    "type": "trace",
    "q": "إزاي بتلف على قاموس وتاخد المفاتيح والقيم مع بعض؟",
@@ -5776,7 +5776,7 @@
    "src": "Slide 19: looping a dict."
   },
   {
-   "id": "L11-270",
+   "id": "q100252",
    "slide": 21,
    "type": "recall",
    "q": "الـ tuple بتختلف عن القائمة في إيه؟",
@@ -5799,7 +5799,7 @@
    "src": "Slide 21: tuples."
   },
   {
-   "id": "L11-271",
+   "id": "q100253",
    "slide": 22,
    "type": "recall",
    "q": "الـ set بتضمن إيه عن أي عناصرها؟",
@@ -5822,7 +5822,7 @@
    "src": "Slide 22: sets."
   },
   {
-   "id": "L11-272",
+   "id": "q100254",
    "slide": 26,
    "type": "trap",
    "q": "إيه أهم حاجة تراجعها قبل ما تسلّم كود بيستخدم قوائم وقواميس؟",
@@ -5845,7 +5845,7 @@
    "src": "Slide 26: review checklist."
   },
   {
-   "id": "L11-273",
+   "id": "q100255",
    "slide": 4,
    "type": "trap",
    "q": "كتبت a[3] على مصفوفة من تلات صفوف. إيه اللي بيحصل؟",
@@ -5868,7 +5868,7 @@
    "src": "Slide 4: index limits."
   },
   {
-   "id": "L11-274",
+   "id": "q100256",
    "slide": 5,
    "type": "apply",
    "q": "مصفوفة صفوفها بأطوال مختلفة. إزاي تلف عليها بأمان؟",
@@ -5891,7 +5891,7 @@
    "src": "Slide 5: ragged rows."
   },
   {
-   "id": "L11-275",
+   "id": "q100257",
    "slide": 7,
    "type": "apply",
    "q": "عايز تحذف الصف التاني من مصفوفة. إيه الأمر؟",
@@ -5914,7 +5914,7 @@
    "src": "Slide 7: deleting a row."
   },
   {
-   "id": "L11-276",
+   "id": "q100258",
    "slide": 8,
    "type": "apply",
    "q": "بعد ما قسمت نص لصفوف، ليه لازم تحوّل القيم لأرقام؟",
@@ -5937,7 +5937,7 @@
    "src": "Slide 8: strings to numbers."
   },
   {
-   "id": "L11-277",
+   "id": "q100259",
    "slide": 10,
    "type": "apply",
    "q": "عايز تجمع مصفوفتين عنصر بعنصر. إيه الطريقة الصح؟",
@@ -5960,7 +5960,7 @@
    "src": "Slide 10: element-wise addition."
   },
   {
-   "id": "L11-278",
+   "id": "q100260",
    "slide": 11,
    "type": "apply",
    "q": "إزاي تطبع مصفوفة كصفوف منفصلة؟",
@@ -5983,7 +5983,7 @@
    "src": "Slide 11: printing rows."
   },
   {
-   "id": "L11-279",
+   "id": "q100261",
    "slide": 13,
    "type": "apply",
    "q": "قاموس بيربط رقم الطالب بدرجته. إزاي تجيب درجة طالب معين؟",
@@ -6006,7 +6006,7 @@
    "src": "Slide 13: dict access."
   },
   {
-   "id": "L11-280",
+   "id": "q100262",
    "slide": 14,
    "type": "apply",
    "q": "عايز تجيب المفاتيح والقيم كلهم مرة واحدة. إيه اللي تستخدمه؟",
@@ -6029,7 +6029,7 @@
    "src": "Slide 14: dict functions."
   },
   {
-   "id": "L11-281",
+   "id": "q100263",
    "slide": 15,
    "type": "apply",
    "q": "إزاي تتأكد إن مفتاح موجود قبل ما تقرا قيمته؟",
@@ -6052,7 +6052,7 @@
    "src": "Slide 15: checking keys."
   },
   {
-   "id": "L11-282",
+   "id": "q100264",
    "slide": 17,
    "type": "apply",
    "q": "عايز تضيف طالب جديد للقاموس. إيه اللي تكتبه؟",
@@ -6075,7 +6075,7 @@
    "src": "Slide 17: adding."
   },
   {
-   "id": "L11-283",
+   "id": "q100265",
    "slide": 19,
    "type": "apply",
    "q": "عايز تطبع كل اسم ودرجته في سطر. إيه الشكل؟",
@@ -6098,7 +6098,7 @@
    "src": "Slide 19: looping."
   },
   {
-   "id": "L11-284",
+   "id": "q100266",
    "slide": 21,
    "type": "apply",
    "q": "إزاي تعرّف tuple من تلات عناصر؟",
@@ -6121,7 +6121,7 @@
    "src": "Slide 21: tuples."
   },
   {
-   "id": "L11-285",
+   "id": "q100267",
    "slide": 22,
    "type": "apply",
    "q": "عايز تشيل التكرار من قائمة أرقام. إيه اللي تستخدمه؟",
@@ -6144,7 +6144,7 @@
    "src": "Slide 22: sets."
   },
   {
-   "id": "L11-286",
+   "id": "q100268",
    "slide": 24,
    "type": "apply",
    "q": "s1 وs2 مجموعتين. إزاي تجيب اللي في الاتنين بس؟",
@@ -6167,7 +6167,7 @@
    "src": "Slide 24: set operations."
   },
   {
-   "id": "L11-287",
+   "id": "q100269",
    "slide": 25,
    "type": "apply",
    "q": "إزاي تمسك خطأ تحويل نص لرقم من غير ما توقف البرنامج؟",
@@ -6190,7 +6190,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-288",
+   "id": "q100270",
    "slide": 26,
    "type": "apply",
    "q": "قبل تسليم كود بيستخدم قاموس، إيه أول حاجة تراجعها؟",
@@ -6213,7 +6213,7 @@
    "src": "Slide 26: review."
   },
   {
-   "id": "L11-289",
+   "id": "q100271",
    "slide": 1,
    "type": "apply",
    "q": "جدول درجات فيه صفوف طلبة وأعمدة مواد. إيه التركيب المناسب؟",
@@ -6236,7 +6236,7 @@
    "src": "Slide 1: nested lists."
   },
   {
-   "id": "L11-290",
+   "id": "q100272",
    "slide": 2,
    "type": "apply",
    "q": "جدول 4 صفوف و3 أعمدة. إيه اللي بيوصف شكله في بايثون؟",
@@ -6259,7 +6259,7 @@
    "src": "Slide 2: shape."
   },
   {
-   "id": "L11-291",
+   "id": "q100273",
    "slide": 6,
    "type": "apply",
    "q": "عايز تجمع كل عناصر المصفوفة في رقم واحد. إيه اللي تكتبه؟",
@@ -6282,7 +6282,7 @@
    "src": "Slide 6: totals."
   },
   {
-   "id": "L11-292",
+   "id": "q100274",
    "slide": 9,
    "type": "apply",
    "q": "نص فيه صفوف مفصولة بفاصلة وأعمدة بمسافة. إيه أول خطوة؟",
@@ -6305,7 +6305,7 @@
    "src": "Slide 9: splitting twice."
   },
   {
-   "id": "L11-293",
+   "id": "q100275",
    "slide": 12,
    "type": "apply",
    "q": "إيه الفرق بين مفاتيح القاموس وفهارس القائمة؟",
@@ -6328,7 +6328,7 @@
    "src": "Slide 12: keys."
   },
   {
-   "id": "L11-294",
+   "id": "q100276",
    "slide": 16,
    "type": "apply",
    "q": "عايز تعرف عدد الطلبة اللي عندهم درجات في القاموس. إيه اللي تكتبه؟",
@@ -6351,7 +6351,7 @@
    "src": "Slide 16: size."
   },
   {
-   "id": "L11-295",
+   "id": "q100277",
    "slide": 18,
    "type": "apply",
    "q": "حذفت مفتاح وعايز تتأكد إنه راح. إيه اللي تعمله؟",
@@ -6374,7 +6374,7 @@
    "src": "Slide 18: after delete."
   },
   {
-   "id": "L11-296",
+   "id": "q100278",
    "slide": 20,
    "type": "apply",
    "q": "عندك قائمتين متوازيتين أسماء ودرجات. إزاي تحوّلهم لقاموس؟",
@@ -6397,7 +6397,7 @@
    "src": "Slide 20: building a dict."
   },
   {
-   "id": "L11-297",
+   "id": "q100279",
    "slide": 23,
    "type": "apply",
    "q": "ليه الـ tuple مناسبة لبيانات ثابتة زي إحداثيات؟",
@@ -6420,7 +6420,7 @@
    "src": "Slide 23: why tuples."
   },
   {
-   "id": "L11-298",
+   "id": "q100280",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `a[0]`؟",
@@ -6443,7 +6443,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-299",
+   "id": "q100281",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `a[0][0]`؟",
@@ -6466,7 +6466,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-300",
+   "id": "q100282",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `a[0][-1]`؟",
@@ -6489,7 +6489,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-301",
+   "id": "q100283",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `a[-1][0]`؟",
@@ -6512,7 +6512,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-302",
+   "id": "q100284",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `a[1][1]`؟",
@@ -6535,7 +6535,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-306",
+   "id": "q100285",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1, 2], [3, 4]]. ناتج `sum(a[-1])`؟",
@@ -6558,7 +6558,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-308",
+   "id": "q100286",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `a[0][0]`؟",
@@ -6581,7 +6581,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-309",
+   "id": "q100287",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `a[0][-1]`؟",
@@ -6604,7 +6604,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-310",
+   "id": "q100288",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `a[-1][0]`؟",
@@ -6627,7 +6627,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-311",
+   "id": "q100289",
    "slide": 3,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `a[1][1]`؟",
@@ -6650,7 +6650,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-315",
+   "id": "q100290",
    "slide": 6,
    "type": "trace",
    "q": "a = [[5, 6, 7], [8, 9, 10]]. ناتج `sum(a[-1])`؟",
@@ -6673,7 +6673,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-316",
+   "id": "q100291",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `a[-1][0]`؟",
@@ -6696,7 +6696,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-317",
+   "id": "q100292",
    "slide": 3,
    "type": "trace",
    "q": "a = [[0, 1], [2, 3], [4, 5]]. ناتج `a[1][1]`؟",
@@ -6719,7 +6719,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-318",
+   "id": "q100293",
    "slide": 3,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `a[0]`؟",
@@ -6742,7 +6742,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-319",
+   "id": "q100294",
    "slide": 3,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `a[0][0]`؟",
@@ -6765,7 +6765,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-320",
+   "id": "q100295",
    "slide": 3,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `a[0][-1]`؟",
@@ -6788,7 +6788,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-321",
+   "id": "q100296",
    "slide": 3,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `a[-1][0]`؟",
@@ -6811,7 +6811,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-322",
+   "id": "q100297",
    "slide": 3,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `a[1][1]`؟",
@@ -6834,7 +6834,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-326",
+   "id": "q100298",
    "slide": 6,
    "type": "trace",
    "q": "a = [[10, 20], [30, 40]]. ناتج `sum(a[-1])`؟",
@@ -6857,7 +6857,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-327",
+   "id": "q100299",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `a[0]`؟",
@@ -6880,7 +6880,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-328",
+   "id": "q100300",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `a[1]`؟",
@@ -6903,7 +6903,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-329",
+   "id": "q100301",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `a[-1]`؟",
@@ -6926,7 +6926,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-330",
+   "id": "q100302",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `a[0][0]`؟",
@@ -6949,7 +6949,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-331",
+   "id": "q100303",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `a[0][-1]`؟",
@@ -6972,7 +6972,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-332",
+   "id": "q100304",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `a[-1][0]`؟",
@@ -6995,7 +6995,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-333",
+   "id": "q100305",
    "slide": 3,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `a[1][1]`؟",
@@ -7018,7 +7018,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-334",
+   "id": "q100306",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `len(a)`؟",
@@ -7041,7 +7041,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-335",
+   "id": "q100307",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `len(a[0])`؟",
@@ -7064,7 +7064,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-336",
+   "id": "q100308",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `sum(a[0])`؟",
@@ -7087,7 +7087,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-337",
+   "id": "q100309",
    "slide": 6,
    "type": "trace",
    "q": "a = [[2, 4, 6], [1, 3, 5]]. ناتج `sum(a[-1])`؟",
@@ -7110,7 +7110,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-338",
+   "id": "q100310",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `a[0]`؟",
@@ -7133,7 +7133,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-339",
+   "id": "q100311",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `a[1]`؟",
@@ -7156,7 +7156,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-340",
+   "id": "q100312",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `a[-1]`؟",
@@ -7179,7 +7179,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-341",
+   "id": "q100313",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `a[0][0]`؟",
@@ -7202,7 +7202,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-342",
+   "id": "q100314",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `a[0][-1]`؟",
@@ -7225,7 +7225,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-343",
+   "id": "q100315",
    "slide": 3,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `a[-1][0]`؟",
@@ -7248,7 +7248,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-344",
+   "id": "q100316",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `len(a)`؟",
@@ -7271,7 +7271,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-345",
+   "id": "q100317",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `len(a[0])`؟",
@@ -7294,7 +7294,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-346",
+   "id": "q100318",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `sum(a[0])`؟",
@@ -7317,7 +7317,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-347",
+   "id": "q100319",
    "slide": 6,
    "type": "trace",
    "q": "a = [[1], [2], [3], [4]]. ناتج `sum(a[-1])`؟",
@@ -7340,7 +7340,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-348",
+   "id": "q100320",
    "slide": 3,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `a[0]`؟",
@@ -7363,7 +7363,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-349",
+   "id": "q100321",
    "slide": 3,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `a[1]`؟",
@@ -7386,7 +7386,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-350",
+   "id": "q100322",
    "slide": 3,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `a[-1]`؟",
@@ -7409,7 +7409,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-351",
+   "id": "q100323",
    "slide": 3,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `a[0][0]`؟",
@@ -7432,7 +7432,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-352",
+   "id": "q100324",
    "slide": 3,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `a[0][-1]`؟",
@@ -7455,7 +7455,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-353",
+   "id": "q100325",
    "slide": 3,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `a[-1][0]`؟",
@@ -7478,7 +7478,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-354",
+   "id": "q100326",
    "slide": 3,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `a[1][1]`؟",
@@ -7501,7 +7501,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-355",
+   "id": "q100327",
    "slide": 6,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `len(a)`؟",
@@ -7524,7 +7524,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-356",
+   "id": "q100328",
    "slide": 6,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `len(a[0])`؟",
@@ -7547,7 +7547,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-357",
+   "id": "q100329",
    "slide": 6,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `sum(a[0])`؟",
@@ -7570,7 +7570,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-358",
+   "id": "q100330",
    "slide": 6,
    "type": "trace",
    "q": "a = [[7, 7], [7, 7]]. ناتج `sum(a[-1])`؟",
@@ -7593,7 +7593,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-359",
+   "id": "q100331",
    "slide": 3,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `a[0]`؟",
@@ -7616,7 +7616,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-360",
+   "id": "q100332",
    "slide": 3,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `a[1]`؟",
@@ -7639,7 +7639,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-361",
+   "id": "q100333",
    "slide": 3,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `a[-1]`؟",
@@ -7662,7 +7662,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-362",
+   "id": "q100334",
    "slide": 3,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `a[0][0]`؟",
@@ -7685,7 +7685,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-363",
+   "id": "q100335",
    "slide": 3,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `a[0][-1]`؟",
@@ -7708,7 +7708,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-364",
+   "id": "q100336",
    "slide": 3,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `a[-1][0]`؟",
@@ -7731,7 +7731,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-365",
+   "id": "q100337",
    "slide": 3,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `a[1][1]`؟",
@@ -7754,7 +7754,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-366",
+   "id": "q100338",
    "slide": 6,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `len(a)`؟",
@@ -7777,7 +7777,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-367",
+   "id": "q100339",
    "slide": 6,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `len(a[0])`؟",
@@ -7800,7 +7800,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-368",
+   "id": "q100340",
    "slide": 6,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `sum(a[0])`؟",
@@ -7823,7 +7823,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-369",
+   "id": "q100341",
    "slide": 6,
    "type": "trace",
    "q": "a = [[-1, 0], [0, -1]]. ناتج `sum(a[-1])`؟",
@@ -7846,7 +7846,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-370",
+   "id": "q100342",
    "slide": 3,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `a[0]`؟",
@@ -7869,7 +7869,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-371",
+   "id": "q100343",
    "slide": 3,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `a[1]`؟",
@@ -7892,7 +7892,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-372",
+   "id": "q100344",
    "slide": 3,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `a[-1]`؟",
@@ -7915,7 +7915,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-373",
+   "id": "q100345",
    "slide": 3,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `a[0][0]`؟",
@@ -7938,7 +7938,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-374",
+   "id": "q100346",
    "slide": 3,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `a[0][-1]`؟",
@@ -7961,7 +7961,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-375",
+   "id": "q100347",
    "slide": 3,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `a[-1][0]`؟",
@@ -7984,7 +7984,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-376",
+   "id": "q100348",
    "slide": 3,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `a[1][1]`؟",
@@ -8007,7 +8007,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-377",
+   "id": "q100349",
    "slide": 6,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `len(a)`؟",
@@ -8030,7 +8030,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-378",
+   "id": "q100350",
    "slide": 6,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `len(a[0])`؟",
@@ -8053,7 +8053,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-379",
+   "id": "q100351",
    "slide": 6,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `sum(a[0])`؟",
@@ -8076,7 +8076,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-380",
+   "id": "q100352",
    "slide": 6,
    "type": "trace",
    "q": "a = [[100, 200], [300, 400]]. ناتج `sum(a[-1])`؟",
@@ -8099,7 +8099,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-381",
+   "id": "q100353",
    "slide": 3,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `a[0]`؟",
@@ -8122,7 +8122,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-382",
+   "id": "q100354",
    "slide": 3,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `a[1]`؟",
@@ -8145,7 +8145,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-383",
+   "id": "q100355",
    "slide": 3,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `a[-1]`؟",
@@ -8168,7 +8168,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-384",
+   "id": "q100356",
    "slide": 3,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `a[0][0]`؟",
@@ -8191,7 +8191,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-385",
+   "id": "q100357",
    "slide": 3,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `a[0][-1]`؟",
@@ -8214,7 +8214,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-386",
+   "id": "q100358",
    "slide": 3,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `a[-1][0]`؟",
@@ -8237,7 +8237,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-387",
+   "id": "q100359",
    "slide": 3,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `a[1][1]`؟",
@@ -8260,7 +8260,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-388",
+   "id": "q100360",
    "slide": 6,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `len(a)`؟",
@@ -8283,7 +8283,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-389",
+   "id": "q100361",
    "slide": 6,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `len(a[0])`؟",
@@ -8306,7 +8306,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-390",
+   "id": "q100362",
    "slide": 6,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `sum(a[0])`؟",
@@ -8329,7 +8329,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-391",
+   "id": "q100363",
    "slide": 6,
    "type": "trace",
    "q": "a = [[3, 1, 4, 1], [5, 9, 2, 6]]. ناتج `sum(a[-1])`؟",
@@ -8352,7 +8352,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-392",
+   "id": "q100364",
    "slide": 3,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `a[0]`؟",
@@ -8375,7 +8375,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-393",
+   "id": "q100365",
    "slide": 3,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `a[1]`؟",
@@ -8398,7 +8398,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-394",
+   "id": "q100366",
    "slide": 3,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `a[-1]`؟",
@@ -8421,7 +8421,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-395",
+   "id": "q100367",
    "slide": 3,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `a[0][0]`؟",
@@ -8444,7 +8444,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-396",
+   "id": "q100368",
    "slide": 3,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `a[0][-1]`؟",
@@ -8467,7 +8467,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-397",
+   "id": "q100369",
    "slide": 3,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `a[-1][0]`؟",
@@ -8490,7 +8490,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-398",
+   "id": "q100370",
    "slide": 3,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `a[1][1]`؟",
@@ -8513,7 +8513,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-399",
+   "id": "q100371",
    "slide": 6,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `len(a)`؟",
@@ -8536,7 +8536,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-400",
+   "id": "q100372",
    "slide": 6,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `len(a[0])`؟",
@@ -8559,7 +8559,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-401",
+   "id": "q100373",
    "slide": 6,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `sum(a[0])`؟",
@@ -8582,7 +8582,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-402",
+   "id": "q100374",
    "slide": 6,
    "type": "trace",
    "q": "a = [[8, 0], [0, 8], [1, 1]]. ناتج `sum(a[-1])`؟",
@@ -8605,7 +8605,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-403",
+   "id": "q100375",
    "slide": 3,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `a[0]`؟",
@@ -8628,7 +8628,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-404",
+   "id": "q100376",
    "slide": 3,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `a[1]`؟",
@@ -8651,7 +8651,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-405",
+   "id": "q100377",
    "slide": 3,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `a[-1]`؟",
@@ -8674,7 +8674,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-406",
+   "id": "q100378",
    "slide": 3,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `a[0][0]`؟",
@@ -8697,7 +8697,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-407",
+   "id": "q100379",
    "slide": 3,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `a[0][-1]`؟",
@@ -8720,7 +8720,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-408",
+   "id": "q100380",
    "slide": 3,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `a[-1][0]`؟",
@@ -8743,7 +8743,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-409",
+   "id": "q100381",
    "slide": 3,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `a[1][1]`؟",
@@ -8766,7 +8766,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-410",
+   "id": "q100382",
    "slide": 6,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `len(a)`؟",
@@ -8789,7 +8789,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-411",
+   "id": "q100383",
    "slide": 6,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `len(a[0])`؟",
@@ -8812,7 +8812,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-412",
+   "id": "q100384",
    "slide": 6,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `sum(a[0])`؟",
@@ -8835,7 +8835,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-413",
+   "id": "q100385",
    "slide": 6,
    "type": "trace",
    "q": "a = [[6, 5, 4], [3, 2, 1]]. ناتج `sum(a[-1])`؟",
@@ -8858,7 +8858,7 @@
    "src": "Slide 3/6: 2D lists."
   },
   {
-   "id": "L11-414",
+   "id": "q100386",
    "slide": 12,
    "type": "trace",
    "q": "d = {1: 11, 3: 33}. ناتج `len(d)`؟",
@@ -8881,7 +8881,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-415",
+   "id": "q100387",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33}. ناتج `sum(d.values())`؟",
@@ -8904,7 +8904,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-416",
+   "id": "q100388",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33}. ناتج `list(d.keys())`؟",
@@ -8927,7 +8927,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-417",
+   "id": "q100389",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33}. ناتج `list(d.values())`؟",
@@ -8950,7 +8950,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-418",
+   "id": "q100390",
    "slide": 14,
    "type": "trace",
    "q": "d = {1: 11, 3: 33}. ناتج `list(d.items())`؟",
@@ -8973,7 +8973,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-419",
+   "id": "q100391",
    "slide": 12,
    "type": "trace",
    "q": "d = {1: 11, 3: 33}. ناتج `d[max(d)]`؟",
@@ -8996,7 +8996,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-425",
+   "id": "q100392",
    "slide": 12,
    "type": "trace",
    "q": "d = {'a': 1, 'b': 2}. ناتج `d[max(d)]`؟",
@@ -9019,7 +9019,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-426",
+   "id": "q100393",
    "slide": 12,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y'}. ناتج `len(d)`؟",
@@ -9042,7 +9042,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-427",
+   "id": "q100394",
    "slide": 14,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y'}. ناتج `list(d.keys())`؟",
@@ -9065,7 +9065,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-428",
+   "id": "q100395",
    "slide": 14,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y'}. ناتج `list(d.values())`؟",
@@ -9088,7 +9088,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-429",
+   "id": "q100396",
    "slide": 14,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y'}. ناتج `list(d.items())`؟",
@@ -9111,7 +9111,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-430",
+   "id": "q100397",
    "slide": 12,
    "type": "trace",
    "q": "d = {100: 'x', 200: 'y'}. ناتج `d[max(d)]`؟",
@@ -9134,7 +9134,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-431",
+   "id": "q100398",
    "slide": 12,
    "type": "trace",
    "q": "d = {2: 4, 4: 8, 6: 12}. ناتج `len(d)`؟",
@@ -9157,7 +9157,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-432",
+   "id": "q100399",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8, 6: 12}. ناتج `sum(d.values())`؟",
@@ -9180,7 +9180,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-433",
+   "id": "q100400",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8, 6: 12}. ناتج `list(d.keys())`؟",
@@ -9203,7 +9203,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-434",
+   "id": "q100401",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8, 6: 12}. ناتج `list(d.values())`؟",
@@ -9226,7 +9226,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-435",
+   "id": "q100402",
    "slide": 14,
    "type": "trace",
    "q": "d = {2: 4, 4: 8, 6: 12}. ناتج `list(d.items())`؟",
@@ -9249,7 +9249,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-436",
+   "id": "q100403",
    "slide": 12,
    "type": "trace",
    "q": "d = {2: 4, 4: 8, 6: 12}. ناتج `d[max(d)]`؟",
@@ -9272,7 +9272,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-438",
+   "id": "q100404",
    "slide": 14,
    "type": "trace",
    "q": "d = {'red': 1, 'green': 2, 'blue': 3}. ناتج `sum(d.values())`؟",
@@ -9295,7 +9295,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-442",
+   "id": "q100405",
    "slide": 12,
    "type": "trace",
    "q": "d = {'red': 1, 'green': 2, 'blue': 3}. ناتج `d[max(d)]`؟",
@@ -9318,7 +9318,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-443",
+   "id": "q100406",
    "slide": 12,
    "type": "trace",
    "q": "d = {0: 0, 1: 1}. ناتج `len(d)`؟",
@@ -9341,7 +9341,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-444",
+   "id": "q100407",
    "slide": 14,
    "type": "trace",
    "q": "d = {0: 0, 1: 1}. ناتج `sum(d.values())`؟",
@@ -9364,7 +9364,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-445",
+   "id": "q100408",
    "slide": 14,
    "type": "trace",
    "q": "d = {0: 0, 1: 1}. ناتج `list(d.keys())`؟",
@@ -9387,7 +9387,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-446",
+   "id": "q100409",
    "slide": 14,
    "type": "trace",
    "q": "d = {0: 0, 1: 1}. ناتج `list(d.values())`؟",
@@ -9410,7 +9410,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-447",
+   "id": "q100410",
    "slide": 14,
    "type": "trace",
    "q": "d = {0: 0, 1: 1}. ناتج `list(d.items())`؟",
@@ -9433,7 +9433,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-448",
+   "id": "q100411",
    "slide": 12,
    "type": "trace",
    "q": "d = {0: 0, 1: 1}. ناتج `d[max(d)]`؟",
@@ -9456,7 +9456,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-449",
+   "id": "q100412",
    "slide": 12,
    "type": "trace",
    "q": "d = {10: 'ten', 20: 'twenty'}. ناتج `len(d)`؟",
@@ -9479,7 +9479,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-450",
+   "id": "q100413",
    "slide": 14,
    "type": "trace",
    "q": "d = {10: 'ten', 20: 'twenty'}. ناتج `list(d.keys())`؟",
@@ -9502,7 +9502,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-451",
+   "id": "q100414",
    "slide": 14,
    "type": "trace",
    "q": "d = {10: 'ten', 20: 'twenty'}. ناتج `list(d.values())`؟",
@@ -9525,7 +9525,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-452",
+   "id": "q100415",
    "slide": 14,
    "type": "trace",
    "q": "d = {10: 'ten', 20: 'twenty'}. ناتج `list(d.items())`؟",
@@ -9548,7 +9548,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-453",
+   "id": "q100416",
    "slide": 12,
    "type": "trace",
    "q": "d = {10: 'ten', 20: 'twenty'}. ناتج `d[max(d)]`؟",
@@ -9571,7 +9571,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-454",
+   "id": "q100417",
    "slide": 12,
    "type": "trace",
    "q": "d = {'x': 1.5}. ناتج `len(d)`؟",
@@ -9594,7 +9594,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-455",
+   "id": "q100418",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5}. ناتج `sum(d.values())`؟",
@@ -9617,7 +9617,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-456",
+   "id": "q100419",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5}. ناتج `list(d.keys())`؟",
@@ -9640,7 +9640,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-457",
+   "id": "q100420",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5}. ناتج `list(d.values())`؟",
@@ -9663,7 +9663,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-458",
+   "id": "q100421",
    "slide": 14,
    "type": "trace",
    "q": "d = {'x': 1.5}. ناتج `list(d.items())`؟",
@@ -9686,7 +9686,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-459",
+   "id": "q100422",
    "slide": 12,
    "type": "trace",
    "q": "d = {'x': 1.5}. ناتج `d[max(d)]`؟",
@@ -9709,7 +9709,7 @@
    "src": "Slide 12/14: dict functions."
   },
   {
-   "id": "L11-460",
+   "id": "q100423",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2} و s2 = {2, 3}. ناتج `len(s1)`؟",
@@ -9732,7 +9732,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-461",
+   "id": "q100424",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4}. ناتج `s1.union(s2)`؟",
@@ -9755,7 +9755,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-462",
+   "id": "q100425",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4}. ناتج `s1.intersection(s2)`؟",
@@ -9778,7 +9778,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-463",
+   "id": "q100426",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4}. ناتج `s1.difference(s2)`؟",
@@ -9801,7 +9801,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-464",
+   "id": "q100427",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {1, 2, 3} و s2 = {3, 4}. ناتج `len(s1)`؟",
@@ -9824,7 +9824,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-465",
+   "id": "q100428",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a'} و s2 = {'a', 'b'}. ناتج `s1.union(s2)`؟",
@@ -9847,7 +9847,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-466",
+   "id": "q100429",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a'} و s2 = {'a', 'b'}. ناتج `s1.intersection(s2)`؟",
@@ -9870,7 +9870,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-467",
+   "id": "q100430",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a'} و s2 = {'a', 'b'}. ناتج `s1.difference(s2)`؟",
@@ -9893,7 +9893,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-468",
+   "id": "q100431",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {'a'} و s2 = {'a', 'b'}. ناتج `len(s1)`؟",
@@ -9916,7 +9916,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-469",
+   "id": "q100432",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {4, 5, 6} و s2 = {6, 7, 8}. ناتج `s1.union(s2)`؟",
@@ -9939,7 +9939,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-470",
+   "id": "q100433",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {4, 5, 6} و s2 = {6, 7, 8}. ناتج `s1.intersection(s2)`؟",
@@ -9962,7 +9962,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-471",
+   "id": "q100434",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {4, 5, 6} و s2 = {6, 7, 8}. ناتج `s1.difference(s2)`؟",
@@ -9985,7 +9985,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-472",
+   "id": "q100435",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {4, 5, 6} و s2 = {6, 7, 8}. ناتج `len(s1)`؟",
@@ -10008,7 +10008,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-473",
+   "id": "q100436",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {0} و s2 = {1}. ناتج `s1.union(s2)`؟",
@@ -10031,7 +10031,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-474",
+   "id": "q100437",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {0} و s2 = {1}. ناتج `s1.intersection(s2)`؟",
@@ -10054,7 +10054,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-475",
+   "id": "q100438",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {0} و s2 = {1}. ناتج `s1.difference(s2)`؟",
@@ -10077,7 +10077,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-476",
+   "id": "q100439",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {0} و s2 = {1}. ناتج `len(s1)`؟",
@@ -10100,7 +10100,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-477",
+   "id": "q100440",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {9, 8} و s2 = {8, 7}. ناتج `s1.union(s2)`؟",
@@ -10123,7 +10123,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-478",
+   "id": "q100441",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {9, 8} و s2 = {8, 7}. ناتج `s1.intersection(s2)`؟",
@@ -10146,7 +10146,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-479",
+   "id": "q100442",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {9, 8} و s2 = {8, 7}. ناتج `s1.difference(s2)`؟",
@@ -10169,7 +10169,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-480",
+   "id": "q100443",
    "slide": 24,
    "type": "trace",
    "q": "s1 = {9, 8} و s2 = {8, 7}. ناتج `len(s1)`؟",
@@ -10192,7 +10192,7 @@
    "src": "Slide 24: sets."
   },
   {
-   "id": "L11-481",
+   "id": "q100444",
    "slide": 2,
    "type": "recall",
    "q": "إيه اللي بيخلّي القائمة متداخلة؟",
@@ -10215,7 +10215,7 @@
    "src": "Slide 2: nested lists."
   },
   {
-   "id": "L11-482",
+   "id": "q100445",
    "slide": 3,
    "type": "apply",
    "q": "عايز قيمة العمود التاني في الصف الأول. إيه اللي تكتبه؟",
@@ -10238,7 +10238,7 @@
    "src": "Slide 3: indexing."
   },
   {
-   "id": "L11-483",
+   "id": "q100446",
    "slide": 6,
    "type": "apply",
    "q": "إزاي تعرف عدد أعمدة المصفوفة؟",
@@ -10261,7 +10261,7 @@
    "src": "Slide 6: shape."
   },
   {
-   "id": "L11-484",
+   "id": "q100447",
    "slide": 7,
    "type": "trap",
    "q": "a[1] = 10 على مصفوفة. إيه اللي بيحصل؟",
@@ -10284,7 +10284,7 @@
    "src": "Slide 7: editing."
   },
   {
-   "id": "L11-485",
+   "id": "q100448",
    "slide": 8,
    "type": "recall",
    "q": "إيه اللي بترجعه split على نص؟",
@@ -10307,7 +10307,7 @@
    "src": "Slide 8: split."
   },
   {
-   "id": "L11-486",
+   "id": "q100449",
    "slide": 9,
    "type": "trap",
    "q": "جمعت قيم مقروءة من نص على طول. إيه اللي هيحصل؟",
@@ -10330,7 +10330,7 @@
    "src": "Slide 9: conversion."
   },
   {
-   "id": "L11-487",
+   "id": "q100450",
    "slide": 11,
    "type": "recall",
    "q": "إيه وظيفة اللوب الداخلي في مصفوفة؟",
@@ -10353,7 +10353,7 @@
    "src": "Slide 11: nested loops."
   },
   {
-   "id": "L11-488",
+   "id": "q100451",
    "slide": 13,
    "type": "recall",
    "q": "القاموس بيقبل أي نوع كمفتاح بشرط إيه؟",
@@ -10376,7 +10376,7 @@
    "src": "Slide 13: keys."
   },
   {
-   "id": "L11-489",
+   "id": "q100452",
    "slide": 15,
    "type": "recall",
    "q": "إيه اللي بيفرق بين KeyError وIndexError؟",
@@ -10399,7 +10399,7 @@
    "src": "Slide 15: errors."
   },
   {
-   "id": "L11-490",
+   "id": "q100453",
    "slide": 17,
    "type": "apply",
    "q": "عايز تخلّي قيمة موجودة صفر. إيه اللي تكتبه؟",
@@ -10422,7 +10422,7 @@
    "src": "Slide 17: update."
   },
   {
-   "id": "L11-491",
+   "id": "q100454",
    "slide": 19,
    "type": "recall",
    "q": "لو لفت على قاموس بـ for k in d، إيه اللي بيوصلك؟",
@@ -10445,7 +10445,7 @@
    "src": "Slide 19: looping."
   },
   {
-   "id": "L11-492",
+   "id": "q100455",
    "slide": 21,
    "type": "trap",
    "q": "حاولت تعدّل عنصر في tuple. إيه اللي بيحصل؟",
@@ -10468,7 +10468,7 @@
    "src": "Slide 21: tuples."
   },
   {
-   "id": "L11-493",
+   "id": "q100456",
    "slide": 22,
    "type": "apply",
    "q": "إزاي تعرف إن عنصر موجود في set؟",
@@ -10491,7 +10491,7 @@
    "src": "Slide 22: sets."
   },
   {
-   "id": "L11-494",
+   "id": "q100457",
    "slide": 23,
    "type": "recall",
    "q": "إيه الفرق بين tuple وقائمة من نفس العناصر؟",
@@ -10514,7 +10514,7 @@
    "src": "Slide 23: tuples."
   },
   {
-   "id": "L11-495",
+   "id": "q100458",
    "slide": 25,
    "type": "recall",
    "q": "إيه اللي بيميز except ValueError عن except؟",
@@ -10537,7 +10537,7 @@
    "src": "Slide 25: exceptions."
   },
   {
-   "id": "L11-496",
+   "id": "q100459",
    "slide": 1,
    "type": "recall",
    "q": "ليه القوائم المتداخلة أول موضوع في المحاضرة؟",
@@ -10560,7 +10560,7 @@
    "src": "Slide 1: order."
   },
   {
-   "id": "L11-497",
+   "id": "q100460",
    "slide": 4,
    "type": "recall",
    "q": "إيه معنى الفهرس السالب -1؟",
@@ -10583,7 +10583,7 @@
    "src": "Slide 4: negative index."
   },
   {
-   "id": "L11-498",
+   "id": "q100461",
    "slide": 5,
    "type": "recall",
    "q": "إيه اللي بتضمنه المصفوفة المنتظمة؟",
@@ -10606,7 +10606,7 @@
    "src": "Slide 5: regularity."
   },
   {
-   "id": "L11-499",
+   "id": "q100462",
    "slide": 20,
    "type": "apply",
    "q": "ملف درجات بيقري في قاموس. إيه ميزة ده عن قائمتين متوازيتين؟",
@@ -10629,7 +10629,7 @@
    "src": "Slide 20: dicts over lists."
   },
   {
-   "id": "L11-500",
+   "id": "q100463",
    "slide": 9,
    "type": "apply",
    "q": "نص فيه أرقام مفصولة بمسافة. إيه اللي بترجعه split()؟",
@@ -10650,6 +10650,857 @@
    "why": "split بتقسم على المسافة وترجع نصوص، والتحويل بعدها لكل عنصر.",
    "why_en": "split cuts on spaces and returns strings, and each item converts after.",
    "src": "Slide 9: splitting text."
+  },
+  {
+   "id": "q100464",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[1, 2], [3, 4]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "13"
+   ],
+   "options_en": [
+    "5",
+    "6",
+    "4",
+    "13"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100465",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[2, 5], [1, 3]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[2, 5], [1, 3]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "13"
+   ],
+   "options_en": [
+    "6",
+    "5",
+    "4",
+    "13"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100466",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[4, 4], [2, 2]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[4, 4], [2, 2]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "13"
+   ],
+   "options_en": [
+    "6",
+    "5",
+    "4",
+    "13"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100467",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[6, 1], [3, 5]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[6, 1], [3, 5]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "13"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "6",
+    "13"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100468",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[7, 2], [4, 1]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[7, 2], [4, 1]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "13"
+   ],
+   "options_en": [
+    "6",
+    "5",
+    "4",
+    "13"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100469",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[3, 8], [5, 2]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[3, 8], [5, 2]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "13",
+    "5",
+    "6",
+    "4"
+   ],
+   "options_en": [
+    "13",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100470",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [2, 6]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[9, 1], [2, 6]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "options_en": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100471",
+   "slide": 3,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[5, 5], [5, 1]]\nprint(a[0][1] + a[1][0])`",
+   "q_en": "What prints?\n`a = [[5, 5], [5, 1]]\nprint(a[0][1] + a[1][0])`",
+   "options": [
+    "10",
+    "5",
+    "6",
+    "4"
+   ],
+   "options_en": [
+    "10",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الفهرسين بيدخلوا الصف والعمود، والمجموع بيجمع القيمتين المختارتين.",
+   "why_en": "Two indices reach the row and the column, and the sum adds the two chosen values.",
+   "src": "Slide 3: indexing."
+  },
+  {
+   "id": "q100472",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[1, 2], [3, 4]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[1, 2], [3, 4]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "-4",
+    "3",
+    "4",
+    "-1"
+   ],
+   "options_en": [
+    "-4",
+    "3",
+    "4",
+    "-1"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100473",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[2, 5], [1, 3]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[2, 5], [1, 3]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "3",
+    "-4",
+    "4",
+    "-1"
+   ],
+   "options_en": [
+    "3",
+    "-4",
+    "4",
+    "-1"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100474",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[4, 4], [2, 2]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[4, 4], [2, 2]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "options_en": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100475",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[6, 1], [3, 5]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[6, 1], [3, 5]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "-1",
+    "-4",
+    "3",
+    "4"
+   ],
+   "options_en": [
+    "-1",
+    "-4",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100476",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[7, 2], [4, 1]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[7, 2], [4, 1]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "options_en": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100477",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[3, 8], [5, 2]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[3, 8], [5, 2]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "options_en": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100478",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[9, 1], [2, 6]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[9, 1], [2, 6]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "2",
+    "-4",
+    "3",
+    "4"
+   ],
+   "options_en": [
+    "2",
+    "-4",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100479",
+   "slide": 5,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = [[5, 5], [5, 1]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "q_en": "What prints?\n`a = [[5, 5], [5, 1]]\nprint(sum(a[0]) - sum(a[1]))`",
+   "options": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "options_en": [
+    "4",
+    "-4",
+    "3",
+    "-1"
+   ],
+   "answer": 0,
+   "why": "sum بتحسب كل صف لوحده، والطرح بيدي الفرق بين الصفين.",
+   "why_en": "sum totals each row separately and the subtraction gives the gap between them.",
+   "src": "Slide 5: row sums."
+  },
+  {
+   "id": "q100480",
+   "slide": 17,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 3, 'b': 7}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "q_en": "What prints?\n`d = {'a': 3, 'b': 7}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "options": [
+    "10",
+    "13",
+    "15",
+    "9"
+   ],
+   "options_en": [
+    "10",
+    "13",
+    "15",
+    "9"
+   ],
+   "answer": 0,
+   "why": "التخصيص بمفتاح جديد بيحسب المجموع ويحفظه تحت المفتاح الجديد.",
+   "why_en": "Assigning a new key computes the sum and stores it under that key.",
+   "src": "Slide 17: adding a key."
+  },
+  {
+   "id": "q100481",
+   "slide": 17,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 9, 'b': 4}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "q_en": "What prints?\n`d = {'a': 9, 'b': 4}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "options": [
+    "13",
+    "10",
+    "15",
+    "9"
+   ],
+   "options_en": [
+    "13",
+    "10",
+    "15",
+    "9"
+   ],
+   "answer": 0,
+   "why": "التخصيص بمفتاح جديد بيحسب المجموع ويحفظه تحت المفتاح الجديد.",
+   "why_en": "Assigning a new key computes the sum and stores it under that key.",
+   "src": "Slide 17: adding a key."
+  },
+  {
+   "id": "q100482",
+   "slide": 17,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 5, 'b': 5}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "q_en": "What prints?\n`d = {'a': 5, 'b': 5}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "options": [
+    "10",
+    "13",
+    "15",
+    "9"
+   ],
+   "options_en": [
+    "10",
+    "13",
+    "15",
+    "9"
+   ],
+   "answer": 0,
+   "why": "التخصيص بمفتاح جديد بيحسب المجموع ويحفظه تحت المفتاح الجديد.",
+   "why_en": "Assigning a new key computes the sum and stores it under that key.",
+   "src": "Slide 17: adding a key."
+  },
+  {
+   "id": "q100483",
+   "slide": 17,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 12, 'b': 3}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "q_en": "What prints?\n`d = {'a': 12, 'b': 3}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "options": [
+    "15",
+    "10",
+    "13",
+    "9"
+   ],
+   "options_en": [
+    "15",
+    "10",
+    "13",
+    "9"
+   ],
+   "answer": 0,
+   "why": "التخصيص بمفتاح جديد بيحسب المجموع ويحفظه تحت المفتاح الجديد.",
+   "why_en": "Assigning a new key computes the sum and stores it under that key.",
+   "src": "Slide 17: adding a key."
+  },
+  {
+   "id": "q100484",
+   "slide": 17,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 8, 'b': 1}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "q_en": "What prints?\n`d = {'a': 8, 'b': 1}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "options": [
+    "9",
+    "10",
+    "13",
+    "15"
+   ],
+   "options_en": [
+    "9",
+    "10",
+    "13",
+    "15"
+   ],
+   "answer": 0,
+   "why": "التخصيص بمفتاح جديد بيحسب المجموع ويحفظه تحت المفتاح الجديد.",
+   "why_en": "Assigning a new key computes the sum and stores it under that key.",
+   "src": "Slide 17: adding a key."
+  },
+  {
+   "id": "q100485",
+   "slide": 17,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 2, 'b': 10}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "q_en": "What prints?\n`d = {'a': 2, 'b': 10}\nd['c'] = d['a'] + d['b']\nprint(d['c'])`",
+   "options": [
+    "12",
+    "10",
+    "13",
+    "15"
+   ],
+   "options_en": [
+    "12",
+    "10",
+    "13",
+    "15"
+   ],
+   "answer": 0,
+   "why": "التخصيص بمفتاح جديد بيحسب المجموع ويحفظه تحت المفتاح الجديد.",
+   "why_en": "Assigning a new key computes the sum and stores it under that key.",
+   "src": "Slide 17: adding a key."
+  },
+  {
+   "id": "q100486",
+   "slide": 14,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 3, 'b': 7}\nprint(max(d.values()) - min(d.values()))`",
+   "q_en": "What prints?\n`d = {'a': 3, 'b': 7}\nprint(max(d.values()) - min(d.values()))`",
+   "options": [
+    "4",
+    "5",
+    "0",
+    "9"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "0",
+    "9"
+   ],
+   "answer": 0,
+   "why": "max وmin على القيم بيدّوا الفرق بين أكبر قيمة وأصغرها.",
+   "why_en": "max and min over the values give the gap between the largest and the smallest.",
+   "src": "Slide 14: values."
+  },
+  {
+   "id": "q100487",
+   "slide": 14,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 9, 'b': 4}\nprint(max(d.values()) - min(d.values()))`",
+   "q_en": "What prints?\n`d = {'a': 9, 'b': 4}\nprint(max(d.values()) - min(d.values()))`",
+   "options": [
+    "5",
+    "4",
+    "0",
+    "9"
+   ],
+   "options_en": [
+    "5",
+    "4",
+    "0",
+    "9"
+   ],
+   "answer": 0,
+   "why": "max وmin على القيم بيدّوا الفرق بين أكبر قيمة وأصغرها.",
+   "why_en": "max and min over the values give the gap between the largest and the smallest.",
+   "src": "Slide 14: values."
+  },
+  {
+   "id": "q100488",
+   "slide": 14,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 5, 'b': 5}\nprint(max(d.values()) - min(d.values()))`",
+   "q_en": "What prints?\n`d = {'a': 5, 'b': 5}\nprint(max(d.values()) - min(d.values()))`",
+   "options": [
+    "0",
+    "4",
+    "5",
+    "9"
+   ],
+   "options_en": [
+    "0",
+    "4",
+    "5",
+    "9"
+   ],
+   "answer": 0,
+   "why": "max وmin على القيم بيدّوا الفرق بين أكبر قيمة وأصغرها.",
+   "why_en": "max and min over the values give the gap between the largest and the smallest.",
+   "src": "Slide 14: values."
+  },
+  {
+   "id": "q100489",
+   "slide": 14,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 12, 'b': 3}\nprint(max(d.values()) - min(d.values()))`",
+   "q_en": "What prints?\n`d = {'a': 12, 'b': 3}\nprint(max(d.values()) - min(d.values()))`",
+   "options": [
+    "9",
+    "4",
+    "5",
+    "0"
+   ],
+   "options_en": [
+    "9",
+    "4",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "why": "max وmin على القيم بيدّوا الفرق بين أكبر قيمة وأصغرها.",
+   "why_en": "max and min over the values give the gap between the largest and the smallest.",
+   "src": "Slide 14: values."
+  },
+  {
+   "id": "q100490",
+   "slide": 14,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 8, 'b': 1}\nprint(max(d.values()) - min(d.values()))`",
+   "q_en": "What prints?\n`d = {'a': 8, 'b': 1}\nprint(max(d.values()) - min(d.values()))`",
+   "options": [
+    "7",
+    "4",
+    "5",
+    "0"
+   ],
+   "options_en": [
+    "7",
+    "4",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "why": "max وmin على القيم بيدّوا الفرق بين أكبر قيمة وأصغرها.",
+   "why_en": "max and min over the values give the gap between the largest and the smallest.",
+   "src": "Slide 14: values."
+  },
+  {
+   "id": "q100491",
+   "slide": 14,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`d = {'a': 2, 'b': 10}\nprint(max(d.values()) - min(d.values()))`",
+   "q_en": "What prints?\n`d = {'a': 2, 'b': 10}\nprint(max(d.values()) - min(d.values()))`",
+   "options": [
+    "8",
+    "4",
+    "5",
+    "0"
+   ],
+   "options_en": [
+    "8",
+    "4",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "why": "max وmin على القيم بيدّوا الفرق بين أكبر قيمة وأصغرها.",
+   "why_en": "max and min over the values give the gap between the largest and the smallest.",
+   "src": "Slide 14: values."
+  },
+  {
+   "id": "q100492",
+   "slide": 4,
+   "type": "apply",
+   "q": "عايز تطبع عدد أعمدة المصفوفة. إيه اللي تكتبه؟",
+   "q_en": "You want the matrix's column count. What do you write?",
+   "options": [
+    "len(a[0])",
+    "len(a)",
+    "sum(a)",
+    "a[0][0]"
+   ],
+   "options_en": [
+    "len(a[0])",
+    "len(a)",
+    "sum(a)",
+    "a[0][0]"
+   ],
+   "answer": 0,
+   "why": "الأعمدة بتتحسب من صف واحد، والصفوف من المصفوفة نفسها.",
+   "why_en": "Columns come from one row while rows come from the matrix itself.",
+   "src": "Slide 4: shape."
+  },
+  {
+   "id": "q100493",
+   "slide": 8,
+   "type": "apply",
+   "q": "نص فيه صفوف مفصولة بفاصلة. إيه أول خطوة لتحويله لمصفوفة؟",
+   "q_en": "Text with rows split by commas. What is the first step to a matrix?",
+   "options": [
+    "split(',') لتقسيم الصفوف.",
+    "int() على النص كله.",
+    "sum() على النص.",
+    "len() على النص."
+   ],
+   "options_en": [
+    "split(',') to cut the rows.",
+    "int() on the whole text.",
+    "sum() on the text.",
+    "len() on the text."
+   ],
+   "answer": 0,
+   "why": "التقسيم الأول للصفوف، وبعدها لكل صف على حدة.",
+   "why_en": "Rows split first, then each row is cut on its own.",
+   "src": "Slide 8: text to matrix."
+  },
+  {
+   "id": "q100494",
+   "slide": 12,
+   "type": "apply",
+   "q": "عايز تعرف عدد الطلبة في قاموس الدرجات. إيه اللي تكتبه؟",
+   "q_en": "You want the number of students in a grades dict. What do you write?",
+   "options": [
+    "len(d)",
+    "d.count()",
+    "sum(d)",
+    "len(d[0])"
+   ],
+   "options_en": [
+    "len(d)",
+    "d.count()",
+    "sum(d)",
+    "len(d[0])"
+   ],
+   "answer": 0,
+   "why": "كل مفتاح طالب، وlen بعدد المفاتيح.",
+   "why_en": "Each key is a student and len counts the keys.",
+   "src": "Slide 12: dict size."
+  },
+  {
+   "id": "q100495",
+   "slide": 16,
+   "type": "apply",
+   "q": "عايز مجموع كل الدرجات في قاموس. إيه اللي تكتبه؟",
+   "q_en": "You want the total of every grade in a dict. What do you write?",
+   "options": [
+    "sum(d.values())",
+    "sum(d)",
+    "len(d.values())",
+    "max(d)"
+   ],
+   "options_en": [
+    "sum(d.values())",
+    "sum(d)",
+    "len(d.values())",
+    "max(d)"
+   ],
+   "answer": 0,
+   "why": "القيم هي الدرجات، وsum عليها بتجمعها.",
+   "why_en": "The values are the grades and sum totals them.",
+   "src": "Slide 16: dict totals."
+  },
+  {
+   "id": "q100496",
+   "slide": 18,
+   "type": "trap",
+   "q": "حذفت مفتاح وبعدها قرأت قيمته. إيه اللي بيحصل؟",
+   "q_en": "You deleted a key and then read its value. What happens?",
+   "options": [
+    "KeyError لأن المفتاح مش موجود.",
+    "بترجع None.",
+    "بترجع صفر.",
+    "المفتاح بيرجع لوحده."
+   ],
+   "options_en": [
+    "KeyError, because the key is gone.",
+    "It returns None.",
+    "It returns zero.",
+    "The key comes back by itself."
+   ],
+   "answer": 0,
+   "why": "الحذف بيشيل المفتاح خالص، والقراءة بعده خطأ.",
+   "why_en": "Deleting removes the key entirely and reading it afterwards is an error.",
+   "src": "Slide 18: after delete."
+  },
+  {
+   "id": "q100497",
+   "slide": 21,
+   "type": "apply",
+   "q": "عايز تخزّن إحداثيات ثابتة. إيه التركيب الأنسب؟",
+   "q_en": "You want to store fixed coordinates. Which structure fits best?",
+   "options": [
+    "tuple",
+    "list",
+    "dict بمفتاح واحد",
+    "set"
+   ],
+   "options_en": [
+    "A tuple",
+    "A list",
+    "A dict with one key",
+    "A set"
+   ],
+   "answer": 0,
+   "why": "الإحداثيات مش المفروض تتعدّل، فالـ tuple أنسب.",
+   "why_en": "Coordinates should not change, so a tuple fits best.",
+   "src": "Slide 21: tuples."
+  },
+  {
+   "id": "q100498",
+   "slide": 23,
+   "type": "apply",
+   "q": "عايز تجيب العناصر المشتركة بين مجموعتين. إيه اللي تستخدمه؟",
+   "q_en": "You want the items two sets share. What do you use?",
+   "options": [
+    "intersection",
+    "union",
+    "difference",
+    "append"
+   ],
+   "options_en": [
+    "intersection",
+    "union",
+    "difference",
+    "append"
+   ],
+   "answer": 0,
+   "why": "التقاطع بيدي المشترك، والاتحاد الكل، والفرق اللي في الأول بس.",
+   "why_en": "Intersection gives the shared items, union everything and difference the first set's own.",
+   "src": "Slide 23: sets."
+  },
+  {
+   "id": "q100499",
+   "slide": 25,
+   "type": "apply",
+   "q": "إيه نوع الخطأ اللي بيطلع من تحويل نص مش رقمي بـ int؟",
+   "q_en": "Which error comes from int() on non-numeric text?",
+   "options": [
+    "ValueError",
+    "TypeError",
+    "IndexError",
+    "KeyError"
+   ],
+   "options_en": [
+    "ValueError",
+    "TypeError",
+    "IndexError",
+    "KeyError"
+   ],
+   "answer": 0,
+   "why": "النوع صح (نص) بس القيمة مش قابلة للتحويل، فده ValueError.",
+   "why_en": "The type is right but the value cannot convert, which is a ValueError.",
+   "src": "Slide 25: errors."
+  },
+  {
+   "id": "q100500",
+   "slide": 26,
+   "type": "apply",
+   "q": "قبل تسليم كود بيستخدم مصفوفة، إيه أول مراجعة؟",
+   "q_en": "Before handing in code that uses a matrix, what do you check first?",
+   "options": [
+    "إن الفهارس جوه المدى وكل صف بنفس الطول.",
+    "إن الكود قصير.",
+    "إن مفيش تعليقات.",
+    "إن أسماء المتغيرات حرف واحد."
+   ],
+   "options_en": [
+    "That the indices stay in range and the rows match in length.",
+    "That the code is short.",
+    "That there are no comments.",
+    "That the names are one letter."
+   ],
+   "answer": 0,
+   "why": "IndexError والمصفوفات غير المنتظمة هي أكتر أخطاء المصفوفات.",
+   "why_en": "IndexError and ragged rows cause most matrix bugs.",
+   "src": "Slide 26: review."
   }
  ]
 }

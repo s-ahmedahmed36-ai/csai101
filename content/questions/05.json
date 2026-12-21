@@ -1,9 +1,9 @@
 {
  "lecture": "05",
- "count": 498,
+ "count": 506,
  "questions": [
   {
-   "id": "q05001",
+   "id": "q050001",
    "slide": 1,
    "type": "recall",
    "q": "إيه الفرق الأساسي بين for و while؟",
@@ -26,7 +26,7 @@
    "src": "Slide 1: Advanced Looping."
   },
   {
-   "id": "q05002",
+   "id": "q050002",
    "slide": 2,
    "type": "recall",
    "q": "ترتيب الأجندة في المحاضرة؟",
@@ -49,7 +49,7 @@
    "src": "Slide 2: Agenda."
   },
   {
-   "id": "q05003",
+   "id": "q050003",
    "slide": 3,
    "type": "trace",
    "q": "range(1, 6, 1) هتلف كام مرة؟",
@@ -72,7 +72,7 @@
    "src": "Slide 3: Review: for loop."
   },
   {
-   "id": "q05004",
+   "id": "q050004",
    "slide": 4,
    "type": "recall",
    "q": "while بتتحقق من الشرط إمتى؟",
@@ -95,7 +95,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05005",
+   "id": "q050005",
    "slide": 4,
    "type": "trap",
    "q": "إيه اللي بيحصل لو مفيش حاجة جوه while بتغيّر الشرط؟",
@@ -118,7 +118,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05006",
+   "id": "q050006",
    "slide": 5,
    "type": "trace",
    "q": "المدخل -7 ثم 110 ثم 70 في برنامج التحقق من الدرجة. الحلقة سألت كام مرة زيادة؟",
@@ -141,7 +141,7 @@
    "src": "Slide 5: Enter grade: -7 ... Error! enter grade: 70."
   },
   {
-   "id": "q05007",
+   "id": "q050007",
    "slide": 5,
    "type": "apply",
    "q": "ليه سطر input مكتوب مرتين في برنامج التحقق؟",
@@ -164,7 +164,7 @@
    "src": "Slide 5: while Loop Example."
   },
   {
-   "id": "q05008",
+   "id": "q050008",
    "slide": 6,
    "type": "trace",
    "q": "برنامج while f < 10000 بيطبع كام؟",
@@ -187,7 +187,7 @@
    "src": "Slide 6: What do these programs do?"
   },
   {
-   "id": "q05009",
+   "id": "q050009",
    "slide": 7,
    "type": "apply",
    "q": "F = 'y' قبل الحلقة ليه؟",
@@ -210,7 +210,7 @@
    "src": "Slide 7: initialize F so the condition is true."
   },
   {
-   "id": "q05010",
+   "id": "q050010",
    "slide": 7,
    "type": "trap",
    "q": "لو نسيت سؤال «تحب تكمل؟» جوه الحلقة؟",
@@ -233,7 +233,7 @@
    "src": "Slide 7: F = input(...)."
   },
   {
-   "id": "q05011",
+   "id": "q050011",
    "slide": 8,
    "type": "trace",
    "q": "for i in range(1,3) جوه for j in range(1,4): عدد لفات الداخلية الكلي؟",
@@ -256,7 +256,7 @@
    "src": "Slide 8: Nested Loop Example."
   },
   {
-   "id": "q05012",
+   "id": "q050012",
    "slide": 10,
    "type": "apply",
    "q": "تلات حلقات L و M و N: الجملة في العمق بتتنفّذ كام مرة؟",
@@ -279,7 +279,7 @@
    "src": "Slide 10: Nested Loops."
   },
   {
-   "id": "q05013",
+   "id": "q050013",
    "slide": 9,
    "type": "trace",
    "q": "N = 3 و for j in range(i, N+1). عدد لفات الداخلية الكلي؟",
@@ -302,7 +302,7 @@
    "src": "Slide 9: for j in range(i, N+1)."
   },
   {
-   "id": "q05014",
+   "id": "q050014",
    "slide": 11,
    "type": "recall",
    "q": "end='' في print بتعمل إيه؟",
@@ -325,7 +325,7 @@
    "src": "Slide 11: end=''."
   },
   {
-   "id": "q05015",
+   "id": "q050015",
    "slide": 11,
    "type": "trace",
    "q": "for i in range(1,5) جوه for j in range(1,5) مع print('*', end='') و print(i). الناتج؟",
@@ -348,7 +348,7 @@
    "src": "Slide 11: star pattern."
   },
   {
-   "id": "q05016",
+   "id": "q050016",
    "slide": 12,
    "type": "recall",
    "q": "break بتعمل إيه؟",
@@ -371,7 +371,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05017",
+   "id": "q050017",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 49 بـ for i in range(1, 49): إمتى الحلقة تقف؟",
@@ -394,7 +394,7 @@
    "src": "Slide 12: square root with break."
   },
   {
-   "id": "q05018",
+   "id": "q050018",
    "slide": 12,
    "type": "trap",
    "q": "break جوه حلقتين متداخلتين بتخرج من أنهي واحدة؟",
@@ -417,7 +417,7 @@
    "src": "Slide 12: break in nested loops."
   },
   {
-   "id": "q05019",
+   "id": "q050019",
    "slide": 13,
    "type": "trap",
    "q": "في عد المتكرر، لو الداخلية كانت range(i, len(X)) بدل range(i+1, len(X))؟",
@@ -440,7 +440,7 @@
    "src": "Slide 13: for j in range(i+1, len(X))."
   },
   {
-   "id": "q05020",
+   "id": "q050020",
    "slide": 13,
    "type": "trace",
    "q": "المدخل 1 2 4 1 2 في برنامج عد المتكرر. الناتج؟",
@@ -463,7 +463,7 @@
    "src": "Slide 13: Enter an array: 1 2 4 1 2 → 2."
   },
   {
-   "id": "q05021",
+   "id": "q050021",
    "slide": 14,
    "type": "trace",
    "q": "نفس المدخل في برنامج شيل المتكرر الطويل. الناتج؟",
@@ -486,7 +486,7 @@
    "src": "Slide 14: [4, 1, 2]."
   },
   {
-   "id": "q05022",
+   "id": "q050022",
    "slide": 15,
    "type": "trace",
    "q": "نفس المدخل في الطريقة القصيرة بـ not in. الناتج؟",
@@ -509,7 +509,7 @@
    "src": "Slide 15: [1, 2, 4]."
   },
   {
-   "id": "q05023",
+   "id": "q050023",
    "slide": 15,
    "type": "apply",
    "q": "إيه الفرق بين الطريقتين في شيل المتكرر؟",
@@ -532,7 +532,7 @@
    "src": "Slide 14 and 15: [4, 1, 2] vs [1, 2, 4]."
   },
   {
-   "id": "q05024",
+   "id": "q050024",
    "slide": 5,
    "type": "apply",
    "q": "إيه أنسب استخدام لـ while؟",
@@ -555,7 +555,7 @@
    "src": "Slide 5 and 7: while use cases."
   },
   {
-   "id": "q05025",
+   "id": "q050025",
    "slide": 4,
    "type": "recall",
    "q": "الشرط في while بيتحسب كام مرة في الحلقة؟",
@@ -578,7 +578,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05026",
+   "id": "q050026",
    "slide": 4,
    "type": "trace",
    "q": "while 3 > 5: print('x') — إيه اللي هيحصل؟",
@@ -601,7 +601,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05027",
+   "id": "q050027",
    "slide": 5,
    "type": "apply",
    "q": "ليه بنسأل المستخدم تاني جوه الحلقة؟",
@@ -624,11 +624,11 @@
    "src": "Slide 5: while Loop Example."
   },
   {
-   "id": "q05028",
+   "id": "q050028",
    "slide": 5,
    "type": "trace",
-   "q": "x = 50 و while x < 0 or x > 100 — الحلقة هتتنفّذ؟",
-   "q_en": "x = 50 with while x < 0 or x > 100 — does the loop run?",
+   "q": "x = 50 و while x `< 0 or x >` 100 — الحلقة هتتنفّذ؟",
+   "q_en": "x = 50 with while x `< 0 or x >` 100 — does the loop run?",
    "options": [
     "آه مرة واحدة",
     "لأ، الشرط غلط من الأول",
@@ -647,7 +647,7 @@
    "src": "Slide 5: input validation."
   },
   {
-   "id": "q05029",
+   "id": "q050029",
    "slide": 6,
    "type": "recall",
    "q": "while f < 10000 بيسأل عن إيه؟",
@@ -670,7 +670,7 @@
    "src": "Slide 6: What do these programs do?"
   },
   {
-   "id": "q05030",
+   "id": "q050030",
    "slide": 6,
    "type": "trap",
    "q": "في while f < 10000، لو نسيت i = i + 1؟",
@@ -693,7 +693,7 @@
    "src": "Slide 6: the counter must change."
   },
   {
-   "id": "q05031",
+   "id": "q050031",
    "slide": 7,
    "type": "apply",
    "q": "في برنامج التكرار، إمتى الحلقة تقف؟",
@@ -716,7 +716,7 @@
    "src": "Slide 7: sentinel value."
   },
   {
-   "id": "q05032",
+   "id": "q050032",
    "slide": 8,
    "type": "recall",
    "q": "في حلقة متداخلة، مين اللي بيتنفّذ أكتر: الخارجية ولا الداخلية؟",
@@ -739,7 +739,7 @@
    "src": "Slide 8: Nested Loop Example."
   },
   {
-   "id": "q05033",
+   "id": "q050033",
    "slide": 9,
    "type": "trace",
    "q": "for i in range(1, 4) جوه for j in range(1, 4): كام لفة داخلية؟",
@@ -762,7 +762,7 @@
    "src": "Slide 9: nested loops."
   },
   {
-   "id": "q05034",
+   "id": "q050034",
    "slide": 10,
    "type": "apply",
    "q": "حلقتين: 4 و5 لفات. عدد تنفيذ الجملة في العمق؟",
@@ -785,7 +785,7 @@
    "src": "Slide 10: Nested Loops."
   },
   {
-   "id": "q05035",
+   "id": "q050035",
    "slide": 11,
    "type": "apply",
    "q": "لو عايز تطبع 5 نجوم على نفس السطر، تكتب إيه؟",
@@ -808,7 +808,7 @@
    "src": "Slide 11: end=''."
   },
   {
-   "id": "q05036",
+   "id": "q050036",
    "slide": 12,
    "type": "recall",
    "q": "break بتحتاج شرط حوالينها ليه؟",
@@ -831,7 +831,7 @@
    "src": "Slide 12: break with an if."
   },
   {
-   "id": "q05037",
+   "id": "q050037",
    "slide": 13,
    "type": "apply",
    "q": "في عد المتكرر، ليه بنستخدم break جوه الـ if؟",
@@ -854,7 +854,7 @@
    "src": "Slide 13: break inside the if."
   },
   {
-   "id": "q05038",
+   "id": "q050038",
    "slide": 14,
    "type": "trace",
    "q": "X = [1, 2, 1]. الطريقة الطويلة بتطلع إيه؟",
@@ -877,7 +877,7 @@
    "src": "Slide 14: removing duplicates."
   },
   {
-   "id": "q05039",
+   "id": "q050039",
    "slide": 15,
    "type": "trace",
    "q": "X = [1, 2, 1]. الطريقة القصيرة بتطلع إيه؟",
@@ -900,7 +900,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05040",
+   "id": "q050040",
    "slide": 4,
    "type": "recall",
    "q": "إيه شكل سطر while؟",
@@ -923,7 +923,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05041",
+   "id": "q050041",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، لو المستخدم كتب 100؟",
@@ -946,7 +946,7 @@
    "src": "Slide 5: validation boundary."
   },
   {
-   "id": "q05042",
+   "id": "q050042",
    "slide": 5,
    "type": "trace",
    "q": "لو المستخدم كتب -1 مرتين وبعدها 60؟",
@@ -969,7 +969,7 @@
    "src": "Slide 5: validation loop."
   },
   {
-   "id": "q05043",
+   "id": "q050043",
    "slide": 6,
    "type": "apply",
    "q": "البرنامج التاني في الشريحة 6 بيطبع إيه؟",
@@ -992,7 +992,7 @@
    "src": "Slide 6: the factorial with while."
   },
   {
-   "id": "q05044",
+   "id": "q050044",
    "slide": 7,
    "type": "trace",
    "q": "F = 'n' من الأول. الحلقة هتتنفّذ؟",
@@ -1015,7 +1015,7 @@
    "src": "Slide 7: initialising F."
   },
   {
-   "id": "q05045",
+   "id": "q050045",
    "slide": 8,
    "type": "trace",
    "q": "كم مرة بتتطبع الشرطات print('------') في حلقة الشريحة 8؟",
@@ -1038,7 +1038,7 @@
    "src": "Slide 8: Nested Loop Example."
   },
   {
-   "id": "q05046",
+   "id": "q050046",
    "slide": 9,
    "type": "apply",
    "q": "في الشريحة 9، ليه i = 2 بتطلع j من 2 لـ 3؟",
@@ -1061,7 +1061,7 @@
    "src": "Slide 9: for j in range(i, N+1)."
   },
   {
-   "id": "q05047",
+   "id": "q050047",
    "slide": 11,
    "type": "trace",
    "q": "range(1, 5) جوه range(1, 5) مع end=''. كام نجمة في كل سطر؟",
@@ -1084,7 +1084,7 @@
    "src": "Slide 11: star pattern."
   },
   {
-   "id": "q05048",
+   "id": "q050048",
    "slide": 13,
    "type": "apply",
    "q": "ليه بنحوّل عناصر القائمة لأرقام الأول؟",
@@ -1107,7 +1107,7 @@
    "src": "Slide 13: converting the array."
   },
   {
-   "id": "q05049",
+   "id": "q050049",
    "slide": 14,
    "type": "recall",
    "q": "في الطريقة الطويلة، إمتى بنضيف العنصر لـ Y؟",
@@ -1130,7 +1130,7 @@
    "src": "Slide 14: if c == 0: Y.append(...)."
   },
   {
-   "id": "q05050",
+   "id": "q050050",
    "slide": 15,
    "type": "apply",
    "q": "لو عايز تشيل التكرار وتحتفظ بالترتيب الأصلي، تستخدم أنهي طريقة؟",
@@ -1153,7 +1153,7 @@
    "src": "Slide 15: order preservation."
   },
   {
-   "id": "q05051",
+   "id": "q050051",
    "slide": 1,
    "type": "recall",
    "q": "المحاضرة دي بتضيف إيه على اللي قبلها؟",
@@ -1176,7 +1176,7 @@
    "src": "Slide 1: Advanced Looping."
   },
   {
-   "id": "q05052",
+   "id": "q050052",
    "slide": 3,
    "type": "recall",
    "q": "في for i in range(1, 6, 1)، مين اللي بيدير العداد؟",
@@ -1199,7 +1199,7 @@
    "src": "Slide 3: Review: for loop."
   },
   {
-   "id": "q05053",
+   "id": "q050053",
    "slide": 10,
    "type": "recall",
    "q": "حلقة جوه حلقة جوه حلقة: عدد اللفات الكلي بيتحسب إزاي؟",
@@ -1222,7 +1222,7 @@
    "src": "Slide 10: L*M*N."
   },
   {
-   "id": "q05054",
+   "id": "q050054",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 50 بـ break: هيطبع إيه؟",
@@ -1245,7 +1245,7 @@
    "src": "Slide 12: square root search."
   },
   {
-   "id": "q05055",
+   "id": "q050055",
    "slide": 2,
    "type": "recall",
    "q": "أجندة المحاضرة فيها إيه؟",
@@ -1268,7 +1268,7 @@
    "src": "Slide 2: Agenda."
   },
   {
-   "id": "q05056",
+   "id": "q050056",
    "slide": 6,
    "type": "trace",
    "q": "في برنامج f < 10000، قيمة f بعد أول لفة؟",
@@ -1291,7 +1291,7 @@
    "src": "Slide 6: the first pass."
   },
   {
-   "id": "q05057",
+   "id": "q050057",
    "slide": 7,
    "type": "apply",
    "q": "لو عايز البرنامج يسأل «تحب تكمل؟» قبل ما ينفّذ، إيه اللي يتغير؟",
@@ -1314,7 +1314,7 @@
    "src": "Slide 7: where the question sits."
   },
   {
-   "id": "q05058",
+   "id": "q050058",
    "slide": 9,
    "type": "trace",
    "q": "في الشريحة 9 مع N = 2، عدد لفات الداخلية الكلي؟",
@@ -1337,7 +1337,7 @@
    "src": "Slide 9: range(i, N+1)."
   },
   {
-   "id": "q05059",
+   "id": "q050059",
    "slide": 11,
    "type": "apply",
    "q": "لو شلت print(i) بعد الحلقة الداخلية؟",
@@ -1360,7 +1360,7 @@
    "src": "Slide 11: the row break."
   },
   {
-   "id": "q05060",
+   "id": "q050060",
    "slide": 5,
    "type": "trace",
    "q": "برنامج التحقق من الدرجة. القيم دي اتكتبت بالترتيب. إيه اللي هيطبعه؟",
@@ -1383,7 +1383,7 @@
    "src": "Slide 5: run of the lecture's own program."
   },
   {
-   "id": "q05061",
+   "id": "q050061",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب بـ while. المستخدم كتب الرقم ده. إيه اللي هيطبعه؟",
@@ -1406,7 +1406,7 @@
    "src": "Slide 6: run of the lecture's own program."
   },
   {
-   "id": "q05062",
+   "id": "q050062",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار بسؤال «تحب تكمل؟». القيم دي اتكتبت بالترتيب. إيه اللي هيطبعه؟",
@@ -1429,7 +1429,7 @@
    "src": "Slide 7: run of the lecture's own program."
   },
   {
-   "id": "q05063",
+   "id": "q050063",
    "slide": 12,
    "type": "trace",
    "q": "برنامج البحث عن الجذر التربيعي بـ break. المستخدم كتب الرقم ده. إيه اللي هيطبعه؟",
@@ -1452,7 +1452,7 @@
    "src": "Slide 12: run of the lecture's own program."
   },
   {
-   "id": "q05064",
+   "id": "q050064",
    "slide": 13,
    "type": "trace",
    "q": "برنامج عد المتكرر. المستخدم كتب المصفوفة دي. إيه اللي هيطبعه؟",
@@ -1475,7 +1475,7 @@
    "src": "Slide 13: run of the lecture's own program."
   },
   {
-   "id": "q05065",
+   "id": "q050065",
    "slide": 15,
    "type": "trace",
    "q": "برنامج شيل المتكرر بـ not in. المستخدم كتب المصفوفة دي. إيه اللي هيطبعه؟",
@@ -1498,7 +1498,7 @@
    "src": "Slide 15: run of the lecture's own program."
   },
   {
-   "id": "q05066",
+   "id": "q050066",
    "slide": 5,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`x = ____(input(\"Enter grade: \"))`",
@@ -1521,11 +1521,11 @@
    "src": "Slide 5: the lecture's code."
   },
   {
-   "id": "q05067",
+   "id": "q050067",
    "slide": 5,
    "type": "code",
-   "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ x < 0 or x > 100:`",
-   "q_en": "This line from the lecture's program has a blank. What fills it?\n`____ x < 0 or x > 100:`",
+   "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n____ x `< 0 or x >` 100:",
+   "q_en": "This line from the lecture's program has a blank. What fills it?\n____ x `< 0 or x >` 100:",
    "options": [
     "while",
     "if",
@@ -1544,7 +1544,7 @@
    "src": "Slide 5: the lecture's code."
   },
   {
-   "id": "q05068",
+   "id": "q050068",
    "slide": 5,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`x = ____(input(\"Error! enter grade: \"))`",
@@ -1567,7 +1567,7 @@
    "src": "Slide 5: the lecture's code."
   },
   {
-   "id": "q05069",
+   "id": "q050069",
    "slide": 5,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(\"Finally, you entered a valid grade. Thank you\")`",
@@ -1590,7 +1590,7 @@
    "src": "Slide 5: the lecture's code."
   },
   {
-   "id": "q05070",
+   "id": "q050070",
    "slide": 6,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ f < 10000:`",
@@ -1613,7 +1613,7 @@
    "src": "Slide 6: the lecture's code."
   },
   {
-   "id": "q05071",
+   "id": "q050071",
    "slide": 6,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(\"Passes\", i - 1)`",
@@ -1636,7 +1636,7 @@
    "src": "Slide 6: the lecture's code."
   },
   {
-   "id": "q05072",
+   "id": "q050072",
    "slide": 6,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(\"f\", f)`",
@@ -1659,7 +1659,7 @@
    "src": "Slide 6: the lecture's code."
   },
   {
-   "id": "q05073",
+   "id": "q050073",
    "slide": 6,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`N = ____(input(\"Enter a number: \"))`",
@@ -1682,7 +1682,7 @@
    "src": "Slide 6: the lecture's code."
   },
   {
-   "id": "q05074",
+   "id": "q050074",
    "slide": 6,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ i <= N:`",
@@ -1705,7 +1705,7 @@
    "src": "Slide 6: the lecture's code."
   },
   {
-   "id": "q05075",
+   "id": "q050075",
    "slide": 6,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(f)`",
@@ -1728,7 +1728,7 @@
    "src": "Slide 6: the lecture's code."
   },
   {
-   "id": "q05076",
+   "id": "q050076",
    "slide": 7,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ F == \"y\":`",
@@ -1751,7 +1751,7 @@
    "src": "Slide 7: the lecture's code."
   },
   {
-   "id": "q05077",
+   "id": "q050077",
    "slide": 7,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`X = ____(input(\"Enter num1: \"))`",
@@ -1774,7 +1774,7 @@
    "src": "Slide 7: the lecture's code."
   },
   {
-   "id": "q05078",
+   "id": "q050078",
    "slide": 7,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`Y = ____(input(\"Enter num2: \"))`",
@@ -1797,7 +1797,7 @@
    "src": "Slide 7: the lecture's code."
   },
   {
-   "id": "q05079",
+   "id": "q050079",
    "slide": 7,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(X)`",
@@ -1820,7 +1820,7 @@
    "src": "Slide 7: the lecture's code."
   },
   {
-   "id": "q05080",
+   "id": "q050080",
    "slide": 7,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(Y)`",
@@ -1843,7 +1843,7 @@
    "src": "Slide 7: the lecture's code."
   },
   {
-   "id": "q05081",
+   "id": "q050081",
    "slide": 11,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ i in range(1, 5):`",
@@ -1866,7 +1866,7 @@
    "src": "Slide 11: the lecture's code."
   },
   {
-   "id": "q05082",
+   "id": "q050082",
    "slide": 11,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`for i in ____(1, 5):`",
@@ -1889,7 +1889,7 @@
    "src": "Slide 11: the lecture's code."
   },
   {
-   "id": "q05083",
+   "id": "q050083",
    "slide": 11,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ j in range(1, 5):`",
@@ -1912,7 +1912,7 @@
    "src": "Slide 11: the lecture's code."
   },
   {
-   "id": "q05084",
+   "id": "q050084",
    "slide": 11,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`for j in ____(1, 5):`",
@@ -1935,7 +1935,7 @@
    "src": "Slide 11: the lecture's code."
   },
   {
-   "id": "q05085",
+   "id": "q050085",
    "slide": 11,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(\"*\", end=\"\")`",
@@ -1958,7 +1958,7 @@
    "src": "Slide 11: the lecture's code."
   },
   {
-   "id": "q05086",
+   "id": "q050086",
    "slide": 11,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(i)`",
@@ -1981,7 +1981,7 @@
    "src": "Slide 11: the lecture's code."
   },
   {
-   "id": "q05087",
+   "id": "q050087",
    "slide": 12,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`N = ____(input(\"Enter number to find its square root: \"))`",
@@ -2004,7 +2004,7 @@
    "src": "Slide 12: the lecture's code."
   },
   {
-   "id": "q05088",
+   "id": "q050088",
    "slide": 12,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ i in range(1, N):`",
@@ -2027,7 +2027,7 @@
    "src": "Slide 12: the lecture's code."
   },
   {
-   "id": "q05089",
+   "id": "q050089",
    "slide": 12,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`for i in ____(1, N):`",
@@ -2050,7 +2050,7 @@
    "src": "Slide 12: the lecture's code."
   },
   {
-   "id": "q05090",
+   "id": "q050090",
    "slide": 12,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(\"Square root of\", N, \"is\", i)`",
@@ -2073,7 +2073,7 @@
    "src": "Slide 12: the lecture's code."
   },
   {
-   "id": "q05091",
+   "id": "q050091",
    "slide": 12,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____`",
@@ -2096,7 +2096,7 @@
    "src": "Slide 12: the lecture's code."
   },
   {
-   "id": "q05092",
+   "id": "q050092",
    "slide": 13,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ i in range(len(X)):`",
@@ -2119,7 +2119,7 @@
    "src": "Slide 13: the lecture's code."
   },
   {
-   "id": "q05093",
+   "id": "q050093",
    "slide": 13,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`for i in ____(len(X)):`",
@@ -2142,7 +2142,7 @@
    "src": "Slide 13: the lecture's code."
   },
   {
-   "id": "q05094",
+   "id": "q050094",
    "slide": 13,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`X[i] = ____(X[i])`",
@@ -2165,7 +2165,7 @@
    "src": "Slide 13: the lecture's code."
   },
   {
-   "id": "q05095",
+   "id": "q050095",
    "slide": 13,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ j in range(i + 1, len(X)):`",
@@ -2188,7 +2188,7 @@
    "src": "Slide 13: the lecture's code."
   },
   {
-   "id": "q05096",
+   "id": "q050096",
    "slide": 13,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`for j in ____(i + 1, len(X)):`",
@@ -2211,7 +2211,7 @@
    "src": "Slide 13: the lecture's code."
   },
   {
-   "id": "q05097",
+   "id": "q050097",
    "slide": 13,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(c)`",
@@ -2234,7 +2234,7 @@
    "src": "Slide 13: the lecture's code."
   },
   {
-   "id": "q05098",
+   "id": "q050098",
    "slide": 13,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`pr____(\"No duplicates\")`",
@@ -2257,7 +2257,7 @@
    "src": "Slide 13: the lecture's code."
   },
   {
-   "id": "q05099",
+   "id": "q050099",
    "slide": 15,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`____ a in X:`",
@@ -2280,7 +2280,7 @@
    "src": "Slide 15: the lecture's code."
   },
   {
-   "id": "q05100",
+   "id": "q050100",
    "slide": 15,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`if a ____ Y:`",
@@ -2303,7 +2303,7 @@
    "src": "Slide 15: the lecture's code."
   },
   {
-   "id": "q05101",
+   "id": "q050101",
    "slide": 15,
    "type": "code",
    "q": "السطر ده من برنامج المحاضرة فيه فراغ. إيه اللي يتكتب مكانه؟\n`Y.____(a)`",
@@ -2326,7 +2326,7 @@
    "src": "Slide 15: the lecture's code."
   },
   {
-   "id": "q05102",
+   "id": "q050102",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(1, 3) هتلف كام مرة؟",
@@ -2349,7 +2349,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05103",
+   "id": "q050103",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(1, 4) هتلف كام مرة؟",
@@ -2372,7 +2372,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05104",
+   "id": "q050104",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(1, 5) هتلف كام مرة؟",
@@ -2395,7 +2395,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05105",
+   "id": "q050105",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(2, 6) هتلف كام مرة؟",
@@ -2418,7 +2418,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05106",
+   "id": "q050106",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(1, 7) هتلف كام مرة؟",
@@ -2441,7 +2441,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05107",
+   "id": "q050107",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(0, 4) هتلف كام مرة؟",
@@ -2464,7 +2464,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05108",
+   "id": "q050108",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(3, 8) هتلف كام مرة؟",
@@ -2487,7 +2487,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05109",
+   "id": "q050109",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(1, 10, 2) هتلف كام مرة؟",
@@ -2510,7 +2510,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05110",
+   "id": "q050110",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(0, 10, 2) هتلف كام مرة؟",
@@ -2533,7 +2533,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05111",
+   "id": "q050111",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(10, 0, -2) هتلف كام مرة؟",
@@ -2556,7 +2556,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05112",
+   "id": "q050112",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(1, 11, 3) هتلف كام مرة؟",
@@ -2579,7 +2579,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05113",
+   "id": "q050113",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(5) هتلف كام مرة؟",
@@ -2602,7 +2602,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05114",
+   "id": "q050114",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(6) هتلف كام مرة؟",
@@ -2625,7 +2625,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05115",
+   "id": "q050115",
    "slide": 9,
    "type": "trace",
    "q": "الحلقة على range(2, 9, 2) هتلف كام مرة؟",
@@ -2648,7 +2648,7 @@
    "src": "Slide 9: range evaluation."
   },
   {
-   "id": "q05116",
+   "id": "q050116",
    "slide": 3,
    "type": "trace",
    "q": "الحلقة على range(1, 6, 1) هتلف كام مرة؟",
@@ -2671,7 +2671,7 @@
    "src": "Slide 3: range evaluation."
   },
   {
-   "id": "q05117",
+   "id": "q050117",
    "slide": 3,
    "type": "trace",
    "q": "الحلقة على range(1, 6) هتلف كام مرة؟",
@@ -2694,7 +2694,7 @@
    "src": "Slide 3: range evaluation."
   },
   {
-   "id": "q05118",
+   "id": "q050118",
    "slide": 3,
    "type": "trace",
    "q": "الحلقة على range(0, 5) هتلف كام مرة؟",
@@ -2717,7 +2717,7 @@
    "src": "Slide 3: range evaluation."
   },
   {
-   "id": "q05119",
+   "id": "q050119",
    "slide": 8,
    "type": "trace",
    "q": "الحلقة على range(2, 5) هتلف كام مرة؟",
@@ -2740,7 +2740,7 @@
    "src": "Slide 8: range evaluation."
   },
   {
-   "id": "q05120",
+   "id": "q050120",
    "slide": 8,
    "type": "trace",
    "q": "الحلقة على range(0, 3) هتلف كام مرة؟",
@@ -2763,7 +2763,7 @@
    "src": "Slide 8: range evaluation."
   },
   {
-   "id": "q05121",
+   "id": "q050121",
    "slide": 4,
    "type": "apply",
    "q": "قيمة التعبير ده في بايثون؟",
@@ -2786,7 +2786,7 @@
    "src": "Slide 4: evaluated in Python."
   },
   {
-   "id": "q05124",
+   "id": "q050122",
    "slide": 3,
    "type": "recall",
    "q": "في range(1, 6, 1)، القيمة الأولى للعداد إيه؟",
@@ -2809,7 +2809,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05125",
+   "id": "q050123",
    "slide": 3,
    "type": "recall",
    "q": "في range(1, 6, 1)، قيمة الوقفة إيه؟",
@@ -2832,7 +2832,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05126",
+   "id": "q050124",
    "slide": 3,
    "type": "trace",
    "q": "range(1, 6, 1) بيدي كام قيمة؟",
@@ -2855,7 +2855,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05127",
+   "id": "q050125",
    "slide": 3,
    "type": "trace",
    "q": "range(2, 8, 3) بيدي أنهي قيم؟",
@@ -2878,7 +2878,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05128",
+   "id": "q050126",
    "slide": 3,
    "type": "apply",
    "q": "إمتى تختار for بدل while؟",
@@ -2901,7 +2901,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05129",
+   "id": "q050127",
    "slide": 4,
    "type": "recall",
    "q": "لو شرط while غلط من الأول، البلوك بيتنفّذ كام مرة؟",
@@ -2924,7 +2924,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05130",
+   "id": "q050128",
    "slide": 4,
    "type": "recall",
    "q": "إيه اللي لازم يكون موجود جوه while عشان تخلص؟",
@@ -2947,7 +2947,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05131",
+   "id": "q050129",
    "slide": 4,
    "type": "apply",
    "q": "while x > 0: و x = 5 ومفيش تغيير لـ x. النتيجة؟",
@@ -2970,7 +2970,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05132",
+   "id": "q050130",
    "slide": 5,
    "type": "recall",
    "q": "إيه هدف حلقة التحقق من الدخل؟",
@@ -2993,7 +2993,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05133",
+   "id": "q050131",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، أنهي قيمة بتخرج من الحلقة؟",
@@ -3016,7 +3016,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05134",
+   "id": "q050132",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق، أنهي قيمة بتفضل جوه الحلقة؟",
@@ -3039,7 +3039,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05135",
+   "id": "q050133",
    "slide": 6,
    "type": "trace",
    "q": "في برنامج f < 10000، قيمة i أول ما الحلقة تقف؟",
@@ -3062,7 +3062,7 @@
    "src": "Slide 6: the counter after the loop."
   },
   {
-   "id": "q05136",
+   "id": "q050134",
    "slide": 6,
    "type": "apply",
    "q": "الفرق بين برنامجي الشريحة 6 في شرط التوقف؟",
@@ -3085,7 +3085,7 @@
    "src": "Slide 6: two while programs."
   },
   {
-   "id": "q05137",
+   "id": "q050135",
    "slide": 7,
    "type": "recall",
    "q": "ليه F بتاخد 'y' قبل الحلقة في برنامج التكرار؟",
@@ -3108,7 +3108,7 @@
    "src": "Slide 7: initialisation."
   },
   {
-   "id": "q05138",
+   "id": "q050136",
    "slide": 7,
    "type": "apply",
    "q": "لو المستخدم كتب 'Y' كابيتال بدل 'y'؟",
@@ -3131,7 +3131,7 @@
    "src": "Slide 7: comparison."
   },
   {
-   "id": "q05139",
+   "id": "q050137",
    "slide": 8,
    "type": "recall",
    "q": "في حلقة متداخلة، إمتى الحلقة الداخلية بتبدأ من الأول؟",
@@ -3154,7 +3154,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05140",
+   "id": "q050138",
    "slide": 9,
    "type": "trace",
    "q": "في الشريحة 9 مع N = 4، عدد لفات الداخلية الكلي؟",
@@ -3177,7 +3177,7 @@
    "src": "Slide 9: range(i, N+1)."
   },
   {
-   "id": "q05141",
+   "id": "q050139",
    "slide": 10,
    "type": "apply",
    "q": "حلقة 3 لفات جوه حلقة 6 لفات: إجمالي تنفيذ الجملة الداخلية؟",
@@ -3200,7 +3200,7 @@
    "src": "Slide 10: L*M."
   },
   {
-   "id": "q05142",
+   "id": "q050140",
    "slide": 11,
    "type": "apply",
    "q": "end='' بتتحط فين في برنامج النجوم؟",
@@ -3223,7 +3223,7 @@
    "src": "Slide 11: end=''."
   },
   {
-   "id": "q05143",
+   "id": "q050141",
    "slide": 12,
    "type": "apply",
    "q": "لو عايز تخرج من الحلقة أول ما تلاقي القيمة، تستخدم إيه؟",
@@ -3246,7 +3246,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05144",
+   "id": "q050142",
    "slide": 13,
    "type": "apply",
    "q": "في عد المتكرر، ليه بنبدأ الداخلية من i+1؟",
@@ -3269,7 +3269,7 @@
    "src": "Slide 13: i+1."
   },
   {
-   "id": "q05145",
+   "id": "q050143",
    "slide": 14,
    "type": "apply",
    "q": "في الطريقة الطويلة، c معناها إيه؟",
@@ -3292,7 +3292,7 @@
    "src": "Slide 14: c per item."
   },
   {
-   "id": "q05146",
+   "id": "q050144",
    "slide": 15,
    "type": "recall",
    "q": "not in في الطريقة القصيرة بتسأل عن إيه؟",
@@ -3315,7 +3315,7 @@
    "src": "Slide 15: not in."
   },
   {
-   "id": "q05147",
+   "id": "q050145",
    "slide": 4,
    "type": "recall",
    "q": "while بتختلف عن if في إيه؟",
@@ -3338,7 +3338,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05148",
+   "id": "q050146",
    "slide": 1,
    "type": "recall",
    "q": "while و for الاتنين بيحلوا نفس المشكلة إمتى؟",
@@ -3361,7 +3361,7 @@
    "src": "Slide 1: Advanced Looping."
   },
   {
-   "id": "q05149",
+   "id": "q050147",
    "slide": 4,
    "type": "apply",
    "q": "while x != 0: و x = 0 في الأول. الحلقة هتتنفّذ كام مرة؟",
@@ -3384,7 +3384,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05150",
+   "id": "q050148",
    "slide": 4,
    "type": "apply",
    "q": "while x < 3: و x = 0، و x = x + 1 جوه الحلقة. كام لفة؟",
@@ -3407,7 +3407,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05151",
+   "id": "q050149",
    "slide": 4,
    "type": "trace",
    "q": "while x < 3: و x = 0، و x = x + 1. قيمة x بعد الحلقة؟",
@@ -3430,7 +3430,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05152",
+   "id": "q050150",
    "slide": 5,
    "type": "apply",
    "q": "التحقق من الدخل بيمنع إيه بالظبط؟",
@@ -3453,7 +3453,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05153",
+   "id": "q050151",
    "slide": 5,
    "type": "trace",
    "q": "قيم 150 ثم 99: كام سؤال زيادة؟",
@@ -3476,7 +3476,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05154",
+   "id": "q050152",
    "slide": 6,
    "type": "apply",
    "q": "في برنامج المضروب بـ while، لو N = 0؟",
@@ -3499,7 +3499,7 @@
    "src": "Slide 6: factorial edge."
   },
   {
-   "id": "q05155",
+   "id": "q050153",
    "slide": 6,
    "type": "trace",
    "q": "في برنامج المضروب بـ while مع N = 4، الناتج؟",
@@ -3522,7 +3522,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05156",
+   "id": "q050154",
    "slide": 7,
    "type": "apply",
    "q": "برنامج التكرار بيسأل في آخر كل لفة ليه؟",
@@ -3545,7 +3545,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05157",
+   "id": "q050155",
    "slide": 8,
    "type": "trace",
    "q": "حلقة خارجية لفتين وداخلية 4 لفات: كام مرة بتتنفّذ الجملة اللي جوه الداخلية؟",
@@ -3568,7 +3568,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05158",
+   "id": "q050156",
    "slide": 9,
    "type": "apply",
    "q": "في الشريحة 9، إيه اللي بيخلي الشكل مثلث؟",
@@ -3591,7 +3591,7 @@
    "src": "Slide 9: triangle."
   },
   {
-   "id": "q05159",
+   "id": "q050157",
    "slide": 10,
    "type": "recall",
    "q": "حلقة جوه حلقة جوه حلقة: لو الأعداد 2 و3 و4، إجمالي التنفيذ؟",
@@ -3614,7 +3614,7 @@
    "src": "Slide 10: L*M*N."
   },
   {
-   "id": "q05160",
+   "id": "q050158",
    "slide": 11,
    "type": "trace",
    "q": "print('*', end='') مرة واحدة — إيه اللي بيطلع؟",
@@ -3637,7 +3637,7 @@
    "src": "Slide 11: end=''."
   },
   {
-   "id": "q05161",
+   "id": "q050159",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 10): if i == 3: break — إيه آخر قيمة بتتطبع لو فيه print(i) قبل الـ break؟",
@@ -3660,7 +3660,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05162",
+   "id": "q050160",
    "slide": 13,
    "type": "apply",
    "q": "في عد المتكرر، إيه اللي بيتحسب؟",
@@ -3683,7 +3683,7 @@
    "src": "Slide 13: counting."
   },
   {
-   "id": "q05163",
+   "id": "q050161",
    "slide": 14,
    "type": "apply",
    "q": "في الطريقة الطويلة، Y بتبدأ إزاي؟",
@@ -3706,7 +3706,7 @@
    "src": "Slide 14: Y = []."
   },
   {
-   "id": "q05164",
+   "id": "q050162",
    "slide": 1,
    "type": "recall",
    "q": "while بتستخدم شرط، و for بتستخدم إيه؟",
@@ -3729,7 +3729,7 @@
    "src": "Slide 1: Advanced Looping."
   },
   {
-   "id": "q05165",
+   "id": "q050163",
    "slide": 2,
    "type": "recall",
    "q": "بعد while إيه في الأجندة؟",
@@ -3752,7 +3752,7 @@
    "src": "Slide 2: Agenda."
   },
   {
-   "id": "q05166",
+   "id": "q050164",
    "slide": 3,
    "type": "apply",
    "q": "ليه بنستخدم for في مراجعة المحاضرة؟",
@@ -3775,7 +3775,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05167",
+   "id": "q050165",
    "slide": 5,
    "type": "apply",
    "q": "لو شيلنا السؤال اللي قبل الحلقة في التحقق؟",
@@ -3798,7 +3798,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05168",
+   "id": "q050166",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار مع مدخلات 3 و7 و n — كام سطر بيطبع؟",
@@ -3821,7 +3821,7 @@
    "src": "Slide 7: one pass."
   },
   {
-   "id": "q05169",
+   "id": "q050167",
    "slide": 8,
    "type": "apply",
    "q": "ليه print('------') مكتوبة برّه الحلقة الداخلية؟",
@@ -3844,7 +3844,7 @@
    "src": "Slide 8: separator."
   },
   {
-   "id": "q05170",
+   "id": "q050168",
    "slide": 9,
    "type": "trace",
    "q": "في الشريحة 9 مع N = 1، كام سطر بيطبع؟",
@@ -3867,7 +3867,7 @@
    "src": "Slide 9: N = 1."
   },
   {
-   "id": "q05171",
+   "id": "q050169",
    "slide": 10,
    "type": "apply",
    "q": "لو الحلقة الداخلية مش معتمدة على الخارجية، عدد اللفات بيبقى إيه؟",
@@ -3890,7 +3890,7 @@
    "src": "Slide 10: nested loops."
   },
   {
-   "id": "q05172",
+   "id": "q050170",
    "slide": 11,
    "type": "apply",
    "q": "إيه اللي بيحصل لو حطيت end=' ' بدل end=''؟",
@@ -3913,7 +3913,7 @@
    "src": "Slide 11: end value."
   },
   {
-   "id": "q05173",
+   "id": "q050171",
    "slide": 12,
    "type": "recall",
    "q": "break بتشتغل مع أنهي حلقات؟",
@@ -3936,7 +3936,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05174",
+   "id": "q050172",
    "slide": 13,
    "type": "trace",
    "q": "X = [7]. برنامج عد المتكرر بيعمل إيه؟",
@@ -3959,7 +3959,7 @@
    "src": "Slide 13: single item."
   },
   {
-   "id": "q05175",
+   "id": "q050173",
    "slide": 15,
    "type": "apply",
    "q": "الطريقة القصيرة بتستخدم أنهي دالة في القائمة؟",
@@ -3982,7 +3982,7 @@
    "src": "Slide 15: append."
   },
   {
-   "id": "q05176",
+   "id": "q050174",
    "slide": 4,
    "type": "recall",
    "q": "إيه الفرق بين شرط while وشرط if؟",
@@ -4005,7 +4005,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05177",
+   "id": "q050175",
    "slide": 5,
    "type": "apply",
    "q": "ليه بنطبع رسالة الشكر بعد الحلقة مش جواها؟",
@@ -4028,7 +4028,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05178",
+   "id": "q050176",
    "slide": 6,
    "type": "apply",
    "q": "في برنامج f < 10000، ليه بنطبع i-1 مش i؟",
@@ -4051,7 +4051,7 @@
    "src": "Slide 6: i-1."
   },
   {
-   "id": "q05179",
+   "id": "q050177",
    "slide": 8,
    "type": "recall",
    "q": "في حلقة متداخلة، مين بيمثل الصفوف؟",
@@ -4074,7 +4074,7 @@
    "src": "Slide 8: rows and columns."
   },
   {
-   "id": "q05180",
+   "id": "q050178",
    "slide": 9,
    "type": "apply",
    "q": "لو عايز مثلث مقلوب (بيبدأ كبير ويصغر)، تعمل إيه؟",
@@ -4097,7 +4097,7 @@
    "src": "Slide 9: shapes."
   },
   {
-   "id": "q05181",
+   "id": "q050179",
    "slide": 12,
    "type": "apply",
    "q": "بعد break، التنفيذ بيكمل من فين؟",
@@ -4120,7 +4120,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05182",
+   "id": "q050180",
    "slide": 15,
    "type": "recall",
    "q": "إيه اللي بيميز الطريقة القصيرة؟",
@@ -4143,7 +4143,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05183",
+   "id": "q050181",
    "slide": 10,
    "type": "trace",
    "q": "في فلوشارت مجموع أول 1 عدد (SUM = SUM + N مع N = N + 1)، الناتج؟",
@@ -4166,7 +4166,7 @@
    "src": "Slide 10: sum of the first N numbers."
   },
   {
-   "id": "q05184",
+   "id": "q050182",
    "slide": 10,
    "type": "trace",
    "q": "في فلوشارت مجموع أول 2 عدد (SUM = SUM + N مع N = N + 1)، الناتج؟",
@@ -4189,7 +4189,7 @@
    "src": "Slide 10: sum of the first N numbers."
   },
   {
-   "id": "q05185",
+   "id": "q050183",
    "slide": 10,
    "type": "trace",
    "q": "في فلوشارت مجموع أول 3 عدد (SUM = SUM + N مع N = N + 1)، الناتج؟",
@@ -4212,7 +4212,7 @@
    "src": "Slide 10: sum of the first N numbers."
   },
   {
-   "id": "q05186",
+   "id": "q050184",
    "slide": 10,
    "type": "trace",
    "q": "في فلوشارت مجموع أول 4 عدد (SUM = SUM + N مع N = N + 1)، الناتج؟",
@@ -4235,7 +4235,7 @@
    "src": "Slide 10: sum of the first N numbers."
   },
   {
-   "id": "q05187",
+   "id": "q050185",
    "slide": 10,
    "type": "trace",
    "q": "في فلوشارت مجموع أول 5 عدد (SUM = SUM + N مع N = N + 1)، الناتج؟",
@@ -4258,7 +4258,7 @@
    "src": "Slide 10: sum of the first N numbers."
   },
   {
-   "id": "q05188",
+   "id": "q050186",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 3 هي؟",
@@ -4281,7 +4281,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05189",
+   "id": "q050187",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 4 هي؟",
@@ -4304,7 +4304,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05190",
+   "id": "q050188",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 5 هي؟",
@@ -4327,7 +4327,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05191",
+   "id": "q050189",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 6 هي؟",
@@ -4350,7 +4350,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05192",
+   "id": "q050190",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 7 هي؟",
@@ -4373,7 +4373,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05193",
+   "id": "q050191",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة للحالة دي: قراءة درجات لحد ما المستخدم يكتب -1؟",
@@ -4396,7 +4396,7 @@
    "src": "Slide 2 and 4: choosing the loop."
   },
   {
-   "id": "q05194",
+   "id": "q050192",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة للحالة دي: طباعة الأرقام من 1 لـ 10؟",
@@ -4419,7 +4419,7 @@
    "src": "Slide 2 and 4: choosing the loop."
   },
   {
-   "id": "q05195",
+   "id": "q050193",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة للحالة دي: تكرار سؤال «تحب تكمل؟»؟",
@@ -4442,7 +4442,7 @@
    "src": "Slide 2 and 4: choosing the loop."
   },
   {
-   "id": "q05196",
+   "id": "q050194",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة للحالة دي: طباعة جدول ضرب 5×5؟",
@@ -4465,7 +4465,7 @@
    "src": "Slide 2 and 4: choosing the loop."
   },
   {
-   "id": "q05197",
+   "id": "q050195",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 4 لفات وداخلية 3 لفات. إجمالي تنفيذ الجملة الداخلية؟",
@@ -4488,7 +4488,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05198",
+   "id": "q050196",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 2 لفات وداخلية 5 لفات. إجمالي تنفيذ الجملة الداخلية؟",
@@ -4511,7 +4511,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05199",
+   "id": "q050197",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 6): if i == 2: break — كام لفة اتنفّذت؟",
@@ -4534,7 +4534,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05200",
+   "id": "q050198",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 6): if i == 10: break — كام لفة اتنفّذت؟",
@@ -4557,7 +4557,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05201",
+   "id": "q050199",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [2, 2]: الناتج؟",
@@ -4580,7 +4580,7 @@
    "src": "Slide 13: counting duplicates."
   },
   {
-   "id": "q05202",
+   "id": "q050200",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 1, 1]: الناتج؟",
@@ -4603,7 +4603,7 @@
    "src": "Slide 13: counting duplicates."
   },
   {
-   "id": "q05203",
+   "id": "q050201",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 2, 1, 2]: الناتج؟",
@@ -4626,7 +4626,7 @@
    "src": "Slide 13: counting duplicates."
   },
   {
-   "id": "q05204",
+   "id": "q050202",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [3, 3, 4, 4]: الناتج؟",
@@ -4649,7 +4649,7 @@
    "src": "Slide 13: counting duplicates."
   },
   {
-   "id": "q05205",
+   "id": "q050203",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [2, 3, 2]: الناتج؟",
@@ -4672,7 +4672,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05206",
+   "id": "q050204",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [1, 2, 3]: الناتج؟",
@@ -4695,7 +4695,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05207",
+   "id": "q050205",
    "slide": 5,
    "type": "trace",
    "q": "التحقق من الدرجة مع المدخلات -1 ثم 5: كام سؤال زيادة؟",
@@ -4718,7 +4718,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05208",
+   "id": "q050206",
    "slide": 5,
    "type": "trace",
    "q": "التحقق من الدرجة مع المدخلات 101 ثم 5: كام سؤال زيادة؟",
@@ -4741,7 +4741,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05209",
+   "id": "q050207",
    "slide": 6,
    "type": "trace",
    "q": "المضروب بـ while مع N = 3: الناتج؟",
@@ -4764,7 +4764,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05210",
+   "id": "q050208",
    "slide": 6,
    "type": "trace",
    "q": "المضروب بـ while مع N = 4: الناتج؟",
@@ -4787,7 +4787,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05211",
+   "id": "q050209",
    "slide": 6,
    "type": "trace",
    "q": "المضروب بـ while مع N = 5: الناتج؟",
@@ -4810,7 +4810,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05212",
+   "id": "q050210",
    "slide": 6,
    "type": "trace",
    "q": "المضروب بـ while مع N = 6: الناتج؟",
@@ -4833,7 +4833,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05213",
+   "id": "q050211",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار مع 1 و 2 ثم n: إيه اللي بيطبعه في اللفة؟",
@@ -4856,7 +4856,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05214",
+   "id": "q050212",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار مع 9 و 3 ثم n: إيه اللي بيطبعه في اللفة؟",
@@ -4879,7 +4879,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05215",
+   "id": "q050213",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار مع 4 و 4 ثم n: إيه اللي بيطبعه في اللفة؟",
@@ -4902,7 +4902,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05216",
+   "id": "q050214",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار مع 0 و 7 ثم n: إيه اللي بيطبعه في اللفة؟",
@@ -4925,7 +4925,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05217",
+   "id": "q050215",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 2: كام نجمة في آخر صف؟",
@@ -4948,7 +4948,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05218",
+   "id": "q050216",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 3: كام نجمة في آخر صف؟",
@@ -4971,7 +4971,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05219",
+   "id": "q050217",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 4: كام نجمة في آخر صف؟",
@@ -4994,7 +4994,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05220",
+   "id": "q050218",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 5: كام نجمة في آخر صف؟",
@@ -5017,7 +5017,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05221",
+   "id": "q050219",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 4 بـ break: إيه اللي بيطبعه؟",
@@ -5040,7 +5040,7 @@
    "src": "Slide 12: square root."
   },
   {
-   "id": "q05222",
+   "id": "q050220",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 9 بـ break: إيه اللي بيطبعه؟",
@@ -5063,7 +5063,7 @@
    "src": "Slide 12: square root."
   },
   {
-   "id": "q05223",
+   "id": "q050221",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 16 بـ break: إيه اللي بيطبعه؟",
@@ -5086,7 +5086,7 @@
    "src": "Slide 12: square root."
   },
   {
-   "id": "q05224",
+   "id": "q050222",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 25 بـ break: إيه اللي بيطبعه؟",
@@ -5109,7 +5109,7 @@
    "src": "Slide 12: square root."
   },
   {
-   "id": "q05225",
+   "id": "q050223",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 36 بـ break: إيه اللي بيطبعه؟",
@@ -5132,7 +5132,7 @@
    "src": "Slide 12: square root."
   },
   {
-   "id": "q05226",
+   "id": "q050224",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن جذر 49 بـ break: إيه اللي بيطبعه؟",
@@ -5155,7 +5155,7 @@
    "src": "Slide 12: square root."
   },
   {
-   "id": "q05227",
+   "id": "q050225",
    "slide": 4,
    "type": "trap",
    "q": "أي جملة دي صح عن while؟",
@@ -5178,7 +5178,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05228",
+   "id": "q050226",
    "slide": 12,
    "type": "trap",
    "q": "أي جملة دي غلط عن break؟",
@@ -5201,7 +5201,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05229",
+   "id": "q050227",
    "slide": 15,
    "type": "trap",
    "q": "أي جملة دي صح عن الطريقتين؟",
@@ -5224,7 +5224,7 @@
    "src": "Slide 14 and 15."
   },
   {
-   "id": "q05230",
+   "id": "q050228",
    "slide": 13,
    "type": "trap",
    "q": "في عد المتكرر، لو شيلنا break؟",
@@ -5247,7 +5247,7 @@
    "src": "Slide 13: break role."
   },
   {
-   "id": "q05231",
+   "id": "q050229",
    "slide": 11,
    "type": "trap",
    "q": "في برنامج النجوم، لو شيلنا end=''؟",
@@ -5270,7 +5270,7 @@
    "src": "Slide 11: end=''."
   },
   {
-   "id": "q05232",
+   "id": "q050230",
    "slide": 8,
    "type": "trap",
    "q": "في حلقة متداخلة، لو نسيت تزوّد العداد الداخلي؟",
@@ -5293,7 +5293,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05233",
+   "id": "q050231",
    "slide": 9,
    "type": "apply",
    "q": "في الشريحة 9، إيه اللي بيتغير في كل لفة خارجية؟",
@@ -5316,7 +5316,7 @@
    "src": "Slide 9: range(i, N+1)."
   },
   {
-   "id": "q05234",
+   "id": "q050232",
    "slide": 10,
    "type": "apply",
    "q": "لو الحلقة الخارجية 0 لفات، الداخلية بتتنفّذ كام مرة؟",
@@ -5339,7 +5339,7 @@
    "src": "Slide 10: nested loops."
   },
   {
-   "id": "q05235",
+   "id": "q050233",
    "slide": 6,
    "type": "trap",
    "q": "في برنامج f < 10000، لو الشرط بقى f <= 10000؟",
@@ -5362,7 +5362,7 @@
    "src": "Slide 6: stop condition."
   },
   {
-   "id": "q05236",
+   "id": "q050234",
    "slide": 7,
    "type": "trap",
    "q": "لو الشرط بقى while F != 'n'؟",
@@ -5385,7 +5385,7 @@
    "src": "Slide 7: condition shape."
   },
   {
-   "id": "q05237",
+   "id": "q050235",
    "slide": 14,
    "type": "trap",
    "q": "في الطريقة الطويلة، لو شيلنا الشرط if c == 0؟",
@@ -5408,20 +5408,20 @@
    "src": "Slide 14: the filter."
   },
   {
-   "id": "q05238",
+   "id": "q050236",
    "slide": 4,
    "type": "apply",
    "q": "إزاي تخلّي while تلف 5 مرات بعداد؟",
    "q_en": "How do you make a while loop run five times with a counter?",
    "options": [
-    "i = 1 و while i <= 5 و i = i + 1",
-    "while i < 5 بس",
+    "`i = 1 و while i <= 5 و i = i + 1`",
+    "`while i < 5 بس`",
     "while 5:",
     "while i == 5:"
    ],
    "options_en": [
-    "i = 1, while i <= 5, i = i + 1",
-    "Just while i < 5",
+    "`i = 1, while i <= 5, i = i + 1`",
+    "`Just while i < 5`",
     "while 5:",
     "while i == 5:"
    ],
@@ -5431,7 +5431,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05239",
+   "id": "q050237",
    "slide": 5,
    "type": "recall",
    "q": "إيه نوع الشرط في حلقة التحقق؟",
@@ -5454,7 +5454,7 @@
    "src": "Slide 5: validation condition."
   },
   {
-   "id": "q05240",
+   "id": "q050238",
    "slide": 3,
    "type": "trap",
    "q": "أي جملة دي غلط عن for؟",
@@ -5477,7 +5477,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05241",
+   "id": "q050239",
    "slide": 3,
    "type": "trace",
    "q": "range في range(1, 6): كام لفة؟",
@@ -5500,7 +5500,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05242",
+   "id": "q050240",
    "slide": 4,
    "type": "trace",
    "q": "range في range(0, 5): كام لفة؟",
@@ -5523,7 +5523,7 @@
    "src": "Slide 4: range counting."
   },
   {
-   "id": "q05243",
+   "id": "q050241",
    "slide": 3,
    "type": "trace",
    "q": "range في range(2, 10, 2): كام لفة؟",
@@ -5546,7 +5546,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05244",
+   "id": "q050242",
    "slide": 9,
    "type": "trace",
    "q": "range في range(10, 2, -2): كام لفة؟",
@@ -5569,7 +5569,7 @@
    "src": "Slide 9: range counting."
   },
   {
-   "id": "q05245",
+   "id": "q050243",
    "slide": 3,
    "type": "trace",
    "q": "range في range(1, 20, 5): كام لفة؟",
@@ -5592,7 +5592,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05246",
+   "id": "q050244",
    "slide": 3,
    "type": "trace",
    "q": "range في range(3, 3): كام لفة؟",
@@ -5615,7 +5615,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05247",
+   "id": "q050245",
    "slide": 3,
    "type": "trace",
    "q": "range في range(0, 0): كام لفة؟",
@@ -5638,7 +5638,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05248",
+   "id": "q050246",
    "slide": 3,
    "type": "trace",
    "q": "range في range(1, 2): كام لفة؟",
@@ -5661,7 +5661,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05249",
+   "id": "q050247",
    "slide": 3,
    "type": "trace",
    "q": "range في range(5, 1): كام لفة؟",
@@ -5684,7 +5684,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05250",
+   "id": "q050248",
    "slide": 3,
    "type": "trace",
    "q": "range في range(1, 11, 10): كام لفة؟",
@@ -5707,7 +5707,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05251",
+   "id": "q050249",
    "slide": 3,
    "type": "trace",
    "q": "range في range(0, 7, 3): كام لفة؟",
@@ -5730,7 +5730,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05252",
+   "id": "q050250",
    "slide": 3,
    "type": "trace",
    "q": "range في range(2, 8, 4): كام لفة؟",
@@ -5753,7 +5753,7 @@
    "src": "Slide 3: range counting."
   },
   {
-   "id": "q05253",
+   "id": "q050251",
    "slide": 4,
    "type": "trace",
    "q": "while مع x = 0 وشرط x < 3 وزيادة 1: كام لفة؟",
@@ -5776,7 +5776,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05254",
+   "id": "q050252",
    "slide": 4,
    "type": "trace",
    "q": "while مع x = 1 وشرط x < 4 وزيادة 1: كام لفة؟",
@@ -5799,7 +5799,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05255",
+   "id": "q050253",
    "slide": 4,
    "type": "trace",
    "q": "while مع x = 0 وشرط x < 5 وزيادة 2: كام لفة؟",
@@ -5822,7 +5822,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05256",
+   "id": "q050254",
    "slide": 4,
    "type": "trace",
    "q": "while مع x = 5 وشرط x > 0 وزيادة -1: كام لفة؟",
@@ -5845,7 +5845,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05257",
+   "id": "q050255",
    "slide": 4,
    "type": "trace",
    "q": "while مع x = 2 وشرط x < 2 وزيادة 1: كام لفة؟",
@@ -5868,7 +5868,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05258",
+   "id": "q050256",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 2 وداخلية 3: إجمالي لفات الداخلية؟",
@@ -5891,7 +5891,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05259",
+   "id": "q050257",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 2 وداخلية 5: إجمالي لفات الداخلية؟",
@@ -5914,7 +5914,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05260",
+   "id": "q050258",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 5 وداخلية 2: إجمالي لفات الداخلية؟",
@@ -5937,7 +5937,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05261",
+   "id": "q050259",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 2: إجمالي النجوم المطبوعة؟",
@@ -5960,7 +5960,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05262",
+   "id": "q050260",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 4: إجمالي النجوم المطبوعة؟",
@@ -5983,7 +5983,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05263",
+   "id": "q050261",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 5: إجمالي النجوم المطبوعة؟",
@@ -6006,7 +6006,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05264",
+   "id": "q050262",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 6: إجمالي النجوم المطبوعة؟",
@@ -6029,7 +6029,7 @@
    "src": "Slide 11: star program."
   },
   {
-   "id": "q05265",
+   "id": "q050263",
    "slide": 3,
    "type": "trace",
    "q": "جدول الضرب بحلقتين لـ 3: كام خانة بتتطبع؟",
@@ -6052,7 +6052,7 @@
    "src": "Slide 3: multiplication table."
   },
   {
-   "id": "q05266",
+   "id": "q050264",
    "slide": 3,
    "type": "trace",
    "q": "جدول الضرب بحلقتين لـ 4: كام خانة بتتطبع؟",
@@ -6075,7 +6075,7 @@
    "src": "Slide 3: multiplication table."
   },
   {
-   "id": "q05267",
+   "id": "q050265",
    "slide": 3,
    "type": "trace",
    "q": "جدول الضرب بحلقتين لـ 5: كام خانة بتتطبع؟",
@@ -6098,7 +6098,7 @@
    "src": "Slide 3: multiplication table."
   },
   {
-   "id": "q05268",
+   "id": "q050266",
    "slide": 3,
    "type": "trace",
    "q": "جدول الضرب بحلقتين لـ 6: كام خانة بتتطبع؟",
@@ -6121,7 +6121,7 @@
    "src": "Slide 3: multiplication table."
   },
   {
-   "id": "q05269",
+   "id": "q050267",
    "slide": 4,
    "type": "trace",
    "q": "الجدول المعدّل بـ 4 صفوف: كام رقم بيتطبع في كل الجدول؟",
@@ -6144,7 +6144,7 @@
    "src": "Slide 4: modified table."
   },
   {
-   "id": "q05270",
+   "id": "q050268",
    "slide": 4,
    "type": "trace",
    "q": "الجدول المعدّل بـ 5 صفوف: كام رقم بيتطبع في كل الجدول؟",
@@ -6167,7 +6167,7 @@
    "src": "Slide 4: modified table."
   },
   {
-   "id": "q05271",
+   "id": "q050269",
    "slide": 4,
    "type": "trace",
    "q": "الجدول المعدّل بـ 6 صفوف: كام رقم بيتطبع في كل الجدول؟",
@@ -6190,7 +6190,7 @@
    "src": "Slide 4: modified table."
   },
   {
-   "id": "q05272",
+   "id": "q050270",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن 7 في range(1, 10) بـ break: كام لفة بتحصل؟",
@@ -6213,7 +6213,7 @@
    "src": "Slide 12: break search."
   },
   {
-   "id": "q05273",
+   "id": "q050271",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن 3 في range(1, 5) بـ break: كام لفة بتحصل؟",
@@ -6236,7 +6236,7 @@
    "src": "Slide 12: break search."
   },
   {
-   "id": "q05274",
+   "id": "q050272",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن 2 في range(1, 10) بـ break: كام لفة بتحصل؟",
@@ -6259,7 +6259,7 @@
    "src": "Slide 12: break search."
   },
   {
-   "id": "q05275",
+   "id": "q050273",
    "slide": 12,
    "type": "trace",
    "q": "البحث عن 9 في range(1, 12) بـ break: كام لفة بتحصل؟",
@@ -6282,7 +6282,7 @@
    "src": "Slide 12: break search."
   },
   {
-   "id": "q05276",
+   "id": "q050274",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 2, 4, 1, 2]: الناتج؟",
@@ -6305,7 +6305,7 @@
    "src": "Slide 13: duplicates."
   },
   {
-   "id": "q05277",
+   "id": "q050275",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 2, 3]: الناتج؟",
@@ -6328,7 +6328,7 @@
    "src": "Slide 13: duplicates."
   },
   {
-   "id": "q05278",
+   "id": "q050276",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 2, 1, 2, 1]: الناتج؟",
@@ -6351,7 +6351,7 @@
    "src": "Slide 13: duplicates."
   },
   {
-   "id": "q05279",
+   "id": "q050277",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 2, 3, 4, 5]: الناتج؟",
@@ -6374,7 +6374,7 @@
    "src": "Slide 13: duplicates."
   },
   {
-   "id": "q05280",
+   "id": "q050278",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [7, 7, 8, 8]: الناتج؟",
@@ -6397,7 +6397,7 @@
    "src": "Slide 13: duplicates."
   },
   {
-   "id": "q05281",
+   "id": "q050279",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [3, 1, 3, 1, 3, 1]: الناتج؟",
@@ -6420,7 +6420,7 @@
    "src": "Slide 13: duplicates."
   },
   {
-   "id": "q05282",
+   "id": "q050280",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [1, 2, 4, 1, 2]: الناتج؟",
@@ -6443,7 +6443,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05283",
+   "id": "q050281",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [3, 3, 3]: الناتج؟",
@@ -6466,7 +6466,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05284",
+   "id": "q050282",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [5, 5, 1, 5]: الناتج؟",
@@ -6489,7 +6489,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05285",
+   "id": "q050283",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [2, 1, 2, 1]: الناتج؟",
@@ -6512,7 +6512,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05286",
+   "id": "q050284",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [4, 4, 5]: الناتج؟",
@@ -6535,7 +6535,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05287",
+   "id": "q050285",
    "slide": 15,
    "type": "trace",
    "q": "شيل المتكرر بـ not in على [1, 1]: الناتج؟",
@@ -6558,7 +6558,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05288",
+   "id": "q050286",
    "slide": 6,
    "type": "trace",
    "q": "مضروب 3 (برنامج while): الناتج؟",
@@ -6581,7 +6581,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05289",
+   "id": "q050287",
    "slide": 6,
    "type": "trace",
    "q": "مضروب 4 (برنامج while): الناتج؟",
@@ -6604,7 +6604,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05290",
+   "id": "q050288",
    "slide": 6,
    "type": "trace",
    "q": "مضروب 5 (برنامج while): الناتج؟",
@@ -6627,7 +6627,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05291",
+   "id": "q050289",
    "slide": 6,
    "type": "trace",
    "q": "مضروب 6 (برنامج while): الناتج؟",
@@ -6650,7 +6650,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05292",
+   "id": "q050290",
    "slide": 6,
    "type": "trace",
    "q": "مضروب 7 (برنامج while): الناتج؟",
@@ -6673,7 +6673,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05293",
+   "id": "q050291",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 2 عدد طبيعي؟",
@@ -6696,7 +6696,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05294",
+   "id": "q050292",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 4 عدد طبيعي؟",
@@ -6719,7 +6719,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05295",
+   "id": "q050293",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 5 عدد طبيعي؟",
@@ -6742,7 +6742,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05296",
+   "id": "q050294",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 6 عدد طبيعي؟",
@@ -6765,7 +6765,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05297",
+   "id": "q050295",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 7 عدد طبيعي؟",
@@ -6788,7 +6788,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05298",
+   "id": "q050296",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 8 عدد طبيعي؟",
@@ -6811,7 +6811,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05299",
+   "id": "q050297",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 5: المجموع؟",
@@ -6834,7 +6834,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05300",
+   "id": "q050298",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 6: المجموع؟",
@@ -6857,7 +6857,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05301",
+   "id": "q050299",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 7: المجموع؟",
@@ -6880,7 +6880,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05302",
+   "id": "q050300",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 8: المجموع؟",
@@ -6903,7 +6903,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05303",
+   "id": "q050301",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 9: المجموع؟",
@@ -6926,7 +6926,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05304",
+   "id": "q050302",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 10: المجموع؟",
@@ -6949,7 +6949,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05305",
+   "id": "q050303",
    "slide": 6,
    "type": "trace",
    "q": "while f < 10: عدد اللفات؟",
@@ -6972,7 +6972,7 @@
    "src": "Slide 6: result-based stop."
   },
   {
-   "id": "q05306",
+   "id": "q050304",
    "slide": 6,
    "type": "trace",
    "q": "while f < 100: عدد اللفات؟",
@@ -6995,7 +6995,7 @@
    "src": "Slide 6: result-based stop."
   },
   {
-   "id": "q05307",
+   "id": "q050305",
    "slide": 6,
    "type": "trace",
    "q": "while f < 1000: عدد اللفات؟",
@@ -7018,7 +7018,7 @@
    "src": "Slide 6: result-based stop."
   },
   {
-   "id": "q05308",
+   "id": "q050306",
    "slide": 9,
    "type": "trace",
    "q": "في الشريحة 9 مع N = 2: إجمالي لفات الداخلية؟",
@@ -7041,7 +7041,7 @@
    "src": "Slide 9: range(i, N+1)."
   },
   {
-   "id": "q05309",
+   "id": "q050307",
    "slide": 9,
    "type": "trace",
    "q": "في الشريحة 9 مع N = 4: إجمالي لفات الداخلية؟",
@@ -7064,7 +7064,7 @@
    "src": "Slide 9: range(i, N+1)."
   },
   {
-   "id": "q05310",
+   "id": "q050308",
    "slide": 9,
    "type": "trace",
    "q": "في الشريحة 9 مع N = 5: إجمالي لفات الداخلية؟",
@@ -7087,7 +7087,7 @@
    "src": "Slide 9: range(i, N+1)."
   },
   {
-   "id": "q05311",
+   "id": "q050309",
    "slide": 4,
    "type": "apply",
    "q": "الشرط ده بيتحقق مع أنهي قيمة؟\n`i % 2 == 0`",
@@ -7110,7 +7110,7 @@
    "src": "Slide 4: the lecture's conditions."
   },
   {
-   "id": "q05312",
+   "id": "q050310",
    "slide": 4,
    "type": "apply",
    "q": "الشرط ده بيتحقق مع أنهي قيمة؟\n`i % 2 == 1`",
@@ -7133,7 +7133,7 @@
    "src": "Slide 4: the lecture's conditions."
   },
   {
-   "id": "q05313",
+   "id": "q050311",
    "slide": 5,
    "type": "apply",
    "q": "الشرط ده بيقبل أنهي قيمة؟\n`x > 0`",
@@ -7156,11 +7156,11 @@
    "src": "Slide 5: the lecture's conditions."
   },
   {
-   "id": "q05314",
+   "id": "q050312",
    "slide": 5,
    "type": "apply",
-   "q": "الشرط ده بيرفض أنهي قيمة؟\n`x < 0 or x > 100`",
-   "q_en": "Which value does this condition reject?\n`x < 0 or x > 100`",
+   "q": "الشرط ده بيرفض أنهي قيمة؟\nx `< 0 or x >` 100",
+   "q_en": "Which value does this condition reject?\nx `< 0 or x >` 100",
    "options": [
     "50",
     "-1",
@@ -7179,7 +7179,7 @@
    "src": "Slide 5: the lecture's conditions."
   },
   {
-   "id": "q05315",
+   "id": "q050313",
    "slide": 4,
    "type": "apply",
    "q": "الشرط ده بيتحقق مع أنهي قيمة؟\n`i <= 5`",
@@ -7202,7 +7202,7 @@
    "src": "Slide 4: the lecture's conditions."
   },
   {
-   "id": "q05316",
+   "id": "q050314",
    "slide": 13,
    "type": "trace",
    "q": "بعد تحويل ['3', '4', '5'] لأرقام، طول القائمة؟",
@@ -7225,7 +7225,7 @@
    "src": "Slide 13: converting the array."
   },
   {
-   "id": "q05317",
+   "id": "q050315",
    "slide": 13,
    "type": "trace",
    "q": "بعد تحويل ['7', '8', '9', '10'] لأرقام، طول القائمة؟",
@@ -7248,7 +7248,7 @@
    "src": "Slide 13: converting the array."
   },
   {
-   "id": "q05318",
+   "id": "q050316",
    "slide": 13,
    "type": "apply",
    "q": "في عد المتكرر، الداخلية بتقارن العنصر بأنهي عناصر؟",
@@ -7271,7 +7271,7 @@
    "src": "Slide 13: comparison range."
   },
   {
-   "id": "q05319",
+   "id": "q050317",
    "slide": 14,
    "type": "apply",
    "q": "في الطريقة الطويلة، إمتى العنصر بيتشال من الناتج؟",
@@ -7294,7 +7294,7 @@
    "src": "Slide 14: the filter."
   },
   {
-   "id": "q05320",
+   "id": "q050318",
    "slide": 15,
    "type": "apply",
    "q": "في الطريقة القصيرة، Y بتتبني إزاي؟",
@@ -7317,7 +7317,7 @@
    "src": "Slide 15: building Y."
   },
   {
-   "id": "q05321",
+   "id": "q050319",
    "slide": 8,
    "type": "apply",
    "q": "إيه اللي بيحدد عدد سطور الطباعة في حلقة متداخلة؟",
@@ -7340,7 +7340,7 @@
    "src": "Slide 8: rows."
   },
   {
-   "id": "q05322",
+   "id": "q050320",
    "slide": 9,
    "type": "recall",
    "q": "في الشريحة 9، إيه اللي بيطبع الشرطات؟",
@@ -7363,7 +7363,7 @@
    "src": "Slide 9: separator."
   },
   {
-   "id": "q05323",
+   "id": "q050321",
    "slide": 10,
    "type": "recall",
    "q": "عدد لفات الحلقة المتداخلة بيتحسب إزاي؟",
@@ -7386,7 +7386,7 @@
    "src": "Slide 10: nested loops."
   },
   {
-   "id": "q05324",
+   "id": "q050322",
    "slide": 12,
    "type": "recall",
    "q": "break بتحتاج تكون جوه إيه عشان تبقى مفيدة؟",
@@ -7409,7 +7409,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05325",
+   "id": "q050323",
    "slide": 3,
    "type": "trace",
    "q": "كم لفة لحلقة على range(1, 4)؟",
@@ -7432,7 +7432,7 @@
    "src": "Slide 3: range."
   },
   {
-   "id": "q05326",
+   "id": "q050324",
    "slide": 4,
    "type": "trace",
    "q": "كم لفة لحلقة على range(0, 6)؟",
@@ -7455,7 +7455,7 @@
    "src": "Slide 4: range."
   },
   {
-   "id": "q05327",
+   "id": "q050325",
    "slide": 4,
    "type": "trace",
    "q": "كم لفة لحلقة على range(2, 12, 5)؟",
@@ -7478,7 +7478,7 @@
    "src": "Slide 4: range."
   },
   {
-   "id": "q05328",
+   "id": "q050326",
    "slide": 4,
    "type": "trace",
    "q": "كم لفة لحلقة على range(9, 4, -1)؟",
@@ -7501,7 +7501,7 @@
    "src": "Slide 4: range."
   },
   {
-   "id": "q05329",
+   "id": "q050327",
    "slide": 10,
    "type": "trace",
    "q": "كم لفة لحلقة على range(1, 100, 33)؟",
@@ -7524,7 +7524,7 @@
    "src": "Slide 10: range."
   },
   {
-   "id": "q05330",
+   "id": "q050328",
    "slide": 10,
    "type": "trace",
    "q": "كم لفة لحلقة على range(0, 10, 10)؟",
@@ -7547,7 +7547,7 @@
    "src": "Slide 10: range."
   },
   {
-   "id": "q05331",
+   "id": "q050329",
    "slide": 10,
    "type": "trace",
    "q": "كم لفة لحلقة على range(4, 4)؟",
@@ -7570,7 +7570,7 @@
    "src": "Slide 10: range."
   },
   {
-   "id": "q05332",
+   "id": "q050330",
    "slide": 10,
    "type": "trace",
    "q": "كم لفة لحلقة على range(6, 1, -5)؟",
@@ -7593,7 +7593,7 @@
    "src": "Slide 10: range."
   },
   {
-   "id": "q05333",
+   "id": "q050331",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 3: عدد الصفوف؟",
@@ -7616,7 +7616,7 @@
    "src": "Slide 11: rows."
   },
   {
-   "id": "q05334",
+   "id": "q050332",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 4: عدد الصفوف؟",
@@ -7639,7 +7639,7 @@
    "src": "Slide 11: rows."
   },
   {
-   "id": "q05335",
+   "id": "q050333",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 5: عدد الصفوف؟",
@@ -7662,7 +7662,7 @@
    "src": "Slide 11: rows."
   },
   {
-   "id": "q05336",
+   "id": "q050334",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 3: عدد النجوم في الصف الأول؟",
@@ -7685,7 +7685,7 @@
    "src": "Slide 11: first row."
   },
   {
-   "id": "q05337",
+   "id": "q050335",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 4: عدد النجوم في الصف الأول؟",
@@ -7708,7 +7708,7 @@
    "src": "Slide 11: first row."
   },
   {
-   "id": "q05338",
+   "id": "q050336",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 4: قيمة f قبل آخر لفة؟",
@@ -7731,7 +7731,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05339",
+   "id": "q050337",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 5: قيمة f قبل آخر لفة؟",
@@ -7754,7 +7754,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05340",
+   "id": "q050338",
    "slide": 5,
    "type": "trace",
    "q": "التحقق مع 200 ثم 100: أول قيمة مقبولة؟",
@@ -7777,7 +7777,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05341",
+   "id": "q050339",
    "slide": 5,
    "type": "trace",
    "q": "التحقق مع -5 ثم -6 ثم 7: أول قيمة مقبولة؟",
@@ -7800,7 +7800,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05342",
+   "id": "q050340",
    "slide": 15,
    "type": "trace",
    "q": "بعد شيل المتكرر من [5, 5, 6, 6, 7]: عدد العناصر في الناتج؟",
@@ -7823,7 +7823,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05343",
+   "id": "q050341",
    "slide": 4,
    "type": "trace",
    "q": "عداد من 0 بشرط < 6 وزيادة 2: عدد اللفات؟",
@@ -7846,7 +7846,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05344",
+   "id": "q050342",
    "slide": 4,
    "type": "trace",
    "q": "عداد من 6 بشرط > 0 وزيادة -2: عدد اللفات؟",
@@ -7869,7 +7869,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05345",
+   "id": "q050343",
    "slide": 4,
    "type": "trace",
    "q": "عداد من 3 بشرط < 3 وزيادة 1: عدد اللفات؟",
@@ -7892,7 +7892,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05346",
+   "id": "q050344",
    "slide": 5,
    "type": "apply",
    "q": "في p1.py، إيه اللي بيغيّر الشرط عشان الحلقة تخلص؟",
@@ -7915,7 +7915,7 @@
    "src": "Slide 5: loop update."
   },
   {
-   "id": "q05347",
+   "id": "q050345",
    "slide": 7,
    "type": "apply",
    "q": "في p4.py، إيه اللي بيغيّر الشرط عشان الحلقة تخلص؟",
@@ -7938,7 +7938,7 @@
    "src": "Slide 7: loop update."
   },
   {
-   "id": "q05348",
+   "id": "q050346",
    "slide": 6,
    "type": "apply",
    "q": "في p2.py، إيه اللي بيغيّر الشرط عشان الحلقة تخلص؟",
@@ -7961,7 +7961,7 @@
    "src": "Slide 6: loop update."
   },
   {
-   "id": "q05349",
+   "id": "q050347",
    "slide": 11,
    "type": "trace",
    "q": "برنامج p5.py مع المدخلات بدون: كام سطر طباعة؟",
@@ -7984,7 +7984,7 @@
    "src": "Slide 11: output lines."
   },
   {
-   "id": "q05350",
+   "id": "q050348",
    "slide": 4,
    "type": "trace",
    "q": "برنامج p2.py مع المدخلات بدون: كام سطر طباعة؟",
@@ -8007,7 +8007,7 @@
    "src": "Slide 4: output lines."
   },
   {
-   "id": "q05351",
+   "id": "q050349",
    "slide": 11,
    "type": "trace",
    "q": "برنامج p3.py مع المدخلات ['5']: كام سطر طباعة؟",
@@ -8030,7 +8030,7 @@
    "src": "Slide 11: output lines."
   },
   {
-   "id": "q05352",
+   "id": "q050350",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 2: بيتحقق؟",
@@ -8053,7 +8053,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05353",
+   "id": "q050351",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 3: بيتحقق؟",
@@ -8076,7 +8076,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05354",
+   "id": "q050352",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 4: بيتحقق؟",
@@ -8099,7 +8099,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05355",
+   "id": "q050353",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 5: بيتحقق؟",
@@ -8122,7 +8122,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05356",
+   "id": "q050354",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 6: بيتحقق؟",
@@ -8145,7 +8145,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05357",
+   "id": "q050355",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 7: بيتحقق؟",
@@ -8168,7 +8168,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05358",
+   "id": "q050356",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 8: بيتحقق؟",
@@ -8191,7 +8191,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05359",
+   "id": "q050357",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i % 2 == 0 مع i = 9: بيتحقق؟",
@@ -8214,7 +8214,7 @@
    "src": "Slide 4: conditions in loops."
   },
   {
-   "id": "q05360",
+   "id": "q050358",
    "slide": 9,
    "type": "trace",
    "q": "خارجية range(1, 4) وداخلية range(2, 4): إجمالي اللفات؟",
@@ -8237,7 +8237,7 @@
    "src": "Slide 9: nested counts."
   },
   {
-   "id": "q05361",
+   "id": "q050359",
    "slide": 3,
    "type": "trace",
    "q": "في جدول الضرب، الخانة عند الصف 2 والعمود 3 فيها إيه؟",
@@ -8260,7 +8260,7 @@
    "src": "Slide 3: table cells."
   },
   {
-   "id": "q05362",
+   "id": "q050360",
    "slide": 3,
    "type": "trace",
    "q": "في جدول الضرب، الخانة عند الصف 3 والعمود 4 فيها إيه؟",
@@ -8283,7 +8283,7 @@
    "src": "Slide 3: table cells."
   },
   {
-   "id": "q05363",
+   "id": "q050361",
    "slide": 3,
    "type": "trace",
    "q": "في جدول الضرب، الخانة عند الصف 4 والعمود 2 فيها إيه؟",
@@ -8306,7 +8306,7 @@
    "src": "Slide 3: table cells."
   },
   {
-   "id": "q05364",
+   "id": "q050362",
    "slide": 3,
    "type": "trace",
    "q": "في جدول الضرب، الخانة عند الصف 6 والعمود 3 فيها إيه؟",
@@ -8329,7 +8329,7 @@
    "src": "Slide 3: table cells."
   },
   {
-   "id": "q05365",
+   "id": "q050363",
    "slide": 4,
    "type": "trace",
    "q": "في الجدول المعدّل، أول رقم في الصف 2؟",
@@ -8352,7 +8352,7 @@
    "src": "Slide 4: modified table."
   },
   {
-   "id": "q05366",
+   "id": "q050364",
    "slide": 4,
    "type": "trace",
    "q": "في الجدول المعدّل، أول رقم في الصف 3؟",
@@ -8375,7 +8375,7 @@
    "src": "Slide 4: modified table."
   },
   {
-   "id": "q05367",
+   "id": "q050365",
    "slide": 12,
    "type": "trace",
    "q": "while من 0 لحد 3 مع break عند تاني لفة: كام لفة اتنفّذت؟",
@@ -8398,7 +8398,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05368",
+   "id": "q050366",
    "slide": 12,
    "type": "trace",
    "q": "while من 0 لحد 5 مع break عند تاني لفة: كام لفة اتنفّذت؟",
@@ -8421,7 +8421,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05369",
+   "id": "q050367",
    "slide": 12,
    "type": "trace",
    "q": "while من 2 لحد 5 مع break عند تاني لفة: كام لفة اتنفّذت؟",
@@ -8444,7 +8444,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05370",
+   "id": "q050368",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 2, 3]: هيطبع إيه؟",
@@ -8467,7 +8467,7 @@
    "src": "Slide 13: no duplicates."
   },
   {
-   "id": "q05371",
+   "id": "q050369",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [4, 5, 6, 7]: هيطبع إيه؟",
@@ -8490,7 +8490,7 @@
    "src": "Slide 13: no duplicates."
   },
   {
-   "id": "q05372",
+   "id": "q050370",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [1, 2, 3, 4, 5]: هيطبع إيه؟",
@@ -8513,7 +8513,7 @@
    "src": "Slide 13: no duplicates."
   },
   {
-   "id": "q05373",
+   "id": "q050371",
    "slide": 13,
    "type": "trace",
    "q": "عد المتكرر على [8, 9]: هيطبع إيه؟",
@@ -8536,7 +8536,7 @@
    "src": "Slide 13: no duplicates."
   },
   {
-   "id": "q05374",
+   "id": "q050372",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة لـ: قراءة عدد غير معروف من القيم لحد ما المستخدم يوقف؟",
@@ -8559,7 +8559,7 @@
    "src": "Slide 2: choosing the loop."
   },
   {
-   "id": "q05375",
+   "id": "q050373",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة لـ: طباعة أول 10 أرقام؟",
@@ -8582,7 +8582,7 @@
    "src": "Slide 2: choosing the loop."
   },
   {
-   "id": "q05376",
+   "id": "q050374",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة لـ: جدول 5 صفوف و5 أعمدة؟",
@@ -8605,7 +8605,7 @@
    "src": "Slide 2: choosing the loop."
   },
   {
-   "id": "q05377",
+   "id": "q050375",
    "slide": 2,
    "type": "apply",
    "q": "أنسب حلقة لـ: إعادة السؤال لحد ما الدخل يبقى صحيح؟",
@@ -8628,7 +8628,7 @@
    "src": "Slide 2: choosing the loop."
   },
   {
-   "id": "q05378",
+   "id": "q050376",
    "slide": 4,
    "type": "apply",
    "q": "مع x = 3، الشرط x > 0 بيتحقق؟",
@@ -8651,7 +8651,7 @@
    "src": "Slide 4: conditions."
   },
   {
-   "id": "q05379",
+   "id": "q050377",
    "slide": 4,
    "type": "apply",
    "q": "مع x = -1، الشرط x > 0 بيتحقق؟",
@@ -8674,7 +8674,7 @@
    "src": "Slide 4: conditions."
   },
   {
-   "id": "q05380",
+   "id": "q050378",
    "slide": 4,
    "type": "apply",
    "q": "مع x = 0، الشرط x >= 0 بيتحقق؟",
@@ -8697,7 +8697,7 @@
    "src": "Slide 4: conditions."
   },
   {
-   "id": "q05381",
+   "id": "q050379",
    "slide": 4,
    "type": "apply",
    "q": "مع x = 5، الشرط x < 5 بيتحقق؟",
@@ -8720,7 +8720,7 @@
    "src": "Slide 4: conditions."
   },
   {
-   "id": "q05382",
+   "id": "q050380",
    "slide": 4,
    "type": "apply",
    "q": "مع x = 4، الشرط x <= 4 بيتحقق؟",
@@ -8743,7 +8743,7 @@
    "src": "Slide 4: conditions."
   },
   {
-   "id": "q05383",
+   "id": "q050381",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 3 وداخلية 4 ثابتة: إجمالي التنفيذ؟",
@@ -8766,7 +8766,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05384",
+   "id": "q050382",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 2 وداخلية 6 ثابتة: إجمالي التنفيذ؟",
@@ -8789,7 +8789,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05385",
+   "id": "q050383",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 5 وداخلية 2 ثابتة: إجمالي التنفيذ؟",
@@ -8812,7 +8812,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05386",
+   "id": "q050384",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 4 وداخلية 3 ثابتة: إجمالي التنفيذ؟",
@@ -8835,7 +8835,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05387",
+   "id": "q050385",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 1؟",
@@ -8858,7 +8858,7 @@
    "src": "Slide 6: factorial edge."
   },
   {
-   "id": "q05388",
+   "id": "q050386",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 2؟",
@@ -8881,7 +8881,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05389",
+   "id": "q050387",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 2: عدد النجوم في الصف الأخير مقارنة بالأول؟",
@@ -8904,7 +8904,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05390",
+   "id": "q050388",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 3: عدد النجوم في الصف الأخير مقارنة بالأول؟",
@@ -8927,7 +8927,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05391",
+   "id": "q050389",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 4: عدد النجوم في الصف الأخير مقارنة بالأول؟",
@@ -8950,7 +8950,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05392",
+   "id": "q050390",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 5: عدد النجوم في الصف الأخير مقارنة بالأول؟",
@@ -8973,7 +8973,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05393",
+   "id": "q050391",
    "slide": 14,
    "type": "trace",
    "q": "الطريقة الطويلة على [1, 2, 1]: الناتج؟",
@@ -8996,7 +8996,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05394",
+   "id": "q050392",
    "slide": 14,
    "type": "trace",
    "q": "الطريقة الطويلة على [3, 3]: الناتج؟",
@@ -9019,7 +9019,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05395",
+   "id": "q050393",
    "slide": 14,
    "type": "trace",
    "q": "الطريقة الطويلة على [1, 2, 3, 1]: الناتج؟",
@@ -9042,7 +9042,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05396",
+   "id": "q050394",
    "slide": 5,
    "type": "trace",
    "q": "التحقق من الدرجة مع 2 قيم غلط متتالية ثم قيمة صحيحة: كام سؤال إجمالي؟",
@@ -9065,7 +9065,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05397",
+   "id": "q050395",
    "slide": 5,
    "type": "trace",
    "q": "التحقق من الدرجة مع 3 قيم غلط متتالية ثم قيمة صحيحة: كام سؤال إجمالي؟",
@@ -9088,7 +9088,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05398",
+   "id": "q050396",
    "slide": 5,
    "type": "trace",
    "q": "التحقق من الدرجة مع 4 قيم غلط متتالية ثم قيمة صحيحة: كام سؤال إجمالي؟",
@@ -9111,7 +9111,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05399",
+   "id": "q050397",
    "slide": 1,
    "type": "apply",
    "q": "إيه اللي بيتكرر في while ومش موجود في for؟",
@@ -9134,7 +9134,7 @@
    "src": "Slide 1: Advanced Looping."
   },
   {
-   "id": "q05400",
+   "id": "q050398",
    "slide": 3,
    "type": "apply",
    "q": "في for i in range(1, 6, 1)، إمتى i بيساوي 5؟",
@@ -9157,7 +9157,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05401",
+   "id": "q050399",
    "slide": 6,
    "type": "apply",
    "q": "في برنامج f < 10000، لو بدأنا f = 10000؟",
@@ -9180,7 +9180,7 @@
    "src": "Slide 6: stop condition."
   },
   {
-   "id": "q05402",
+   "id": "q050400",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار: أول لفة بتطبع الأكبر، والسؤال بياخد n. لو كررنا y مرتين؟",
@@ -9203,7 +9203,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05403",
+   "id": "q050401",
    "slide": 8,
    "type": "trace",
    "q": "حلقة خارجية 2 وداخلية 3: كام مرة بتتنفّذ الجملة اللي بعد الحلقة الداخلية وقبل نهاية الخارجية؟",
@@ -9226,7 +9226,7 @@
    "src": "Slide 8: statement placement."
   },
   {
-   "id": "q05404",
+   "id": "q050402",
    "slide": 12,
    "type": "apply",
    "q": "لو عايز تخرج من حلقتين متداخلتين مرة واحدة؟",
@@ -9249,7 +9249,7 @@
    "src": "Slide 12: break scope."
   },
   {
-   "id": "q05405",
+   "id": "q050403",
    "slide": 13,
    "type": "apply",
    "q": "لو القائمة فيها عنصر واحد، إيه اللي بيحصل في عد المتكرر؟",
@@ -9272,7 +9272,7 @@
    "src": "Slide 13: single item."
   },
   {
-   "id": "q05406",
+   "id": "q050404",
    "slide": 15,
    "type": "apply",
    "q": "الطريقة القصيرة بتقارن كل قيمة بأنهي حاجة؟",
@@ -9295,7 +9295,7 @@
    "src": "Slide 15: not in."
   },
   {
-   "id": "q05407",
+   "id": "q050405",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 3: قيمة f بعد لفتين؟",
@@ -9318,7 +9318,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05408",
+   "id": "q050406",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 4: قيمة f بعد لفتين؟",
@@ -9341,7 +9341,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05409",
+   "id": "q050407",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 5: قيمة f بعد لفتين؟",
@@ -9364,7 +9364,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05410",
+   "id": "q050408",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 4 عدد: قيمة SUM بعد لفتين؟",
@@ -9387,7 +9387,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05411",
+   "id": "q050409",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 5 عدد: قيمة SUM بعد لفتين؟",
@@ -9410,7 +9410,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05412",
+   "id": "q050410",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 6 عدد: قيمة SUM بعد لفتين؟",
@@ -9433,7 +9433,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05413",
+   "id": "q050411",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، القيمة 0 بتخرج من الحلقة؟",
@@ -9456,7 +9456,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05414",
+   "id": "q050412",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، القيمة 50 بتخرج من الحلقة؟",
@@ -9479,7 +9479,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05415",
+   "id": "q050413",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، القيمة 99 بتخرج من الحلقة؟",
@@ -9502,7 +9502,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05416",
+   "id": "q050414",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، القيمة 100 بتخرج من الحلقة؟",
@@ -9525,7 +9525,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05417",
+   "id": "q050415",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، القيمة -1 بتخرج من الحلقة؟",
@@ -9548,7 +9548,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05418",
+   "id": "q050416",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، القيمة 101 بتخرج من الحلقة؟",
@@ -9571,7 +9571,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05419",
+   "id": "q050417",
    "slide": 5,
    "type": "apply",
    "q": "في التحقق من الدرجة، القيمة 200 بتخرج من الحلقة؟",
@@ -9594,7 +9594,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05420",
+   "id": "q050418",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 3 وداخلية 2: عدد مرات الطباعة جوه الداخلية؟",
@@ -9617,7 +9617,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05421",
+   "id": "q050419",
    "slide": 8,
    "type": "trace",
    "q": "خارجية 2 وداخلية 4: عدد مرات الطباعة جوه الداخلية؟",
@@ -9640,7 +9640,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05422",
+   "id": "q050420",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 3: أطوال الصفوف؟",
@@ -9663,7 +9663,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05423",
+   "id": "q050421",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 4: أطوال الصفوف؟",
@@ -9686,7 +9686,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05424",
+   "id": "q050422",
    "slide": 14,
    "type": "trace",
    "q": "الطريقة الطويلة على [1, 2, 1]: العناصر المحفوظة؟",
@@ -9709,7 +9709,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05425",
+   "id": "q050423",
    "slide": 14,
    "type": "trace",
    "q": "الطريقة الطويلة على [5, 5, 6]: العناصر المحفوظة؟",
@@ -9732,7 +9732,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05426",
+   "id": "q050424",
    "slide": 14,
    "type": "trace",
    "q": "الطريقة الطويلة على [3, 4, 3, 4]: العناصر المحفوظة؟",
@@ -9755,7 +9755,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05427",
+   "id": "q050425",
    "slide": 15,
    "type": "trace",
    "q": "الطريقة القصيرة على [1, 2, 1, 3]: الناتج؟",
@@ -9778,7 +9778,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05428",
+   "id": "q050426",
    "slide": 15,
    "type": "trace",
    "q": "الطريقة القصيرة على [2, 3, 2, 3]: الناتج؟",
@@ -9801,7 +9801,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05429",
+   "id": "q050427",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار مع 2 جواب y ثم n: كام مرة بيطبع الأكبر؟",
@@ -9824,7 +9824,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05430",
+   "id": "q050428",
    "slide": 7,
    "type": "trace",
    "q": "برنامج التكرار مع 3 جواب y ثم n: كام مرة بيطبع الأكبر؟",
@@ -9847,7 +9847,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05431",
+   "id": "q050429",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 6): if i == 2: break — عدد اللفات قبل الخروج؟",
@@ -9870,7 +9870,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05432",
+   "id": "q050430",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 6): if i == 3: break — عدد اللفات قبل الخروج؟",
@@ -9893,7 +9893,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05433",
+   "id": "q050431",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 6): if i == 4: break — عدد اللفات قبل الخروج؟",
@@ -9916,11 +9916,11 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05434",
+   "id": "q050432",
    "slide": 5,
    "type": "apply",
-   "q": "الشرط x < 0 or x > 100: إمتى يبقى غلط؟",
-   "q_en": "When is x < 0 or x > 100 false?",
+   "q": "الشرط x `< 0 or x >` 100: إمتى يبقى غلط؟",
+   "q_en": "When is x `< 0 or x >` 100 false?",
    "options": [
     "لما x بين 0 و100",
     "لما x سالب",
@@ -9939,7 +9939,7 @@
    "src": "Slide 5: validation condition."
   },
   {
-   "id": "q05435",
+   "id": "q050433",
    "slide": 4,
    "type": "apply",
    "q": "الشرط i <= 5: إمتى يبقى غلط؟",
@@ -9962,7 +9962,7 @@
    "src": "Slide 4: while Loop."
   },
   {
-   "id": "q05436",
+   "id": "q050434",
    "slide": 9,
    "type": "trace",
    "q": "range(i, 4) و i = 3: كام قيمة؟",
@@ -9985,7 +9985,7 @@
    "src": "Slide 9: inner passes."
   },
   {
-   "id": "q05437",
+   "id": "q050435",
    "slide": 9,
    "type": "trace",
    "q": "range(i, 5) و i = 2: كام قيمة؟",
@@ -10008,7 +10008,7 @@
    "src": "Slide 9: inner passes."
   },
   {
-   "id": "q05438",
+   "id": "q050436",
    "slide": 9,
    "type": "trace",
    "q": "range(i, 6) و i = 2: كام قيمة؟",
@@ -10031,7 +10031,7 @@
    "src": "Slide 9: inner passes."
   },
   {
-   "id": "q05439",
+   "id": "q050437",
    "slide": 3,
    "type": "apply",
    "q": "بعد for i in range(1, 5): قيمة i في الآخر؟",
@@ -10054,7 +10054,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05440",
+   "id": "q050438",
    "slide": 3,
    "type": "apply",
    "q": "بعد for i in range(1, 7): قيمة i في الآخر؟",
@@ -10077,7 +10077,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05441",
+   "id": "q050439",
    "slide": 3,
    "type": "apply",
    "q": "بعد for i in range(0, 4): قيمة i في الآخر؟",
@@ -10100,7 +10100,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05442",
+   "id": "q050440",
    "slide": 11,
    "type": "trace",
    "q": "برنامج النجوم مع N = 3: إجمالي النجوم المطبوعة؟",
@@ -10123,7 +10123,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05443",
+   "id": "q050441",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 4: القيمة المطبوعة؟",
@@ -10146,7 +10146,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05444",
+   "id": "q050442",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 5: القيمة المطبوعة؟",
@@ -10169,7 +10169,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05445",
+   "id": "q050443",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 6: القيمة المطبوعة؟",
@@ -10192,7 +10192,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05446",
+   "id": "q050444",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 4 عدد: القيمة المطبوعة؟",
@@ -10215,7 +10215,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05447",
+   "id": "q050445",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 6 عدد: القيمة المطبوعة؟",
@@ -10238,7 +10238,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05448",
+   "id": "q050446",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 10 عدد: القيمة المطبوعة؟",
@@ -10261,7 +10261,7 @@
    "src": "Slide 10: sum flowchart."
   },
   {
-   "id": "q05449",
+   "id": "q050447",
    "slide": 8,
    "type": "apply",
    "q": "الحلقة الداخلية في مثال الشريحة 8 بتلف كام مرة لكل لفة خارجية؟",
@@ -10284,7 +10284,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05450",
+   "id": "q050448",
    "slide": 9,
    "type": "apply",
    "q": "الحلقة الداخلية في مثال الشريحة 9 بتلف كام مرة لكل لفة خارجية؟",
@@ -10307,7 +10307,7 @@
    "src": "Slide 9: inner passes."
   },
   {
-   "id": "q05451",
+   "id": "q050449",
    "slide": 6,
    "type": "apply",
    "q": "ليه f بتبدأ بـ 1 في برنامج المضروب مش 0؟",
@@ -10330,7 +10330,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05452",
+   "id": "q050450",
    "slide": 10,
    "type": "apply",
    "q": "ليه SUM بتبدأ بـ 0 في برنامج المجموع؟",
@@ -10353,7 +10353,7 @@
    "src": "Slide 10: sum."
   },
   {
-   "id": "q05453",
+   "id": "q050451",
    "slide": 13,
    "type": "apply",
    "q": "ليه العدّاد بيبدأ من 0 قبل حلقة التكرار؟",
@@ -10376,7 +10376,7 @@
    "src": "Slide 13: counter."
   },
   {
-   "id": "q05454",
+   "id": "q050452",
    "slide": 12,
    "type": "apply",
    "q": "لو شيلنا break من مثال الشريحة 12، إيه اللي يتغير؟",
@@ -10399,7 +10399,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05455",
+   "id": "q050453",
    "slide": 2,
    "type": "apply",
    "q": "في for loop، إيه اللي بيتحدد قبل أول لفة؟",
@@ -10422,7 +10422,7 @@
    "src": "Slide 2: for loop."
   },
   {
-   "id": "q05456",
+   "id": "q050454",
    "slide": 4,
    "type": "apply",
    "q": "في while، إيه اللي لازم يتغير جوه الحلقة عشان تخلص؟",
@@ -10445,7 +10445,7 @@
    "src": "Slide 4: while loop."
   },
   {
-   "id": "q05457",
+   "id": "q050455",
    "slide": 1,
    "type": "apply",
    "q": "إيه أكبر فرق بين while و for من ناحية عدد اللفات؟",
@@ -10468,7 +10468,7 @@
    "src": "Slide 1: Advanced Looping."
   },
   {
-   "id": "q05458",
+   "id": "q050456",
    "slide": 7,
    "type": "apply",
    "q": "في برنامج التكرار، إيه اللي بيحدد إذا كانت الحلقة تكمّل؟",
@@ -10491,7 +10491,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05459",
+   "id": "q050457",
    "slide": 14,
    "type": "apply",
    "q": "إيه عيب الطريقة الطويلة في إزالة التكرار؟",
@@ -10514,7 +10514,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05460",
+   "id": "q050458",
    "slide": 15,
    "type": "apply",
    "q": "إيه ميزة الطريقة القصيرة؟",
@@ -10537,7 +10537,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05461",
+   "id": "q050459",
    "slide": 6,
    "type": "trace",
    "q": "برنامج المضروب مع N = 3: عدد لفات الحلقة؟",
@@ -10560,7 +10560,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05462",
+   "id": "q050460",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 5 عدد: عدد لفات الحلقة؟",
@@ -10583,7 +10583,7 @@
    "src": "Slide 10: sum."
   },
   {
-   "id": "q05463",
+   "id": "q050461",
    "slide": 10,
    "type": "trace",
    "q": "مجموع أول 7 عدد: عدد لفات الحلقة؟",
@@ -10606,7 +10606,7 @@
    "src": "Slide 10: sum."
   },
   {
-   "id": "q05464",
+   "id": "q050462",
    "slide": 8,
    "type": "trace",
    "q": "الشريحة 8 مع 3 لفات خارجية و2 داخلية: إجمالي اللفات الداخلية؟",
@@ -10629,7 +10629,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05465",
+   "id": "q050463",
    "slide": 13,
    "type": "trace",
    "q": "عدّاد التكرار على [1, 1, 2, 2]: الرقم المطبوع؟",
@@ -10652,7 +10652,7 @@
    "src": "Slide 13: counter."
   },
   {
-   "id": "q05466",
+   "id": "q050464",
    "slide": 14,
    "type": "trace",
    "q": "الطريقة الطويلة على [7, 7]: الناتج؟",
@@ -10675,7 +10675,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05467",
+   "id": "q050465",
    "slide": 15,
    "type": "trace",
    "q": "الطريقة القصيرة على [7, 7]: الناتج؟",
@@ -10698,7 +10698,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05468",
+   "id": "q050466",
    "slide": 5,
    "type": "trace",
    "q": "التحقق من الدرجة مع 101 ثم 50: كام سؤال؟",
@@ -10721,7 +10721,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05469",
+   "id": "q050467",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 6): if i == 6: break — كام لفة كاملة؟",
@@ -10744,7 +10744,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05470",
+   "id": "q050468",
    "slide": 1,
    "type": "apply",
    "q": "الشريحة دي بتقدّم إيه؟",
@@ -10767,7 +10767,7 @@
    "src": "Slide 1: title."
   },
   {
-   "id": "q05471",
+   "id": "q050469",
    "slide": 1,
    "type": "apply",
    "q": "الشرح ده بيكمّل أنهي موضوع من المحاضرة اللي قبلها؟",
@@ -10790,7 +10790,7 @@
    "src": "Slide 1: title."
   },
   {
-   "id": "q05472",
+   "id": "q050470",
    "slide": 2,
    "type": "apply",
    "q": "في for، إيه اللي بيتغير في كل لفة؟",
@@ -10813,7 +10813,7 @@
    "src": "Slide 2: for loop."
   },
   {
-   "id": "q05473",
+   "id": "q050471",
    "slide": 2,
    "type": "apply",
    "q": "for loop مناسبة أكتر لإيه؟",
@@ -10836,7 +10836,7 @@
    "src": "Slide 2: for loop."
   },
   {
-   "id": "q05474",
+   "id": "q050472",
    "slide": 7,
    "type": "apply",
    "q": "برنامج التكرار بيسأل بأنهي طريقة؟",
@@ -10859,7 +10859,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05475",
+   "id": "q050473",
    "slide": 7,
    "type": "apply",
    "q": "لو المستخدم كتب حرف غير y و n؟",
@@ -10882,7 +10882,7 @@
    "src": "Slide 7: repeat program."
   },
   {
-   "id": "q05476",
+   "id": "q050474",
    "slide": 14,
    "type": "apply",
    "q": "الطريقة الطويلة بتحفظ أنهي ظهور للقيمة المكررة؟",
@@ -10905,7 +10905,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05477",
+   "id": "q050475",
    "slide": 14,
    "type": "apply",
    "q": "الطريقة الطويلة بتستخدم أنهي أدوات؟",
@@ -10928,7 +10928,7 @@
    "src": "Slide 14: long version."
   },
   {
-   "id": "q05478",
+   "id": "q050476",
    "slide": 15,
    "type": "apply",
    "q": "الطريقة القصيرة بتستخدم أنهي أداة أساسية؟",
@@ -10951,7 +10951,7 @@
    "src": "Slide 15: short version."
   },
   {
-   "id": "q05479",
+   "id": "q050477",
    "slide": 1,
    "type": "apply",
    "q": "إيه اللي بيميز المحاضرة دي عن أساسيات الحلقات؟",
@@ -10974,7 +10974,7 @@
    "src": "Slide 1: title."
   },
   {
-   "id": "q05480",
+   "id": "q050478",
    "slide": 2,
    "type": "trace",
    "q": "for i in range(1, 4): عدد اللفات؟",
@@ -10997,7 +10997,7 @@
    "src": "Slide 2: for loop."
   },
   {
-   "id": "q05481",
+   "id": "q050479",
    "slide": 2,
    "type": "trace",
    "q": "for i in range(4): عدد اللفات؟",
@@ -11020,7 +11020,7 @@
    "src": "Slide 2: for loop."
   },
   {
-   "id": "q05482",
+   "id": "q050480",
    "slide": 4,
    "type": "trace",
    "q": "while i <= 3 مع بداية i = 1: عدد اللفات؟",
@@ -11043,7 +11043,7 @@
    "src": "Slide 4: while loop."
   },
   {
-   "id": "q05483",
+   "id": "q050481",
    "slide": 4,
    "type": "trace",
    "q": "while i < 0 مع بداية i = 1: عدد اللفات؟",
@@ -11066,7 +11066,7 @@
    "src": "Slide 4: while loop."
   },
   {
-   "id": "q05484",
+   "id": "q050482",
    "slide": 5,
    "type": "apply",
    "q": "التحقق بحلقة بيمنع إيه؟",
@@ -11089,7 +11089,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05485",
+   "id": "q050483",
    "slide": 6,
    "type": "apply",
    "q": "إيه اللي بيتغير في كل لفة في المضروب؟",
@@ -11112,7 +11112,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05486",
+   "id": "q050484",
    "slide": 10,
    "type": "apply",
    "q": "برنامج المجموع بيجمع إيه بالظبط؟",
@@ -11135,7 +11135,7 @@
    "src": "Slide 10: sum."
   },
   {
-   "id": "q05487",
+   "id": "q050485",
    "slide": 13,
    "type": "apply",
    "q": "حلقة التكرار بتقارن أنهي عنصرين؟",
@@ -11158,7 +11158,7 @@
    "src": "Slide 13: counter."
   },
   {
-   "id": "q05488",
+   "id": "q050486",
    "slide": 11,
    "type": "apply",
    "q": "ليه النجوم بتزيد صف بعد صف؟",
@@ -11181,7 +11181,7 @@
    "src": "Slide 11: star rows."
   },
   {
-   "id": "q05489",
+   "id": "q050487",
    "slide": 8,
    "type": "apply",
    "q": "الحلقة الداخلية بتتنفّذ إمتى؟",
@@ -11204,7 +11204,7 @@
    "src": "Slide 8: nested loops."
   },
   {
-   "id": "q05490",
+   "id": "q050488",
    "slide": 9,
    "type": "apply",
    "q": "في مثال الشريحة 9، الداخلية بتبدأ من فين؟",
@@ -11227,7 +11227,7 @@
    "src": "Slide 9: inner passes."
   },
   {
-   "id": "q05491",
+   "id": "q050489",
    "slide": 3,
    "type": "trace",
    "q": "الحلقة على range(2, 7) هتلف كام مرة؟",
@@ -11250,7 +11250,7 @@
    "src": "Slide 3: for review."
   },
   {
-   "id": "q05494",
+   "id": "q050490",
    "slide": 4,
    "type": "trace",
    "q": "while i < 5 مع بداية i = 0: عدد اللفات؟",
@@ -11273,7 +11273,7 @@
    "src": "Slide 4: while loop."
   },
   {
-   "id": "q05495",
+   "id": "q050491",
    "slide": 4,
    "type": "trace",
    "q": "while i > 5 مع بداية i = 10: عدد اللفات لو i بيقل بواحد؟",
@@ -11296,7 +11296,7 @@
    "src": "Slide 4: while loop."
   },
   {
-   "id": "q05496",
+   "id": "q050492",
    "slide": 5,
    "type": "apply",
    "q": "إيه اللي بيخلي حلقة التحقق تخلص؟",
@@ -11319,7 +11319,7 @@
    "src": "Slide 5: validation."
   },
   {
-   "id": "q05497",
+   "id": "q050493",
    "slide": 6,
    "type": "trace",
    "q": "المضروب مع N = 1: القيمة المطبوعة؟",
@@ -11342,7 +11342,7 @@
    "src": "Slide 6: factorial."
   },
   {
-   "id": "q05498",
+   "id": "q050494",
    "slide": 10,
    "type": "trace",
    "q": "المجموع مع N = 1: القيمة المطبوعة؟",
@@ -11365,7 +11365,7 @@
    "src": "Slide 10: sum."
   },
   {
-   "id": "q05499",
+   "id": "q050495",
    "slide": 11,
    "type": "trace",
    "q": "الأعداد الفردية الأقل من 12: عددهم؟",
@@ -11388,7 +11388,7 @@
    "src": "Slide 11: odd numbers."
   },
   {
-   "id": "q05500",
+   "id": "q050496",
    "slide": 12,
    "type": "trace",
    "q": "for i in range(1, 10): if i == 3: break — آخر قيمة بتوصلها الحلقة؟",
@@ -11411,7 +11411,7 @@
    "src": "Slide 12: break."
   },
   {
-   "id": "q05501",
+   "id": "q050497",
    "slide": 13,
    "type": "trace",
    "q": "عدّاد التكرار على [5, 6, 7]: الرقم المطبوع؟",
@@ -11434,7 +11434,7 @@
    "src": "Slide 13: counter."
   },
   {
-   "id": "q05502",
+   "id": "q050498",
    "slide": 15,
    "type": "trace",
    "q": "الطريقة القصيرة على [1, 1, 2]: الناتج؟",
@@ -11455,6 +11455,190 @@
    "why": "أول 1 بيدخل Y، والتاني موجود فمش بيتضاف، و 2 بيتضاف.",
    "why_en": "The first 1 enters Y, the second is skipped, and 2 is added.",
    "src": "Slide 15: short version."
+  },
+  {
+   "id": "q050499",
+   "slide": 8,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 5\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "q_en": "What prints?\n`n = 5\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "options": [
+    "55",
+    "91",
+    "140",
+    "204"
+   ],
+   "options_en": [
+    "55",
+    "91",
+    "140",
+    "204"
+   ],
+   "answer": 0,
+   "why": "كل دورة بتضيف مربع العداد، فالمجموع مجموع المربعات.",
+   "why_en": "Each pass adds the counter's square, so the total is a sum of squares.",
+   "src": "Slide 8: nested loop total."
+  },
+  {
+   "id": "q050500",
+   "slide": 8,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 6\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "q_en": "What prints?\n`n = 6\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "options": [
+    "91",
+    "55",
+    "140",
+    "204"
+   ],
+   "options_en": [
+    "91",
+    "55",
+    "140",
+    "204"
+   ],
+   "answer": 0,
+   "why": "كل دورة بتضيف مربع العداد، فالمجموع مجموع المربعات.",
+   "why_en": "Each pass adds the counter's square, so the total is a sum of squares.",
+   "src": "Slide 8: nested loop total."
+  },
+  {
+   "id": "q050501",
+   "slide": 8,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 7\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "q_en": "What prints?\n`n = 7\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "options": [
+    "140",
+    "55",
+    "91",
+    "204"
+   ],
+   "options_en": [
+    "140",
+    "55",
+    "91",
+    "204"
+   ],
+   "answer": 0,
+   "why": "كل دورة بتضيف مربع العداد، فالمجموع مجموع المربعات.",
+   "why_en": "Each pass adds the counter's square, so the total is a sum of squares.",
+   "src": "Slide 8: nested loop total."
+  },
+  {
+   "id": "q050502",
+   "slide": 8,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 8\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "q_en": "What prints?\n`n = 8\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i * i\nprint(total)`",
+   "options": [
+    "204",
+    "55",
+    "91",
+    "140"
+   ],
+   "options_en": [
+    "204",
+    "55",
+    "91",
+    "140"
+   ],
+   "answer": 0,
+   "why": "كل دورة بتضيف مربع العداد، فالمجموع مجموع المربعات.",
+   "why_en": "Each pass adds the counter's square, so the total is a sum of squares.",
+   "src": "Slide 8: nested loop total."
+  },
+  {
+   "id": "q050503",
+   "slide": 6,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 5\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "q_en": "What prints?\n`n = 5\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "options": [
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15\n18\n21",
+    "3\n6\n9\n12\n15\n18\n21\n24"
+   ],
+   "options_en": [
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15\n18\n21",
+    "3\n6\n9\n12\n15\n18\n21\n24"
+   ],
+   "answer": 0,
+   "why": "كل سطر بيطبع تلاتة أمثال العداد بالترتيب.",
+   "why_en": "Each line prints three times the counter in order.",
+   "src": "Slide 6: stepped output."
+  },
+  {
+   "id": "q050504",
+   "slide": 6,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 6\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "q_en": "What prints?\n`n = 6\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "options": [
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18\n21",
+    "3\n6\n9\n12\n15\n18\n21\n24"
+   ],
+   "options_en": [
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18\n21",
+    "3\n6\n9\n12\n15\n18\n21\n24"
+   ],
+   "answer": 0,
+   "why": "كل سطر بيطبع تلاتة أمثال العداد بالترتيب.",
+   "why_en": "Each line prints three times the counter in order.",
+   "src": "Slide 6: stepped output."
+  },
+  {
+   "id": "q050505",
+   "slide": 6,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 7\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "q_en": "What prints?\n`n = 7\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "options": [
+    "3\n6\n9\n12\n15\n18\n21",
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15\n18\n21\n24"
+   ],
+   "options_en": [
+    "3\n6\n9\n12\n15\n18\n21",
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15\n18\n21\n24"
+   ],
+   "answer": 0,
+   "why": "كل سطر بيطبع تلاتة أمثال العداد بالترتيب.",
+   "why_en": "Each line prints three times the counter in order.",
+   "src": "Slide 6: stepped output."
+  },
+  {
+   "id": "q050506",
+   "slide": 6,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 8\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "q_en": "What prints?\n`n = 8\nfor i in range(1, n + 1):\n    print(i * 3)`",
+   "options": [
+    "3\n6\n9\n12\n15\n18\n21\n24",
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15\n18\n21"
+   ],
+   "options_en": [
+    "3\n6\n9\n12\n15\n18\n21\n24",
+    "3\n6\n9\n12\n15",
+    "3\n6\n9\n12\n15\n18",
+    "3\n6\n9\n12\n15\n18\n21"
+   ],
+   "answer": 0,
+   "why": "كل سطر بيطبع تلاتة أمثال العداد بالترتيب.",
+   "why_en": "Each line prints three times the counter in order.",
+   "src": "Slide 6: stepped output."
   }
  ]
 }
