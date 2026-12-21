@@ -8,9 +8,9 @@ Static site, no build step, no server. GitHub Pages serves it as-is.
 
 ## اللغتين (عربي / English)
 
-الموقع بيشتغل بلغتين من زرار واحد في الهيدر، والاختيار بيتحفظ في المتصفح
-(`localStorage: csai101:lang`). العربي RTL والإنجليزي LTR، والاتجاه بيتغير مع اللغة
-لأن كل المسافات والحدود في الـ CSS مكتوبة بـ logical properties (`margin-inline`, `border-inline-start`).
+العربي والإنجليزي بيتعرضوا مع بعض في كل صفحة، مفيش زرار تبديل في الهيدر. الصفحة RTL
+لأنها عربية أولًا، والإنجليزي بيتكتب جوه نفس السطر من غير ما يبوّظ الاتجاه، لأن المسافات
+والحدود في الـ CSS مكتوبة بـ logical properties (`margin-inline`, `border-inline-start`).
 
 - نصوص الواجهة كلها في `assets/js/i18n.js` (كائن `STR` للغتين). أي نص جديد بيتضاف هناك
   ويتستخدم في الـ JS بـ `t("key")` أو في الـ HTML بـ `data-i18n="key"`.
@@ -22,7 +22,7 @@ Static site, no build step, no server. GitHub Pages serves it as-is.
 
 ## بنك الأسئلة (practice mode)
 
-`content/questions/01.json` — ٢٠٠ سؤال، كل واحد فيه:
+`content/questions/NN.json` — بنك أسئلة لكل محاضرة، ٥٥٣٩ سؤال إجمالًا (٥٠٠ لـ ٥٢٤ في كل ملف)، كل واحد فيه:
 
 ```json
 {
@@ -106,8 +106,9 @@ introduction, which sits before lecture 1 and is not numbered.
 
 That's it. No page is rebuilt and no HTML is touched: `lecture.html` reads `?id=NN`,
 loads `content/course.json`, then the lecture's own JSON. A lecture whose `status` is not
-`"published"` shows the honest "لسه مش منزّلة" state, so the 11 pending entries are real
-pages, not broken links.
+`"published"` shows the honest "لسه مش منزّلة" state, so a lecture that is still a deck, or not
+written yet, is a real page and not a broken link. Today all 11 lectures are published; only the
+course introduction (id 00) is deck-only.
 
 The PDF goes in `assets/pdf/`; nothing else needs to change.
 
