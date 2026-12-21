@@ -1,0 +1,117 @@
+{
+  "code": "CSAI 101",
+  "title_ar": "أساسيات البرمجة وعلوم الحاسب",
+  "title_en": "Fundamentals of Programming and Computer Science",
+  "institution": "Zewail City of Science and Technology",
+  "tagline_ar": "كل محاضرات البايثون في مكان واحد. الشرح بالمصري، والمصطلح سايبه إنجليزي لأنه هو اللي هيجيلك في الامتحان.",
+  "source_note": "الشرح مبني على شرائح المحاضرات من إعداد د. أحمد حمدي عبد الجواد ود. غادة ضاحي، CSAI 101، خريف 2026.",
+  "total_lectures": 12,
+  "lectures": [
+    {
+      "id": "00",
+      "n": 0,
+      "kind": "intro",
+      "title_ar": "مقدمة الكورس",
+      "title_en": "Introduction to Computer Science",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L00.pdf",
+      "summary_ar": "شرائح المحاضرة التمهيدية: يعني إيه علوم حاسب، وليه الكورس ده أول خطوة."
+    },
+    {
+      "id": "01",
+      "n": 1,
+      "title_ar": "أول برنامج",
+      "title_en": "First Program",
+      "status": "published",
+      "file": "content/lectures/01.json",
+      "summary_ar": "الجهاز بيتكوّن من إيه، إزاي تفكر قبل ما تكتب، وأول كود بايثون بإيدك.",
+      "meta": "٣٩ شريحة · ٨ أجزاء"
+    },
+    {
+      "id": "02",
+      "n": 2,
+      "title_ar": "الانتقاء والتكرار",
+      "title_en": "Selection and Looping",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L02.pdf"
+    },
+    {
+      "id": "03",
+      "n": 3,
+      "title_ar": "النصوص والقوائم",
+      "title_en": "Strings and Lists",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L03.pdf"
+    },
+    {
+      "id": "04",
+      "n": 4,
+      "title_ar": "الانتقاء المتقدم",
+      "title_en": "Advanced Selection",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L04.pdf"
+    },
+    {
+      "id": "05",
+      "n": 5,
+      "title_ar": "التكرار المتقدم",
+      "title_en": "Advanced Looping",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L05.pdf"
+    },
+    {
+      "id": "06",
+      "n": 6,
+      "title_ar": "العرض المتقدم",
+      "title_en": "Advanced Output",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L06.pdf"
+    },
+    {
+      "id": "07",
+      "n": 7,
+      "title_ar": "الخوارزميات ١",
+      "title_en": "Algorithms I",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L07.pdf"
+    },
+    {
+      "id": "08",
+      "n": 8,
+      "title_ar": "المكتبات",
+      "title_en": "Libraries",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L08.pdf"
+    },
+    {
+      "id": "09",
+      "n": 9,
+      "title_ar": "الدوال",
+      "title_en": "Functions",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L09.pdf"
+    },
+    {
+      "id": "10",
+      "n": 10,
+      "title_ar": "الدوال المتقدمة",
+      "title_en": "Advanced Functions",
+      "status": "soon"
+    },
+    {
+      "id": "11",
+      "n": 11,
+      "title_ar": "القوائم والقواميس المتقدمة",
+      "title_en": "Advanced Lists and Dictionaries",
+      "status": "deck",
+      "deck": "assets/pdf/lectures/L11.pdf"
+    },
+    {
+      "id": "12",
+      "n": 12,
+      "title_ar": "المحاضرة ١٢",
+      "title_en": "",
+      "status": "soon"
+    }
+  ]
+}
