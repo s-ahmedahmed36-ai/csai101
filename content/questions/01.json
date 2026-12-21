@@ -168,7 +168,7 @@
    "slide": 3,
    "type": "recall",
    "q": "في الرسمة، إيه اللي جوه الـ Processor؟",
-   "q_en": "In , what is inside the Processor?",
+   "q_en": "In the diagram, what is inside the Processor?",
    "options": [
     "Control Unit و Arithmetic Logic Unit",
     "Memory Unit و Bus",
@@ -183,7 +183,7 @@
    ],
    "answer": 0,
    "why": "الرسم بيحط الـ Control Unit والـ ALU جوه صندوق اسمه Processor.",
-   "why_en": "",
+   "why_en": "The diagram draws one box labelled Processor, and inside it sit the Control Unit and the Arithmetic and Logic Unit. Everything else — input, output, memory — connects to that box from the outside.",
    "src": "The diagram places the Control Unit and the ALU inside a box labelled Processor."
   },
   {
@@ -191,7 +191,7 @@
    "slide": 3,
    "type": "recall",
    "q": "في الرسمة، كل الوحدات متوصلة بإيه؟",
-   "q_en": "In , what are all the units connected to?",
+   "q_en": "In the diagram, what are all the units connected to?",
    "options": [
     "الـ ALU",
     "الـ Bus",
@@ -206,7 +206,7 @@
    ],
    "answer": 1,
    "why": "الرسم بيرسم شريط أفقي اسمه Bus، وكل الوحدات ليها سهم عليه. مابتعرّفش الـ Bus في النص، الرسم هو اللي بيوضّحه.",
-   "why_en": "",
+   "why_en": "The diagram draws a horizontal bar labelled Bus, with an arrow running to it from every unit. That is how the units move data between each other.",
    "src": "The diagram draws a horizontal bar labelled Bus with an arrow to it from every unit. does not define the Bus in text; the diagram is what shows it."
   },
   {
@@ -321,7 +321,7 @@
    ],
    "answer": 1,
    "why": "بتسمي الـ Control Unit «nerve center»: بيبعت إشارات التحكم لكل الوحدات ويحس بحالتها.",
-   "why_en": "",
+   "why_en": "The Control Unit is the unit the slide calls the nerve center: it sends control signals to every other unit and senses their status, so it is the one doing the coordinating.",
    "src": "calls the Control Unit the nerve center that sends control signals to all units and senses their status."
   },
   {
@@ -344,7 +344,7 @@
    ],
    "answer": 1,
    "why": "ده نص تعريف للـ ALU بالحرف.",
-   "why_en": "",
+   "why_en": "The ALU reads the operands from memory, performs the operation, and writes the resultant value back to memory. It computes; it does not decide what to do next.",
    "src": "This is 's definition of the ALU word for word."
   },
   {
@@ -367,7 +367,7 @@
    ],
    "answer": 3,
    "why": "بتديهم كأمثلة على الـ Input Unit، اللي بيستقبل الإدخال ويترجمه ويبعته للمعالج.",
-   "why_en": "",
+   "why_en": "A keyboard, a joystick, a microphone and a mouse all bring data in from the outside world, which is exactly the input unit's job: accept, translate, transmit.",
    "src": "gives them as examples of the Input Unit, which accepts input, translates it, and transmits it to the processor."
   },
   {
@@ -390,7 +390,7 @@
    ],
    "answer": 1,
    "why": "دي أمثلة على الـ Output Unit اللي بيعرض المعلومات للعالم برّه.",
-   "why_en": "",
+   "why_en": "Monitors, printers, speakers and projectors all push processed information out to the world, which is the output unit's definition.",
    "src": "These are 's examples of the Output Unit, which displays processed information to the outside world."
   },
   {
@@ -413,7 +413,7 @@
    ],
    "answer": 3,
    "why": "«Memory Unit: stores programs and data». البرامج نفسها بتتخزن، مش البيانات بس.",
-   "why_en": "",
+   "why_en": "The Memory Unit stores programs and data. Both words matter: the program itself is stored, not only the data it works on.",
    "src": "\"Memory Unit: stores programs and data.\" The programs themselves are stored, not just data."
   },
   {
@@ -421,7 +421,7 @@
    "slide": 4,
    "type": "recall",
    "q": "الذاكرة بتتقسم لكام فئة، وإيه هما؟",
-   "q_en": "According to , memory has how many classes, and what are they?",
+   "q_en": "According to the slide, memory has how many classes, and what are they?",
    "options": [
     "فئة واحدة بس",
     "فئتين: primary و secondary",
@@ -436,7 +436,7 @@
    ],
    "answer": 1,
    "why": "بتقول «two classes primary and secondary» — وبس، من غير تفاصيل زيادة.",
-   "why_en": "",
+   "why_en": "The slide names exactly two classes of memory, primary and secondary, and stops there. Anything with a third class is outside what this slide says.",
    "src": "The slide says \"two classes primary and secondary\" — and nothing more about them."
   },
   {
@@ -459,7 +459,7 @@
    ],
    "answer": 1,
    "why": "ده نص تعريف للـ Input Unit.",
-   "why_en": "",
+   "why_en": "Accepting input, translating it, and transmitting it to the processor is the input unit's definition word for word. A monitor does the opposite: it displays.",
    "src": "That is 's definition of the Input Unit."
   },
   {
@@ -482,7 +482,7 @@
    ],
    "answer": 3,
    "why": "\"Output Unit: display processed information to the outside world.\"",
-   "why_en": "",
+   "why_en": "Displaying processed information to the outside world is the output unit's definition. Reading input would be the input unit's job.",
    "src": "\"Output Unit: display processed information to the outside world.\""
   },
   {
@@ -505,7 +505,7 @@
    ],
    "answer": 1,
    "why": "بتقول «stores programs and data». والذاكرة وحدة مستقلة، مش جزء من الـ ALU.",
-   "why_en": "",
+   "why_en": "The slide says memory stores programs and data, and it treats memory as its own unit. It is not part of the ALU, which only computes.",
    "src": "says \"stores programs and data\". Memory is its own unit, not part of the ALU."
   },
   {
@@ -513,7 +513,7 @@
    "slide": 5,
    "type": "recall",
    "q": "إيه تعريف الـ software program؟",
-   "q_en": "How does define a software program?",
+   "q_en": "How does the slide define a software program?",
    "options": [
     "مكان في الذاكرة بيتخزن فيه رقم",
     "برنامج بلغة Python بس",
@@ -528,7 +528,7 @@
    ],
    "answer": 2,
    "why": "«A software program is a sequence of such instructions» — التعليمات دي هي القدرات اللي الكمبيوتر بينفذها.",
-   "why_en": "",
+   "why_en": "A software program is a sequence of instructions, and those instructions are the capabilities the computer can carry out.",
    "src": "\"A software program is a sequence of such instructions\" — those instructions being the capabilities the computer performs."
   },
   {
@@ -551,7 +551,7 @@
    ],
    "answer": 0,
    "why": "\"A computer can perform a specific set of instructions, one at a time.\"",
-   "why_en": "",
+   "why_en": "The slide is explicit: a computer performs a specific set of instructions, one at a time.",
    "src": "\"A computer can perform a specific set of instructions, one at a time.\""
   },
   {
@@ -559,7 +559,7 @@
    "slide": 5,
    "type": "recall",
    "q": "إيه اللي مش من القدرات الخمسة اللي عدّدتها؟",
-   "q_en": "Which of these is NOT one of the five capabilities listed ?",
+   "q_en": "Which of these is NOT one of the five capabilities listed on the slide?",
    "options": [
     "تحميل فيديو من الإنترنت",
     "Repeat instructions",
@@ -574,7 +574,7 @@
    ],
    "answer": 0,
    "why": "القايمة: get input، display output، compute an arithmetic expression، compute a logical expression and branch، repeat instructions. مفيش تحميل من الإنترنت.",
-   "why_en": "",
+   "why_en": "The slide's list is get input, display output, compute an arithmetic expression, compute a logical expression and branch, and repeat instructions. Downloading is not on it.",
    "src": "'s list is: get input, display output, compute an arithmetic expression, compute a logical expression and branch, repeat instructions. Downloading is not on it."
   },
   {
@@ -597,7 +597,7 @@
    ],
    "answer": 3,
    "why": "الـ branch هو التفرّع، وبيتبني على تقييم تعبير منطقي.",
-   "why_en": "",
+   "why_en": "Branching is the fork in the path, and it is built on evaluating a logical expression. The other capabilities move data or repeat work; only this one chooses a route.",
    "src": "Branching is the fork in the path, and it is built on evaluating a logical expression."
   },
   {
@@ -620,7 +620,7 @@
    ],
    "answer": 2,
    "why": "لازم تاخد إدخال، وتقارن (تعبير منطقي وتفرّع) عشان تعرف الأكبر، وتطبع الناتج.",
-   "why_en": "",
+   "why_en": "Finding the largest needs input for the three numbers, a comparison with branching to decide which is largest, and output to show it. Arithmetic alone never compares.",
    "src": "You need input, a comparison (logical expression and branch) to find the largest, and output to show it."
   },
   {
@@ -674,7 +674,7 @@
    "slide": 7,
    "type": "recall",
    "q": "حسب الوصفة، تغيير ترتيب الخطوات:",
-   "q_en": "According to , changing the order of a recipe's steps:",
+   "q_en": "According to the slide, changing the order of a recipe's steps:",
    "options": [
     "مابيأثرش خالص",
     "بايظها دايماً",
@@ -689,7 +689,7 @@
    ],
    "answer": 3,
    "why": "بتكتب «changing order MAY ruin it» وبتسأل عن أمثلة من غير ما تجزم.",
-   "why_en": "",
+   "why_en": "The slide says changing the order may ruin the recipe, not that it always does. Swapping the first two steps is harmless; swapping mixing and salting is not.",
    "src": "The slide writes \"changing order MAY ruin it\" and asks about examples without asserting an outcome."
   },
   {
@@ -712,7 +712,7 @@
    ],
    "answer": 3,
    "why": "\"Dependencies (building on previous steps) is the key to determine the order.\"",
-   "why_en": "",
+   "why_en": "Dependencies are the key to the order: a step that needs the result of an earlier step has to come after it.",
    "src": "\"Dependencies (building on previous steps) is the key to determine the order.\""
   },
   {
@@ -735,7 +735,7 @@
    ],
    "answer": 3,
    "why": "بتقول المشترك: sequence of steps، وليه ترتيب، والترتيب بيتحدد بالاعتماديات.",
-   "why_en": "",
+   "why_en": "Both are a sequence of steps with an order, and in both the order is fixed by which steps depend on which. The deck uses the recipe because everyone already knows one.",
    "src": "states the common ground: a sequence of steps, with an order, and dependencies determine that order."
   },
   {
@@ -758,7 +758,7 @@
    ],
    "answer": 2,
    "why": "«While not well mixed: mix together in the bowl» — والشرط هو اللي بيخلي الـ while تكرر.",
-   "why_en": "",
+   "why_en": "The loop keeps going while the mixture is not well mixed. Once it is mixed, the condition fails and the loop stops.",
    "src": "\"While not well mixed: mix together in the bowl\" — the condition is what keeps the while iterating."
   },
   {
@@ -919,7 +919,7 @@
    ],
    "answer": 2,
    "why": "«Repeat 5 times» — وده الـ for loop اللي بيتكرر عدد معروف من المرات.",
-   "why_en": "",
+   "why_en": "Repeat 5 times is a count known in advance, which is what a for loop is for. A while loop would be used if the number of plates were unknown.",
    "src": "\"Repeat 5 times\" — the for loop, which repeats a known number of times."
   },
   {
@@ -1057,7 +1057,7 @@
    ],
    "answer": 1,
    "why": "بترقّمهم: 1) افهم المشكلة، 2) algorithm، 3) program، 4) testing.",
-   "why_en": "",
+   "why_en": "The four steps are: understand the problem and fix its input, output and relation; write the steps as an algorithm; convert them to code; then test against a human result.",
    "src": "numbers them: 1) understand the problem, 2) algorithm, 3) program, 4) testing."
   },
   {
@@ -1080,7 +1080,7 @@
    ],
    "answer": 1,
    "why": "input و range، و output، والعلاقة (how to compute the output) اللي هي خطوة الفهم.",
-   "why_en": "",
+   "why_en": "Step 1 asks for the input and its range, the output, and the relationship between them — how the output is computed from the input.",
    "src": "the input and its range, the output, and the relationship (how to compute the output) — comprehension."
   },
   {
@@ -1103,7 +1103,7 @@
    ],
    "answer": 0,
    "why": "بتحط [Algorithm] جنب الخطوة 2.",
-   "why_en": "",
+   "why_en": "The slide puts [Algorithm] next to step 2, writing your thoughts as a sequence of steps.",
    "src": "The slide puts [Algorithm] next to step 2."
   },
   {
@@ -1126,7 +1126,7 @@
    ],
    "answer": 1,
    "why": "بتحط [Program] جنب الخطوة 3.",
-   "why_en": "",
+   "why_en": "The slide puts [Program] next to step 3, converting the steps to code.",
    "src": "The slide puts [Program] next to step 3."
   },
   {
@@ -1149,7 +1149,7 @@
    ],
    "answer": 2,
    "why": "«compare your program result against a human result» — مش مجرد إنه اشتغل.",
-   "why_en": "",
+   "why_en": "Testing here means comparing the program's result against a result a human worked out. Running without an error is not the test.",
    "src": "\"compare your program result against a human result\" — not merely that it ran."
   },
   {
@@ -1172,7 +1172,7 @@
    ],
    "answer": 3,
    "why": "الخطوة 2 هي اللي بتحوّل الفهم لخطوات، والكود بيتبني عليها.",
-   "why_en": "",
+   "why_en": "The missing piece is step 2, the algorithm: the written steps between understanding the problem and writing code. Without it the code has nothing to follow.",
    "src": "Step 2 turns understanding into steps, and the code is built on it."
   },
   {
@@ -1195,7 +1195,7 @@
    ],
    "answer": 2,
    "why": "الخوارزمي، من أول مديري بيت الحكمة، بغداد، القرن التاسع.",
-   "why_en": "",
+   "why_en": "The word comes from al-Khwarizmi, one of the first directors of the House of Wisdom in Baghdad, in the ninth century.",
    "src": "al-Khwarizmi, one of the first Directors of the House of Wisdom, Baghdad, 9th century."
   },
   {
@@ -1218,7 +1218,7 @@
    ],
    "answer": 1,
    "why": "ده نص: «a set of steps that describes how a task can be performed».",
-   "why_en": "",
+   "why_en": "Informally, an algorithm is a set of steps that describes how a task can be performed.",
    "src": "The slide says: \"a set of steps that describes how a task can be performed.\""
   },
   {
@@ -1241,7 +1241,7 @@
    ],
    "answer": 1,
    "why": "بتقول إن الخوارزمية شرط: من غيرها مفيش حل على الآلة. الجملة من كتاب Brookshear اللي بتستشهد بيه.",
-   "why_en": "",
+   "why_en": "The sentence makes an algorithm a precondition: if no steps exist, the machine has nothing to execute, so the problem is out of its reach. It is quoted from Brookshear.",
    "src": "The slide makes the algorithm a precondition: without one there is no machine solution. The line comes from Brookshear, which the slide cites."
   },
   {
@@ -1264,7 +1264,7 @@
    ],
    "answer": 3,
    "why": "\"an ordered set of executable steps that defines a terminating process.\"",
-   "why_en": "",
+   "why_en": "The formal definition is an ordered set of executable steps that defines a terminating process, so the three properties are ordered, executable and terminating.",
    "src": "\"an ordered set of executable steps that defines a terminating process.\""
   },
   {
@@ -1287,7 +1287,7 @@
    ],
    "answer": 3,
    "why": "«Steps are executed in a sequence» — وبتذكر إن الخوارزميات المتوازية ليها أكتر من مسار تنفيذ.",
-   "why_en": "",
+   "why_en": "Ordered means the steps are executed in a sequence. Parallel algorithms are the exception, because they can have more than one execution path.",
    "src": "\"Steps are executed in a sequence\" — noting that parallel algorithms may have more than one execution path."
   },
   {
@@ -1310,7 +1310,7 @@
    ],
    "answer": 3,
    "why": "بتحط السؤال ده تحت «Executable» — الليستة دي مالهاش نهاية، فمش خطوة تتعمل.",
-   "why_en": "",
+   "why_en": "Making a list of all the positive integers never ends, so it is not a step that can be carried out and finished. The slide places it under Executable for that reason.",
    "src": "puts this question under \"Executable\" — that list never ends, so it is not a step that can be done."
   },
   {
@@ -1333,7 +1333,7 @@
    ],
    "answer": 0,
    "why": "\"some meaningful non-terminating processes such as monitoring the vital signs of a patient.\"",
-   "why_en": "",
+   "why_en": "The exception is a meaningful process that never terminates, such as monitoring a patient's vital signs. It is useful, but it does not fit the terminating condition.",
    "src": "\"some meaningful non-terminating processes such as monitoring the vital signs of a patient.\""
   },
   {
@@ -1356,7 +1356,7 @@
    ],
    "answer": 0,
    "why": "بين قوسين: «In parallel algorithms, we may have more than one execution path».",
-   "why_en": "",
+   "why_en": "In parallel algorithms the work can run along more than one path at once, so a single strict sequence does not describe them.",
    "src": "in parentheses: \"In parallel algorithms, we may have more than one execution path.\""
   },
   {
@@ -1379,7 +1379,7 @@
    ],
    "answer": 0,
    "why": "\"Some algorithms (nondeterministic algorithms) do not conform to this restriction.\"",
-   "why_en": "",
+   "why_en": "Nondeterministic algorithms do not conform to the ordered restriction: the next step is not fixed in advance.",
    "src": "\"Some algorithms (nondeterministic algorithms) do not conform to this restriction.\""
   },
   {
@@ -1410,7 +1410,7 @@
    "slide": 13,
    "type": "recall",
    "q": "إيه وصف الـ Pseudocode؟",
-   "q_en": "How does describe pseudocode?",
+   "q_en": "How does the slide describe pseudocode?",
    "options": [
     "نظام كتابة بديهي تتكتب فيه الأفكار بشكل غير رسمي، وأقل رسمية من لغة البرمجة",
     "لغة برمجة رسمية معتمدة",
@@ -1425,7 +1425,7 @@
    ],
    "answer": 0,
    "why": "intuitive، informal، less formal من اللغة الهدف، وأسهل وأوضح.",
-   "why_en": "",
+   "why_en": "Pseudocode is an intuitive, informal notation, less formal than the target language, flexible and easy to understand. That is why it has no fixed syntax to memorise.",
    "src": "intuitive, informal, less formal than the target language, flexible and easy to understand."
   },
   {
@@ -1433,7 +1433,7 @@
    "slide": 13,
    "type": "recall",
    "q": "الـ Flowchart هو:",
-   "q_en": "A flowchart, per , is:",
+   "q_en": "A flowchart, according to the slide, is:",
    "options": [
     "تمثيل رسومي للخوارزمية بيوضّح الانتقالات ومسارات التنفيذ",
     "نوع من أنواع الذاكرة",
@@ -1448,7 +1448,7 @@
    ],
    "answer": 0,
    "why": "graphical representation، وبتدي طريقة بسيطة لتصوّر الانتقالات وتحليل مسارات التنفيذ.",
-   "why_en": "",
+   "why_en": "A flowchart is a graphical representation of an algorithm: it lets you visualise the transitions between steps and analyse the execution paths.",
    "src": "a graphical representation that provides a simple way to visualize transitions and analyze execution paths."
   },
   {
@@ -1609,7 +1609,7 @@
    ],
    "answer": 3,
    "why": "الخطوة 2: «Set Pi = 3.14» — ودي قيمة ثابتة، مش إدخال من المستخدم.",
-   "why_en": "",
+   "why_en": "Step 2 sets Pi to 3.14. It is a constant the algorithm fixes itself, not something the user types in.",
    "src": "Step 2: \"Set Pi = 3.14\" — a constant, not user input."
   },
   {
@@ -1632,7 +1632,7 @@
    ],
    "answer": 3,
    "why": "«Step 1: Get Radius from user» — ده الـ input في المسألة.",
-   "why_en": "",
+   "why_en": "Step 1 gets the radius from the user. That is the input the whole problem depends on.",
    "src": "\"Step 1: Get Radius from user\" — that is the problem's input."
   },
   {
@@ -1678,7 +1678,7 @@
    ],
    "answer": 0,
    "why": "Area = 3.14 × 5 × 5 = 78.5، وبـ math.pi بتطلع 78.5398، وده اللي هيظهر في الشريحة 35.",
-   "why_en": "3.14 × 5 × 5 = 78.5.",
+   "why_en": "3.14 × 5 × 5 = 78.5, and that is the number the algorithm prints. The slide uses 3.14 here as a simple stand-in for pi.",
    "src": "Slide 14: with radius 5, area = 3.14 × 5 × 5 = 78.5."
   },
   {
@@ -1701,7 +1701,7 @@
    ],
    "answer": 3,
    "why": "T(°C) = (T(°F) - 32) × 5/9، والخطوة 2 بتكتبها C = 5/9 * (F-32).",
-   "why_en": "",
+   "why_en": "The relation is T(°C) = (T(°F) − 32) × 5/9, and step 2 writes it as C = 5/9 * (F-32). Subtracting 32 first is what makes it work.",
    "src": "T(°C) = (T(°F) - 32) × 5/9, and step 2 writes it as C = 5/9 * (F-32)."
   },
   {
@@ -1724,7 +1724,7 @@
    ],
    "answer": 1,
    "why": "(212 − 32) × 5/9 = 180 × 5/9 = 100.",
-   "why_en": "",
+   "why_en": "212 − 32 = 180, and 180 × 5/9 = 100. That is the boiling point of water, which is a useful check that the formula is right.",
    "src": "(212 − 32) × 5/9 = 180 × 5/9 = 100."
   },
   {
@@ -1747,7 +1747,7 @@
    ],
    "answer": 2,
    "why": "الخطوة 1 بتاخد F من المستخدم، والخطوة 3 بتطبع C.",
-   "why_en": "",
+   "why_en": "Step 1 takes F from the user and step 3 prints C, so Fahrenheit is the input and Celsius is the output.",
    "src": "Step 1 gets F from the user; step 3 prints C."
   },
   {
@@ -1770,7 +1770,7 @@
    ],
    "answer": 0,
    "why": "«Step 3: Set XCube = XSquare * X» — بيستخدم ناتج الخطوة اللي قبلها.",
-   "why_en": "",
+   "why_en": "Step 3 sets XCube = XSquare * X, so it reuses the value computed in step 2 instead of multiplying from scratch.",
    "src": "\"Step 3: Set XCube = XSquare * X\" — it uses the result of the previous step."
   },
   {
@@ -1793,7 +1793,7 @@
    ],
    "answer": 3,
    "why": "XCube = XSquare * X محتاج XSquare موجود. الاعتماديات هي اللي بتحدد الترتيب (شريحة 7).",
-   "why_en": "",
+   "why_en": "XCube = XSquare * X needs XSquare to already exist. Swapping the steps means using a value before it is computed, which is why dependencies fix the order.",
    "src": "XCube = XSquare * X needs XSquare to exist. Dependencies determine the order ()."
   },
   {
@@ -1931,7 +1931,7 @@
    ],
    "answer": 2,
    "why": "\"Software evolved first to serve solving mathematical problems. Therefore, it follows the main concepts of evaluating expressions.\"",
-   "why_en": "",
+   "why_en": "Software grew out of solving mathematical problems, so it kept the way expressions are evaluated: substitute, then compute, in priority order.",
    "src": "\"Software evolved first to serve solving mathematical problems. Therefore, it follows the main concepts of evaluating expressions.\""
   },
   {
@@ -1954,7 +1954,7 @@
    ],
    "answer": 2,
    "why": "«Substitution in mathematical expressions works the same way in code» — الاسم بيتشال وقيمته بتتحط مكانه.",
-   "why_en": "",
+   "why_en": "Substitution means replacing a name with its value and continuing step by step. In code it is the same move you make in algebra.",
    "src": "\"Substitution in mathematical expressions works the same way in code\" — the name is replaced by its value."
   },
   {
@@ -2046,7 +2046,7 @@
    ],
    "answer": 0,
    "why": "√4 = 2، و e² = 7.38. بتمشي: e^√4 ← e^2 ← 2.7182² ← 7.38.",
-   "why_en": "",
+   "why_en": "√4 = 2, then e² = 7.38. The slide walks it as e^√4 → e^2 → 2.7182² → 7.38.",
    "src": "√4 = 2, and e² = 7.38. The slide goes: e^√4 → e^2 → 2.7182² → 7.38."
   },
   {
@@ -2069,7 +2069,7 @@
    ],
    "answer": 1,
    "why": "بتستبدل e بـ 2.7182 وبعدها بتحسب 2.7182² = 7.38. الناتج النهائي هو 7.38.",
-   "why_en": "",
+   "why_en": "That line substitutes the value of e, 2.7182, so the next line can compute 2.7182² = 7.38. It is a substitution step, not the answer.",
    "src": "The slide replaces e with 2.7182 and then computes 2.7182² = 7.38. The final answer is 7.38."
   },
   {
@@ -2092,7 +2092,7 @@
    ],
    "answer": 1,
    "why": "بتمشي من جوّه لبرّه: أول حاجة math.sqrt(4) بترجع 2، وبعدها math.exp(2).",
-   "why_en": "",
+   "why_en": "Evaluation runs inside out: math.sqrt(x) is the innermost call, so it returns first, and its result becomes the argument of math.exp.",
    "src": "works inside-out: first math.sqrt(4) returns 2, then math.exp(2)."
   },
   {
@@ -2115,7 +2115,7 @@
    ],
    "answer": 0,
    "why": "\"Function math.sqrt(4)... returns back 2.\"",
-   "why_en": "",
+   "why_en": "math.sqrt(4) returns 2, and that 2 is what gets passed to the outer function.",
    "src": "\"Function math.sqrt(4) ... returns back 2.\""
   },
   {
@@ -2138,7 +2138,7 @@
    ],
    "answer": 0,
    "why": "«Function math.exp(2)... returns back 7.38 which gets assigned to y». و2.7182 هي قيمة e نفسها، مش الناتج.",
-   "why_en": "",
+   "why_en": "math.exp(2) returns 7.38, which is then assigned to y. The 2.7182 on the slide is the value of e itself, not the result.",
    "src": "\"Function math.exp(2) ... returns back 7.38 which gets assigned to y.\" 2.7182 is the value of e itself, not the result."
   },
   {
@@ -2161,7 +2161,7 @@
    ],
    "answer": 0,
    "why": "\"import the library called math which contains mathematical functions.\"",
-   "why_en": "",
+   "why_en": "It brings the math library in, which is where the mathematical functions such as sqrt and exp live. Without it those names do not exist.",
    "src": "\"import the library called math which contains mathematical functions.\""
   },
   {
@@ -2184,7 +2184,7 @@
    ],
    "answer": 2,
    "why": "«Refer to the library before calling any function from inside it» — من غير الاستيراد الاسم math مش موجود.",
-   "why_en": "",
+   "why_en": "You must refer to the library before calling anything inside it. Without the import the name math is undefined, so the program stops with a NameError.",
    "src": "\"Refer to the library before calling any function from inside it\" — without the import the name math does not exist."
   },
   {
@@ -2207,7 +2207,7 @@
    ],
    "answer": 0,
    "why": "بتعوّض math.exp(2) بـ e² وتساويها 7.38.",
-   "why_en": "",
+   "why_en": "math.exp(x) is e raised to the power x. The slide substitutes math.exp(2) with e² and evaluates it as 7.38.",
    "src": "substitutes math.exp(2) with e² and evaluates it as 7.38."
   },
   {
@@ -2230,7 +2230,7 @@
    ],
    "answer": 3,
    "why": "√9 = 3، و e³ ≈ 20.09. (لو حسبتها بالعكس: √(e⁹) ≈ 90.02 — وده اللي يوضّح إن الترتيب مهم.)",
-   "why_en": "",
+   "why_en": "√9 = 3, then e³ ≈ 20.09. Working the other way round would give √(e⁹) ≈ 90.02, which is a different number entirely.",
    "src": "√9 = 3, and e³ ≈ 20.09. (Reversed: √(e⁹) ≈ 90.02 — which shows the order matters.)"
   },
   {
@@ -2253,7 +2253,7 @@
    ],
    "answer": 1,
    "why": "الأولى = e³ ≈ 20.09، والتانية = √(e⁹) ≈ 90.02. التعويض بيمشي من جوّه لبرّه، فالترتيب بيغيّر الناتج.",
-   "why_en": "",
+   "why_en": "The first gives e³ ≈ 20.09 and the second gives √(e⁹) ≈ 90.02. Substitution runs inside out, so which call is inner changes the answer.",
    "src": "The first is e³ ≈ 20.09; the second is √(e⁹) ≈ 90.02. Substitution runs inside-out, so order changes the result."
   },
   {
@@ -2276,7 +2276,7 @@
    ],
    "answer": 0,
    "why": "x/2-2 = 0، exp(0) = 1، 1*π = π، cos(π) = -1، sin(π/2) = 1، فـ y = -1/1 = -1.0.",
-   "why_en": "",
+   "why_en": "x/2 − 2 = 0, exp(0) = 1, 1 × π = π, cos(π) = −1 and sin(π/2) = 1, so y = −1/1 = −1.0. Division returns a float, which is why the answer carries the .0.",
    "src": "x/2-2 = 0, exp(0) = 1, 1*π = π, cos(π) = -1, sin(π/2) = 1, so y = -1/1 = -1.0."
   },
   {
@@ -2299,7 +2299,7 @@
    ],
    "answer": 3,
    "why": "4/2-2 = 0، و e⁰ = 1.",
-   "why_en": "",
+   "why_en": "4/2 − 2 = 0, and e⁰ = 1. That 1 is then multiplied by π in the next step.",
    "src": "4/2-2 = 0, and e⁰ = 1."
   },
   {
@@ -2322,7 +2322,7 @@
    ],
    "answer": 2,
    "why": "جيب تمام π = -1، وده اللي بيخلي ناتج التمرين سالب.",
-   "why_en": "",
+   "why_en": "The cosine of π is −1, which is what makes the whole exercise come out negative.",
    "src": "The cosine of π is -1, which is why the exercise comes out negative."
   },
   {
@@ -2345,7 +2345,7 @@
    ],
    "answer": 3,
    "why": "جيب π/2 = 1، فالقسمة على 1 مابتغيّرش الناتج.",
-   "why_en": "",
+   "why_en": "The sine of π/2 is 1, so dividing by it leaves the numerator unchanged.",
    "src": "The sine of π/2 is 1, so dividing by it does not change the result."
   },
   {
@@ -2353,7 +2353,7 @@
    "slide": 19,
    "type": "recall",
    "q": "في التتبّع، الخطوة الأولى إيه؟",
-   "q_en": "In trace, what is step 1?",
+   "q_en": "In the trace, what is step 1?",
    "options": [
     "القيمة 4 بتتخصص للمتغير x",
     "math.sqrt بتتحسب",
@@ -2368,7 +2368,7 @@
    ],
    "answer": 0,
    "why": "«1. First 4 is assigned to x». التعويض بيبدأ بعد التخصيص.",
-   "why_en": "",
+   "why_en": "The first step assigns 4 to x. Substitution only starts once the name has a value.",
    "src": "The slide: \"1. First 4 is assigned to x.\" Substitution starts after assignment."
   },
   {
@@ -2391,7 +2391,7 @@
    ],
    "answer": 0,
    "why": "\"Memory is divided into bytes.\"",
-   "why_en": "",
+   "why_en": "Memory is divided into bytes, and each byte carries its own address.",
    "src": "\"Memory is divided into bytes.\""
   },
   {
@@ -2414,7 +2414,7 @@
    ],
    "answer": 3,
    "why": "\"Each byte has its own address represented by binary numbers.\"",
-   "why_en": "",
+   "why_en": "Each byte's address is written in binary, which is how the machine refers to a location.",
    "src": "\"Each byte has its own address represented by binary numbers.\""
   },
   {
@@ -2437,7 +2437,7 @@
    ],
    "answer": 1,
    "why": "\"4 or 8 bytes form a memory location to store integer or floating (Ex 10.2345) numbers.\"",
-   "why_en": "",
+   "why_en": "Four or eight bytes make one memory location, depending on whether it holds an integer or a floating-point number.",
    "src": "\"4 or 8 bytes form a memory location to store integer or floating (Ex 10.2345) numbers.\""
   },
   {
@@ -2460,7 +2460,7 @@
    ],
    "answer": 1,
    "why": "«Software programs use letters and numbers to name the memory location» — الاسم عنوان مقروء، والقيمة جوه المكان.",
-   "why_en": "",
+   "why_en": "The name is a readable address for a location: x refers to the place, and the value sits inside that place.",
    "src": "\"Software programs use letters and numbers to name the memory location\" — the name is a readable address; the value sits inside the location."
   },
   {
@@ -2483,7 +2483,7 @@
    ],
    "answer": 1,
    "why": "\"Variable: a named space for storing a value.\"",
-   "why_en": "",
+   "why_en": "A variable is a named space for storing a value, so you can reach the value by name instead of by address.",
    "src": "\"Variable: a named space for storing a value.\""
   },
   {
@@ -2506,7 +2506,7 @@
    ],
    "answer": 2,
    "why": "\"Must start with a letter or _.\"",
-   "why_en": "",
+   "why_en": "A name must start with a letter or an underscore. Starting with a digit makes it unreadable to Python as a name.",
    "src": "\"Must start with a letter or _.\""
   },
   {
@@ -2529,7 +2529,7 @@
    ],
    "answer": 2,
    "why": "3xyz بيبدأ برقم. التلاتة التانيين كلهم بيبدأوا بحرف وفي منهم أرقام في النص، وده مسموح.",
-   "why_en": "",
+   "why_en": "3xyz starts with a digit, which is not allowed. The other three start with a letter and may carry digits later on.",
    "src": "3xyz starts with a digit. The other three start with a letter and contain digits later, which is allowed."
   },
   {
@@ -2552,7 +2552,7 @@
    ],
    "answer": 3,
    "why": "\"Python (as well as most others) is case sensitive (area and Area are different).\"",
-   "why_en": "",
+   "why_en": "Python is case sensitive, so area and Area are two different names pointing at two different places.",
    "src": "\"Python (as well as most others) is case sensitive (area and Area are different).\""
   },
   {
@@ -2575,7 +2575,7 @@
    ],
    "answer": 2,
    "why": "بتسمح بحروف وأرقام و _ بس. x-y شكله طرح، مش اسم واحد.",
-   "why_en": "",
+   "why_en": "A name may contain letters, digits and underscores only. The hyphen is not one of them, and Python reads x-y as a subtraction.",
    "src": "allows letters, digits and _ only. x-y reads as a subtraction, not a single name."
   },
   {
@@ -2583,7 +2583,7 @@
    "slide": 21,
    "type": "recall",
    "q": "بتقول استخدم أسماء معبّرة وابعد عن إيه؟",
-   "q_en": "says use meaningful names and avoid what?",
+   "q_en": "The slide says use meaningful names and avoid what?",
    "options": [
     "الـ reserved words",
     "الأرقام",
@@ -2598,7 +2598,7 @@
    ],
    "answer": 0,
    "why": "«Use meaningful variable names (avoid reserved words)» — الكلمات المحجوزة للغة نفسها.",
-   "why_en": "",
+   "why_en": "Use meaningful names, and stay away from reserved words: the language keeps those for itself, so they cannot name your variables.",
    "src": "\"Use meaningful variable names (avoid reserved words)\" — words the language reserves for itself."
   },
   {
@@ -2644,7 +2644,7 @@
    ],
    "answer": 1,
    "why": "بتعوّض عن x بقيمتها: y = 4 * 2 = 8.",
-   "why_en": "",
+   "why_en": "Substitution puts the value in place of the name: y = 4 * 2 = 8. The line is an assignment, so the 8 is stored in y.",
    "src": "Substitute x with its value: y = 4 * 2 = 8."
   },
   {
@@ -2667,7 +2667,7 @@
    ],
    "answer": 3,
    "why": "4 عدد صحيح من غير علامة عشرية، فنوعه int.",
-   "why_en": "",
+   "why_en": "4 has no decimal point, so it is a whole number and its type is int.",
    "src": "4 is a whole number with no decimal point, so its type is int."
   },
   {
@@ -2713,7 +2713,7 @@
    ],
    "answer": 0,
    "why": "النقطة العشرية بتخلي القيمة float حتى لو الكسر صفر.",
-   "why_en": "",
+   "why_en": "The decimal point is what makes it a float, even though the fractional part is zero.",
    "src": "The decimal point makes the value a float even when the fraction is zero."
   },
   {
@@ -2736,7 +2736,7 @@
    ],
    "answer": 1,
    "why": "x = 4.0 و y = x * 2 بتطلع 8.0 — الـ float بيفضل float.",
-   "why_en": "",
+   "why_en": "4.0 * 2 = 8.0. Once a float is in the calculation, the result stays a float, so both the value and the type carry the point.",
    "src": "x = 4.0 and y = x * 2 gives 8.0 — the float stays a float."
   },
   {
@@ -2759,7 +2759,7 @@
    ],
    "answer": 2,
    "why": "ضرب النص في عدد بيكرره. بتعرض x*2 كنص مكرر.",
-   "why_en": "",
+   "why_en": "Multiplying a string by a number repeats it, so 'A' * 2 gives 'AA'. It does not do arithmetic on letters.",
    "src": "Multiplying a string by a number repeats it. shows x*2 as the repeated string."
   },
   {
@@ -2782,7 +2782,7 @@
    ],
    "answer": 0,
    "why": "بتحط x + 3 كسؤال: جمع نص ورقم من غير تحويل مش بيشتغل — لازم str(3) الأول.",
-   "why_en": "",
+   "why_en": "You cannot add a number to a string: Python raises a TypeError. The fix is to convert first, with str(3), then join with +.",
    "src": "poses x + 3 as a question: adding a string and a number without conversion does not work — you need str(3) first."
   },
   {
@@ -2805,7 +2805,7 @@
    ],
    "answer": 2,
    "why": "العلامات حوالين الرقم بتخليه نص. 4 لوحدها int و4.0 float.",
-   "why_en": "",
+   "why_en": "The quotes are what make it a string. 4 on its own is an int and 4.0 is a float; only '4' is text.",
    "src": "The quotes around the digit make it a string. Plain 4 is an int and 4.0 is a float."
   },
   {
@@ -2828,7 +2828,7 @@
    ],
    "answer": 0,
    "why": "نفس قاعدة: نص × عدد = تكرار النص.",
-   "why_en": "",
+   "why_en": "A string times a number repeats the string, so '5' * 2 gives '55', not 10.",
    "src": "Same rule as : string × number repeats the string."
   },
   {
@@ -2851,7 +2851,7 @@
    ],
    "answer": 3,
    "why": "int('4') بتحوّل النص لعدد صحيح 4.",
-   "why_en": "",
+   "why_en": "int('4') converts the text to the whole number 4, so the value can then take part in arithmetic.",
    "src": "int('4') converts the string to the integer 4."
   },
   {
@@ -2874,7 +2874,7 @@
    ],
    "answer": 0,
    "why": "float('4.2') = 4.2 كعدد عشري.",
-   "why_en": "",
+   "why_en": "float('4.2') converts the text to the decimal number 4.2.",
    "src": "float('4.2') = 4.2 as a floating number."
   },
   {
@@ -2897,7 +2897,7 @@
    ],
    "answer": 2,
    "why": "str(4.2) بتحوّل الرقم لنص '4.2'.",
-   "why_en": "",
+   "why_en": "str(4.2) converts the number to the text '4.2', which is what you need before joining it to other text.",
    "src": "str(4.2) turns the number into the string '4.2'."
   },
   {
@@ -2920,7 +2920,7 @@
    ],
    "answer": 0,
    "why": "الناتج 'Area=4.2' — والـ str هي اللي خلت الجمع ممكن.",
-   "why_en": "",
+   "why_en": "The str() call turns the number into text, so + can join the two texts and the result is 'Area=4.2'.",
    "src": "the result is 'Area=4.2' — str is what made the addition possible."
   },
   {
@@ -2966,7 +2966,7 @@
    ],
    "answer": 3,
    "why": "\"Note: the default input is string data type.\"",
-   "why_en": "",
+   "why_en": "The slide states it directly: the default input is a string data type, whatever the user typed.",
    "src": "\"Note: the default input is string data type.\""
   },
   {
@@ -2989,7 +2989,7 @@
    ],
    "answer": 3,
    "why": "بتسميها «Message to the user».",
-   "why_en": "",
+   "why_en": "'Enter height: ' is the message shown to the user while the program waits, so they know what to type.",
    "src": "labels it \"Message to the user\"."
   },
   {
@@ -3012,7 +3012,7 @@
    ],
    "answer": 2,
    "why": "\"Keyword to hold the program execution to get input from the keyboard.\"",
-   "why_en": "",
+   "why_en": "input holds the program where it is and waits for the user to type something and press Enter.",
    "src": "\"Keyword to hold the program execution to get input from the keyboard.\""
   },
   {
@@ -3035,7 +3035,7 @@
    ],
    "answer": 3,
    "why": "h نص، وضرب النص في عدد بيكرره: '5' * 2 = '55' — مش 10.",
-   "why_en": "",
+   "why_en": "h holds the text '5', and multiplying text by a number repeats it, so h * 2 gives '55' rather than 10.",
    "src": "h is a string, and multiplying a string by a number repeats it: '5' * 2 = '55', not 10."
   },
   {
@@ -3058,7 +3058,7 @@
    ],
    "answer": 2,
    "why": "بتوضّح إن h بياخد '5' كنص.",
-   "why_en": "",
+   "why_en": "h holds the string '5', not the number 5. That is the whole reason the next slide converts the input.",
    "src": "shows h taking '5' as a string."
   },
   {
@@ -3081,7 +3081,7 @@
    ],
    "answer": 1,
    "why": "int('5') = 5 — الـ int بتحوّل النص اللي رجع من الـ input.",
-   "why_en": "",
+   "why_en": "The int() around it converts the string that input returns into an integer, so the value can be used in arithmetic.",
    "src": "int('5') = 5 — int converts the string that input returned."
   },
   {
@@ -3104,7 +3104,7 @@
    ],
    "answer": 0,
    "why": "الـ int حوّلت النص، فـ h بقت عدد صحيح 5.",
-   "why_en": "",
+   "why_en": "Because int() converted the text, h now holds the whole number 5, so its type is int.",
    "src": "int converted the string, so h now holds the integer 5."
   },
   {
@@ -3112,7 +3112,7 @@
    "slide": 27,
    "type": "recall",
    "q": "تمرين: جملة تاخد نصف القطر من المستخدم وتخزنه في R؟",
-   "q_en": ": a statement that takes the radius from the user and stores it in R?",
+   "q_en": "Exercise: a statement that takes the radius from the user and stores it in R?",
    "options": [
     "R = int(input('Enter radius: '))",
     "input('Enter radius: ')",
@@ -3127,7 +3127,7 @@
    ],
    "answer": 0,
    "why": "زي بالظبط: تخزين في مكان اسمه R وتحويل بـ int. الاختيار التاني بيخزن نص.",
-   "why_en": "",
+   "why_en": "It stores the value in R and converts with int() so R is a number. Storing the raw input would leave R as text.",
    "src": "Exactly pattern: store in R and convert with int. The second choice stores a string."
   },
   {
@@ -3150,7 +3150,7 @@
    ],
    "answer": 1,
    "why": "نفس بس بـ float بدل int، عشان تقبل الكسر العشري.",
-   "why_en": "",
+   "why_en": "float() accepts a decimal, so 2.5 works. int() would reject it with a ValueError.",
    "src": "The pattern with float instead of int, so a decimal fraction is accepted."
   },
   {
@@ -3173,7 +3173,7 @@
    ],
    "answer": 1,
    "why": "print(h) بتطبع قيمة h اللي في الذاكرة، يعني 5.",
-   "why_en": "",
+   "why_en": "print(h) shows the value stored in h, which is 5. To show the letter h you would need quotes around it.",
    "src": "print(h) prints the value of h in memory, which is 5."
   },
   {
@@ -3242,7 +3242,7 @@
    ],
    "answer": 1,
    "why": "الناتج «Height = 5» — المسافة جاية من النص نفسه.",
-   "why_en": "",
+   "why_en": "The text already ends with a space, and str(h) supplies the 5, so the output is Height = 5.",
    "src": "the output is \"Height = 5\" — the space comes from the string itself."
   },
   {
@@ -3265,7 +3265,7 @@
    ],
    "answer": 0,
    "why": "الـ + بين نص ورقم بيدي خطأ، فبنحوّل الرقم لنص الأول.",
-   "why_en": "",
+   "why_en": "The + operator joins strings only. A string plus a number raises a TypeError, so the number has to become a string first.",
    "src": "+ between a string and a number raises an error, so the number is converted to a string first."
   },
   {
@@ -3288,7 +3288,7 @@
    ],
    "answer": 3,
    "why": "«No type conversion needed» مع الفاصلة.",
-   "why_en": "",
+   "why_en": "With a comma, print handles the conversion itself, so no str() call is needed.",
    "src": "\"No type conversion needed\" with the comma."
   },
   {
@@ -3311,7 +3311,7 @@
    ],
    "answer": 0,
    "why": "\"Automatically inserts space between the elements.\"",
-   "why_en": "",
+   "why_en": "The comma inserts one space between the items automatically, which is why you do not type the space yourself.",
    "src": "\"Automatically inserts space between the elements.\""
   },
   {
@@ -3334,7 +3334,7 @@
    ],
    "answer": 2,
    "why": "ده ناتج بالحرف.",
-   "why_en": "",
+   "why_en": "Each item is printed in order with a space where each comma sits, giving Height = 5 and area = 102.",
    "src": "That is 's output exactly."
   },
   {
@@ -3357,7 +3357,7 @@
    ],
    "answer": 1,
    "why": "نفس سبب الحاجة لـ str: الجمع بين نص ورقم مش بيشتغل.",
-   "why_en": "",
+   "why_en": "A string plus a number raises a TypeError. The fix is str(h), or a comma instead of the +.",
    "src": "Same reasneeds str: adding a string and a number does not work."
   },
   {
@@ -3380,7 +3380,7 @@
    ],
    "answer": 0,
    "why": "بتعرض الاتنين بنفس الناتج: المسافة مرة جاية من النص، ومرة من الفاصلة.",
-   "why_en": "",
+   "why_en": "Both produce Height = 5. In the first the space comes from the text, in the second from the comma.",
    "src": "shows both with the same output: the space comes from the string in one case and from the comma in the other."
   },
   {
@@ -3403,7 +3403,7 @@
    ],
    "answer": 3,
    "why": "\"** Exponentiation (5**2 is 25).\"",
-   "why_en": "",
+   "why_en": "** is exponentiation: 5**2 is 25.",
    "src": "\"** Exponentiation (5**2 is 25).\""
   },
   {
@@ -3426,7 +3426,7 @@
    ],
    "answer": 3,
    "why": "«*, /, // Multiplication, division, and floor division» — والتالتة floor division.",
-   "why_en": "",
+   "why_en": "// is floor division: it divides and keeps the whole part, dropping the fraction.",
    "src": "\"*, /, // Multiplication, division, and floor division\" — the third is floor division."
   },
   {
@@ -3449,7 +3449,7 @@
    ],
    "answer": 3,
    "why": "الـ / قسمة عادية بترجع الناتج بالكسر، يعني float.",
-   "why_en": "",
+   "why_en": "The single / is ordinary division and always returns a float in Python 3, so 5 / 2 gives 2.5.",
    "src": "/ is ordinary division and keeps the fraction, so the result is a float."
   },
   {
@@ -3472,7 +3472,7 @@
    ],
    "answer": 2,
    "why": "(3+z) = 5، و5/5 = 1، يبقى 4 + 3.5 - 1 = 6.5 — وده اللي في ذاكرة.",
-   "why_en": "",
+   "why_en": "3 + z = 5, so 5 / 5 = 1.0, and 4 + 3.5 - 1.0 = 6.5. The brackets are what make the division happen on 5 and not on 3.",
    "src": "(3+z) = 5, and 5/5 = 1, so 4 + 3.5 - 1 = 6.5 — the value the slide's memory shows."
   },
   {
@@ -3495,7 +3495,7 @@
    ],
    "answer": 2,
    "why": "x/2 = 2، يبقى 6.5 + 2 = 8.5 — زي ذاكرة.",
-   "why_en": "",
+   "why_en": "x / 2 = 2.0, and 6.5 + 2.0 = 8.5. The 2.0 is a float, so b is a float too.",
    "src": "x/2 = 2, so 6.5 + 2 = 8.5 — matching the slide's memory."
   },
   {
@@ -3518,7 +3518,7 @@
    ],
    "answer": 2,
    "why": "الأقواس الأول، وبعدها القسمة، وبعدها الجمع والطرح.",
-   "why_en": "",
+   "why_en": "Brackets come first, so 3+z is computed before anything else, then the division, then addition and subtraction from left to right.",
    "src": "Parentheses first, then the division, then addition and subtraction."
   },
   {
@@ -3541,7 +3541,7 @@
    ],
    "answer": 1,
    "why": "«(semicolon can be used to separate multiple lines)» — زي x=4; y=3.5; z=2.",
-   "why_en": "",
+   "why_en": "A semicolon separates several statements on one line, which is how x = 4 ; y = 3.5 ; z = 2 fits on a single line.",
    "src": "\"(semicolon can be used to separate multiple lines)\" — as in x=4; y=3.5; z=2."
   },
   {
@@ -3549,7 +3549,7 @@
    "slide": 30,
    "type": "recall",
    "q": "حسب الشريحة، العمليات بتتنفذ إزاي؟",
-   "q_en": "According to , how are operations executed?",
+   "q_en": "According to the slide, how are operations executed?",
    "options": [
     "من اليمين للشمال دايماً",
     "بترتيب كتابتها بس",
@@ -3564,7 +3564,7 @@
    ],
    "answer": 3,
    "why": "«Operations are executed only one at a time according to their precedence (priority)» — وبترجع للـ precedence في محاضرة جاية.",
-   "why_en": "",
+   "why_en": "Operations run one at a time, in order of precedence: brackets, then exponentiation, then multiplication and division, then addition and subtraction.",
    "src": "The slide: \"Operations are executed only one at a time according to their precedence (priority)\" — and defers precedence to a future lecture."
   },
   {
@@ -3587,7 +3587,7 @@
    ],
    "answer": 2,
    "why": "الـ // بترمي الكسر: 17/5 = 3.4، والقسمة الصحيحة 3.",
-   "why_en": "",
+   "why_en": "17 / 5 = 3.4, and floor division drops the fraction, so 17 // 5 gives 3.",
    "src": "// drops the fraction: 17/5 = 3.4, and the whole part is 3."
   },
   {
@@ -3610,7 +3610,7 @@
    ],
    "answer": 1,
    "why": "الضرب بيتحسب قبل الجمع: 3*4 = 12، يبقى 2 + 12 = 14.",
-   "why_en": "",
+   "why_en": "Multiplication runs before addition, so 3 * 4 = 12 first, then 2 + 12 = 14.",
    "src": "Multiplication is computed before addition: 3*4 = 12, so 2 + 12 = 14."
   },
   {
@@ -3633,7 +3633,7 @@
    ],
    "answer": 2,
    "why": "الأس: 4² = 16. بتدي 5**2 = 25 كتأكيد.",
-   "why_en": "",
+   "why_en": "x ** 2 is x squared: 4² = 16.",
    "src": "Exponentiation: 4² = 16. The slide gives 5**2 = 25 as its example."
   },
   {
@@ -3641,7 +3641,7 @@
    "slide": 30,
    "type": "recall",
    "q": "في المثال، أنهي قيمة float؟",
-   "q_en": "In 's example, which value is a float?",
+   "q_en": "In the slide's example, which value is a float?",
    "options": [
     "a = 6.5 بس مش b",
     "x = 4",
@@ -3656,7 +3656,7 @@
    ],
    "answer": 2,
    "why": "y = 3.5 هي الوحيدة اللي فيها نقطة عشرية في التخصيص. (a و b بيطلعوا float نتيجة الحساب.)",
-   "why_en": "",
+   "why_en": "y = 3.5 is the only value written with a decimal point. a and b become floats as a result of the arithmetic, not at assignment.",
    "src": "y = 3.5 is the only one with a decimal point in its assignment. (a and b come out as floats from the arithmetic.)"
   },
   {
@@ -3679,7 +3679,7 @@
    ],
    "answer": 0,
    "why": "a فيها 3.5 (float)، فالناتج 6.5 وهو float كمان.",
-   "why_en": "",
+   "why_en": "a is built from y = 3.5, which is a float, so the result 6.5 is a float as well.",
    "src": "a involves 3.5 (a float), so the result 6.5 is a float too."
   },
   {
@@ -3702,7 +3702,7 @@
    ],
    "answer": 0,
    "why": "3+2 = 5، و5/5 = 1.0 (والـ / بترجع float).",
-   "why_en": "",
+   "why_en": "3 + 2 = 5, and 5 / 5 = 1.0. The single / returns a float even when the division is exact.",
    "src": "3+2 = 5, and 5/5 = 1.0 (and / returns a float)."
   },
   {
@@ -3748,7 +3748,7 @@
    ],
    "answer": 3,
    "why": "Get height as h → Get width as w → Calculate area = h*w → Print area.",
-   "why_en": "",
+   "why_en": "The algorithm reads height into h, then width into w, then computes area = h*w, then prints area. Input before computation, because the values have to exist first.",
    "src": "Get height as h → Get width as w → Calculate area = h*w → Print area."
   },
   {
@@ -3840,7 +3840,7 @@
    ],
    "answer": 1,
    "why": "السطر اللي بيحسب العلاقة بين المدخلات والمخرجات. الـ print بتعرض بس.",
-   "why_en": "",
+   "why_en": "area = h * w is the line that computes the area. print(area) only displays what was already computed.",
    "src": "The line that computes the relationship between input and output. print only displays."
   },
   {
@@ -3863,7 +3863,7 @@
    ],
    "answer": 2,
    "why": "بالنص، * معناها تكرار: '5'*'' مش حساب. عشان كده بتستخدم int().",
-   "why_en": "",
+   "why_en": "Without int(), h and w stay strings, and multiplying strings repeats them instead of multiplying numbers.",
    "src": "With strings, * means repetition, not arithmetic. That is why the slide uses int()."
   },
   {
@@ -3886,7 +3886,7 @@
    ],
    "answer": 0,
    "why": "من غير التحويل القيم بتفضل نصوص، والضرب هيبقى تكرار نص.",
-   "why_en": "",
+   "why_en": "int() turns what the user typed into numbers, so h * w multiplies. Without it the values stay text and the multiplication repeats text.",
    "src": "Without the conversion the values stay strings, and * would repeat text."
   },
   {
@@ -3932,7 +3932,7 @@
    ],
    "answer": 3,
    "why": "5 * 4 = 20 — وده اللي في ذاكرة (area = 20).",
-   "why_en": "",
+   "why_en": "5 * 4 = 20, so area holds 20 and the program prints 20.",
    "src": "5 * 4 = 20 — the value 's memory picture (area = 20)."
   },
   {
@@ -3955,7 +3955,7 @@
    ],
    "answer": 0,
    "why": "7 * 6 = 42، ونفس خطوات بالظبط.",
-   "why_en": "",
+   "why_en": "7 * 6 = 42. The steps are identical, only the input changes.",
    "src": "7 * 6 = 42, following 's steps exactly."
   },
   {
@@ -3963,7 +3963,7 @@
    "slide": 34,
    "type": "recall",
    "q": "بعد تشغيل البرنامج بـ 5 و4، ذاكرة فيها إيه؟",
-   "q_en": "After running with 5 and 4, what does 's memory hold?",
+   "q_en": "After running with 5 and 4, what does the slide's memory table hold?",
    "options": [
     "h = 5 و w = 4 و area = 20",
     "h = 20 و w = 4",
@@ -3978,7 +3978,7 @@
    ],
    "answer": 0,
    "why": "بترسم h و w و area والقيم 5 و4 و20.",
-   "why_en": "",
+   "why_en": "After the run the memory holds h = 5, w = 4 and area = 20, which is exactly what the slide's table shows.",
    "src": "The slide draws h, w and area holding 5, 4 and 20."
   },
   {
@@ -4001,7 +4001,7 @@
    ],
    "answer": 2,
    "why": "الترتيب مقصود: الحساب قبل الطباعة. لو عكست، الاسم لسه مش موجود.",
-   "why_en": "",
+   "why_en": "The order matters: area has to be computed before it can be printed. Printing first uses a name that does not exist yet.",
    "src": "The order is deliberate: compute, then print. Reversed, the name does not exist yet."
   },
   {
@@ -4024,7 +4024,7 @@
    ],
    "answer": 0,
    "why": "بتعرض المدخلات 5 و4 والناتج 20 — مقارنة بنتيجة بشر متوقعة.",
-   "why_en": "",
+   "why_en": "Testing meant running it with 5 and 4 and checking the output was 20, the result a person would expect.",
    "src": "shows inputs 5 and 4 and output 20 — compared against the expected human result."
   },
   {
@@ -4070,7 +4070,7 @@
    ],
    "answer": 0,
    "why": "area = math.pi*r**2 — الـ pi جاية من المكتبة.",
-   "why_en": "",
+   "why_en": "math.pi lives in the math library, so the import has to come before the line that uses it.",
    "src": "area = math.pi*r**2 — pi comes from the library."
   },
   {
@@ -4093,7 +4093,7 @@
    ],
    "answer": 2,
    "why": "π × 5² = π × 25 ≈ 78.5398 — ناتج.",
-   "why_en": "",
+   "why_en": "π × 5² = π × 25 ≈ 78.5398, and that is what the program prints.",
    "src": "π × 5² = π × 25 ≈ 78.5398 — 's output."
   },
   {
@@ -4116,7 +4116,7 @@
    ],
    "answer": 1,
    "why": "π × 100 ≈ 314.1593 — بنفس علاقة area = math.pi*r**2.",
-   "why_en": "",
+   "why_en": "π × 10² = π × 100 ≈ 314.1593, so the output is about 314.16.",
    "src": "π × 100 ≈ 314.1593 — the same relationship as the slide, area = math.pi*r**2."
   },
   {
@@ -4139,7 +4139,7 @@
    ],
    "answer": 0,
    "why": "math.pi عدد عشري، فضربها في r**2 بيطلع float دايمًا — حتى لو r عدد صحيح.",
-   "why_en": "",
+   "why_en": "math.pi is a decimal, so multiplying it by r**2 produces a float even when r is a whole number.",
    "src": "math.pi is a float, so multiplying it by r**2 always gives a float — even when r is an integer."
   },
   {
@@ -4162,7 +4162,7 @@
    ],
    "answer": 1,
    "why": "1) Get radius r، 2) Calculate area = pi*r**2، 3) Print area.",
-   "why_en": "",
+   "why_en": "Step 2 calculates area = pi*r**2, after step 1 reads the radius and before step 3 prints the area.",
    "src": "1) Get radius r, 2) Calculate area = pi*r**2, 3) Print area."
   },
   {
@@ -4185,7 +4185,7 @@
    ],
    "answer": 0,
    "why": "الـ int بتحوّل الإدخال لعدد صحيح، فالكسر العشري مش مقبول. ده قيد نفسها.",
-   "why_en": "",
+   "why_en": "int() makes the radius a whole number, so a decimal input like 5.5 is rejected. That is a limit the slide imposes, not something the problem requires.",
    "src": "int converts the input to a whole number, so a decimal is not accepted. That is a limit of the slide's own program."
   },
   {
@@ -4231,7 +4231,7 @@
    ],
    "answer": 0,
    "why": "1) Get number of students as numS، 2) Get bus capacity as busC، 3) احسب numB، 4) اطبع.",
-   "why_en": "",
+   "why_en": "The algorithm starts by reading the number of students into numS, then the bus capacity into busC, then computes numB, then prints it.",
    "src": "1) Get number of students as numS, 2) Get the bus capacity as busC, 3) calculate numB, 4) print."
   },
   {
@@ -4277,7 +4277,7 @@
    ],
    "answer": 2,
    "why": "60/50 = 1.2 — وده اللي بتقول عليه «??? But it should be 2».",
-   "why_en": "",
+   "why_en": "60 / 50 = 1.2. The slide marks it with question marks because 1.2 buses is not a usable answer, which is why the next step rounds up.",
    "src": "60/50 = 1.2 — the value the slide flags with \"??? But it should be 2\"."
   },
   {
@@ -4300,7 +4300,7 @@
    ],
    "answer": 2,
    "why": "\"math.ceil(1.2) = 2 — ceil rounds up to nearest integer.\"",
-   "why_en": "",
+   "why_en": "ceil rounds up to the next whole number, so 1.2 becomes 2.",
    "src": "\"math.ceil(1.2) = 2 — ceil rounds up to nearest integer.\""
   },
   {
@@ -4323,7 +4323,7 @@
    ],
    "answer": 3,
    "why": "\"math.floor(1.2) = 1 — floor rounds down to nearest integer.\"",
-   "why_en": "",
+   "why_en": "floor rounds down, so 1.2 becomes 1. Using floor here would leave 10 students without a bus.",
    "src": "\"math.floor(1.2) = 1 — floor rounds down to nearest integer.\""
   },
   {
@@ -4346,7 +4346,7 @@
    ],
    "answer": 1,
    "why": "101/50 = 2.02، والـ ceil بتطلع 3 — لأن 2 مش كفاية لـ 101.",
-   "why_en": "",
+   "why_en": "101 / 50 = 2.02, and ceil takes it to 3. Two buses carry 100, so the 101st student needs a third.",
    "src": "101/50 = 2.02, and ceil gives 3 — because 2 buses are not enough for 101 students."
   },
   {
@@ -4369,7 +4369,7 @@
    ],
    "answer": 1,
    "why": "100/50 = 2.0 بالظبط، والـ ceil مبتغيّرش العدد الصحيح: 2.",
-   "why_en": "",
+   "why_en": "100 / 50 = 2.0 exactly, and ceil leaves a whole number alone, so the program prints 2.",
    "src": "100/50 = 2.0 exactly, and ceil leaves a whole number unchanged: 2."
   },
   {
@@ -4484,7 +4484,7 @@
    ],
    "answer": 3,
    "why": "100 // 12 = 8 (٨ درازن كاملة)، و100 % 12 = 4 (الباقي).",
-   "why_en": "",
+   "why_en": "100 // 12 = 8, which is eight whole dozens (96), and 100 % 12 = 4, the four left over.",
    "src": "100 // 12 = 8 (eight whole dozens), and 100 % 12 = 4 (the remainder)."
   },
   {
@@ -4507,7 +4507,7 @@
    ],
    "answer": 2,
    "why": "25 // 12 = 2، و25 % 12 = 1.",
-   "why_en": "",
+   "why_en": "25 // 12 = 2 and 25 % 12 = 1: two whole dozens (24) and one left over.",
    "src": "25 // 12 = 2, and 25 % 12 = 1."
   },
   {
@@ -4515,7 +4515,7 @@
    "slide": 39,
    "type": "recall",
    "q": "حسب الشريحة، `N // 12` بتساوي إيه؟",
-   "q_en": "According to , N // 12 is the same as:",
+   "q_en": "According to the slide, N // 12 is the same as:",
    "options": [
     "N % 12",
     "math.ceil(N / 12)",
@@ -4530,7 +4530,7 @@
    ],
    "answer": 3,
    "why": "\"N // 12 is the same as math.floor(N / 12).\"",
-   "why_en": "",
+   "why_en": "Both drop the fraction and keep the whole part, so N // 12 and math.floor(N / 12) give the same number.",
    "src": "\"N // 12 is the same as math.floor(N / 12).\""
   },
   {
@@ -4553,7 +4553,7 @@
    ],
    "answer": 2,
    "why": "بتطلب «the remainder (r) of dividing N by 12»، وبتحلها بـ N % 12.",
-   "why_en": "",
+   "why_en": "% returns the remainder of the division, which is what the step asks for when it says the remainder r of dividing N by 12.",
    "src": "asks for \"the remainder (r) of dividing N by 12\", and solves it with N % 12."
   },
   {
@@ -4576,7 +4576,7 @@
    ],
    "answer": 1,
    "why": "بتقول «(no fraction)»، وبتحلها بـ // اللي هي floor division.",
-   "why_en": "",
+   "why_en": "The step says no fraction, and a single / returns a float such as 2.083. // is the operation that keeps the whole part.",
    "src": "says \"(no fraction)\", and solves it with //, which is floor division."
   },
   {
