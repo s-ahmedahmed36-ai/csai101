@@ -28,13 +28,13 @@ function codeBlock(lines, label) {
   </div>`;
 }
 
-function fixItem(it) {
+function fixItem(it, ie) {
   return `
   <article class="lab-task">
     <div class="lab-task-head">
       <span class="lab-num">${num(it.n)}</span>
       <div>
-        <h3>${t("lab_fix_t")}</h3>
+        <h3>كود فيه أخطاء<i>This code has errors</i></h3>
         <span class="lab-tag">${t("lab_fix_tag")}</span>
       </div>
     </div>
@@ -44,9 +44,10 @@ function fixItem(it) {
       <div class="reveal-body">
         ${codeBlock(it.answer, t("lab_right_code"))}
         <ul class="errs">
-          ${it.errors.map((e) => `<li>
+          ${it.errors.map((e, i2) => `<li>
             <div class="err-bad"><code dir="ltr">${esc(e.bad)}</code><span aria-hidden="true">→</span><code dir="ltr">${esc(e.fix)}</code></div>
             <p>${esc(e.why_ar)}</p>
+            ${ie && ie.errors && ie.errors[i2] ? `<p class="en" dir="ltr">${esc(ie.errors[i2].why_ar)}</p>` : ""}
           </li>`).join("")}
         </ul>
       </div>
@@ -54,7 +55,7 @@ function fixItem(it) {
   </article>`;
 }
 
-function writeItem(it) {
+function writeItem(it, ie) {
   return `
   <article class="lab-task">
     <div class="lab-task-head">
@@ -64,6 +65,7 @@ function writeItem(it) {
       </div>
     </div>
     <p class="lab-hint">${esc(it.hint_ar)}</p>
+    ${ie && ie.hint_ar ? `<p class="lab-hint en" dir="ltr">${esc(ie.hint_ar)}</p>` : ""}
     <details class="reveal">
       <summary>${t("lab_reveal_write")}</summary>
       <div class="reveal-body">
@@ -83,7 +85,8 @@ function writeItem(it) {
   </article>`;
 }
 
-function renderLab(data) {
+function renderLab(data, dataEn) {
+  const enSec = (id) => (dataEn && dataEn.sections || []).find((s) => s.id === id) || null;
   const counts = data.sections.map((s) => s.items.length);
   const meta = [
     `${t("lab_meta_fix")}: ${num(counts[0])}`,
@@ -91,16 +94,20 @@ function renderLab(data) {
     t("lab_meta_tested"),
   ].join(" · ");
 
-  const sections = data.sections.map((s, i) => `
+  const sections = data.sections.map((s, i) => {
+    const se = enSec(s.id);
+    return `
     <section class="lab-section" id="${s.id}">
       <div class="part-head">
         <span class="range">${t("lab_part")} ${num(i + 1)}</span>
         <h2>${esc(s.title_ar)}</h2>
-        <div class="en">${esc(s.title_en)}</div>
+        <div class="en">${esc(se ? se.title_ar : s.title_en)}</div>
       </div>
       ${s.sub_ar ? `<p class="lab-sub">${esc(s.sub_ar)}</p>` : ""}
-      ${s.items.map(s.kind === "fix" ? fixItem : writeItem).join("")}
-    </section>`).join("");
+      ${se && se.sub_ar ? `<p class="lab-sub en" dir="ltr">${esc(se.sub_ar)}</p>` : ""}
+      ${s.items.map((it, k) => s.kind === "fix" ? fixItem(it, se ? se.items[k] : null) : writeItem(it, se ? se.items[k] : null)).join("")}
+    </section>`;
+  }).join("");
 
   document.title = `${data.title_ar} — CSAI 101`;
 
@@ -115,6 +122,7 @@ function renderLab(data) {
       <h1>${esc(data.title_ar)}</h1>
       ${!LANG_EN && data.title_en ? `<div class="en-title">${esc(data.title_en)}</div>` : ""}
       <p class="lede">${esc(data.intro_ar)}</p>
+      ${dataEn && dataEn.intro_ar ? `<p class="lede lede-en" dir="ltr">${esc(dataEn.intro_ar)}</p>` : ""}
       <div class="lec-meta"><span>${meta}</span></div>
       <div class="hero-actions" style="margin-top:.4rem">
         <a class="btn btn-primary" href="#${data.sections[0].id}">${t("lab_start")} <span aria-hidden="true" class="arw">←</span></a>
@@ -167,8 +175,9 @@ function wireCopyButtons() {
 async function boot() {
   const app = document.getElementById("app");
   const id = idFromURL();
-  const data = await loadJSON((LANG_EN ? "content/en/labs/" : "content/labs/") + id + ".json");
-  app.innerHTML = renderLab(data);
+  const data = await loadJSON("content/labs/" + id + ".json");
+  const dataEn = await loadJSON("content/en/labs/" + id + ".json").catch(() => null);
+  app.innerHTML = renderLab(data, dataEn);
   wireCopyButtons();
   if (location.hash) {
     const go = () => {

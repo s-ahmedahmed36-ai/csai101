@@ -18,6 +18,9 @@ const dirify = (s) => isolateParens(String(s == null ? "" : s)).replace(
   /[A-Za-z][A-Za-z0-9_.+\-*/=()'"#%:;,\[\]{}]*(?:[ \u00A0]+[A-Za-z0-9_.+\-*/=()'"#%:;,\[\]{}]+)*/g,
   (m) => "\u2066" + m + "\u2069");  // LTR isolate: fixes bidi without adding markup
 
+const isAscii = (s) => !/[\u0600-\u06FF]/.test(String(s || ""));
+const maybeLtr = (s, html) => isAscii(s) ? `<span dir="ltr">${html}</span>` : html;
+
 const unentity = (s) => String(s == null ? "" : s)
   .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&apos;/g, "'")
   .replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
@@ -85,7 +88,7 @@ function questionView(q, st, total, score, picked) {
     }
     return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
       <span class="opt-key">${(LANG_EN ? ["A", "B", "C", "D"] : ["أ", "ب", "ج", "د"])[i]}</span>
-      <span class="opt-text">${rich(o)}</span>
+      <span class="opt-text">${maybeLtr(o, rich(o))}${q.options_en && q.options_en[i] && q.options_en[i] !== o ? `<i class="opt-en" dir="ltr">${rich(q.options_en[i])}</i>` : ""}</span>
     </button>`;
   }).join("");
 
@@ -95,13 +98,15 @@ function questionView(q, st, total, score, picked) {
     <div class="prac-card">
       <div class="prac-slide">${t("slide_word")} ${num(q.slide)}${q.type ? ` · ${esc(typeLabel(q.type))}` : ""}</div>
       <h2 class="prac-q">${rich(pick(q, "q"))}</h2>
+      ${q.q_en ? `<p class="prac-q-en" dir="ltr">${rich(q.q_en)}</p>` : ""}
       <div class="opts">${opts}</div>
       ${answered ? `
       <div class="fb ${isRight ? "fb-ok" : "fb-bad"}">
         <div class="fb-head">${isRight ? t("prac_correct") : t("prac_incorrect")}</div>
-        <p class="fb-why">${rich(LANG_EN ? (q.why_en || q.src) : q.why)}</p>
-        ${!isRight ? `<p class="fb-answer">${t("prac_answer_is")} <b>${rich(options[q.answer])}</b></p>` : ""}
-        ${(LANG_EN ? q.why_en : q.src) ? `<p class="fb-src"><span>${t("prac_source")}</span> ${rich(LANG_EN ? q.src : q.src)}</p>` : ""}
+        <p class="fb-why">${rich(q.why)}</p>
+        ${q.why_en ? `<p class="fb-why en" dir="ltr">${rich(q.why_en)}</p>` : ""}
+        ${!isRight ? `<p class="fb-answer">${t("prac_answer_is")} <b>${rich(options[q.answer])}</b>${q.options_en ? `<span class="en" dir="ltr">${rich(q.options_en[q.answer])}</span>` : ""}</p>` : ""}
+        ${q.src ? `<p class="fb-src"><span>${t("prac_source")}</span> <span dir="ltr">${rich(q.src)}</span></p>` : ""}
       </div>
       <button class="btn btn-primary prac-next" id="next">${st.index + 1 >= total ? t("prac_result") : t("prac_next")}</button>
       ` : ""}
@@ -142,8 +147,10 @@ function resultView(questions, st, score) {
         <article class="wrong-card">
           <div class="prac-slide">${t("slide_word")} ${num(q.slide)}</div>
           <p class="wrong-q">${rich(pick(q, "q"))}</p>
-          <p class="wrong-a">${t("prac_answer_is")} <b>${rich(pick(q, "options")[q.answer])}</b></p>
-          <p class="wrong-why">${rich(LANG_EN ? (q.why_en || q.src) : q.why)}</p>
+          ${q.q_en ? `<p class="wrong-q en" dir="ltr">${rich(q.q_en)}</p>` : ""}
+          <p class="wrong-a">${t("prac_answer_is")} <b>${rich(pick(q, "options")[q.answer])}</b>${q.options_en ? `<span class="en" dir="ltr">${rich(q.options_en[q.answer])}</span>` : ""}</p>
+          <p class="wrong-why">${rich(q.why)}</p>
+          ${q.why_en ? `<p class="wrong-why en" dir="ltr">${rich(q.why_en)}</p>` : ""}
         </article>`).join("")}
     </section>` : ""}
   </div>`;
