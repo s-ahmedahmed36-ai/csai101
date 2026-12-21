@@ -29,9 +29,12 @@ const unentity = (s) => String(s == null ? "" : s)
 
 function rich(text) {
   // backticked fragments stay code; everything else is prose and gets its
-  // Latin runs isolated so English phrases inside Arabic read correctly
+  // Latin runs isolated so English phrases inside Arabic read correctly.
+  // HTML-like runs (<h1>, </p>) are isolated too, otherwise bidi reorders the
+  // brackets and the tag reads as if a character were missing.
   return unentity(text).split("`").map((part, i) =>
-    i % 2 ? `<code dir="ltr" class="inline-code">${esc(part)}</code>` : esc(dirify(part))
+    i % 2 ? `<code dir="ltr" class="inline-code">${esc(part)}</code>`
+          : esc(dirify(part)).replace(/&lt;\/?[A-Za-z0-9!][^&]*?&gt;/g, (m) => `<code dir="ltr" class="inline-code">${m}</code>`)
   ).join("");
 }
 

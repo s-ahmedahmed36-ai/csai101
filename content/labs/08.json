@@ -1,0 +1,152 @@
+{
+ "id": "08",
+ "n": 8,
+ "lecture": "08",
+ "title_ar": "لاب ٠٨: المكتبات",
+ "title_en": "Lab 08: Libraries",
+ "intro_ar": "اللاب ده بيشتغل على المكتبات التلاتة اللي المحاضرة اتكلمت عنهم. كل برنامج بيتشغّل فعلًا والناتج المكتوب هو اللي طلع من التشغيل. ابدأ بالتصليحات التلاتة، وبعدها امشي على البرامج بالترتيب.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "تلات برامج بايظة: واحد بينادي np من غير alias، وواحد بيفلتر بطريقة غلط، وواحد بينسى يجيب pyplot باسم plt.",
+   "items": [
+    {
+     "n": 1,
+     "code": "import numpy\n\narr = np.array([1, 2, 3])\nprint(arr * 2)",
+     "answer": "import numpy as np\n\narr = np.array([1, 2, 3])\nprint(arr * 2)",
+     "errors": [
+      {
+       "bad": "import numpy",
+       "fix": "import numpy as np",
+       "why_ar": "من غير as np الاسم المختصر np مش موجود، فالسطر اللي بعده بيرمي NameError. الاتفاق إن NumPy بتتسمى np دايمًا."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "import pandas as pd\n\ndf = pd.DataFrame({'Age': [25, 30, 35]})\nadults = df['Age' > 25]\nprint(adults)",
+     "answer": "import pandas as pd\n\ndf = pd.DataFrame({'Age': [25, 30, 35]})\nadults = df[df['Age'] > 25]\nprint(adults)",
+     "errors": [
+      {
+       "bad": "df['Age' > 25]",
+       "fix": "df[df['Age'] > 25]",
+       "why_ar": "المقارنة لازم تتحسب الأول على العمود نفسه: df['Age'] > 25 بتطلع Series من True و False، والـ DataFrame بيتفلتر بيها."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "import matplotlib.pyplot\n\nplt.plot([1, 2, 3], [1, 4, 9])\nplt.title('Squares')\nplt.show()",
+     "answer": "import matplotlib.pyplot as plt\n\nplt.plot([1, 2, 3], [1, 4, 9])\nplt.title('Squares')\nplt.show()",
+     "errors": [
+      {
+       "bad": "import matplotlib.pyplot",
+       "fix": "import matplotlib.pyplot as plt",
+       "why_ar": "الاستيراد لوحده بيجيب الموديول ومش بيعرّف اسم plt. لازم as plt عشان الدوال تتندّه بالاختصار ده."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "kind": "run",
+   "title_ar": "برامج تشتغل",
+   "title_en": "Programs to run",
+   "sub_ar": "حداشر برنامج بيغطوا المحاضرة كلها: NumPy من الإنشاء للعمليات، Pandas من الـ Series للـ groupby، ورسمة كاملة.",
+   "items": [
+    {
+     "n": 1,
+     "en": "A Python list vs a NumPy array",
+     "hint_ar": "اطبع القائمة مضروبة في 2 والمصفوفة مضروبة في 2 وشوف الفرق.",
+     "code": "import numpy as np\n\npython_list = [1, 2, 3, 4, 5]\nnumpy_array = np.array([1, 2, 3, 4, 5])\n\nprint(\"list * 2 :\", python_list * 2)\nprint(\"array * 2:\", numpy_array * 2)",
+     "inputs": [],
+     "run": "list * 2 : [1, 2, 3, 4, 5, 1, 2, 3, 4, 5]\narray * 2: [ 2  4  6  8 10]"
+    },
+    {
+     "n": 2,
+     "en": "Array creation functions",
+     "hint_ar": "استخدم zeros و ones و arange و linspace واطبع كل واحد.",
+     "code": "import numpy as np\n\nprint(\"zeros :\", np.zeros(5))\nprint(\"ones  :\")\nprint(np.ones((2, 3)))\nprint(\"arange:\", np.arange(10))\nprint(\"step  :\", np.arange(0, 10, 2))\nprint(\"linspace:\", np.linspace(0, 1, 5))",
+     "inputs": [],
+     "run": "zeros : [0. 0. 0. 0. 0.]\nones  :\n[[1. 1. 1.]\n [1. 1. 1.]]\narange: [0 1 2 3 4 5 6 7 8 9]\nstep  : [0 2 4 6 8]\nlinspace: [0.   0.25 0.5  0.75 1.  ]"
+    },
+    {
+     "n": 3,
+     "en": "Array properties and statistics",
+     "hint_ar": "اطبع shape و dtype و mean و max و sum لمصفوفة من arange(10).",
+     "code": "import numpy as np\n\narr = np.arange(10)\nprint(\"array:\", arr)\nprint(\"shape:\", arr.shape)\nprint(\"dtype:\", arr.dtype)\nprint(\"mean :\", arr.mean())\nprint(\"max  :\", arr.max())\nprint(\"sum  :\", arr.sum())",
+     "inputs": [],
+     "run": "array: [0 1 2 3 4 5 6 7 8 9]\nshape: (10,)\ndtype: int64\nmean : 4.5\nmax  : 9\nsum  : 45"
+    },
+    {
+     "n": 4,
+     "en": "Element-wise operations and ufuncs",
+     "hint_ar": "جمع وضرب مصفوفتين، ثم ضرب في عدد، ثم np.sqrt.",
+     "code": "import numpy as np\n\na = np.array([1, 2, 3])\nb = np.array([4, 5, 6])\n\nprint(\"a + b :\", a + b)\nprint(\"a * b :\", a * b)\nprint(\"a * 2 :\", a * 2)\nprint(\"a ** 2:\", a ** 2)\nprint(\"a + 10:\", a + 10)\nprint(\"sqrt  :\", np.sqrt(a))",
+     "inputs": [],
+     "run": "a + b : [5 7 9]\na * b : [ 4 10 18]\na * 2 : [2 4 6]\na ** 2: [1 4 9]\na + 10: [11 12 13]\nsqrt  : [1.         1.41421356 1.73205081]"
+    },
+    {
+     "n": 5,
+     "en": "Indexing and slicing",
+     "hint_ar": "قطّع من 1 لـ 4، واعكس المصفوفة بـ [::-1]، واطبع أول وآخر عنصر.",
+     "code": "import numpy as np\n\narr = np.array([10, 20, 30, 40, 50])\n\nprint(\"arr[1:4] :\", arr[1:4])\nprint(\"arr[::-1]:\", arr[::-1])\nprint(\"arr[0]   :\", arr[0])\nprint(\"arr[:3]  :\", arr[:3])\nprint(\"arr[-1]  :\", arr[-1])",
+     "inputs": [],
+     "run": "arr[1:4] : [20 30 40]\narr[::-1]: [50 40 30 20 10]\narr[0]   : 10\narr[:3]  : [10 20 30]\narr[-1]  : 50"
+    },
+    {
+     "n": 6,
+     "en": "A Series with a missing value",
+     "hint_ar": "سلسلة فيها np.nan، واطبع dtype بتاعها.",
+     "code": "import numpy as np\nimport pandas as pd\n\ns = pd.Series([1, 3, 5, np.nan, 6])\nprint(s)\nprint(\"dtype:\", s.dtype)",
+     "inputs": [],
+     "run": "0    1.0\n1    3.0\n2    5.0\n3    NaN\n4    6.0\ndtype: float64\ndtype: float64"
+    },
+    {
+     "n": 7,
+     "en": "A DataFrame from a dict, plus a new column",
+     "hint_ar": "قاموس بثلاث أعمدة، ضيف عمود Salary، واطبع الـ DataFrame وعمود Name والصف الأول بـ iloc.",
+     "code": "import pandas as pd\n\ndata = {\n    'Name': ['Alice', 'Bob', 'Charlie'],\n    'Age': [25, 30, 35],\n    'City': ['New York', 'London', 'Paris']\n}\ndf = pd.DataFrame(data)\ndf['Salary'] = [50000, 70000, 80000]\n\nprint(df)\nprint()\nprint(df['Name'])\nprint()\nprint(df.iloc[0])",
+     "inputs": [],
+     "run": "      Name  Age      City  Salary\n0    Alice   25  New York   50000\n1      Bob   30    London   70000\n2  Charlie   35     Paris   80000\n\n0      Alice\n1        Bob\n2    Charlie\nName: Name, dtype: object\n\nName         Alice\nAge             25\nCity      New York\nSalary       50000\nName: 0, dtype: object"
+    },
+    {
+     "n": 8,
+     "en": "Filtering and grouping",
+     "hint_ar": "فلتر الصفوف اللي Age فيها أكبر من 25، وبعدين groupby على City وحساب المتوسط.",
+     "code": "import pandas as pd\n\ndata = {\n    'Name': ['Alice', 'Bob', 'Charlie'],\n    'Age': [25, 30, 35],\n    'City': ['New York', 'London', 'Paris']\n}\ndf = pd.DataFrame(data)\ndf['Salary'] = [50000, 70000, 80000]\n\nadults = df[df['Age'] > 25]\nprint(adults)\n\nprint()\nprint(\"mean age :\", df['Age'].mean())\nprint(\"max salary:\", df['Salary'].max())\nprint(\"by city:\")\nprint(df.groupby('City')['Age'].mean())",
+     "inputs": [],
+     "run": "      Name  Age    City  Salary\n1      Bob   30  London   70000\n2  Charlie   35   Paris   80000\n\nmean age : 30.0\nmax salary: 80000\nby city:\nCity\nLondon      30.0\nNew York    25.0\nParis       35.0\nName: Age, dtype: float64"
+    },
+    {
+     "n": 9,
+     "en": "Missing values: dropna and fillna",
+     "hint_ar": "DataFrame فيه None، واطبع isnull و dropna و fillna(0).",
+     "code": "import pandas as pd\n\ndata = {\n    'Name': ['Alice', 'Bob', 'Charlie', 'Dina'],\n    'Age': [25, None, 35, 28],\n    'Salary': [50000, 70000, None, 62000]\n}\ndf = pd.DataFrame(data)\nprint(\"raw:\")\nprint(df)\n\nprint()\nprint(\"isnull:\")\nprint(df.isnull())\n\nprint()\nprint(\"after dropna:\")\nprint(df.dropna())\n\nprint()\nprint(\"after fillna(0):\")\nprint(df.fillna(0))",
+     "inputs": [],
+     "run": "raw:\n      Name   Age   Salary\n0    Alice  25.0  50000.0\n1      Bob   NaN  70000.0\n2  Charlie  35.0      NaN\n3     Dina  28.0  62000.0\n\nisnull:\n    Name    Age  Salary\n0  False  False   False\n1  False   True   False\n2  False  False    True\n3  False  False   False\n\nafter dropna:\n    Name   Age   Salary\n0  Alice  25.0  50000.0\n3   Dina  28.0  62000.0\n\nafter fillna(0):\n      Name   Age   Salary\n0    Alice  25.0  50000.0\n1      Bob   0.0  70000.0\n2  Charlie  35.0      0.0\n3     Dina  28.0  62000.0"
+    },
+    {
+     "n": 10,
+     "en": "Writing and reading CSV",
+     "hint_ar": "احفظ بـ to_csv من غير index، واقرأ تاني بـ read_csv واطبع المتوسط.",
+     "code": "import numpy as np\nimport pandas as pd\n\ndf = pd.DataFrame({\n    'Name': ['Alice', 'Bob', 'Charlie'],\n    'Age': [25, 30, 35],\n    'Salary': [50000, 70000, 80000]\n})\ndf.to_csv('people.csv', index=False)\n\nback = pd.read_csv('people.csv')\nprint(back)\nprint()\nprint(\"rows:\", len(back))\nprint(\"mean salary:\", back['Salary'].mean())",
+     "inputs": [],
+     "run": "      Name  Age  Salary\n0    Alice   25   50000\n1      Bob   30   70000\n2  Charlie   35   80000\n\nrows: 3\nmean salary: 66666.66666666667"
+    },
+    {
+     "n": 11,
+     "en": "A full plot",
+     "hint_ar": "ارسم sin(x) على 100 نقطة، وحدد العنوان والمحاور والـ legend، واحفظ الصورة.",
+     "code": "import matplotlib\nmatplotlib.use(\"Agg\")\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nx = np.linspace(0, 10, 100)\ny = np.sin(x)\n\nplt.figure(figsize=(6, 3))\nplt.plot(x, y, label='sin(x)', color='blue', linestyle='--')\nplt.title('A Simple Sine Wave')\nplt.xlabel('X axis')\nplt.ylabel('Y axis')\nplt.legend()\nplt.grid(True)\nplt.savefig('sine.png')\nprint(\"saved sine.png\")\nprint(\"points:\", len(x))",
+     "inputs": [],
+     "run": "saved sine.png\npoints: 100"
+    }
+   ]
+  }
+ ]
+}

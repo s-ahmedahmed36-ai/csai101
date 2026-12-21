@@ -1,0 +1,698 @@
+{
+ "id": "10",
+ "n": 10,
+ "title_ar": "Advanced Lists and Dictionaries",
+ "title_en": "",
+ "subtitle_ar": "Lists inside lists, dicts tying a key to a value, tuples and sets, error handling with try and except, and a full grades-file problem built from functions.",
+ "pdf": "assets/pdf/lectures/L10.pdf",
+ "stats": {
+  "slides": 26,
+  "parts": 5,
+  "terms": 6,
+  "minutes": 46
+ },
+ "outcomes": [
+  "Index a two-dimensional list at two levels and tell a[1] from a[1][0].",
+  "Walk a matrix by rows and columns, and replace or delete a whole row.",
+  "Read a matrix from text using two different separators and convert its values to numbers.",
+  "Build a dict, reach a value by key, update and delete, and walk the keys.",
+  "Use keys, values and items, convert them with list, and tell a tuple from a set.",
+  "Read a file, total the rows, write a new file and print the above-average ones, all in functions.",
+  "Catch an error with try and except without stopping the program, naming the error type."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "Lists inside lists",
+   "title_en": "",
+   "range": "1–3",
+   "summary_en": "This part opens the lecture on structures that hold related data. A two-dimensional list is a list whose items are lists: the first row is a[0] and the second column of the first row is a[0][1]. Indices read left to right, each bracket stepping one level in.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 11: Advanced Lists and Dictionaries",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The eleventh lecture: advanced lists and dictionaries. Two-dimensional lists, dictionaries, tuples, sets and exceptions.",
+       "why": "Because real data is not always one column: a table has rows and columns, marks are tied to student IDs, and a set holds no duplicates.",
+       "example": "A 3×3 matrix, a dict from student ID to mark, and a set of letters, all in this lecture.",
+       "trap": "Each structure is reached differently: a list by index, a dict by key, a set by membership. Mix them and the error shows late."
+      },
+      {
+       "type": "term",
+       "t": "Two-dimensional list",
+       "d": "A two-dimensional list is a list whose items are lists: rows outside, columns inside."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: two-dimensional lists, dictionaries, tuples, sets and exceptions.",
+       "why": "Because the order runs from the simplest structure to the most specialised: nesting, then keys, then fixed structures, then error handling.",
+       "example": "Part two covers 2D lists, part three dicts, part four a full problem, and part five tuples, sets and exceptions.",
+       "trap": "Part four depends on the rest: the file is read into a dict, the dict is totalled, the result printed."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "Reaching the items",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "With a = [[1,2,3],[4,5,6],[7,8,9]]: a[1] gives the second row [4, 5, 6] and a[1][0:2] gives [4, 5]. The first bracket picks the row and the second picks inside it.",
+       "why": "Because indexing at two levels is the whole idea: once it is clear, every matrix operation is clear.",
+       "example": "a[2][1] gives 8: the third row, second item.",
+       "trap": "a[1] is not an item, it is a whole list: printing it shows a list, and a number needs the second level."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]",
+        "a[1]        # [4, 5, 6]",
+        "a[1][0:2]   # [4, 5]",
+        "a[2][1]     # 8"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "Two-dimensional lists",
+   "title_en": "",
+   "range": "4–10",
+   "summary_en": "This part walks the matrix several ways: a loop over rows with an inner loop over items, then index loops with range so you can modify, then updating and deleting, and finally reading a matrix from text the user typed. The idea that repeats: the outer loop is rows and the inner one columns.",
+   "slides": [
+    {
+     "n": 4,
+     "title_ar": "Structure: rows and columns",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The outer loop walks the rows, prints each row, then the inner loop prints its items on one line with end=' | ', and print('') moves to the next line.",
+       "why": "Because this is what turns a flat structure into a readable table, the base of every matrix display.",
+       "example": "The output: [1, 2, 3], then 1 | 2 | 3 |, then [4, 5, 6] and so on.",
+       "trap": "The print('') sits after the inner loop, not inside it: put it inside and every item takes its own line."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]",
+        "for x in a:",
+        "    print(x)",
+        "    for y in x:",
+        "        print(y, end=' | ')",
+        "    print('')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "Replacing a row",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "a[1] = [10, 11] replaces the whole second row with a new two-item list, so the matrix no longer has equal columns.",
+       "why": "Because assigning at row level replaces the row wholesale, which is what you want when swapping one record for another.",
+       "example": "The output: 1 | 2 | 3 |, then 10 | 11 |, then 7 | 8 | 9 |.",
+       "trap": "To change one element you need two indices: a[1][0] = 10. Write a[1] = 10 and the whole row becomes a number."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]",
+        "a[1] = [10, 11]",
+        "for x in a:",
+        "    for y in x:",
+        "        print(y, end=' | ')",
+        "    print('')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "Walking with indices",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same display with indices: for i in range(len(a)) for rows and for j in range(len(a[i])) for columns, reaching items as a[i][j].",
+       "why": "Because indices are the only way when you need to modify items or know their position, not just print them.",
+       "example": "a[i][j] gives the item and len(a[i]) gives the current row's length.",
+       "trap": "Writing range(len(a[0])) instead of range(len(a[i])) assumes every row is the same length, which a row replacement breaks."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "for i in range(len(a)):",
+        "    print(a[i])",
+        "    for j in range(len(a[i])):",
+        "        print(a[i][j], end=' | ')",
+        "    print('')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "Deleting a row",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "del a[1] removes the second row, the list shortens by one row, and the matrix becomes 2×3.",
+       "why": "Because deletion is part of handling data: a wrong row or a duplicate record has to go.",
+       "example": "After del a[1] two rows remain: 1 | 2 | 3 | and 7 | 8 | 9 |.",
+       "trap": "Indices shift after a delete: what was a[2] becomes a[1], so a saved index now points at a different row."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]",
+        "del a[1]",
+        "for x in a:",
+        "    for y in x:",
+        "        print(y, end=' | ')",
+        "    print('')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title_ar": "Reading a matrix from the user",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "To enter a matrix as text you need one separator between rows and a different one between columns: '1 2 3, 4 5 6, 7 8 9' uses a comma for rows and a space for columns.",
+       "why": "Because with one separator you cannot tell rows from columns.",
+       "example": "'1 2 3, 4 5 6' becomes two rows of three columns.",
+       "trap": "Use the same separator for both and the split is ambiguous: the rows will not divide correctly."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Splitting in two passes",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The code: input takes the text, split(',') divides it into rows, then each row is split() on whitespace into columns.",
+       "why": "Because two passes turn one string into a two-dimensional structure with no library.",
+       "example": "'1 2 3, 4 5 6' becomes [['1', '2', '3'], ['4', '5', '6']], still text values.",
+       "trap": "split() with no argument divides on any whitespace, even several spaces; split(' ') divides on one space only."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = input('Enter 2D matrix: ')",
+        "rows = x.split(',')",
+        "for i in range(len(rows)):",
+        "    rows[i] = rows[i].split()",
+        "print(rows)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "Converting to numbers",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "After splitting the values are text, so a helper conv_list_float returns [float(a) for a in z], giving [[1.0, 2.0, 3.0], [4.0, 5.0, 6.0]].",
+       "why": "Because arithmetic on text does something else: '1' + '2' gives '12', not 3.",
+       "example": "conv_list_float(['1','2','3']) returns [1.0, 2.0, 3.0].",
+       "trap": "Forget the conversion and sum on a row raises TypeError, since the items are text."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def conv_list_float(z):",
+        "    return [float(a) for a in z]",
+        "",
+        "x = input('Enter 2D matrix: ')",
+        "rows = x.split(',')",
+        "for i in range(len(rows)):",
+        "    rows[i] = conv_list_float(rows[i].split())",
+        "print(rows)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Dictionaries",
+   "title_en": "",
+   "range": "11–15",
+   "summary_en": "This part is about tying data together. Parallel lists tie by index, which is fragile: reorder either and the link breaks. A dict ties a key straight to a value: the student ID is the key and the mark the value. Access is by key, update and delete use the same key, iteration walks the keys, and keys, values and items hand you the parts.",
+   "slides": [
+    {
+     "n": 11,
+     "title_ar": "Tying with lists",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Before dicts, related data was tied with parallel lists: IDs = [20201234, 20204321] and grades = [9, 8.5], linked by index, the same position in both lists.",
+       "why": "Because this shows the problem dicts solve: the link is by position, not by meaning.",
+       "example": "IDs[0] pairs with grades[0] and IDs[1] with grades[1].",
+       "trap": "Sort one list alone and the pairing scrambles with no error: the dangerous flaw of this approach."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title_ar": "The dict: key and value",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A dict is written with curly brackets: ID_grades = {20201234: 9, 20204321: 8.5}. The ID is the key (int, float or string) and the mark the value. Access is by key: ID_grades[20201234], and update or delete use the same key.",
+       "why": "Because the key ties the data to its meaning, not to its position.",
+       "example": "ID_grades[20201234] = 10 updates the mark and del ID_grades[20201234] removes the record.",
+       "trap": "Asking for a missing key raises KeyError: a dict does not quietly return None."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "ID_grades = {20201234: 9, 20204321: 8.5}",
+        "print(ID_grades[20201234])    # 9",
+        "ID_grades[20201234] = 10",
+        "del ID_grades[20204321]"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Key",
+       "d": "A key opens the dict and must be immutable, such as a number or a string."
+      },
+      {
+       "type": "term",
+       "t": "Value",
+       "d": "The value is what sits under the key, and it can be anything, even a list."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "Iterating a dict",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "for key in ID_grades walks the keys in insertion order and ID_grades[key] fetches each value.",
+       "why": "Because walking the keys is the default and you fetch the value when you need it.",
+       "example": "{1: 11, 3: 33, 5: 55} prints 1 11, then 3 33, then 5 55.",
+       "trap": "The loop yields keys, not values: print key alone and you see 1, 3, 5 without the marks."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "ID_grades = {1: 11, 3: 33, 5: 55}",
+        "for key in ID_grades:",
+        "    print(key, ID_grades[key])"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title_ar": "Dict functions",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "keys() returns the keys, values() the values and items() the (key, value) pairs, printed as dict_keys, dict_values and dict_items.",
+       "why": "Because each hands you the part you need without walking the dict yourself.",
+       "example": "For {1: 11, 3: 33, 5: 55}: keys gives [1, 3, 5], values [11, 33, 55] and items [(1, 11), (3, 33), (5, 55)].",
+       "trap": "dict_keys is not a list: wrap it as list(ID_grades.keys()) when you need one."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "print(ID_grades.keys())     # dict_keys([1, 3, 5])",
+        "print(ID_grades.values())   # dict_values([11, 33, 55])",
+        "print(ID_grades.items())    # dict_items([(1, 11), (3, 33), (5, 55)])"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Turning them into lists",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "list(ID_grades) gives the keys, list(ID_grades.keys()) the same, list(values()) the values and list(items()) the pairs.",
+       "why": "Because turning them into lists opens every list tool: sorting, indexing, slicing.",
+       "example": "list(ID_grades.items()) gives [(1, 11), (3, 33), (5, 55)], which can be indexed.",
+       "trap": "list(ID_grades) does not return values: use values() for those."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "print(list(ID_grades))          # [1, 3, 5]",
+        "print(list(ID_grades.keys()))    # [1, 3, 5]",
+        "print(list(ID_grades.values()))  # [11, 33, 55]",
+        "print(list(ID_grades.items()))   # [(1, 11), (3, 33), (5, 55)]"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "The grades problem",
+   "title_en": "",
+   "range": "16–22",
+   "summary_en": "This part is a full problem solved with six functions: read a grades file, total each student and write it as a fifth column into a new file named after the original plus _total, then print the students above the average. The solution follows one line: file name, read into a dict, compute totals, new file name, write, print. Each step is a function and the script only calls them.",
+   "slides": [
+    {
+     "n": 16,
+     "title_ar": "The problem",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The task: a program reads the name of a file holding three subject marks in four columns, totals each student, writes the total as a fifth column into a new file named after the original plus '_total', and prints the students above the average. The rule: the script only calls functions.",
+       "why": "Because the problem combines everything taught: file reading, dicts, lists and functions.",
+       "example": "The file: ID,Math,Chemistry,Physics followed by rows such as 202012345,9,8,9.",
+       "trap": "The only-functions rule is not cosmetic: no logic in the script, all of it in the functions."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title_ar": "The shape of the solution",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The main script is six lines: get_filename, read_grades_file, compute_total, modify_filename, write_total_file, print_above_avg.",
+       "why": "Because the order is the program's logic and each function takes the previous one's result.",
+       "example": "grades_filename = get_filename(), then header, data = read_grades_file(...) and so on.",
+       "trap": "Call compute_total before reading and there is no data: the dict is empty."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "grades_filename = get_filename()",
+        "header, data = read_grades_file(grades_filename)",
+        "compute_total(data)",
+        "total_filename = modify_filename(grades_filename)",
+        "write_total_file(total_filename, header, data)",
+        "print_above_avg(data)"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title_ar": "The file name",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "get_filename returns input with a prompt: a one-line function that still has its place in the split.",
+       "why": "Because the small function isolates the detail: change how it is asked and you edit one place.",
+       "example": "def get_filename(): return input('Enter filename: ').",
+       "trap": "The lecture slide shows a curly closing quote instead of a plain one, which does not run: the quote must be '."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def get_filename():",
+        "    return input('Enter filename: ')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "Reading into a dict",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "read_grades_file opens the file, reads it line by line and splits on commas. If the first value is numeric the line is data: the numbers are converted and stored in the dict keyed by the ID. Otherwise it is the header row.",
+       "why": "Because the dict ties each student to their marks without relying on row order.",
+       "example": "202012345,9,8,9 becomes data[202012345] = [9, 8, 9].",
+       "trap": "isnumeric on text says whether it is all digits, so strip before split matters when lines carry extra spaces."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def read_grades_file(grades_filename):",
+        "    file = open(grades_filename, 'r')",
+        "    data = {}",
+        "    for line in file:",
+        "        vals = line.strip().split(',')",
+        "        if vals[0].isnumeric():",
+        "            vals = [int(v) for v in vals]",
+        "            data[vals[0]] = [vals[1], vals[2], vals[3]]",
+        "        else:",
+        "            header = vals",
+        "    return header, data"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title_ar": "Totals and the new name",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "compute_total walks every key, takes sum of the list and appends the total as a fourth item; modify_filename splits the name on the dot and puts _total before the extension.",
+       "why": "Because editing the dict walks its values, and each value is a list edited in place.",
+       "example": "[9, 8, 9] becomes [9, 8, 9, 26] and 'grades.txt' becomes 'grades_total.txt'.",
+       "trap": "append inside the key loop edits the original list, so the dict need not be returned; that works but must be intended."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def compute_total(data):",
+        "    for id in data:",
+        "        total = sum(data[id])",
+        "        data[id].append(total)",
+        "",
+        "def modify_filename(grades_filename):",
+        "    s = grades_filename.split('.')",
+        "    return s[0] + '_total.' + s[1]"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "title_ar": "Writing the file",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "write_total_file opens a new file for writing, writes the header plus ',total', then for each student writes the key followed by the comma-joined values, and closes the file.",
+       "why": "Because writing CSV keeps the file readable by any other program.",
+       "example": "'%d,%s\\n' % (id, ','.join(vals_str)) writes 202012345,9,8,9,26 on one line.",
+       "trap": "vals_str must be text: join on numbers raises TypeError, so each value is converted with str first."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def write_total_file(total_filename, header, data):",
+        "    file = open(total_filename, 'w')",
+        "    file.write(','.join(header) + ',total\\n')",
+        "    for id in data:",
+        "        vals_str = [str(v) for v in data[id]]",
+        "        file.write('%d,%s\\n' % (id, ','.join(vals_str)))",
+        "    file.close()"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "Above the average",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "print_above_avg builds the list of totals with a comprehension, computes the average, then walks the students and prints those above it.",
+       "why": "Because the average needs every total first, so it is computed once and then used for comparison.",
+       "example": "The totals 26, 27 and 25 give an average of 26, and one student at 27 is above it.",
+       "trap": "Compute the average inside the loop and it changes every pass: it must come first."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def print_above_avg(data):",
+        "    totals = [data[id][3] for id in data]",
+        "    avg = sum(totals) / len(totals)",
+        "    print('Students above average:')",
+        "    for id in data:",
+        "        if data[id][3] > avg:",
+        "            print('ID =', id)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Tuples, sets and exceptions",
+   "title_en": "",
+   "range": "23–26",
+   "summary_en": "The last part covers three structures: a tuple is a fixed list in round brackets that indexes, slices and concatenates with +; a set holds unique items with union and intersection; and exceptions with try and except stop an error from ending the program.",
+   "slides": [
+    {
+     "n": 23,
+     "title_ar": "Tuples",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A tuple builds like a list but with round brackets: shapes = ('circle', 'square', 'triangle'). It concatenates with + as in new_shapes = shapes + ('pentagon', 'rectangle') and indexes and slices like a list.",
+       "why": "Because some data should not change after it is defined, and a tuple guarantees that.",
+       "example": "new_shapes[1:3] gives ('square', 'triangle').",
+       "trap": "A one-item tuple needs a comma: (5,), not (5), which is just a number in brackets."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "shapes = ('circle', 'square', 'triangle')",
+        "new_shapes = shapes + ('pentagon', 'rectangle')",
+        "new_shapes[1:3]    # ('square', 'triangle')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Tuple",
+       "d": "A tuple is an immutable sequence in round brackets that indexes and slices but cannot be edited."
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title_ar": "Sets",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A set holds unique items: set([1,2,1,3,2]) gives {1, 2, 3} and set('awarw') gives {'a', 'w', 'r'}. It supports union and intersection.",
+       "why": "Because questions such as what appears in both, or what is distinct, become one line.",
+       "example": "With s1 = {1,2,3} and s2 = {3,4,5}: union gives {1,2,3,4,5} and intersection gives {3}.",
+       "trap": "A set keeps no order and cannot be indexed: convert to a list and sort when order matters."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "set([1, 2, 1, 3, 2])     # {1, 2, 3}",
+        "set('awarw')             # {'a', 'w', 'r'}",
+        "s1.union(s2)             # {1, 2, 3, 4, 5}",
+        "s1.intersection(s2)      # {3}"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Set",
+       "d": "A set is an unordered group of unique items in curly brackets with union and intersection."
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "title_ar": "Exceptions",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "When an error happens you can catch it instead of stopping: try attempts and except catches the expected type and responds.",
+       "why": "Because a program that dies on the first bad input is useless, and the user learns nothing.",
+       "example": "try: x = int(input()) then except ValueError: print('Invalid').",
+       "trap": "A bare except catches anything, including errors you never expected: naming the type is safer."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "try:",
+        "    x = int(input('Please enter a number: '))",
+        "except ValueError:",
+        "    print('Invalid number. Try again...')"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Exception",
+       "d": "An exception is a runtime error you can catch with try and except instead of letting it stop the program."
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "title_ar": "A loop with try",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The slide puts try inside while True: a valid input breaks the loop and a bad one is caught, printed and retried.",
+       "why": "Because this is the standard shape for input validation with exceptions: attempt, message, retry.",
+       "example": "Typing 'abc' goes to except while typing 5 breaks the loop.",
+       "trap": "Catch only ValueError and other errors still stop the program; catch everything and you may hide a bug."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "while True:",
+        "    try:",
+        "        x = int(input('Please enter a number: '))",
+        "        break",
+        "    except ValueError:",
+        "        print('Invalid number. Try again...')"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 500
+ },
+ "lab": {
+  "id": "10",
+  "title_ar": "لاب ١٠: القوائم والقواميس المتقدمة",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و١١ برنامج بيشتغلوا فعلًا من المصفوفات لحد مسألة الدرجات كاملة.",
+  "title_en": "Lab 10: Advanced Lists and Dictionaries"
+ },
+ "lecture": "10"
+}

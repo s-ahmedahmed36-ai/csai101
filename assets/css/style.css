@@ -881,3 +881,12 @@ bdi { unicode-bidi: isolate; }
 /* avatar row: same right edge as the headline, and air before the eyebrow */
 .hero-id { margin: 0 0 .85rem 0; padding: 0; justify-self: stretch; }
 .hero-head { padding-top: 0; }
+
+/* multi-line code inside question stems keeps its line breaks */
+.inline-code { white-space: pre-wrap; word-break: break-word; }
+.prac-q .inline-code, .prac-q-en .inline-code, .opt-text .inline-code,
+.fb-why .inline-code, .slide-body .inline-code {
+  display: inline-block; max-width: 100%; overflow-x: auto;
+  margin: 6px 0; padding: 6px 8px; text-align: left; line-height: 1.5;
+  background: rgba(0,0,0,.045); border-radius: 6px; font-size: .94em;
+}

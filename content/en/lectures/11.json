@@ -1,0 +1,859 @@
+{
+ "id": "11",
+ "n": 11,
+ "title_ar": "Introduction to Web Programming",
+ "title_en": "",
+ "subtitle_ar": "HTML describes structure, CSS describes appearance, and Python runs on the server, with Flask, Django and FastAPI, and a first web app with a route and a response.",
+ "pdf": "assets/pdf/lectures/L11.pdf",
+ "stats": {
+  "slides": 40,
+  "parts": 5,
+  "terms": 7,
+  "minutes": 50
+ },
+ "outcomes": [
+  "Tell the frontend from the backend and say what each layer owns.",
+  "Read an HTML file and explain head, body and the core tags.",
+  "Write a CSS rule with a selector and properties, and tell padding from margin.",
+  "Trace a request from browser to server to database and back to the answer.",
+  "Read a small Flask app and say which function answers which path, and with what.",
+  "Tell a static route from a dynamic one, and GET from POST.",
+  "Place Django and FastAPI next to Flask, and read a requirements.txt."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "What the web is made of",
+   "title_en": "",
+   "range": "1–3",
+   "summary_en": "This part sets the boundaries: the web is applications that run on a server and open in a browser. What the user sees is HTML, how it looks is CSS, and the logic that computes and decides is the backend, where Python works. Keeping the interface apart from the logic is what lets a site change without breaking.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 12: Introduction to Web Programming",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The twelfth lecture: an introduction to web programming. HTML and CSS, Python on the web, and Flask, Django and FastAPI.",
+       "why": "Because the web is where Python code runs most outside files and notebooks, and this is the first meeting between what we learned and the internet.",
+       "example": "A small Flask site answering a URL, an HTML file showing a table and a CSS file colouring a heading, all in this lecture.",
+       "trap": "The lecture does not ask you to memorise HTML tags. It asks you to know which layer owns what, and to read a small Flask app and say what it returns."
+      },
+      {
+       "type": "term",
+       "t": "Frontend",
+       "d": "The client side: HTML, CSS and JavaScript, what the user sees and touches in the browser."
+      },
+      {
+       "type": "term",
+       "t": "Backend",
+       "d": "The server side: the code that takes a request, processes it and answers, and talks to databases. Python lives here."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: what web programming is, an overview of HTML, an overview of CSS, why Python, how it fits a full workflow, three frameworks, a first app, and real applications.",
+       "why": "Because the order runs from what the user sees to the code on the server, then to the ready-made tools.",
+       "example": "Part two is HTML, part three CSS, part four Python in the workflow, part five routes, HTTP, Django and FastAPI.",
+       "trap": "The agenda slide prints HTTML, which is a typo for HTML. In an exam write HTML."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "What web programming means",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Web programming is building applications that run on the web, open from a browser and execute on a server. It has two halves: the interface the user sees, and the backend that takes requests, talks to databases and runs the logic.",
+       "why": "Because the browser has no access to the database; the server holds the data and the permissions. That split is both security and organisation.",
+       "example": "When you open your grades page the browser sends a request, the server reads your marks from the database and returns an HTML page holding the numbers.",
+       "trap": "The interface is not where the grade is computed: logic in the browser can be edited by anyone."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "# المتصفح بيبعت طلب، والسيرفر بيرد",
+        "GET /grades/20201234   ->   200 OK  +  HTML page"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "HTML: the page's structure",
+   "title_en": "",
+   "range": "4–11",
+   "summary_en": "This part is HTML, the language that tells the browser what a page contains and how it is built. Everything is an element, opened and closed by a tag, and some elements sit inside others. The head holds information about the page, the body holds what the user sees, and tags like h1, ul, table and a are the vocabulary that describes meaning. The user never sees the tags, only their result on screen.",
+   "slides": [
+    {
+     "n": 4,
+     "title_ar": "A first HTML file",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "HTML is a standard set of tags that tells the browser a page's structure. The first file declares DOCTYPE, then an html element holding a head and a body.",
+       "why": "Because the browser has to know what the title is and what the content is; without that structure all the text is one lump.",
+       "example": "The slide's example declares DOCTYPE, then html lang=\"en\" holding a head with title Hello! and a body with Hello, world!",
+       "trap": "The slide ends the file with an opening html tag instead of a closing one: a closing tag carries a slash, otherwise the browser guesses and can guess wrong."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "<!DOCTYPE html>",
+        "<html lang=\"en\">",
+        "  <head>",
+        "    <title>Hello!</title>",
+        "  </head>",
+        "  <body> Hello, world! </body>",
+        "</html>"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "HTML",
+       "d": "HTML is a markup language describing a page's structure in tags, which the browser renders."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "Tags and attributes",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "DOCTYPE declares HTML5. Each element opens with <element> and closes with </element>, elements nest inside each other, and attributes such as lang=\"en\" give the browser extra information about the element.",
+       "why": "Because an attribute adjusts what an element means without changing its kind: the same html element in another language, the same img with another source.",
+       "example": "The head describes the page and its title shows in the browser tab, while the body is what the user sees.",
+       "trap": "The common mistake is putting visible text in the head: the head is not rendered, so words placed there never appear."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "<html lang=\"en\">     <!-- اللغة الأساسية للصفحة -->",
+        "<head> <title>Hello!</title> </head>",
+        "<body> Hello, world! </body>"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "The page in the browser",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The slide shows the same file opened in a browser: the tab now reads Hello! and the page holds the line Hello, world!",
+       "why": "Because this is the difference between the file we write and the result the user sees: the same file is interpreted the same way for every visitor.",
+       "example": "The tab title comes from title and the line on the page comes from body, each from its own place.",
+       "trap": "If text does not appear, check where it sits first: inside body or inside head."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "The document tree",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The browser turns the file into a tree of elements called the DOM: html at the top, head and body under it, and each element's children under that.",
+       "why": "Because the tree is what lets CSS select a particular element and JavaScript change one part of the page.",
+       "example": "In our file: html holds head holding title, and html holds body holding the text.",
+       "trap": "Nesting is not the same as being side by side, and elements must close in the reverse order they opened."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title_ar": "Tags you use every day",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "h1 to h6 are headings of decreasing size, ul is an unordered list, ol an ordered list, li an item inside either, img shows an image, a is a link, table is a table, and form sends the user's data to the server.",
+       "why": "Because each tag describes meaning, not appearance: h1 means the page's main heading and li means an item of a list.",
+       "example": "An ordered shopping route uses ol with an li per stop; an unordered one uses ul with an li per item.",
+       "trap": "The slide calls ol an organised list and ul an unorganised one: the right words are ordered, numbered by the browser, and unordered, with no numbers."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "<h1>عنوان</h1>",
+        "<ul> <li>لبن</li> <li>عيش</li> </ul>",
+        "<a href=\"https://example.com\">لينك</a>"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "A full example with headings and links",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The example combines h1, h2 and h6, strong for bold and i for italic, a for a link with href, and ul and ol each holding li items.",
+       "why": "Because a real page is not one element but many in order, each describing one part of the content.",
+       "example": "The link <a href=\"https://cs50.harvard.edu/\">CS50 Website</a> makes the words between the tags clickable.",
+       "trap": "href is not text, it is an attribute of a: without it the words are plain text, not a link."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "<h1>A Large Heading</h1>",
+        "<h2>A Smaller Heading</h2>",
+        "A <strong>bold</strong> word and an <i>italicized</i> word!",
+        "View the <a href=\"https://cs50.harvard.edu/\">CS50 Website</a>!"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "Images and tables",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "img shows an image and takes src for the path and alt for the alternative text, br breaks a line, and a table is table holding thead and tbody, with tr per row and td per cell.",
+       "why": "Because alt is not decoration: screen readers read it, it shows when the image is missing, and it describes the image to search engines.",
+       "example": "The oceans table has a header row of Ocean, Average Depth and Maximum Depth, then a row of Pacific, 4280 m and 10911 m.",
+       "trap": "img and br have no closing tag. The slide also ends the file with an opening html tag where the closing </html> belongs."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "<img src=\"duck.jpeg\" alt=\"Rubber Duck Picture\">",
+        "<br/>",
+        "<table> <thead> <th>Ocean</th> </thead>",
+        "  <tbody> <tr> <td>Pacific</td> <td>4280 m</td> </tr> </tbody>",
+        "</table>"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title_ar": "The table on screen",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The slide shows the example's result: the duck image, two blank lines from br, then a table with headings and two rows.",
+       "why": "Because those tags already arrange the content in a readable shape with no extra styling: this is HTML alone, before any CSS.",
+       "example": "The bold heading, the rows and the rules all come from the tags, not from a stylesheet.",
+       "trap": "If the table's look is wrong, do not change the tags for appearance: tags carry meaning and CSS carries looks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "CSS: the look",
+   "title_en": "",
+   "range": "12–15",
+   "summary_en": "This part is CSS, the language that describes how elements look instead of what they mean. A rule is a selector that picks elements plus a block of properties, each with a value. CSS changes the presentation, never the content, which is why one page can print one way and display another.",
+   "slides": [
+    {
+     "n": 12,
+     "title_ar": "What CSS is",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "CSS stands for Cascading Style Sheets and describes how elements on an HTML page are presented. A property such as color: blue or text-align: center is written next to a selector that picks the elements.",
+       "why": "Because HTML says what the content is, not what colour it should be. That split makes a design change one edit in one place.",
+       "example": "In the example our first file gains a colour on its h1, so the heading is coloured without touching the text.",
+       "trap": "The common mistake is colouring with an HTML tag such as font: colour belongs to CSS and the tag keeps describing meaning."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "<style>",
+        "  h1 { color: blue; text-align: center; }",
+        "</style>"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "CSS",
+       "d": "CSS describes how elements are presented, not what they contain."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "Selector and properties",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A rule reads: a selector, then braces, and inside them a property, a colon, a value and a semicolon. The selector can be a tag such as h1 or a class such as .card.",
+       "why": "Because the selector decides who is affected: the same properties on another selector give a completely different result.",
+       "example": "h1 { color: blue; } colours every h1 on the page, while .note { color: blue; } colours only elements carrying class=\"note\".",
+       "trap": "A missing semicolon breaks the property after it, and the browser silently drops the rule."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "h1 {",
+        "  color: blue;      /* لون النص */",
+        "  text-align: center;",
+        "}"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title_ar": "The same page, styled",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The slide shows the same HTML page after one CSS rule: the heading is coloured and centred, and the content itself is unchanged.",
+       "why": "Because this is the practical proof of the split: one HTML file, a stylesheet on top, a new look over old content.",
+       "example": "Remove the CSS rule and the page returns to its first look at once, because the content never changed.",
+       "trap": "Do not fake layout with HTML tags: anything that is about appearance is set in the stylesheet."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Properties enough to start",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "color is text colour, text-align is horizontal placement, background-color is the background, width and height are the size, padding is the space inside an element, margin the space outside it, and font-family the typeface.",
+       "why": "Because padding against margin confuses beginners most, and it is the difference between inside an element and outside it.",
+       "example": "Picture a box holding text: padding sits between the text and the edge, margin sits between the box and its neighbour.",
+       "trap": "The slide says there are far too many properties, which is true. Do not memorise them all; learn colour, size, inner space and outer space."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "h1 {",
+        "  background-color: #f2f2f2;",
+        "  padding: 12px;   /* مسافة جوه */",
+        "  margin: 24px;    /* مسافة بره */",
+        "  font-family: sans-serif;",
+        "}"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "Python on the server, and Flask",
+   "title_en": "",
+   "range": "16–27",
+   "summary_en": "This part ties Python to the web: why it is used, where it stands between the browser and the database, and how a framework such as Flask turns an ordinary Python function into a page with a URL. The central idea is that the server receives a request on a path, finds the function bound to that path, runs it, and returns whatever it returned as text or HTML.",
+   "slides": [
+    {
+     "n": 16,
+     "title_ar": "Why Python for the web",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Python is one of the most used web languages: strong frameworks such as Django, Flask and FastAPI, readable code, a large community, and many packages on PyPI.",
+       "why": "Because a language you read quickly lowers mistakes, and ready packages save months of work.",
+       "example": "A project answering web requests and reading a database uses this same course language plus two or three packages.",
+       "trap": "Popularity alone is not the reason: Python fits because readability, packages and frameworks arrive together."
+      },
+      {
+       "type": "term",
+       "t": "Framework",
+       "d": "A framework is a set of ready tools that shapes a project and saves repeated work."
+      },
+      {
+       "type": "term",
+       "t": "Route",
+       "d": "A route binds a URL to a function answering requests on that address."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title_ar": "Frontend, backend, full stack",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The frontend is HTML, CSS, JavaScript and React; the backend is Python, PHP and Ruby; full stack is both in one person or one team.",
+       "why": "Because each layer has a job, and knowing which layer owns what is how you find a bug in its own place.",
+       "example": "A colour bug lives in CSS, a calculation bug in Python, a request bug in the network.",
+       "trap": "Searching for a calculation bug in the stylesheet wastes time in the wrong place."
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title_ar": "How a request travels",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The client sends an HTTP request, the server receives it with a Flask or Django app, the application logic processes the data and applies rules, the database stores and returns, and the server answers with HTML or JSON.",
+       "why": "Because every step carries a different shape of data, and mixing them causes most first-project bugs.",
+       "example": "A grades page: a request, a database lookup by student ID, an average computed in Python, and a page returned with the table.",
+       "trap": "The answer need not be a page: an app asking for data gets JSON."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "Three frameworks",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Flask is light and flexible, Django is complete with everything included, and FastAPI is modern, fast and aimed at APIs.",
+       "why": "Because choosing a framework is an engineering decision: a small project needs a fast start, a large one needs ready tools.",
+       "example": "A teaching app answering three paths is Flask; a content system with users and permissions is Django.",
+       "trap": "No framework is best in the abstract: project size, time and team decide."
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title_ar": "Flask: the lightweight one",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Flask is a backend framework: it takes HTTP requests and answers, works with databases, and as a microframework it ships the minimum while you choose the rest.",
+       "why": "Because it suits learning, small apps and APIs, and it does not impose a large project structure.",
+       "example": "app = Flask(__name__) and one function answering one path is a working app.",
+       "trap": "Light does not mean incomplete: you add form validation and the database yourself, so expect more work on large projects."
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "title_ar": "Setting up the environment",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The steps: install Python, create a virtual environment per project, and activate it before working. A virtual environment is a separate set of libraries per project.",
+       "why": "Because two projects can need two versions of the same library, and a virtual environment prevents the clash.",
+       "example": "mkdir myproject, cd myproject, python3 -m venv venv, then activate it; the environment's name shows in the shell prompt.",
+       "trap": "The slide prints venvScriptsactivate with the backslashes missing: the right forms are venv\\\\Scripts\\\\activate on Windows and source venv/bin/activate on Linux."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "mkdir myproject",
+        "cd myproject",
+        "python3 -m venv venv",
+        "source venv/bin/activate   # لينكس/ماك",
+        "venv\\Scripts\\activate      # ويندوز"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "Installing Flask",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Installing uses pip, which comes with Python: pip install Flask fetches the library and everything it depends on.",
+       "why": "Because pip is the path from your project to PyPI, and every other library takes the same path.",
+       "example": "Inside the active virtual environment, pip install Flask, and then from flask import Flask works.",
+       "trap": "Installing outside the environment leaves the next project unable to find it: install inside the active environment."
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title_ar": "A first app",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A Flask app starts by importing Flask, creating app, putting the app.route decorator on a path, and a function returning text.",
+       "why": "Because the decorator is what binds the path to the function; without it the function exists but no URL reaches it.",
+       "example": "app.route('/') on a function home returning a string means opening the home page shows that string.",
+       "trap": "The slide uses curly quotes in '/’ which breaks the code: a path needs straight quotes, '/'."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "from flask import Flask",
+        "app = Flask(__name__)",
+        "",
+        "@app.route('/')",
+        "def home():",
+        "    res = \"Hello, World! This is our first Flask app.\"",
+        "    return res"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title_ar": "What each line does",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "from flask import Flask brings the class, app = Flask(__name__) creates the application, and __name__ tells Flask where to find resources such as templates and static files.",
+       "why": "Because app is the object every route registers on, and __name__ fixes the project root.",
+       "example": "The function home returns a string, and Flask sends that string to the browser as an HTML response.",
+       "trap": "The function returns rather than prints: print lands in the terminal, return travels to the browser."
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "title_ar": "Running the app",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Running uses flask run or python app.py, and the built-in server listens on 127.0.0.1:5000.",
+       "why": "Because 127.0.0.1 means this machine, so the site runs for you alone and nobody else can open it.",
+       "example": "After starting, opening http://127.0.0.1:5000/ in the browser shows the function's text.",
+       "trap": "The built-in server is for testing, not production: the slide says so itself, and deployment needs a production server."
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "title_ar": "Reading the terminal",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The terminal prints that the server is running on that address, and every request logs a line with the path and the status code.",
+       "why": "Because the request line is the fastest way to know whether the browser reached the server at all.",
+       "example": "A successful request logs 200, a missing path 404, and a code error 500.",
+       "trap": "If no line appears at all, the problem is the address or the server, not the function."
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "title_ar": "More than one path",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Each path gets its own decorator and function: app.route('/') for home and app.route('/hello') for another page, each returning different text.",
+       "why": "Because this is the first real meaning of a site: different URLs answered with different content by one app.",
+       "example": "Opening / shows This is Home Page and opening /hello shows This is Hello, World Page.",
+       "trap": "The function name is not the path: the decorator's string is. The slide's curly quotes must be straight quotes, '/' and '/hello'."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "@app.route('/')",
+        "def index():",
+        "    return \"This is Home Page\"",
+        "",
+        "@app.route('/hello')",
+        "def hello():",
+        "    return \"This is Hello, World Page\""
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Routes, HTTP, and the other frameworks",
+   "title_en": "",
+   "range": "28–40",
+   "summary_en": "This part completes the picture: the difference between a fixed route per user and one dynamic route with a variable serving millions, then HTTP methods such as GET and POST and what they mean in Flask, then Django with its batteries-included philosophy and FastAPI for APIs, and finally a real project layout plus sites that run on Python.",
+   "slides": [
+    {
+     "n": 28,
+     "title_ar": "The static route",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A static route means one path and one function per user: route('/Elon') with its function for Elon, and route('/John') with another for John.",
+       "why": "Because it is the simplest shape and it reads easily, and it works while the addresses are few and fixed.",
+       "example": "A site with two users needs two functions; a site with ten thousand would need ten thousand, which is impossible.",
+       "trap": "The slide names both functions great, so the second overwrites the first in Python: each view needs its own name."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "@app.route('/Elon')",
+        "def greet_elon():",
+        "    return \"Welcome Elon.\"",
+        "",
+        "@app.route('/John')",
+        "def greet_john():",
+        "    return \"Welcome John.\""
+       ]
+      },
+      {
+       "type": "term",
+       "t": "HTTP",
+       "d": "HTTP is the request-response protocol between client and server; each request has a method and a path."
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "title_ar": "The dynamic route",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Instead of a function per path, a variable goes inside the path in angle brackets such as /<name>, and that name arrives at the function as a parameter.",
+       "why": "Because one route of five lines serves any number of users, which is the difference between a demo and a site.",
+       "example": "route('/<name>') with a function greet(name) returns a greeting holding the name from the address.",
+       "trap": "The slide writes the path as '/' while the function takes name, which raises TypeError because the path sends no variable. The right path is '/<name>'."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "@app.route('/<name>')",
+        "def greet(name):",
+        "    return f\"Welcome {name}.\""
+       ]
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "title_ar": "HTTP: request and response",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "HTTP is the protocol that lets client and server exchange information: the browser sends a request and the server answers. Each request carries a method and a path, and each answer carries a status code.",
+       "why": "Because everything on the web rides this protocol, and understanding it lets you read any request log.",
+       "example": "Opening a page is GET on a path, answered 200 with HTML; a missing page is answered 404.",
+       "trap": "The method is part of the request, not of the address you type: the same path with different methods does different things."
+      }
+     ]
+    },
+    {
+     "n": 31,
+     "title_ar": "GET and POST in Flask",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "GET fetches information and POST sends data to create or update. In Flask the allowed methods go in methods, and the incoming one is read from request.method.",
+       "why": "Because the difference is not cosmetic: GET repeats safely and stays in history, while POST changes something on the server.",
+       "example": "route('/login', methods=['GET', 'POST']) with a function that branches: on POST it logs in, otherwise it shows the form.",
+       "trap": "The slide puts methods inside the string, route('/login, methods=[...]'). The right form closes the string after the path and passes methods as a decorator argument."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "@app.route('/login', methods=['GET', 'POST'])",
+        "def login():",
+        "    if request.method == 'POST':",
+        "        return do_the_login()",
+        "    return show_the_login_form()"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "title_ar": "Django: the idea",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Django lets you write Python that generates HTML and CSS dynamically, so the site answers according to what the user does.",
+       "why": "Because real sites are not fixed pages: the same page shows different data for each user.",
+       "example": "A page holding a student's name and marks is generated at request time from the database, not written by hand.",
+       "trap": "Dynamic does not mean JavaScript: the generation happens on the server before the page reaches the browser."
+      }
+     ]
+    },
+    {
+     "n": 33,
+     "title_ar": "Installing Django and starting a project",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "pip3 install Django installs it, django-admin startproject PROJECT_NAME creates the starter files, then manage.py runs commands, settings.py holds configuration, urls.py routes addresses, and python manage.py runserver starts it.",
+       "why": "Because a project needs one place for settings and one for addresses, and both exist from the first moment.",
+       "example": "After runserver the browser opens Django's default page with no code written yet.",
+       "trap": "The slide says this server is local and unreachable from outside, which is right, and it is why it is for development, not deployment."
+      }
+     ]
+    },
+    {
+     "n": 34,
+     "title_ar": "The project files",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The slide shows a Django project's file tree: the main folder holding manage.py, settings.py, urls.py and the app folder.",
+       "why": "Because knowing where each file lives saves time at the first problem, and most startup problems live in settings or urls.",
+       "example": "The path starts in urls.py, reaches a function in views, and the function returns a response.",
+       "trap": "Those files are generated: edit them, do not delete them."
+      }
+     ]
+    },
+    {
+     "n": 35,
+     "title_ar": "Django: batteries included",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Django ships an ORM for the database, an admin panel, an authentication system and a template engine, so large systems such as shops and content platforms are built with it.",
+       "why": "Because those tools arrive ready, so a project starts from your logic instead of from building the basics.",
+       "example": "from django.http import HttpResponse with home(request) returning an HttpResponse holding text is the smallest Django answer.",
+       "trap": "Batteries included does not mean light: Django takes longer to learn than Flask, and small projects may not need it."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "from django.http import HttpResponse",
+        "",
+        "def home(request):",
+        "    return HttpResponse(\"Welcome to my site!\")"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 36,
+     "title_ar": "The view function",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "home is a view function: it takes a web request and returns a web response. The first parameter is always request, and the answer is an HttpResponse.",
+       "why": "Because the server calls your function on every request, and the request carries everything coming from the user.",
+       "example": "Changing the text inside HttpResponse changes what the user sees, without changing the function's shape.",
+       "trap": "Forgetting to return an HttpResponse and returning plain text makes Django raise an error, because the answer must be a response object."
+      }
+     ]
+    },
+    {
+     "n": 37,
+     "title_ar": "FastAPI: for APIs",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "FastAPI focuses on speed, supports asynchronous code, generates API documentation automatically, and uses type hints and Pydantic to validate data.",
+       "why": "Because apps read data from other apps, and automatic validation stops bad input before it reaches the logic.",
+       "example": "app = FastAPI() with @app.get('/') and a function returning a dict answers ready-made JSON.",
+       "trap": "FastAPI answers JSON rather than HTML pages: for pages, Flask or Django fits better."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "from fastapi import FastAPI",
+        "app = FastAPI()",
+        "",
+        "@app.get(\"/\")",
+        "def read_root():",
+        "    return {\"message\": \"Hello World\"}"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 38,
+     "title_ar": "Reading the FastAPI code",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The first line imports the class, the second creates the app, the decorator @app.get('/') binds the path to the function, and the function returns a dict.",
+       "why": "Because the idea is the same in every framework: a path, a function, an answer. The tools differ, not the principle.",
+       "example": "The answer {\"message\": \"Hello World\"} reaches the other app as JSON.",
+       "trap": "The function returns a dict rather than a string; FastAPI turns it into JSON."
+      }
+     ]
+    },
+    {
+     "n": 39,
+     "title_ar": "A real project",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A real project keeps a requirements.txt recording its libraries and versions: the framework, an ORM, a template engine, an HTTP client and a validation library.",
+       "why": "Because pinned versions make the project run the same for everyone, which is the first condition for working together.",
+       "example": "Flask==2.3.3, SQLAlchemy==2.0.23, Jinja2==3.1.2, Requests==2.31.0 and Pydantic==2.4.2 cover the web, the database, templates, requests and validation.",
+       "trap": "Leave the version open and a library update can break a working project without you touching your code."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "# requirements.txt",
+        "Flask==2.3.3",
+        "SQLAlchemy==2.0.23",
+        "Jinja2==3.1.2",
+        "Requests==2.31.0",
+        "Pydantic==2.4.2"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 40,
+     "title_ar": "Sites built on Python",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Instagram runs on Django, Spotify uses Python in its backend and data analysis, Dropbox started in Python, Reddit is among the largest Python sites, and NASA uses it for data tools.",
+       "why": "Because these examples show the language you are learning runs systems with millions of users, not exercises.",
+       "example": "A large site is not one framework: a Django service, a FastAPI service for data, and Python scripts for analysis.",
+       "trap": "Fame is not proof of fit by itself: what counts is what suits your project's size, team and time."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 500
+ },
+ "lab": {
+  "id": "11",
+  "title_ar": "لاب ١١: برمجة الويب",
+  "summary_ar": "٣ أكواد فيها أخطاء تتصلّح، و١١ برنامج بيشتغلوا فعلًا من بناء HTML لجدول مسارات لقراءة requirements.",
+  "title_en": "Lab 11: Web Programming"
+ },
+ "lecture": "11"
+}

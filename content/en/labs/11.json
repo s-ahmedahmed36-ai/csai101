@@ -1,0 +1,152 @@
+{
+ "id": "11",
+ "n": 11,
+ "lecture": "11",
+ "title_ar": "لاب ١١: برمجة الويب",
+ "title_en": "Lab 11: Web Programming",
+ "intro_ar": "This lab works the lecture's ideas through Python programs that really run: building HTML from data, counting tags and checking their balance, a route table answering requests, matching a dynamic route, reading a query string and a form, status codes, parsing a CSS rule, reading requirements.txt and filling a template. Every program was run and the output shown is what it printed.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "Fix the errors",
+   "title_en": "",
+   "sub_ar": "Three broken snippets: one with curly quotes in the path, one whose path never sends the variable its function wants, one putting methods inside the path string.",
+   "items": [
+    {
+     "n": 1,
+     "code": "@app.route(‘/hello’)\ndef hello():\n    return \"Hello page\"",
+     "answer": "@app.route('/hello')\ndef hello():\n    return \"Hello page\"",
+     "errors": [
+      {
+       "bad": "@app.route(‘/hello’)",
+       "fix": "@app.route('/hello')",
+       "why_ar": "Curly quotes are not Python string quotes, so the whole line fails to parse. It needs straight quotes: '/hello'."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "@app.route('/')\ndef greet(name):\n    return f\"Welcome {name}\"",
+     "answer": "@app.route('/<name>')\ndef greet(name):\n    return f\"Welcome {name}\"",
+     "errors": [
+      {
+       "bad": "@app.route('/')",
+       "fix": "@app.route('/<name>')",
+       "why_ar": "The path '/' sends no value, so a function taking name is called without an argument and raises TypeError. The angle brackets in /<name> capture that part of the address."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "@app.route('/login, methods=['GET', 'POST']')\ndef login():\n    return \"login\"",
+     "answer": "@app.route('/login', methods=['GET', 'POST'])\ndef login():\n    return \"login\"",
+     "errors": [
+      {
+       "bad": "@app.route('/login, methods=['GET', 'POST']')",
+       "fix": "@app.route('/login', methods=['GET', 'POST'])",
+       "why_ar": "The path is one string and methods is a second argument of the decorator. Inside the string the path itself becomes wrong and no methods are set."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "kind": "run",
+   "title_ar": "Programs to run",
+   "title_en": "",
+   "sub_ar": "Eleven programs, from building an HTML page out of data to reading requirements.txt and filling a template, all plain Python that loops, splits and prints.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Building an HTML page from data",
+     "hint_ar": "Build the lines in a list, join them, and format inside the loop.",
+     "code": "courses = [(\"CSAI 101\", 3), (\"MATH 101\", 4)]\nlines = [\"<!DOCTYPE html>\", \"<html lang=\\\"ar\\\">\", \"  <head><title>Courses</title></head>\", \"  <body>\", \"    <h1>My courses</h1>\", \"    <ul>\"]\nfor name, hours in courses:\n    lines.append(f\"      <li>{name} - {hours} hours</li>\")\nlines += [\"    </ul>\", \"  </body>\", \"</html>\"]\nprint(\"\\n\".join(lines))",
+     "inputs": [],
+     "run": "<!DOCTYPE html>\n<html lang=\"ar\">\n  <head><title>Courses</title></head>\n  <body>\n    <h1>My courses</h1>\n    <ul>\n      <li>CSAI 101 - 3 hours</li>\n      <li>MATH 101 - 4 hours</li>\n    </ul>\n  </body>\n</html>"
+    },
+    {
+     "n": 2,
+     "en": "Counting tags",
+     "hint_ar": "count counts repeats, so count the opening and closing forms.",
+     "code": "html = \"<ul><li>a</li><li>b</li><li>c</li></ul>\"\nprint(html.count(\"<li>\"))\nprint(html.count(\"</li>\"))\nprint(html.count(\"<ul>\"))",
+     "inputs": [],
+     "run": "3\n3\n1"
+    },
+    {
+     "n": 3,
+     "en": "Checking tag balance",
+     "hint_ar": "Use re.findall for every tag and a stack for opening and closing.",
+     "code": "import re\nhtml = \"<body><h1>Hi</h1><p>text</p></body>\"\nstack = []\nok = True\nfor tag in re.findall(r\"</?[a-zA-Z0-9]+>\", html):\n    if tag.startswith(\"</\"):\n        name = tag[2:-1]\n        if stack and stack[-1] == name:\n            stack.pop()\n        else:\n            ok = False\n            break\n    else:\n        stack.append(tag[1:-1])\nprint(\"balanced\" if ok and not stack else \"unbalanced\")",
+     "inputs": [],
+     "run": "balanced"
+    },
+    {
+     "n": 4,
+     "en": "A route table answering requests",
+     "hint_ar": "A dict from path to answer, and in tells you whether it exists.",
+     "code": "routes = {\"/\": \"This is Home Page\", \"/hello\": \"This is Hello, World Page\", \"/about\": \"About us\"}\nfor path in [\"/\", \"/hello\", \"/nope\"]:\n    if path in routes:\n        print(200, routes[path])\n    else:\n        print(404, \"Not Found\")",
+     "inputs": [],
+     "run": "200 This is Home Page\n200 This is Hello, World Page\n404 Not Found"
+    },
+    {
+     "n": 5,
+     "en": "Matching dynamic routes",
+     "hint_ar": "Split both paths on the slash and compare part by part.",
+     "code": "def match(pattern, path):\n    parts_p = pattern.strip(\"/\").split(\"/\")\n    parts_u = path.strip(\"/\").split(\"/\")\n    if len(parts_p) != len(parts_u):\n        return None\n    values = {}\n    for p, u in zip(parts_p, parts_u):\n        if p.startswith(\"<\") and p.endswith(\">\"):\n            values[p[1:-1]] = u\n        elif p != u:\n            return None\n    return values\nprint(match(\"/\", \"/\"))\nprint(match(\"/<name>\", \"/ahmed\"))\nprint(match(\"/user/<name>/grade\", \"/user/sara/grade\"))\nprint(match(\"/<name>\", \"/a/b\"))",
+     "inputs": [],
+     "run": "{}\n{'name': 'ahmed'}\n{'name': 'sara'}\nNone"
+    },
+    {
+     "n": 6,
+     "en": "Reading a query string",
+     "hint_ar": "Split on & then on = for each pair.",
+     "code": "query = \"user=ali&n=3&sort=desc\"\npairs = {}\nfor part in query.split(\"&\"):\n    key, value = part.split(\"=\")\n    pairs[key] = value\nprint(pairs)\nprint(pairs[\"n\"], int(pairs[\"n\"]) + 1)",
+     "inputs": [],
+     "run": "{'user': 'ali', 'n': '3', 'sort': 'desc'}\n3 4"
+    },
+    {
+     "n": 7,
+     "en": "Reading form data",
+     "hint_ar": "The same split, and note a repeated key keeps the last value.",
+     "code": "form = \"name=Ali&grade=9&grade=10\"\ndata = {}\nfor part in form.split(\"&\"):\n    key, value = part.split(\"=\")\n    data[key] = value\nprint(data)\nprint(int(data[\"grade\"]))",
+     "inputs": [],
+     "run": "{'name': 'Ali', 'grade': '10'}\n10"
+    },
+    {
+     "n": 8,
+     "en": "Status codes",
+     "hint_ar": "A dict of codes and get returning the fallback for an unknown one.",
+     "code": "codes = {200: \"OK\", 301: \"Moved\", 404: \"Not Found\", 500: \"Server Error\"}\nfor code in [200, 404, 500, 418]:\n    print(code, codes.get(code, \"Unknown\"))",
+     "inputs": [],
+     "run": "200 OK\n404 Not Found\n500 Server Error\n418 Unknown"
+    },
+    {
+     "n": 9,
+     "en": "Parsing CSS rules",
+     "hint_ar": "Split on } then on { for each rule.",
+     "code": "css = \"h1 { color: blue; text-align: center; } .note { color: red; }\"\nrules = []\nfor chunk in css.split(\"}\"):\n    if \"{\" not in chunk:\n        continue\n    selector, body = chunk.split(\"{\")\n    props = [p.strip() for p in body.split(\";\") if p.strip()]\n    rules.append((selector.strip(), props))\nfor selector, props in rules:\n    print(selector, len(props), props)",
+     "inputs": [],
+     "run": "h1 2 ['color: blue', 'text-align: center']\n.note 1 ['color: red']"
+    },
+    {
+     "n": 10,
+     "en": "Reading requirements.txt",
+     "hint_ar": "Skip blank lines and comments, then split on ==.",
+     "code": "text = \"Flask==2.3.3\\nSQLAlchemy==2.0.23\\n# comment\\nJinja2==3.1.2\"\nlibs = []\nfor line in text.splitlines():\n    line = line.strip()\n    if not line or line.startswith(\"#\"):\n        continue\n    name, version = line.split(\"==\")\n    libs.append((name, version))\nprint(libs)\nprint(len(libs))",
+     "inputs": [],
+     "run": "[('Flask', '2.3.3'), ('SQLAlchemy', '2.0.23'), ('Jinja2', '3.1.2')]\n3"
+    },
+    {
+     "n": 11,
+     "en": "Filling a template",
+     "hint_ar": "format by name inside a loop over the rows.",
+     "code": "template = \"Welcome {name}, you have {n} new messages.\"\nrows = [(\"Ahmed\", 2), (\"Sara\", 0), (\"Ali\", 5)]\nfor name, n in rows:\n    print(template.format(name=name, n=n))",
+     "inputs": [],
+     "run": "Welcome Ahmed, you have 2 new messages.\nWelcome Sara, you have 0 new messages.\nWelcome Ali, you have 5 new messages."
+    }
+   ]
+  }
+ ]
+}

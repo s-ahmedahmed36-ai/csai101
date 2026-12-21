@@ -1,0 +1,687 @@
+{
+ "id": "09",
+ "n": 9,
+ "title_ar": "Functions",
+ "title_en": "",
+ "subtitle_ar": "Defining and calling a function, the return value, local scope, importing between files, and how a big program splits into small tasks.",
+ "pdf": "assets/pdf/lectures/L09.pdf",
+ "stats": {
+  "slides": 26,
+  "parts": 5,
+  "terms": 6,
+  "minutes": 44
+ },
+ "outcomes": [
+  "Tell a built-in function from one you write yourself, and explain why the second matters.",
+  "Define a function with def, inputs and a return, and call it from the same file and from another file.",
+  "Understand that return stops the function and hands back the value, and that a function without return gives None.",
+  "Explain local scope: variables inside a function do not exist outside it and are gone after the return.",
+  "Know that a list changed inside a function stays changed outside, while a number or string does not.",
+  "Split a program into small tasks, each a function, and join them into one organised program."
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "title_ar": "Why functions",
+   "title_en": "",
+   "range": "1–3",
+   "summary_en": "This part starts from the difference between a built-in such as math.sqrt and a function you write. The inputs sit between the brackets and the result comes back through return. The gain is not cosmetic: repeated work is written once, so errors drop, the code gets shorter and easier to read, and the function can be reused in other programs.",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture 09: Functions",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The ninth lecture: functions. From here a program stops being lines in a row and starts becoming parts, each with a name and a job.",
+       "why": "Because no real program fits in your head at once; a function lets you understand one piece at a time.",
+       "example": "The factorial: the calculation is written once and called as fact(5), fact(3) and fact(0).",
+       "trap": "A function is not magic: it has inputs and outputs. A wrong input gives a wrong result even with correct code."
+      },
+      {
+       "type": "term",
+       "t": "Function",
+       "d": "A function is a named block of code that takes inputs and returns a result when called."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Built-in vs user-defined",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Python ships built-ins such as math.sqrt, math.ceil, math.exp and math.log, and you write your own such as fact(x), degree2rad(deg) and distance(x1, y1, x2, y2). What sits in the brackets are the inputs; what comes back is the result.",
+       "why": "Because the difference is who wrote it, not how it looks: both are called the same way, so knowing the shape lets you use either.",
+       "example": "math.sqrt(16) gives 4.0 and distance(0, 0, 3, 4) gives 5.0: same shape, a name, brackets and inputs.",
+       "trap": "math.sqrt of a negative does not return a real number: the function does not repair its input, it just runs on it."
+      },
+      {
+       "type": "term",
+       "t": "Argument",
+       "d": "An argument is the value you send the function between the brackets, such as 16 in math.sqrt(16)."
+      },
+      {
+       "type": "term",
+       "t": "Return value",
+       "d": "The return value is what the function hands back and what replaces the call in that line."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title_ar": "Why write your own",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The slide compares computing x!/y! twice: once with two loops written out, once with fact(x) and fact(y). The gains: fewer errors, better organisation, more readable code, reuse, and the ability to write longer programs.",
+       "why": "Because a loop written twice gets fixed twice, and a bug in it repeats. A function is written once and fixed once.",
+       "example": "Instead of two factorial loops, two lines: fx = fact(x) and fy = fact(y).",
+       "trap": "Reuse is not free: name the function clearly and document its inputs, or you forget what it takes a week later."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "Defining and calling",
+   "title_en": "",
+   "range": "4–10",
+   "summary_en": "This part is the core skill: write def with a name and inputs, put the work inside, hand the result back with return. Then call it from the same file with an ordinary line, or from another file with import. It covers importing the whole module (myfact.fact) against importing the function alone (from myfact import fact), and the __main__ guard that stops test code running on import.",
+   "slides": [
+    {
+     "n": 4,
+     "title_ar": "A first function",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Defining fact: the input is a number x, the output its factorial, the body multiplies fx by each value and returns fx at the end. The same code that was a script is now a named function.",
+       "why": "Because a script runs once and is gone, while a function stays there to be called whenever needed.",
+       "example": "def fact(x), then fx = 1, a loop over range(1, x+1), and return fx at the end. fact(5) gives 120.",
+       "trap": "The def line alone executes nothing: it registers the function, and the body runs only when called."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def fact(x):",
+        "    # calculates the factorial of a number",
+        "    fx = 1",
+        "    for i in range(1, x + 1):",
+        "        fx = fx * i",
+        "    return fx",
+        "",
+        "print(fact(5))    # 120"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "Ways to call",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A function is called two ways: from the file it lives in, or from another file after importing it. This slide opens the topic and the next ones detail it.",
+       "why": "Because that is what turns a function from a local thing into a tool you use across your programs.",
+       "example": "Same file: print(fact(5)). Another file: import myfact then myfact.fact(5).",
+       "trap": "If the two files are not in the same folder the import fails: Python looks in the current folder and along sys.path."
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title_ar": "Calling from the same file",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The order: the function is defined first, then the script reads N, then calls fact(N) inside print. On the call Python runs the whole body and the returned value takes the call's place.",
+       "why": "Because understanding the order prevents the usual confusion, where people think the print happens first.",
+       "example": "N = int(input('Enter N')) then print(fact(N)). With N = 5 the print shows 120.",
+       "trap": "Calling the function before its definition in the same file raises NameError, because the name does not exist yet."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def fact(x):",
+        "    fx = 1",
+        "    for i in range(1, x + 1):",
+        "        fx = fx * i",
+        "    return fx",
+        "",
+        "N = int(input('Enter N'))",
+        "print(fact(N))"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "Calling from another file",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The function lives in myfact.py; the other file does import myfact and then calls myfact.fact(N). The full name must carry the module name first.",
+       "why": "Because a full import avoids clashes: with a fact in two files, the module name separates them.",
+       "example": "import myfact then print(myfact.fact(5)) prints 120.",
+       "trap": "Without the import the name myfact does not exist and you get NameError: the import is what lets one file know another."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "# myfact.py",
+        "def fact(x):",
+        "    fx = 1",
+        "    for i in range(1, x + 1):",
+        "        fx = fx * i",
+        "    return fx",
+        "",
+        "# other file, same folder",
+        "import myfact",
+        "N = int(input('Enter N'))",
+        "print(myfact.fact(N))"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title_ar": "The __main__ guard",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "If myfact.py also holds test code that reads N and prints, that code runs on import too. The fix is to put the test code under if __name__ == '__main__':, so the file runs as a script when you launch it and stays quiet when imported.",
+       "why": "Because an import should fetch the functions, not run a whole program and wait for user input.",
+       "example": "Run directly, __name__ is '__main__'; imported, it is the module name myfact.",
+       "trap": "The lecture slide writes fx = fx * I with a capital I, which breaks the program: the name must be a lowercase i."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "# myfact.py",
+        "def fact(x):",
+        "    fx = 1",
+        "    for i in range(1, x + 1):",
+        "        fx = fx * i",
+        "    return fx",
+        "",
+        "if __name__ == '__main__':",
+        "    N = int(input('Enter N'))",
+        "    print(fact(N))"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "__main__",
+       "d": "__main__ is the module name when a file runs directly; on import it becomes the file's own name."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Two ways to import",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Either import the whole module and prefix every call with its name (math.cos, math.pi), or import just the functions you need and use them bare (from math import cos, pi then cos(pi)).",
+       "why": "Because the first guards against clashes and the second shortens the code; each has its place.",
+       "example": "import math then math.cos(math.pi); or from math import cos, pi then cos(pi). Same result.",
+       "trap": "from math import * is convenient but floods the namespace: any same-named function of yours gets shadowed."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "import math",
+        "print(math.cos(math.pi))",
+        "",
+        "from math import cos, pi",
+        "print(cos(pi))"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title_ar": "Importing one function",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The third shape: from myfact import fact, then fact(N) without the module name. Both files sit in the same folder.",
+       "why": "Because it reads cleaner when you only need one function from the file.",
+       "example": "from myfact import fact then print(fact(6)) prints 720.",
+       "trap": "If the file is renamed the import fails: the name in import must match the file exactly."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "Full examples",
+   "title_en": "",
+   "range": "11–16",
+   "summary_en": "Six complete functions, each teaching a different shape: a converter and a distance, a validator that re-asks, a drawer that returns nothing, one that returns a number, and one that returns two values as a tuple. What repeats is a defined input list, a clear result, and a body that stops at return.",
+   "slides": [
+    {
+     "n": 11,
+     "title_ar": "Converter and distance",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "degree2rad takes degrees and returns radians using pi; distance takes two points and returns the gap with sqrt. Both import from math inside the function.",
+       "why": "Because importing inside the function keeps it self-contained: move it to another file and it still runs.",
+       "example": "degree2rad(180) gives 3.14159 and distance(0, 0, 3, 4) gives 5.0.",
+       "trap": "An import inside a function runs on every call. Harmless here, but in a big loop put it at the top of the file."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def degree2rad(deg):",
+        "    from math import pi",
+        "    rad = deg * pi / 180",
+        "    return rad",
+        "",
+        "def distance(x1, y1, x2, y2):",
+        "    from math import sqrt",
+        "    dist = sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)",
+        "    return dist"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title_ar": "Checking the input",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "correct_input takes a message, a low and a high, asks, and re-asks with an error message while the value sits outside the range, returning it once valid.",
+       "why": "Because validating in one place lets the whole program use it instead of repeating the loop per question.",
+       "example": "correct_input('Enter num:', 0, 10) with -5, then 11, then 4 returns 4.0.",
+       "trap": "The function returns a float because it reads with float, even when the user types 4. Read with int if you need whole numbers."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def correct_input(msg, low, high):",
+        "    x = float(input(msg))",
+        "    while x < low or x > high:",
+        "        x = float(input('Error! ' + msg))",
+        "    return x"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "A function with no result",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "draw_line draws a line of length n in the character ch. If ch is empty or n is zero it returns immediately with a bare return; otherwise it prints and ends with None.",
+       "why": "Because not every function returns a value: some exist for a side effect such as printing.",
+       "example": "draw_line(5, '*') prints ***** and draw_line(0, 'X') prints nothing.",
+       "trap": "A bare return means leave the function now. Put it after the loop only and the function prints an extra empty line."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def draw_line(n, ch):",
+        "    if ch == '' or n == 0:",
+        "        return",
+        "    for i in range(n):",
+        "        print(ch, end='')",
+        "    print('')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title_ar": "A function with no inputs",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "get_positive_number takes no inputs: it asks by itself, checks the number is positive, and returns it.",
+       "why": "Because some functions exist to fetch the data from the user, so taking it as input makes no sense.",
+       "example": "get_positive_number() with -3, then -5, then 5 returns 5.",
+       "trap": "This function is hard to test because it depends on input; separate reading from checking if you need to test it."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def get_positive_number():",
+        "    x = int(input('Enter positive number:'))",
+        "    while x < 0:",
+        "        x = int(input('Error! Enter positive number:'))",
+        "    return x"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "The same idea elsewhere",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "This slide shows drawFixedLine written in MATLAB, not Python: for i=1:30 and fprintf. The idea is the same: a function with no inputs and no return whose job is printing a fixed-length line.",
+       "why": "Because the comparison shows the ideas are not tied to a language: function, inputs, result, body look the same anywhere.",
+       "example": "In Python the same thing is print('-x-' * 30) inside a function with no inputs.",
+       "trap": "Do not paste it into Python: for i=1:30 and fprintf are MATLAB syntax and will raise SyntaxError."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "% MATLAB, not Python",
+        "function drawFixedLine",
+        "for i=1:30",
+        "     fprintf('-x-');",
+        "end",
+        "fprintf('\\n');",
+        "end"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "The code above is MATLAB for illustration only; in Python use print('-x-' * 30)."
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title_ar": "More than one result",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "sort2 takes two numbers and returns them sorted, larger first, as a tuple. You can unpack it: l, s = sort2(5, 10), or index it: a[0] and a[1].",
+       "why": "Because returning several values saves a second call and lets one operation produce two linked results.",
+       "example": "l, s = sort2(5, 10) gives l = 10 and s = 5, and type(sort2(5, 10)) is tuple.",
+       "trap": "The order matters: return large, small is not return small, large. Swap them and the unpacking silently gives the values backwards."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def sort2(x, y):",
+        "    if x >= y:",
+        "        large = x",
+        "        small = y",
+        "    else:",
+        "        large = y",
+        "        small = x",
+        "    return large, small",
+        "",
+        "l, s = sort2(5, 10)    # l = 10, s = 5"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "tuple",
+       "d": "A tuple is an ordered, unchangeable group of values, which is what return a, b hands back."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "Inside the function",
+   "title_en": "",
+   "range": "17–20",
+   "summary_en": "This part covers the full shape of a function and local scope. def, a name and brackets; return stops the function the way break stops a loop. Variables inside a function have their own space, deleted when the function returns. The key difference: a list changed inside stays changed outside, while a number or string does not.",
+   "slides": [
+    {
+     "n": 17,
+     "title_ar": "The shape of a function",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The shape: def fname(in_arg1, in_arg2, ...). def defines, the name follows, and the argument list sits in brackets. The result must come back through return, and return can happen at any point.",
+       "why": "Because this shape is the contract between the function and its caller: known inputs, known result.",
+       "example": "def sort2(x, y) then return large, small. Drop the return and the call gives None.",
+       "trap": "return stops the function the way break stops a loop, but it leaves the whole function: put it inside a loop and the rest of the loop never runs."
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title_ar": "Local workspace",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "In the script w and y are visible, while fx, x and i live inside the function and are not visible outside. The function's space holds fx, x and i, and it is deleted when the function returns.",
+       "why": "Because this isolation stops one function corrupting another's variable of the same name.",
+       "example": "w = 4 then y = fact(w) gives 24, but print(fx) afterwards raises NameError.",
+       "trap": "A variable created inside a function is local: to get its value outside you must return it."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def fact(x):",
+        "    fx = 1",
+        "    for i in range(1, x + 1):",
+        "        fx = fx * i",
+        "    return fx",
+        "",
+        "w = 4",
+        "y = fact(w)",
+        "print(y)      # 24",
+        "print(fx)     # NameError"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Local variable",
+       "d": "A local variable is created inside a function and exists only there."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "Script vs function",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A script runs line by line and its variables are global, visible inside any function. A function has its own space. Most importantly: change an argument inside and a list changes outside, while a number or string does not.",
+       "why": "Because this difference is a silent bug source: a function edits a list and you never notice.",
+       "example": "l_app(l) appends 3 to l so it becomes [1, 2, 3] outside. n_app(k) changes n inside only, and k stays 5.",
+       "trap": "The rule is about types, not functions: a list is an object edited in place, while a number is a new value bound to a new variable."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def l_app(x):",
+        "    x.append(3)",
+        "",
+        "l = [1, 2]",
+        "l_app(l)",
+        "print(l)      # [1, 2, 3]"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title_ar": "Lists as arguments",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The slide makes the same point with one example: l_app appends 3 and after the call the list l is [1, 2, 3].",
+       "why": "Because if you want the original list intact, copy it inside the function before editing.",
+       "example": "x.append(3) edits the very list in memory, so the change shows outside.",
+       "trap": "Writing x = x + [3] inside the function builds a new list and leaves the original alone: append edits, + copies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Modular programming",
+   "title_en": "",
+   "range": "21–26",
+   "summary_en": "The last part assembles everything into a real program: read three grades with validation, turn each into a rank with grade2rank, and print the result. The idea is modularity: split a big problem into tasks, make each task a function, then join them. The rules: one job per file, clear inputs and outputs, and readable error messages.",
+   "slides": [
+    {
+     "n": 21,
+     "title_ar": "The problem",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The task: a program reads marks for maths, science and English out of 100 and prints Excellent from 90, Very Good from 80, Good from 70. The sample takes 94, 87 and 77 and prints Excellent, Very Good and Good.",
+       "why": "Because the problem repeats: one rule over three subjects, and repetition signals a function.",
+       "example": "94 gives Excellent, 87 gives Very Good and 77 gives Good.",
+       "trap": "The boundaries are where people slip: exactly 90 is Excellent, not Very Good, because the test is >= and not >."
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "Splitting the program",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The program splits into three tasks: reading a validated mark (correct_input), turning a mark into a rank (grade2rank), and printing the result in the main program.",
+       "why": "Because each task is written once and fixed once, and the main program stays short and shows only the logic.",
+       "example": "m = correct_input(...) then mr = grade2rank(m) then print(f'You got {mr} in Math').",
+       "trap": "The main program knows no grading rules: it calls the function. Change the rules and you edit one place."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "m = correct_input('Enter math grade from 0 to 100: ', 0, 100)",
+        "s = correct_input('Enter science grade from 0 to 100: ', 0, 100)",
+        "e = correct_input('Enter english grade from 0 to 100: ', 0, 100)",
+        "mr = grade2rank(m)",
+        "sr = grade2rank(s)",
+        "er = grade2rank(e)",
+        "print(f'You got {mr} in Math')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title_ar": "The files",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Each function gets its own file, correct_input.py and grade2rank.py, and the main program imports them with from ... import ....",
+       "why": "Because one file per task lets the project grow without becoming one unreadable block.",
+       "example": "from correct_input import correct_input, then correct_input(...) directly.",
+       "trap": "When the file and the function share a name the import reads confusingly; clearer file names help, such as grades.py."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "from correct_input import correct_input",
+        "from grade2rank import grade2rank",
+        "",
+        "m = correct_input('Enter math grade from 0 to 100: ', 0, 100)",
+        "mr = grade2rank(m)",
+        "print(f'You got {mr} in Math')"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title_ar": "grade2rank",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "grade2rank is an elif chain: 90 and above Excellent, 80 Very Good, 70 Good, 60 Fair, anything else Fail, and return r at the end.",
+       "why": "Because an elif chain runs in order: the first test that holds takes the value and the rest are skipped.",
+       "example": "grade2rank(90) gives Excellent and grade2rank(89) gives Very Good.",
+       "trap": "Start with the smaller test (x >= 60) and everything becomes Fair: ordering from largest to smallest is mandatory."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "def grade2rank(x):",
+        "    if x >= 90:",
+        "        r = 'Excellent'",
+        "    elif x >= 80:",
+        "        r = 'Very Good'",
+        "    elif x >= 70:",
+        "        r = 'Good'",
+        "    elif x >= 60:",
+        "        r = 'Fair'",
+        "    else:",
+        "        r = 'Fail'",
+        "    return r"
+       ]
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "title_ar": "Divide and conquer",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A big problem splits into small tasks, each may split again, and the solutions are combined. The tree on the slide shows the main program calling tasks that may call smaller ones.",
+       "why": "Because your head holds one task at a time; splitting turns a scary problem into a chain of clear steps.",
+       "example": "The grades program: main calls correct_input, grade2rank and print, each doing one thing.",
+       "trap": "Over-splitting costs: many files of two-line functions are hard to follow. Split where a task stands on its own."
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "title_ar": "Best practice",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The rules: one job per module, flexibility comes from inputs and outputs, general-purpose functions need documented inputs and readable error messages. Organisation comes with experience, and the goal is not the largest number of files.",
+       "why": "Because organised code is read months later, by you. The organisation serves you, not the computer.",
+       "example": "A function returning a clear error such as 'Error! Enter num:' saves the user from guessing.",
+       "trap": "A vague message like 'invalid' never says what is right: the error text is part of the function, not an extra."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "practice": {
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة",
+   "تتبّع"
+  ],
+  "count": 524
+ },
+ "lab": {
+  "id": "09",
+  "title_ar": "لاب ٠٩: الدوال",
+  "summary_ar": "٣ دوال فيها أخطاء تتصلّح، و١١ برنامج بيشتغلوا فعلًا من تعريف الدالة لحد الاستيراد بين ملفين."
+ }
+}

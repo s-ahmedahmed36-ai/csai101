@@ -5,7 +5,7 @@
  "institution": "Zewail City of Science and Technology",
  "tagline_ar": "كل محاضرات البايثون في مكان واحد. الشرح بالمصري، والمصطلح سايبه إنجليزي لأنه هو اللي هيجيلك في الامتحان.",
  "source_note": "الشرح مبني على شرائح المحاضرات من إعداد د. أحمد حمدي عبد الجواد ود. غادة ضاحي، CSAI 101، خريف 2026.",
- "total_lectures": 12,
+ "total_lectures": 11,
  "lectures": [
   {
    "id": "00",
@@ -25,7 +25,7 @@
    "status": "published",
    "file": "content/lectures/01.json",
    "summary_ar": "الجهاز بيتكوّن من إيه، إزاي تفكر قبل ما تكتب، وأول كود بايثون بإيدك.",
-   "meta": "٣٩ شريحة · ٢٢٢ مصطلح · ٢٠٠ سؤال · لاب ٠١"
+   "meta": "٣٩ شريحة · ٨ أجزاء · ٥٠٠ سؤال · لاب ٠١"
   },
   {
    "id": "02",
@@ -35,7 +35,7 @@
    "status": "published",
    "file": "content/lectures/02.json",
    "summary_ar": "إزاي البرنامج يختار بين طريقين، وإزاي يعيد نفس الشغل N مرة من غير ما تكتبه N مرة.",
-   "meta": "٢٤ شريحة · ٥ أجزاء · لاب ٠٢"
+   "meta": "٢٤ شريحة · ٥ أجزاء · ٥٠٣ سؤال · لاب ٠٢"
   },
   {
    "id": "03",
@@ -45,7 +45,7 @@
    "status": "published",
    "file": "content/lectures/03.json",
    "summary_ar": "النص والقائمة كسلسلة بتتقرى بالموقع: تقطيع، لف، وأول برامج بتشتغل على بيانات حقيقية.",
-   "meta": "٣٥ شريحة · ٨ أجزاء · لاب ٠٣"
+   "meta": "٣٥ شريحة · ٨ أجزاء · ٥٠١ سؤال · لاب ٠٣"
   },
   {
    "id": "04",
@@ -55,7 +55,7 @@
    "status": "published",
    "file": "content/lectures/04.json",
    "summary_ar": "أكتر من طريقين للقرار: elif بدل التداخل، وفلوشارت، ومين بيتحسب الأول في التعبير.",
-   "meta": "٣٠ شريحة · ٨ أجزاء · لاب ٠٤"
+   "meta": "٣٠ شريحة · ٨ أجزاء · ٥٠٠ سؤال · لاب ٠٤"
   },
   {
    "id": "05",
@@ -65,7 +65,7 @@
    "status": "published",
    "file": "content/lectures/05.json",
    "summary_ar": "while، والحلقة جوه الحلقة، وbreak — وإزاي تشيل المتكرر من قائمة.",
-   "meta": "١٥ شريحة · ٤ أجزاء · لاب ٠٥"
+   "meta": "١٥ شريحة · ٤ أجزاء · ٥٠٢ سؤال · لاب ٠٥"
   },
   {
    "id": "06",
@@ -75,7 +75,7 @@
    "status": "published",
    "file": "content/lectures/06.json",
    "summary_ar": "تنسيق الطباعة، دوال النص، والملفات — إزاي تقرا من ملف وتكتب فيه.",
-   "meta": "٢٢ شريحة · ٥ أجزاء · لاب ٠٦"
+   "meta": "٢٢ شريحة · ٥ أجزاء · ٥٠٠ سؤال · لاب ٠٦"
   },
   {
    "id": "07",
@@ -85,45 +85,47 @@
    "status": "published",
    "file": "content/lectures/07.json",
    "summary_ar": "حلقات متداخلة بتبني جداول وأشكال، وترتيب قائمة بالتبديل، وخمس مسائل كاملة بالحل.",
-   "meta": "١٥ شريحة · ٤ أجزاء · لاب ٠٧"
+   "meta": "١٥ شريحة · ٤ أجزاء · ٥٠٠ سؤال · لاب ٠٧"
   },
   {
    "id": "08",
    "n": 8,
    "title_ar": "المكتبات",
    "title_en": "Libraries",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L08.pdf"
+   "status": "published",
+   "file": "content/lectures/08.json",
+   "summary_ar": "تلات مكتبات بتحوّل بايثون من لغة بتلف على القيم لحاجة بتحسب على مصفوفة كاملة في سطر.",
+   "meta": "٢٣ شريحة · ٥ أجزاء · ٥٠٠ سؤال · لاب ٠٨"
   },
   {
    "id": "09",
    "n": 9,
    "title_ar": "الدوال",
    "title_en": "Functions",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L09.pdf"
+   "status": "published",
+   "file": "content/lectures/09.json",
+   "summary_ar": "من سكربت بيتنفّذ سطر سطر، لدوال بتتنادى بالاسم وبترجع نتيجة — وده اللي بيخلي البرنامج يتقسّم ويكبر.",
+   "meta": "٢٦ شريحة · ٥ أجزاء · ٥٢٤ سؤال · لاب ٠٩"
   },
   {
    "id": "10",
    "n": 10,
-   "title_ar": "الدوال المتقدمة",
-   "title_en": "Advanced Functions",
-   "status": "soon"
+   "title_ar": "القوائم والقواميس المتقدمة",
+   "title_en": "Advanced Lists and Dictionaries",
+   "status": "published",
+   "file": "content/lectures/10.json",
+   "summary_ar": "من قائمة مسطحة لجدول، ومن قائمتين متوازيتين لقاموس بمفتاح — ومعالجة الأخطاء بدل ما البرنامج يقف.",
+   "meta": "٢٦ شريحة · ٥ أجزاء · ٥٠٠ سؤال · لاب ١٠"
   },
   {
    "id": "11",
    "n": 11,
-   "title_ar": "القوائم والقواميس المتقدمة",
-   "title_en": "Advanced Lists and Dictionaries",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L11.pdf"
-  },
-  {
-   "id": "12",
-   "n": 12,
-   "title_ar": "المحاضرة ١٢",
-   "title_en": "",
-   "status": "soon"
+   "title_ar": "مقدمة في برمجة الويب",
+   "title_en": "Introduction to Web Programming",
+   "status": "published",
+   "file": "content/lectures/11.json",
+   "summary_ar": "من وسم HTML واحد لتطبيق Flask بيرد على مسار، ومن ملف ستايل لفريمورك كامل ببطارياته.",
+   "meta": "٤٠ شريحة · ٥ أجزاء · ٥٠٠ سؤال · لاب ١١"
   }
  ]
 }

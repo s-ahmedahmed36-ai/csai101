@@ -92,16 +92,20 @@
    "n": 8,
    "title_ar": "Libraries",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L08.pdf"
+   "status": "published",
+   "file": "content/en/lectures/08.json",
+   "summary_ar": "Three libraries that turn Python from looping over values into computing on a whole array in one line.",
+   "meta": "23 slides · 5 parts · Lab 08"
   },
   {
    "id": "09",
    "n": 9,
    "title_ar": "Functions",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L09.pdf"
+   "status": "published",
+   "file": "content/en/lectures/09.json",
+   "summary_ar": "From a script that runs line by line to functions called by name that hand back a result, which is what lets a program split up and grow.",
+   "meta": "26 slides · 5 parts · Lab 09"
   },
   {
    "id": "10",
@@ -115,15 +119,20 @@
    "n": 11,
    "title_ar": "Advanced Lists and Dictionaries",
    "title_en": "",
-   "status": "deck",
-   "deck": "assets/pdf/lectures/L11.pdf"
+   "status": "published",
+   "file": "content/en/lectures/11.json",
+   "summary_ar": "From a flat list to a table, from parallel lists to a keyed dict, and handling errors instead of letting the program die.",
+   "meta": "26 slides · 5 parts · Lab 11"
   },
   {
    "id": "12",
    "n": 12,
-   "title_ar": "Lecture 12",
+   "title_ar": "Introduction to Web Programming",
    "title_en": "",
-   "status": "soon"
+   "status": "published",
+   "file": "content/en/lectures/12.json",
+   "summary_ar": "From one HTML tag to a Flask app answering a path, and from a stylesheet to a framework with its batteries included.",
+   "meta": "40 slides · 5 parts · Lab 12"
   }
  ]
 }

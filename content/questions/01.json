@@ -1,6 +1,6 @@
 {
  "lecture": "01",
- "count": 200,
+ "count": 500,
  "questions": [
   {
    "id": "q001",
@@ -199,10 +199,10 @@
     "الـ Input Unit"
    ],
    "options_en": [
-    "الـ ALU",
-    "الـ Bus",
-    "الـ Memory Unit",
-    "الـ Input Unit"
+    "The ALU",
+    "The Bus",
+    "The Memory Unit",
+    "The Input Unit"
    ],
    "answer": 1,
    "why": "الرسم بيرسم شريط أفقي اسمه Bus، وكل الوحدات ليها سهم عليه. مابتعرّفش الـ Bus في النص، الرسم هو اللي بيوضّحه.",
@@ -4601,6 +4601,6906 @@
    "why": "50 // 12 = 4 (أربع دستات كاملة = 48)، و 50 % 12 = 2 (الباقي).",
    "why_en": "50 // 12 = 4 (four whole dozens = 48), and 50 % 12 = 2 (the remainder).",
    "src": "Slide 39: dozen = N // 12 and r = N % 12, with N = 25 giving 2 and 1."
+  },
+  {
+   "id": "q01201",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 7\nb = 2\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 7\nb = 2\nprint(a % b)`",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "options_en": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01202",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 9\nb = 4\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 9\nb = 4\nprint(a % b)`",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "options_en": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01203",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 10\nb = 3\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 10\nb = 3\nprint(a % b)`",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "options_en": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01204",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 15\nb = 6\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 15\nb = 6\nprint(a % b)`",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "options_en": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01205",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 8\nb = 5\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 8\nb = 5\nprint(a % b)`",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "options_en": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01206",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 12\nb = 5\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 12\nb = 5\nprint(a % b)`",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "options_en": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01207",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 20\nb = 7\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 20\nb = 7\nprint(a % b)`",
+   "options": [
+    "6",
+    "1",
+    "3",
+    "2"
+   ],
+   "options_en": [
+    "6",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01208",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 6\nb = 4\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 6\nb = 4\nprint(a % b)`",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "options_en": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01209",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 25\nb = 10\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 25\nb = 10\nprint(a % b)`",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "2"
+   ],
+   "options_en": [
+    "5",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01210",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 3\nb = 2\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 3\nb = 2\nprint(a % b)`",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "options_en": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01211",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 11\nb = 3\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 11\nb = 3\nprint(a % b)`",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "options_en": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01212",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 14\nb = 4\nprint(a % b)`",
+   "q_en": "What prints?\n`a = 14\nb = 4\nprint(a % b)`",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "options_en": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "why": "%% بترجع باقي القسمة، مش ناتجها.",
+   "why_en": "% gives the remainder of the division, not the quotient.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01213",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 7\nb = 2\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 7\nb = 2\nprint(a / b)`",
+   "options": [
+    "3.5",
+    "2.25",
+    "3.3333333333333335",
+    "2.5"
+   ],
+   "options_en": [
+    "3.5",
+    "2.25",
+    "3.3333333333333335",
+    "2.5"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01214",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 9\nb = 4\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 9\nb = 4\nprint(a / b)`",
+   "options": [
+    "2.25",
+    "3.5",
+    "3.3333333333333335",
+    "2.5"
+   ],
+   "options_en": [
+    "2.25",
+    "3.5",
+    "3.3333333333333335",
+    "2.5"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01215",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 10\nb = 3\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 10\nb = 3\nprint(a / b)`",
+   "options": [
+    "3.3333333333333335",
+    "3.5",
+    "2.25",
+    "2.5"
+   ],
+   "options_en": [
+    "3.3333333333333335",
+    "3.5",
+    "2.25",
+    "2.5"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01216",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 15\nb = 6\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 15\nb = 6\nprint(a / b)`",
+   "options": [
+    "2.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "2.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01217",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 8\nb = 5\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 8\nb = 5\nprint(a / b)`",
+   "options": [
+    "1.6",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "1.6",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01218",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 12\nb = 5\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 12\nb = 5\nprint(a / b)`",
+   "options": [
+    "2.4",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "2.4",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01219",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 20\nb = 7\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 20\nb = 7\nprint(a / b)`",
+   "options": [
+    "2.857142857142857",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "2.857142857142857",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01220",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 6\nb = 4\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 6\nb = 4\nprint(a / b)`",
+   "options": [
+    "1.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "1.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01221",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 25\nb = 10\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 25\nb = 10\nprint(a / b)`",
+   "options": [
+    "2.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "2.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01222",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 3\nb = 2\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 3\nb = 2\nprint(a / b)`",
+   "options": [
+    "1.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "1.5",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01223",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 11\nb = 3\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 11\nb = 3\nprint(a / b)`",
+   "options": [
+    "3.6666666666666665",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "options_en": [
+    "3.6666666666666665",
+    "3.5",
+    "2.25",
+    "3.3333333333333335"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01224",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 14\nb = 4\nprint(a / b)`",
+   "q_en": "What prints?\n`a = 14\nb = 4\nprint(a / b)`",
+   "options": [
+    "3.5",
+    "2.25",
+    "3.3333333333333335",
+    "2.5"
+   ],
+   "options_en": [
+    "3.5",
+    "2.25",
+    "3.3333333333333335",
+    "2.5"
+   ],
+   "answer": 0,
+   "why": "/ قسمة عادية وناتجها دايمًا float فيه كسر.",
+   "why_en": "/ is true division and its result is always a float with a fraction.",
+   "src": "Slide 37: division."
+  },
+  {
+   "id": "q01225",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 7\nb = 2\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 7\nb = 2\nprint(a * b + 1)`",
+   "options": [
+    "15",
+    "37",
+    "31",
+    "91"
+   ],
+   "options_en": [
+    "15",
+    "37",
+    "31",
+    "91"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01226",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 9\nb = 4\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 9\nb = 4\nprint(a * b + 1)`",
+   "options": [
+    "37",
+    "15",
+    "31",
+    "91"
+   ],
+   "options_en": [
+    "37",
+    "15",
+    "31",
+    "91"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01227",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 10\nb = 3\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 10\nb = 3\nprint(a * b + 1)`",
+   "options": [
+    "31",
+    "15",
+    "37",
+    "91"
+   ],
+   "options_en": [
+    "31",
+    "15",
+    "37",
+    "91"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01228",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 15\nb = 6\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 15\nb = 6\nprint(a * b + 1)`",
+   "options": [
+    "91",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "91",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01229",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 8\nb = 5\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 8\nb = 5\nprint(a * b + 1)`",
+   "options": [
+    "41",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "41",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01230",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 12\nb = 5\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 12\nb = 5\nprint(a * b + 1)`",
+   "options": [
+    "61",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "61",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01231",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 20\nb = 7\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 20\nb = 7\nprint(a * b + 1)`",
+   "options": [
+    "141",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "141",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01232",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 6\nb = 4\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 6\nb = 4\nprint(a * b + 1)`",
+   "options": [
+    "25",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "25",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01233",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 25\nb = 10\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 25\nb = 10\nprint(a * b + 1)`",
+   "options": [
+    "251",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "251",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01234",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 3\nb = 2\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 3\nb = 2\nprint(a * b + 1)`",
+   "options": [
+    "7",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "7",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01235",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 11\nb = 3\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 11\nb = 3\nprint(a * b + 1)`",
+   "options": [
+    "34",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "34",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01236",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 14\nb = 4\nprint(a * b + 1)`",
+   "q_en": "What prints?\n`a = 14\nb = 4\nprint(a * b + 1)`",
+   "options": [
+    "57",
+    "15",
+    "37",
+    "31"
+   ],
+   "options_en": [
+    "57",
+    "15",
+    "37",
+    "31"
+   ],
+   "answer": 0,
+   "why": "الضرب بيحصل قبل الجمع، وبعدها بيتضاف واحد.",
+   "why_en": "Multiplication happens before addition, then one is added.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01237",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 7\nb = 2\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 7\nb = 2\nprint(a - b * 2)`",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "-2"
+   ],
+   "options_en": [
+    "3",
+    "1",
+    "4",
+    "-2"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01238",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 9\nb = 4\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 9\nb = 4\nprint(a - b * 2)`",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "-2"
+   ],
+   "options_en": [
+    "1",
+    "3",
+    "4",
+    "-2"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01239",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 10\nb = 3\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 10\nb = 3\nprint(a - b * 2)`",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "-2"
+   ],
+   "options_en": [
+    "4",
+    "3",
+    "1",
+    "-2"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01240",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 15\nb = 6\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 15\nb = 6\nprint(a - b * 2)`",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "-2"
+   ],
+   "options_en": [
+    "3",
+    "1",
+    "4",
+    "-2"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01241",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 8\nb = 5\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 8\nb = 5\nprint(a - b * 2)`",
+   "options": [
+    "-2",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "-2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01242",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 12\nb = 5\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 12\nb = 5\nprint(a - b * 2)`",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01243",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 20\nb = 7\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 20\nb = 7\nprint(a - b * 2)`",
+   "options": [
+    "6",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "6",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01244",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 6\nb = 4\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 6\nb = 4\nprint(a - b * 2)`",
+   "options": [
+    "-2",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "-2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01245",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 25\nb = 10\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 25\nb = 10\nprint(a - b * 2)`",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "5",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01246",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 3\nb = 2\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 3\nb = 2\nprint(a - b * 2)`",
+   "options": [
+    "-1",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "-1",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01247",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 11\nb = 3\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 11\nb = 3\nprint(a - b * 2)`",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "5",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01248",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 14\nb = 4\nprint(a - b * 2)`",
+   "q_en": "What prints?\n`a = 14\nb = 4\nprint(a - b * 2)`",
+   "options": [
+    "6",
+    "3",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "6",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "الضرب قبل الطرح، فالاتنين بيتضربوا الأول.",
+   "why_en": "Multiplication precedes subtraction, so the doubling happens first.",
+   "src": "Slide 36: order of operations."
+  },
+  {
+   "id": "q01249",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 3\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 3\nprint(x % 10)`",
+   "options": [
+    "3",
+    "7",
+    "2",
+    "5"
+   ],
+   "options_en": [
+    "3",
+    "7",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01250",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 7\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 7\nprint(x % 10)`",
+   "options": [
+    "7",
+    "3",
+    "2",
+    "5"
+   ],
+   "options_en": [
+    "7",
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01251",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 12\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 12\nprint(x % 10)`",
+   "options": [
+    "2",
+    "3",
+    "7",
+    "5"
+   ],
+   "options_en": [
+    "2",
+    "3",
+    "7",
+    "5"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01252",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 25\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 25\nprint(x % 10)`",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "5",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01253",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 40\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 40\nprint(x % 10)`",
+   "options": [
+    "0",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "0",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01254",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 56\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 56\nprint(x % 10)`",
+   "options": [
+    "6",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "6",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01255",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 99\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 99\nprint(x % 10)`",
+   "options": [
+    "9",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "9",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01256",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 8\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 8\nprint(x % 10)`",
+   "options": [
+    "8",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "8",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01257",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 17\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 17\nprint(x % 10)`",
+   "options": [
+    "7",
+    "3",
+    "2",
+    "5"
+   ],
+   "options_en": [
+    "7",
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01258",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 31\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 31\nprint(x % 10)`",
+   "options": [
+    "1",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "1",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01259",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 64\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 64\nprint(x % 10)`",
+   "options": [
+    "4",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "4",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01260",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 88\nprint(x % 10)`",
+   "q_en": "What prints?\n`x = 88\nprint(x % 10)`",
+   "options": [
+    "8",
+    "3",
+    "7",
+    "2"
+   ],
+   "options_en": [
+    "8",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 10 هو رقم الآحاد.",
+   "why_en": "The remainder after dividing by ten is the units digit.",
+   "src": "Slide 39: units digit."
+  },
+  {
+   "id": "q01261",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 3\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 3\nprint(x // 10)`",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01262",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 7\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 7\nprint(x // 10)`",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01263",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 12\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 12\nprint(x // 10)`",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "1",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01264",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 25\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 25\nprint(x // 10)`",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "4"
+   ],
+   "options_en": [
+    "2",
+    "0",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01265",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 40\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 40\nprint(x // 10)`",
+   "options": [
+    "4",
+    "0",
+    "1",
+    "2"
+   ],
+   "options_en": [
+    "4",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01266",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 56\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 56\nprint(x // 10)`",
+   "options": [
+    "5",
+    "0",
+    "1",
+    "2"
+   ],
+   "options_en": [
+    "5",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01267",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 99\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 99\nprint(x // 10)`",
+   "options": [
+    "9",
+    "0",
+    "1",
+    "2"
+   ],
+   "options_en": [
+    "9",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01268",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 8\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 8\nprint(x // 10)`",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01269",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 17\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 17\nprint(x // 10)`",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "1",
+    "0",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01270",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 31\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 31\nprint(x // 10)`",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "options_en": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01271",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 64\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 64\nprint(x // 10)`",
+   "options": [
+    "6",
+    "0",
+    "1",
+    "2"
+   ],
+   "options_en": [
+    "6",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01272",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 88\nprint(x // 10)`",
+   "q_en": "What prints?\n`x = 88\nprint(x // 10)`",
+   "options": [
+    "8",
+    "0",
+    "1",
+    "2"
+   ],
+   "options_en": [
+    "8",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 10 بتشيل رقم الآحاد.",
+   "why_en": "Floor division by ten drops the units digit.",
+   "src": "Slide 38: tens digit."
+  },
+  {
+   "id": "q01273",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 3\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 3\nprint(x * x)`",
+   "options": [
+    "9",
+    "49",
+    "144",
+    "625"
+   ],
+   "options_en": [
+    "9",
+    "49",
+    "144",
+    "625"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01274",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 7\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 7\nprint(x * x)`",
+   "options": [
+    "49",
+    "9",
+    "144",
+    "625"
+   ],
+   "options_en": [
+    "49",
+    "9",
+    "144",
+    "625"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01275",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 12\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 12\nprint(x * x)`",
+   "options": [
+    "144",
+    "9",
+    "49",
+    "625"
+   ],
+   "options_en": [
+    "144",
+    "9",
+    "49",
+    "625"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01276",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 25\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 25\nprint(x * x)`",
+   "options": [
+    "625",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "625",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01277",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 40\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 40\nprint(x * x)`",
+   "options": [
+    "1600",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "1600",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01278",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 56\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 56\nprint(x * x)`",
+   "options": [
+    "3136",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "3136",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01279",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 99\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 99\nprint(x * x)`",
+   "options": [
+    "9801",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "9801",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01280",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 8\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 8\nprint(x * x)`",
+   "options": [
+    "64",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "64",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01281",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 17\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 17\nprint(x * x)`",
+   "options": [
+    "289",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "289",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01282",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 31\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 31\nprint(x * x)`",
+   "options": [
+    "961",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "961",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01283",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 64\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 64\nprint(x * x)`",
+   "options": [
+    "4096",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "4096",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01284",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 88\nprint(x * x)`",
+   "q_en": "What prints?\n`x = 88\nprint(x * x)`",
+   "options": [
+    "7744",
+    "9",
+    "49",
+    "144"
+   ],
+   "options_en": [
+    "7744",
+    "9",
+    "49",
+    "144"
+   ],
+   "answer": 0,
+   "why": "الضرب في نفسه بيدي المربع.",
+   "why_en": "Multiplying a number by itself gives its square.",
+   "src": "Slide 36: squaring."
+  },
+  {
+   "id": "q01285",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 3\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 3\nprint(x + 0.5)`",
+   "options": [
+    "3.5",
+    "7.5",
+    "12.5",
+    "25.5"
+   ],
+   "options_en": [
+    "3.5",
+    "7.5",
+    "12.5",
+    "25.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01286",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 7\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 7\nprint(x + 0.5)`",
+   "options": [
+    "7.5",
+    "3.5",
+    "12.5",
+    "25.5"
+   ],
+   "options_en": [
+    "7.5",
+    "3.5",
+    "12.5",
+    "25.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01287",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 12\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 12\nprint(x + 0.5)`",
+   "options": [
+    "12.5",
+    "3.5",
+    "7.5",
+    "25.5"
+   ],
+   "options_en": [
+    "12.5",
+    "3.5",
+    "7.5",
+    "25.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01288",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 25\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 25\nprint(x + 0.5)`",
+   "options": [
+    "25.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "25.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01289",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 40\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 40\nprint(x + 0.5)`",
+   "options": [
+    "40.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "40.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01290",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 56\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 56\nprint(x + 0.5)`",
+   "options": [
+    "56.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "56.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01291",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 99\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 99\nprint(x + 0.5)`",
+   "options": [
+    "99.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "99.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01292",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 8\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 8\nprint(x + 0.5)`",
+   "options": [
+    "8.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "8.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01293",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 17\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 17\nprint(x + 0.5)`",
+   "options": [
+    "17.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "17.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01294",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 31\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 31\nprint(x + 0.5)`",
+   "options": [
+    "31.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "31.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01295",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 64\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 64\nprint(x + 0.5)`",
+   "options": [
+    "64.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "64.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01296",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 88\nprint(x + 0.5)`",
+   "q_en": "What prints?\n`x = 88\nprint(x + 0.5)`",
+   "options": [
+    "88.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "options_en": [
+    "88.5",
+    "3.5",
+    "7.5",
+    "12.5"
+   ],
+   "answer": 0,
+   "why": "جمع عدد صحيح على float بيدي float فيه كسر.",
+   "why_en": "Adding a float to an integer gives a float holding the fraction.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01297",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 90\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 90\nprint(name, n)`",
+   "options": [
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70",
+    "Ahmed 60"
+   ],
+   "options_en": [
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70",
+    "Ahmed 60"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01298",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 85\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 85\nprint(name, n)`",
+   "options": [
+    "Ahmed 85",
+    "Ahmed 90",
+    "Ahmed 70",
+    "Ahmed 60"
+   ],
+   "options_en": [
+    "Ahmed 85",
+    "Ahmed 90",
+    "Ahmed 70",
+    "Ahmed 60"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01299",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 70\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 70\nprint(name, n)`",
+   "options": [
+    "Ahmed 70",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 60"
+   ],
+   "options_en": [
+    "Ahmed 70",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 60"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01300",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 60\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 60\nprint(name, n)`",
+   "options": [
+    "Ahmed 60",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 60",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01301",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 45\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 45\nprint(name, n)`",
+   "options": [
+    "Ahmed 45",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 45",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01302",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 30\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 30\nprint(name, n)`",
+   "options": [
+    "Ahmed 30",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 30",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01303",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 100\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 100\nprint(name, n)`",
+   "options": [
+    "Ahmed 100",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 100",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01304",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 55\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 55\nprint(name, n)`",
+   "options": [
+    "Ahmed 55",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 55",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01305",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 66\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 66\nprint(name, n)`",
+   "options": [
+    "Ahmed 66",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 66",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01306",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 77\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 77\nprint(name, n)`",
+   "options": [
+    "Ahmed 77",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 77",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01307",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 88\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 88\nprint(name, n)`",
+   "options": [
+    "Ahmed 88",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 88",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01308",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`name = 'Ahmed'\nn = 99\nprint(name, n)`",
+   "q_en": "What prints?\n`name = 'Ahmed'\nn = 99\nprint(name, n)`",
+   "options": [
+    "Ahmed 99",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "options_en": [
+    "Ahmed 99",
+    "Ahmed 90",
+    "Ahmed 85",
+    "Ahmed 70"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيم بمسافة، فالنص والرقم بيتطبعوا ورا بعض.",
+   "why_en": "print separates values with a space, so the text and number print side by side.",
+   "src": "Slide 35: print."
+  },
+  {
+   "id": "q01309",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 90\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 90\nprint('grade:', n)`",
+   "options": [
+    "grade: 90",
+    "grade: 85",
+    "grade: 70",
+    "grade: 60"
+   ],
+   "options_en": [
+    "grade: 90",
+    "grade: 85",
+    "grade: 70",
+    "grade: 60"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01310",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 85\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 85\nprint('grade:', n)`",
+   "options": [
+    "grade: 85",
+    "grade: 90",
+    "grade: 70",
+    "grade: 60"
+   ],
+   "options_en": [
+    "grade: 85",
+    "grade: 90",
+    "grade: 70",
+    "grade: 60"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01311",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 70\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 70\nprint('grade:', n)`",
+   "options": [
+    "grade: 70",
+    "grade: 90",
+    "grade: 85",
+    "grade: 60"
+   ],
+   "options_en": [
+    "grade: 70",
+    "grade: 90",
+    "grade: 85",
+    "grade: 60"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01312",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 60\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 60\nprint('grade:', n)`",
+   "options": [
+    "grade: 60",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 60",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01313",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 45\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 45\nprint('grade:', n)`",
+   "options": [
+    "grade: 45",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 45",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01314",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 30\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 30\nprint('grade:', n)`",
+   "options": [
+    "grade: 30",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 30",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01315",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 100\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 100\nprint('grade:', n)`",
+   "options": [
+    "grade: 100",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 100",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01316",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 55\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 55\nprint('grade:', n)`",
+   "options": [
+    "grade: 55",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 55",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01317",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 66\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 66\nprint('grade:', n)`",
+   "options": [
+    "grade: 66",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 66",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01318",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 77\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 77\nprint('grade:', n)`",
+   "options": [
+    "grade: 77",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 77",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01319",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 88\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 88\nprint('grade:', n)`",
+   "options": [
+    "grade: 88",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 88",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01320",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 99\nprint('grade:', n)`",
+   "q_en": "What prints?\n`n = 99\nprint('grade:', n)`",
+   "options": [
+    "grade: 99",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "options_en": [
+    "grade: 99",
+    "grade: 90",
+    "grade: 85",
+    "grade: 70"
+   ],
+   "answer": 0,
+   "why": "النص الثابت بيتطبع زي ما هو وبعده القيمة بمسافة.",
+   "why_en": "The literal text prints as written with the value after a space.",
+   "src": "Slide 35: print with a label."
+  },
+  {
+   "id": "q01321",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'ab'\nprint(s + str(2))`",
+   "q_en": "What prints?\n`s = 'ab'\nprint(s + str(2))`",
+   "options": [
+    "ab2",
+    "ab3",
+    "x2",
+    "x3"
+   ],
+   "options_en": [
+    "ab2",
+    "ab3",
+    "x2",
+    "x3"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01322",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'ab'\nprint(s + str(3))`",
+   "q_en": "What prints?\n`s = 'ab'\nprint(s + str(3))`",
+   "options": [
+    "ab3",
+    "ab2",
+    "x2",
+    "x3"
+   ],
+   "options_en": [
+    "ab3",
+    "ab2",
+    "x2",
+    "x3"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01323",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'x'\nprint(s + str(2))`",
+   "q_en": "What prints?\n`s = 'x'\nprint(s + str(2))`",
+   "options": [
+    "x2",
+    "ab2",
+    "ab3",
+    "x3"
+   ],
+   "options_en": [
+    "x2",
+    "ab2",
+    "ab3",
+    "x3"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01324",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'x'\nprint(s + str(3))`",
+   "q_en": "What prints?\n`s = 'x'\nprint(s + str(3))`",
+   "options": [
+    "x3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "options_en": [
+    "x3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01325",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'py'\nprint(s + str(2))`",
+   "q_en": "What prints?\n`s = 'py'\nprint(s + str(2))`",
+   "options": [
+    "py2",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "options_en": [
+    "py2",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01326",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'py'\nprint(s + str(3))`",
+   "q_en": "What prints?\n`s = 'py'\nprint(s + str(3))`",
+   "options": [
+    "py3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "options_en": [
+    "py3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01327",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'go'\nprint(s + str(2))`",
+   "q_en": "What prints?\n`s = 'go'\nprint(s + str(2))`",
+   "options": [
+    "go2",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "options_en": [
+    "go2",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01328",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'go'\nprint(s + str(3))`",
+   "q_en": "What prints?\n`s = 'go'\nprint(s + str(3))`",
+   "options": [
+    "go3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "options_en": [
+    "go3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01329",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'hi'\nprint(s + str(2))`",
+   "q_en": "What prints?\n`s = 'hi'\nprint(s + str(2))`",
+   "options": [
+    "hi2",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "options_en": [
+    "hi2",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01330",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'hi'\nprint(s + str(3))`",
+   "q_en": "What prints?\n`s = 'hi'\nprint(s + str(3))`",
+   "options": [
+    "hi3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "options_en": [
+    "hi3",
+    "ab2",
+    "ab3",
+    "x2"
+   ],
+   "answer": 0,
+   "why": "الجمع على النص محتاج str للرقم، وبيلزقهم ورا بعض.",
+   "why_en": "String addition needs str around the number, and glues them together.",
+   "src": "Slide 35: concatenation."
+  },
+  {
+   "id": "q01331",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'ab'\nprint(s * 2)`",
+   "q_en": "What prints?\n`s = 'ab'\nprint(s * 2)`",
+   "options": [
+    "abab",
+    "ababab",
+    "xx",
+    "xxx"
+   ],
+   "options_en": [
+    "abab",
+    "ababab",
+    "xx",
+    "xxx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01332",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'ab'\nprint(s * 3)`",
+   "q_en": "What prints?\n`s = 'ab'\nprint(s * 3)`",
+   "options": [
+    "ababab",
+    "abab",
+    "xx",
+    "xxx"
+   ],
+   "options_en": [
+    "ababab",
+    "abab",
+    "xx",
+    "xxx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01333",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'x'\nprint(s * 2)`",
+   "q_en": "What prints?\n`s = 'x'\nprint(s * 2)`",
+   "options": [
+    "xx",
+    "abab",
+    "ababab",
+    "xxx"
+   ],
+   "options_en": [
+    "xx",
+    "abab",
+    "ababab",
+    "xxx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01334",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'x'\nprint(s * 3)`",
+   "q_en": "What prints?\n`s = 'x'\nprint(s * 3)`",
+   "options": [
+    "xxx",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "options_en": [
+    "xxx",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01335",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'py'\nprint(s * 2)`",
+   "q_en": "What prints?\n`s = 'py'\nprint(s * 2)`",
+   "options": [
+    "pypy",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "options_en": [
+    "pypy",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01336",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'py'\nprint(s * 3)`",
+   "q_en": "What prints?\n`s = 'py'\nprint(s * 3)`",
+   "options": [
+    "pypypy",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "options_en": [
+    "pypypy",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01337",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'go'\nprint(s * 2)`",
+   "q_en": "What prints?\n`s = 'go'\nprint(s * 2)`",
+   "options": [
+    "gogo",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "options_en": [
+    "gogo",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01338",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'go'\nprint(s * 3)`",
+   "q_en": "What prints?\n`s = 'go'\nprint(s * 3)`",
+   "options": [
+    "gogogo",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "options_en": [
+    "gogogo",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01339",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'hi'\nprint(s * 2)`",
+   "q_en": "What prints?\n`s = 'hi'\nprint(s * 2)`",
+   "options": [
+    "hihi",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "options_en": [
+    "hihi",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01340",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`s = 'hi'\nprint(s * 3)`",
+   "q_en": "What prints?\n`s = 'hi'\nprint(s * 3)`",
+   "options": [
+    "hihihi",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "options_en": [
+    "hihihi",
+    "abab",
+    "ababab",
+    "xx"
+   ],
+   "answer": 0,
+   "why": "ضرب النص في عدد بيكرره، والمسافة مش بتتضاف لوحدها.",
+   "why_en": "Multiplying a string repeats it, with no space added on its own.",
+   "src": "Slide 35: repetition."
+  },
+  {
+   "id": "q01341",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(int('2') + 2)`",
+   "q_en": "What prints?\n`print(int('2') + 2)`",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "8"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "why": "int بتحوّل النص الرقمي لعدد، وبعدها الجمع حسابي.",
+   "why_en": "int turns numeric text into a number and then the addition is arithmetic.",
+   "src": "Slide 34: conversion."
+  },
+  {
+   "id": "q01342",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(int('2') + 3)`",
+   "q_en": "What prints?\n`print(int('2') + 3)`",
+   "options": [
+    "5",
+    "4",
+    "7",
+    "8"
+   ],
+   "options_en": [
+    "5",
+    "4",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "why": "int بتحوّل النص الرقمي لعدد، وبعدها الجمع حسابي.",
+   "why_en": "int turns numeric text into a number and then the addition is arithmetic.",
+   "src": "Slide 34: conversion."
+  },
+  {
+   "id": "q01343",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(int('5') + 2)`",
+   "q_en": "What prints?\n`print(int('5') + 2)`",
+   "options": [
+    "7",
+    "4",
+    "5",
+    "8"
+   ],
+   "options_en": [
+    "7",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 0,
+   "why": "int بتحوّل النص الرقمي لعدد، وبعدها الجمع حسابي.",
+   "why_en": "int turns numeric text into a number and then the addition is arithmetic.",
+   "src": "Slide 34: conversion."
+  },
+  {
+   "id": "q01344",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(int('5') + 3)`",
+   "q_en": "What prints?\n`print(int('5') + 3)`",
+   "options": [
+    "8",
+    "4",
+    "5",
+    "7"
+   ],
+   "options_en": [
+    "8",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 0,
+   "why": "int بتحوّل النص الرقمي لعدد، وبعدها الجمع حسابي.",
+   "why_en": "int turns numeric text into a number and then the addition is arithmetic.",
+   "src": "Slide 34: conversion."
+  },
+  {
+   "id": "q01345",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('2') * 2)`",
+   "q_en": "What prints?\n`print(float('2') * 2)`",
+   "options": [
+    "4.0",
+    "6.0",
+    "10.0",
+    "15.0"
+   ],
+   "options_en": [
+    "4.0",
+    "6.0",
+    "10.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01346",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('2') * 3)`",
+   "q_en": "What prints?\n`print(float('2') * 3)`",
+   "options": [
+    "6.0",
+    "4.0",
+    "10.0",
+    "15.0"
+   ],
+   "options_en": [
+    "6.0",
+    "4.0",
+    "10.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01347",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('5') * 2)`",
+   "q_en": "What prints?\n`print(float('5') * 2)`",
+   "options": [
+    "10.0",
+    "4.0",
+    "6.0",
+    "15.0"
+   ],
+   "options_en": [
+    "10.0",
+    "4.0",
+    "6.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01348",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('5') * 3)`",
+   "q_en": "What prints?\n`print(float('5') * 3)`",
+   "options": [
+    "15.0",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "options_en": [
+    "15.0",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01349",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('1.5') * 2)`",
+   "q_en": "What prints?\n`print(float('1.5') * 2)`",
+   "options": [
+    "3.0",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "options_en": [
+    "3.0",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01350",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('1.5') * 3)`",
+   "q_en": "What prints?\n`print(float('1.5') * 3)`",
+   "options": [
+    "4.5",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "options_en": [
+    "4.5",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01351",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('0.5') * 2)`",
+   "q_en": "What prints?\n`print(float('0.5') * 2)`",
+   "options": [
+    "1.0",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "options_en": [
+    "1.0",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01352",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(float('0.5') * 3)`",
+   "q_en": "What prints?\n`print(float('0.5') * 3)`",
+   "options": [
+    "1.5",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "options_en": [
+    "1.5",
+    "4.0",
+    "6.0",
+    "10.0"
+   ],
+   "answer": 0,
+   "why": "float بتقبل الكسر العشري، والضرب بيرجع كسر.",
+   "why_en": "float accepts decimal text and the product keeps the fraction.",
+   "src": "Slide 34: float conversion."
+  },
+  {
+   "id": "q01353",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(2 % 2 == 0)`",
+   "q_en": "What prints?\n`print(2 % 2 == 0)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01354",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(3 % 2 == 0)`",
+   "q_en": "What prints?\n`print(3 % 2 == 0)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01355",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(4 % 2 == 0)`",
+   "q_en": "What prints?\n`print(4 % 2 == 0)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01356",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(5 % 2 == 0)`",
+   "q_en": "What prints?\n`print(5 % 2 == 0)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01357",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(6 % 2 == 0)`",
+   "q_en": "What prints?\n`print(6 % 2 == 0)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01358",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(7 % 2 == 0)`",
+   "q_en": "What prints?\n`print(7 % 2 == 0)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01359",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(8 % 2 == 0)`",
+   "q_en": "What prints?\n`print(8 % 2 == 0)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01360",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(9 % 2 == 0)`",
+   "q_en": "What prints?\n`print(9 % 2 == 0)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01361",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(10 % 2 == 0)`",
+   "q_en": "What prints?\n`print(10 % 2 == 0)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01362",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(11 % 2 == 0)`",
+   "q_en": "What prints?\n`print(11 % 2 == 0)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01363",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(12 % 2 == 0)`",
+   "q_en": "What prints?\n`print(12 % 2 == 0)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01364",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(15 % 2 == 0)`",
+   "q_en": "What prints?\n`print(15 % 2 == 0)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01365",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(20 % 2 == 0)`",
+   "q_en": "What prints?\n`print(20 % 2 == 0)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": "الزوجي باقيه صفر فالنتيجة True، والفردي False.",
+   "why_en": "An even number leaves zero so the result is True, and an odd one gives False.",
+   "src": "Slide 39: even test."
+  },
+  {
+   "id": "q01366",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(2 >= 10)`",
+   "q_en": "What prints?\n`print(2 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01367",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(3 >= 10)`",
+   "q_en": "What prints?\n`print(3 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01368",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(4 >= 10)`",
+   "q_en": "What prints?\n`print(4 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01369",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(5 >= 10)`",
+   "q_en": "What prints?\n`print(5 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01370",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(6 >= 10)`",
+   "q_en": "What prints?\n`print(6 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01371",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(7 >= 10)`",
+   "q_en": "What prints?\n`print(7 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01372",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(8 >= 10)`",
+   "q_en": "What prints?\n`print(8 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01373",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(9 >= 10)`",
+   "q_en": "What prints?\n`print(9 >= 10)`",
+   "options": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "False",
+    "True",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01374",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(10 >= 10)`",
+   "q_en": "What prints?\n`print(10 >= 10)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01375",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(11 >= 10)`",
+   "q_en": "What prints?\n`print(11 >= 10)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01376",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(12 >= 10)`",
+   "q_en": "What prints?\n`print(12 >= 10)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01377",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(15 >= 10)`",
+   "q_en": "What prints?\n`print(15 >= 10)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01378",
+   "slide": 33,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`print(20 >= 10)`",
+   "q_en": "What prints?\n`print(20 >= 10)`",
+   "options": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "options_en": [
+    "True",
+    "False",
+    "None",
+    "SyntaxError"
+   ],
+   "answer": 0,
+   "why": ">= بتقبل التساوي، و> لأ.",
+   "why_en": ">= accepts equality while > does not.",
+   "src": "Slide 33: comparisons."
+  },
+  {
+   "id": "q01379",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 3\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 3\nprint(type(x))`",
+   "options": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "بايثون بتطبع النوع بين قوسين، والعدد الصحيح نوعه int.",
+   "why_en": "Python prints the type in brackets, and a whole number is int.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01380",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 7\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 7\nprint(type(x))`",
+   "options": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "بايثون بتطبع النوع بين قوسين، والعدد الصحيح نوعه int.",
+   "why_en": "Python prints the type in brackets, and a whole number is int.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01381",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 12\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 12\nprint(type(x))`",
+   "options": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "بايثون بتطبع النوع بين قوسين، والعدد الصحيح نوعه int.",
+   "why_en": "Python prints the type in brackets, and a whole number is int.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01382",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 25\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 25\nprint(type(x))`",
+   "options": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'int'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "بايثون بتطبع النوع بين قوسين، والعدد الصحيح نوعه int.",
+   "why_en": "Python prints the type in brackets, and a whole number is int.",
+   "src": "Slide 34: types."
+  },
+  {
+   "id": "q01383",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 3.5\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 3.5\nprint(type(x))`",
+   "options": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "وجود الفاصلة العشرية بيخلي النوع float.",
+   "why_en": "A decimal point makes the type float.",
+   "src": "Slide 34: float type."
+  },
+  {
+   "id": "q01384",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 7.5\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 7.5\nprint(type(x))`",
+   "options": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "وجود الفاصلة العشرية بيخلي النوع float.",
+   "why_en": "A decimal point makes the type float.",
+   "src": "Slide 34: float type."
+  },
+  {
+   "id": "q01385",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 12.5\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 12.5\nprint(type(x))`",
+   "options": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "وجود الفاصلة العشرية بيخلي النوع float.",
+   "why_en": "A decimal point makes the type float.",
+   "src": "Slide 34: float type."
+  },
+  {
+   "id": "q01386",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 25.5\nprint(type(x))`",
+   "q_en": "What prints?\n`x = 25.5\nprint(type(x))`",
+   "options": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'float'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "وجود الفاصلة العشرية بيخلي النوع float.",
+   "why_en": "A decimal point makes the type float.",
+   "src": "Slide 34: float type."
+  },
+  {
+   "id": "q01387",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = '3'\nprint(type(x))`",
+   "q_en": "What prints?\n`x = '3'\nprint(type(x))`",
+   "options": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "العلامات الملتوية/المستقيمة بتخلي القيمة نص، ونوعها str.",
+   "why_en": "Quotes make the value text, whose type is str.",
+   "src": "Slide 34: string type."
+  },
+  {
+   "id": "q01388",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = '7'\nprint(type(x))`",
+   "q_en": "What prints?\n`x = '7'\nprint(type(x))`",
+   "options": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "العلامات الملتوية/المستقيمة بتخلي القيمة نص، ونوعها str.",
+   "why_en": "Quotes make the value text, whose type is str.",
+   "src": "Slide 34: string type."
+  },
+  {
+   "id": "q01389",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = '12'\nprint(type(x))`",
+   "q_en": "What prints?\n`x = '12'\nprint(type(x))`",
+   "options": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "العلامات الملتوية/المستقيمة بتخلي القيمة نص، ونوعها str.",
+   "why_en": "Quotes make the value text, whose type is str.",
+   "src": "Slide 34: string type."
+  },
+  {
+   "id": "q01390",
+   "slide": 34,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = '25'\nprint(type(x))`",
+   "q_en": "What prints?\n`x = '25'\nprint(type(x))`",
+   "options": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "options_en": [
+    "<class 'str'>",
+    "<class 'list'>",
+    "<class 'bool'>",
+    "<class 'NoneType'>"
+   ],
+   "answer": 0,
+   "why": "العلامات الملتوية/المستقيمة بتخلي القيمة نص، ونوعها str.",
+   "why_en": "Quotes make the value text, whose type is str.",
+   "src": "Slide 34: string type."
+  },
+  {
+   "id": "q01391",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 20\nb = 30\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 20\nb = 30\nprint((a + b) / 2)`",
+   "options": [
+    "25.0",
+    "40.0",
+    "15.0",
+    "30.0"
+   ],
+   "options_en": [
+    "25.0",
+    "40.0",
+    "15.0",
+    "30.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01392",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 35\nb = 45\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 35\nb = 45\nprint((a + b) / 2)`",
+   "options": [
+    "40.0",
+    "25.0",
+    "15.0",
+    "30.0"
+   ],
+   "options_en": [
+    "40.0",
+    "25.0",
+    "15.0",
+    "30.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01393",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 12\nb = 18\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 12\nb = 18\nprint((a + b) / 2)`",
+   "options": [
+    "15.0",
+    "25.0",
+    "40.0",
+    "30.0"
+   ],
+   "options_en": [
+    "15.0",
+    "25.0",
+    "40.0",
+    "30.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01394",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 50\nb = 10\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 50\nb = 10\nprint((a + b) / 2)`",
+   "options": [
+    "30.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "options_en": [
+    "30.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01395",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 8\nb = 12\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 8\nb = 12\nprint((a + b) / 2)`",
+   "options": [
+    "10.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "options_en": [
+    "10.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01396",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 64\nb = 16\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 64\nb = 16\nprint((a + b) / 2)`",
+   "options": [
+    "40.0",
+    "25.0",
+    "15.0",
+    "30.0"
+   ],
+   "options_en": [
+    "40.0",
+    "25.0",
+    "15.0",
+    "30.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01397",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 90\nb = 10\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 90\nb = 10\nprint((a + b) / 2)`",
+   "options": [
+    "50.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "options_en": [
+    "50.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01398",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 25\nb = 35\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 25\nb = 35\nprint((a + b) / 2)`",
+   "options": [
+    "30.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "options_en": [
+    "30.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01399",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 40\nb = 20\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 40\nb = 20\nprint((a + b) / 2)`",
+   "options": [
+    "30.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "options_en": [
+    "30.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01400",
+   "slide": 37,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 7\nb = 13\nprint((a + b) / 2)`",
+   "q_en": "What prints?\n`a = 7\nb = 13\nprint((a + b) / 2)`",
+   "options": [
+    "10.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "options_en": [
+    "10.0",
+    "25.0",
+    "40.0",
+    "15.0"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة على 2 بتدي المتوسط كـ float.",
+   "why_en": "The brackets add first and dividing by two gives the mean as a float.",
+   "src": "Slide 37: average."
+  },
+  {
+   "id": "q01401",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 20\nx = x + 30\nprint(x)`",
+   "q_en": "What prints?\n`x = 20\nx = x + 30\nprint(x)`",
+   "options": [
+    "50",
+    "80",
+    "30",
+    "60"
+   ],
+   "options_en": [
+    "50",
+    "80",
+    "30",
+    "60"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01402",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 35\nx = x + 45\nprint(x)`",
+   "q_en": "What prints?\n`x = 35\nx = x + 45\nprint(x)`",
+   "options": [
+    "80",
+    "50",
+    "30",
+    "60"
+   ],
+   "options_en": [
+    "80",
+    "50",
+    "30",
+    "60"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01403",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 12\nx = x + 18\nprint(x)`",
+   "q_en": "What prints?\n`x = 12\nx = x + 18\nprint(x)`",
+   "options": [
+    "30",
+    "50",
+    "80",
+    "60"
+   ],
+   "options_en": [
+    "30",
+    "50",
+    "80",
+    "60"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01404",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 50\nx = x + 10\nprint(x)`",
+   "q_en": "What prints?\n`x = 50\nx = x + 10\nprint(x)`",
+   "options": [
+    "60",
+    "50",
+    "80",
+    "30"
+   ],
+   "options_en": [
+    "60",
+    "50",
+    "80",
+    "30"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01405",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 8\nx = x + 12\nprint(x)`",
+   "q_en": "What prints?\n`x = 8\nx = x + 12\nprint(x)`",
+   "options": [
+    "20",
+    "50",
+    "80",
+    "30"
+   ],
+   "options_en": [
+    "20",
+    "50",
+    "80",
+    "30"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01406",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 64\nx = x + 16\nprint(x)`",
+   "q_en": "What prints?\n`x = 64\nx = x + 16\nprint(x)`",
+   "options": [
+    "80",
+    "50",
+    "30",
+    "60"
+   ],
+   "options_en": [
+    "80",
+    "50",
+    "30",
+    "60"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01407",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 90\nx = x + 10\nprint(x)`",
+   "q_en": "What prints?\n`x = 90\nx = x + 10\nprint(x)`",
+   "options": [
+    "100",
+    "50",
+    "80",
+    "30"
+   ],
+   "options_en": [
+    "100",
+    "50",
+    "80",
+    "30"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01408",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 25\nx = x + 35\nprint(x)`",
+   "q_en": "What prints?\n`x = 25\nx = x + 35\nprint(x)`",
+   "options": [
+    "60",
+    "50",
+    "80",
+    "30"
+   ],
+   "options_en": [
+    "60",
+    "50",
+    "80",
+    "30"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01409",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 40\nx = x + 20\nprint(x)`",
+   "q_en": "What prints?\n`x = 40\nx = x + 20\nprint(x)`",
+   "options": [
+    "60",
+    "50",
+    "80",
+    "30"
+   ],
+   "options_en": [
+    "60",
+    "50",
+    "80",
+    "30"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01410",
+   "slide": 31,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`x = 7\nx = x + 13\nprint(x)`",
+   "q_en": "What prints?\n`x = 7\nx = x + 13\nprint(x)`",
+   "options": [
+    "20",
+    "50",
+    "80",
+    "30"
+   ],
+   "options_en": [
+    "20",
+    "50",
+    "80",
+    "30"
+   ],
+   "answer": 0,
+   "why": "التخصيص التاني بيقرا القيمة القديمة ويضيف عليها.",
+   "why_en": "The second assignment reads the old value and adds to it.",
+   "src": "Slide 31: reassignment."
+  },
+  {
+   "id": "q01411",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 25\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 25\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "2\n1",
+    "2\n6",
+    "3\n1",
+    "3\n4"
+   ],
+   "options_en": [
+    "2\n1",
+    "2\n6",
+    "3\n1",
+    "3\n4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01412",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 30\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 30\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "2\n6",
+    "2\n1",
+    "3\n1",
+    "3\n4"
+   ],
+   "options_en": [
+    "2\n6",
+    "2\n1",
+    "3\n1",
+    "3\n4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01413",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 37\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 37\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "3\n1",
+    "2\n1",
+    "2\n6",
+    "3\n4"
+   ],
+   "options_en": [
+    "3\n1",
+    "2\n1",
+    "2\n6",
+    "3\n4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01414",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 40\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 40\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "3\n4",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "3\n4",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01415",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 50\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 50\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "4\n2",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "4\n2",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01416",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 63\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 63\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "5\n3",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "5\n3",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01417",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 72\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 72\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "6\n0",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "6\n0",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01418",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 80\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 80\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "6\n8",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "6\n8",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01419",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 95\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 95\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "7\n11",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "7\n11",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01420",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 100\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 100\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "8\n4",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "8\n4",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01421",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 13\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 13\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "1\n1",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "1\n1",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01422",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 26\nprint(n // 12)\nprint(n % 12)`",
+   "q_en": "What prints?\n`n = 26\nprint(n // 12)\nprint(n % 12)`",
+   "options": [
+    "2\n2",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "options_en": [
+    "2\n2",
+    "2\n1",
+    "2\n6",
+    "3\n1"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتدي عدد الدستات، والباقي بيدي اللي فضل.",
+   "why_en": "Floor division gives the dozens and the remainder gives what is left.",
+   "src": "Slide 39: dozens."
+  },
+  {
+   "id": "q01423",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 4\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 4\nprint(n * n - 1)`",
+   "options": [
+    "15",
+    "24",
+    "35",
+    "48"
+   ],
+   "options_en": [
+    "15",
+    "24",
+    "35",
+    "48"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01424",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 5\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 5\nprint(n * n - 1)`",
+   "options": [
+    "24",
+    "15",
+    "35",
+    "48"
+   ],
+   "options_en": [
+    "24",
+    "15",
+    "35",
+    "48"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01425",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 6\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 6\nprint(n * n - 1)`",
+   "options": [
+    "35",
+    "15",
+    "24",
+    "48"
+   ],
+   "options_en": [
+    "35",
+    "15",
+    "24",
+    "48"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01426",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 7\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 7\nprint(n * n - 1)`",
+   "options": [
+    "48",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "48",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01427",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 9\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 9\nprint(n * n - 1)`",
+   "options": [
+    "80",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "80",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01428",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 11\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 11\nprint(n * n - 1)`",
+   "options": [
+    "120",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "120",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01429",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 13\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 13\nprint(n * n - 1)`",
+   "options": [
+    "168",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "168",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01430",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 16\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 16\nprint(n * n - 1)`",
+   "options": [
+    "255",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "255",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01431",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 18\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 18\nprint(n * n - 1)`",
+   "options": [
+    "323",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "323",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01432",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 21\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 21\nprint(n * n - 1)`",
+   "options": [
+    "440",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "440",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01433",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 24\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 24\nprint(n * n - 1)`",
+   "options": [
+    "575",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "575",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01434",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 27\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 27\nprint(n * n - 1)`",
+   "options": [
+    "728",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "728",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01435",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 32\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 32\nprint(n * n - 1)`",
+   "options": [
+    "1023",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "1023",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01436",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 35\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 35\nprint(n * n - 1)`",
+   "options": [
+    "1224",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "1224",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01437",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 40\nprint(n * n - 1)`",
+   "q_en": "What prints?\n`n = 40\nprint(n * n - 1)`",
+   "options": [
+    "1599",
+    "15",
+    "24",
+    "35"
+   ],
+   "options_en": [
+    "1599",
+    "15",
+    "24",
+    "35"
+   ],
+   "answer": 0,
+   "why": "المربع بيتحسب الأول وبعده بيتشال واحد.",
+   "why_en": "The square is computed first and one is taken away after.",
+   "src": "Slide 36: squaring then subtracting."
+  },
+  {
+   "id": "q01438",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 4\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 4\nprint(n // 3)`",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "options_en": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01439",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 5\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 5\nprint(n // 3)`",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "options_en": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01440",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 6\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 6\nprint(n // 3)`",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "options_en": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01441",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 7\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 7\nprint(n // 3)`",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "options_en": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01442",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 9\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 9\nprint(n // 3)`",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01443",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 11\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 11\nprint(n // 3)`",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01444",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 13\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 13\nprint(n // 3)`",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01445",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 16\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 16\nprint(n // 3)`",
+   "options": [
+    "5",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "5",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01446",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 18\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 18\nprint(n // 3)`",
+   "options": [
+    "6",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "6",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01447",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 21\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 21\nprint(n // 3)`",
+   "options": [
+    "7",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "7",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01448",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 24\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 24\nprint(n // 3)`",
+   "options": [
+    "8",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "8",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01449",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 27\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 27\nprint(n // 3)`",
+   "options": [
+    "9",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "9",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01450",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 32\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 32\nprint(n // 3)`",
+   "options": [
+    "10",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "10",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01451",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 35\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 35\nprint(n // 3)`",
+   "options": [
+    "11",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "11",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01452",
+   "slide": 38,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 40\nprint(n // 3)`",
+   "q_en": "What prints?\n`n = 40\nprint(n // 3)`",
+   "options": [
+    "13",
+    "1",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "13",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة على 3 بترمي الكسر.",
+   "why_en": "Floor division by three drops the fraction.",
+   "src": "Slide 38: floor division."
+  },
+  {
+   "id": "q01453",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 4\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 4\nprint(n % 7)`",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01454",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 5\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 5\nprint(n % 7)`",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "0"
+   ],
+   "options_en": [
+    "5",
+    "4",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01455",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 6\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 6\nprint(n % 7)`",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "0"
+   ],
+   "options_en": [
+    "6",
+    "4",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01456",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 7\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 7\nprint(n % 7)`",
+   "options": [
+    "0",
+    "4",
+    "5",
+    "6"
+   ],
+   "options_en": [
+    "0",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01457",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 9\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 9\nprint(n % 7)`",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "options_en": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01458",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 11\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 11\nprint(n % 7)`",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01459",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 13\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 13\nprint(n % 7)`",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "0"
+   ],
+   "options_en": [
+    "6",
+    "4",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01460",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 16\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 16\nprint(n % 7)`",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "options_en": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01461",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 18\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 18\nprint(n % 7)`",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01462",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 21\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 21\nprint(n % 7)`",
+   "options": [
+    "0",
+    "4",
+    "5",
+    "6"
+   ],
+   "options_en": [
+    "0",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01463",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 24\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 24\nprint(n % 7)`",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "options_en": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01464",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 27\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 27\nprint(n % 7)`",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "0"
+   ],
+   "options_en": [
+    "6",
+    "4",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01465",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 32\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 32\nprint(n % 7)`",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "options_en": [
+    "4",
+    "5",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01466",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 35\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 35\nprint(n % 7)`",
+   "options": [
+    "0",
+    "4",
+    "5",
+    "6"
+   ],
+   "options_en": [
+    "0",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01467",
+   "slide": 39,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 40\nprint(n % 7)`",
+   "q_en": "What prints?\n`n = 40\nprint(n % 7)`",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "0"
+   ],
+   "options_en": [
+    "5",
+    "4",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "why": "الباقي من القسمة على 7 بين 0 و6.",
+   "why_en": "The remainder after dividing by seven lands between zero and six.",
+   "src": "Slide 39: remainder."
+  },
+  {
+   "id": "q01468",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 4\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 4\nprint(n + n // 2)`",
+   "options": [
+    "6",
+    "7",
+    "9",
+    "10"
+   ],
+   "options_en": [
+    "6",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01469",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 5\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 5\nprint(n + n // 2)`",
+   "options": [
+    "7",
+    "6",
+    "9",
+    "10"
+   ],
+   "options_en": [
+    "7",
+    "6",
+    "9",
+    "10"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01470",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 6\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 6\nprint(n + n // 2)`",
+   "options": [
+    "9",
+    "6",
+    "7",
+    "10"
+   ],
+   "options_en": [
+    "9",
+    "6",
+    "7",
+    "10"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01471",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 7\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 7\nprint(n + n // 2)`",
+   "options": [
+    "10",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "10",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01472",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 9\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 9\nprint(n + n // 2)`",
+   "options": [
+    "13",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "13",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01473",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 11\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 11\nprint(n + n // 2)`",
+   "options": [
+    "16",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "16",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01474",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 13\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 13\nprint(n + n // 2)`",
+   "options": [
+    "19",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "19",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01475",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 16\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 16\nprint(n + n // 2)`",
+   "options": [
+    "24",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "24",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01476",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 18\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 18\nprint(n + n // 2)`",
+   "options": [
+    "27",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "27",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01477",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 21\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 21\nprint(n + n // 2)`",
+   "options": [
+    "31",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "31",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01478",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 24\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 24\nprint(n + n // 2)`",
+   "options": [
+    "36",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "36",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01479",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 27\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 27\nprint(n + n // 2)`",
+   "options": [
+    "40",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "40",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01480",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 32\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 32\nprint(n + n // 2)`",
+   "options": [
+    "48",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "48",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01481",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 35\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 35\nprint(n + n // 2)`",
+   "options": [
+    "52",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "52",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01482",
+   "slide": 36,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`n = 40\nprint(n + n // 2)`",
+   "q_en": "What prints?\n`n = 40\nprint(n + n // 2)`",
+   "options": [
+    "60",
+    "6",
+    "7",
+    "9"
+   ],
+   "options_en": [
+    "60",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "why": "القسمة الصحيحة بتحصل الأول وبعدها الجمع.",
+   "why_en": "The floor division runs first and the addition follows.",
+   "src": "Slide 36: mixed arithmetic."
+  },
+  {
+   "id": "q01483",
+   "slide": 32,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 1\nb = 2\nt = a\na = b\nb = t\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 1\nb = 2\nt = a\na = b\nb = t\nprint(a, b)`",
+   "options": [
+    "2 1",
+    "4 3",
+    "6 5",
+    "8 7"
+   ],
+   "options_en": [
+    "2 1",
+    "4 3",
+    "6 5",
+    "8 7"
+   ],
+   "answer": 0,
+   "why": "التبديل بمتغير مؤقت بيحفظ القيمة الأولانية قبل الاستبدال.",
+   "why_en": "Swapping through a temporary keeps the first value before the overwrite.",
+   "src": "Slide 32: swapping."
+  },
+  {
+   "id": "q01484",
+   "slide": 32,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 3\nb = 4\nt = a\na = b\nb = t\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 3\nb = 4\nt = a\na = b\nb = t\nprint(a, b)`",
+   "options": [
+    "4 3",
+    "2 1",
+    "6 5",
+    "8 7"
+   ],
+   "options_en": [
+    "4 3",
+    "2 1",
+    "6 5",
+    "8 7"
+   ],
+   "answer": 0,
+   "why": "التبديل بمتغير مؤقت بيحفظ القيمة الأولانية قبل الاستبدال.",
+   "why_en": "Swapping through a temporary keeps the first value before the overwrite.",
+   "src": "Slide 32: swapping."
+  },
+  {
+   "id": "q01485",
+   "slide": 32,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 5\nb = 6\nt = a\na = b\nb = t\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 5\nb = 6\nt = a\na = b\nb = t\nprint(a, b)`",
+   "options": [
+    "6 5",
+    "2 1",
+    "4 3",
+    "8 7"
+   ],
+   "options_en": [
+    "6 5",
+    "2 1",
+    "4 3",
+    "8 7"
+   ],
+   "answer": 0,
+   "why": "التبديل بمتغير مؤقت بيحفظ القيمة الأولانية قبل الاستبدال.",
+   "why_en": "Swapping through a temporary keeps the first value before the overwrite.",
+   "src": "Slide 32: swapping."
+  },
+  {
+   "id": "q01486",
+   "slide": 32,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 7\nb = 8\nt = a\na = b\nb = t\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 7\nb = 8\nt = a\na = b\nb = t\nprint(a, b)`",
+   "options": [
+    "8 7",
+    "2 1",
+    "4 3",
+    "6 5"
+   ],
+   "options_en": [
+    "8 7",
+    "2 1",
+    "4 3",
+    "6 5"
+   ],
+   "answer": 0,
+   "why": "التبديل بمتغير مؤقت بيحفظ القيمة الأولانية قبل الاستبدال.",
+   "why_en": "Swapping through a temporary keeps the first value before the overwrite.",
+   "src": "Slide 32: swapping."
+  },
+  {
+   "id": "q01487",
+   "slide": 32,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 9\nb = 10\nt = a\na = b\nb = t\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 9\nb = 10\nt = a\na = b\nb = t\nprint(a, b)`",
+   "options": [
+    "10 9",
+    "2 1",
+    "4 3",
+    "6 5"
+   ],
+   "options_en": [
+    "10 9",
+    "2 1",
+    "4 3",
+    "6 5"
+   ],
+   "answer": 0,
+   "why": "التبديل بمتغير مؤقت بيحفظ القيمة الأولانية قبل الاستبدال.",
+   "why_en": "Swapping through a temporary keeps the first value before the overwrite.",
+   "src": "Slide 32: swapping."
+  },
+  {
+   "id": "q01488",
+   "slide": 32,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 11\nb = 12\nt = a\na = b\nb = t\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 11\nb = 12\nt = a\na = b\nb = t\nprint(a, b)`",
+   "options": [
+    "12 11",
+    "2 1",
+    "4 3",
+    "6 5"
+   ],
+   "options_en": [
+    "12 11",
+    "2 1",
+    "4 3",
+    "6 5"
+   ],
+   "answer": 0,
+   "why": "التبديل بمتغير مؤقت بيحفظ القيمة الأولانية قبل الاستبدال.",
+   "why_en": "Swapping through a temporary keeps the first value before the overwrite.",
+   "src": "Slide 32: swapping."
+  },
+  {
+   "id": "q01489",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 1\nb = 2\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 1\nb = 2\nprint(a, b)`",
+   "options": [
+    "1 2",
+    "3 4",
+    "5 6",
+    "7 8"
+   ],
+   "options_en": [
+    "1 2",
+    "3 4",
+    "5 6",
+    "7 8"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيمتين بمسافة بالترتيب.",
+   "why_en": "print separates the two values with a space in the order given.",
+   "src": "Slide 35: printing two values."
+  },
+  {
+   "id": "q01490",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 3\nb = 4\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 3\nb = 4\nprint(a, b)`",
+   "options": [
+    "3 4",
+    "1 2",
+    "5 6",
+    "7 8"
+   ],
+   "options_en": [
+    "3 4",
+    "1 2",
+    "5 6",
+    "7 8"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيمتين بمسافة بالترتيب.",
+   "why_en": "print separates the two values with a space in the order given.",
+   "src": "Slide 35: printing two values."
+  },
+  {
+   "id": "q01491",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 5\nb = 6\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 5\nb = 6\nprint(a, b)`",
+   "options": [
+    "5 6",
+    "1 2",
+    "3 4",
+    "7 8"
+   ],
+   "options_en": [
+    "5 6",
+    "1 2",
+    "3 4",
+    "7 8"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيمتين بمسافة بالترتيب.",
+   "why_en": "print separates the two values with a space in the order given.",
+   "src": "Slide 35: printing two values."
+  },
+  {
+   "id": "q01492",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 7\nb = 8\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 7\nb = 8\nprint(a, b)`",
+   "options": [
+    "7 8",
+    "1 2",
+    "3 4",
+    "5 6"
+   ],
+   "options_en": [
+    "7 8",
+    "1 2",
+    "3 4",
+    "5 6"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيمتين بمسافة بالترتيب.",
+   "why_en": "print separates the two values with a space in the order given.",
+   "src": "Slide 35: printing two values."
+  },
+  {
+   "id": "q01493",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 9\nb = 10\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 9\nb = 10\nprint(a, b)`",
+   "options": [
+    "9 10",
+    "1 2",
+    "3 4",
+    "5 6"
+   ],
+   "options_en": [
+    "9 10",
+    "1 2",
+    "3 4",
+    "5 6"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيمتين بمسافة بالترتيب.",
+   "why_en": "print separates the two values with a space in the order given.",
+   "src": "Slide 35: printing two values."
+  },
+  {
+   "id": "q01494",
+   "slide": 35,
+   "type": "trace",
+   "q": "إيه اللي بيتطبع؟\n`a = 11\nb = 12\nprint(a, b)`",
+   "q_en": "What prints?\n`a = 11\nb = 12\nprint(a, b)`",
+   "options": [
+    "11 12",
+    "1 2",
+    "3 4",
+    "5 6"
+   ],
+   "options_en": [
+    "11 12",
+    "1 2",
+    "3 4",
+    "5 6"
+   ],
+   "answer": 0,
+   "why": "print بيفصل بين القيمتين بمسافة بالترتيب.",
+   "why_en": "print separates the two values with a space in the order given.",
+   "src": "Slide 35: printing two values."
+  },
+  {
+   "id": "q01495",
+   "slide": 2,
+   "type": "recall",
+   "q": "إيه معنى Algorithm؟",
+   "q_en": "What does algorithm mean?",
+   "options": [
+    "خطوات محددة ومحدودة بتحل مشكلة.",
+    "برنامج مكتوب بلغة معينة.",
+    "ملف بيانات.",
+    "جهاز كمبيوتر."
+   ],
+   "options_en": [
+    "A finite, ordered set of steps that solves a problem.",
+    "A program written in a specific language.",
+    "A data file.",
+    "A computer."
+   ],
+   "answer": 0,
+   "why": "الخوارزمية الفكرة والخطوات، والبرنامج تنفيذها بلغة.",
+   "why_en": "An algorithm is the idea and its steps; a program is that idea in a language.",
+   "src": "Slide 2: algorithm."
+  },
+  {
+   "id": "q01496",
+   "slide": 3,
+   "type": "recall",
+   "q": "إيه الفرق بين Syntax Error وLogic Error؟",
+   "q_en": "What separates a syntax error from a logic error?",
+   "options": [
+    "التركيبي بيمنع التشغيل، والمنطقي بيشتغل بنتيجة غلط.",
+    "الاتنين بيمنعوا التشغيل.",
+    "المنطقي بيمنع التشغيل.",
+    "مفيش فرق."
+   ],
+   "options_en": [
+    "A syntax error stops the program; a logic error runs with a wrong result.",
+    "Both stop the program.",
+    "The logic error stops the program.",
+    "There is no difference."
+   ],
+   "answer": 0,
+   "why": "اللغة بترفض التركيبي، والمنطقي بيعدّي وبيغلط في الناتج.",
+   "why_en": "The language rejects the syntax error while the logic error passes and gives a wrong answer.",
+   "src": "Slide 3: errors."
+  },
+  {
+   "id": "q01497",
+   "slide": 4,
+   "type": "recall",
+   "q": "إيه فايدة الـ pseudocode؟",
+   "q_en": "What is pseudocode for?",
+   "options": [
+    "كتابة الخطوات بلغة قريبة من الإنسان قبل الكود.",
+    "تشغيل البرنامج.",
+    "تجميل الكود.",
+    "قياس السرعة."
+   ],
+   "options_en": [
+    "Writing the steps in near-human language before coding.",
+    "Running the program.",
+    "Making the code pretty.",
+    "Measuring speed."
+   ],
+   "answer": 0,
+   "why": "الخطوات بتتخطط الأول بلغة مفهومة، وبعدها بتتحوّل لكود.",
+   "why_en": "The steps are planned in readable language and only then turned into code.",
+   "src": "Slide 4: pseudocode."
+  },
+  {
+   "id": "q01498",
+   "slide": 30,
+   "type": "recall",
+   "q": "إيه وظيفة input في بايثون؟",
+   "q_en": "What does input do in Python?",
+   "options": [
+    "بتقرا نص من المستخدم وبترجعه str.",
+    "بتحوّل النص لرقم لوحدها.",
+    "بتطبع على الشاشة.",
+    "بتفتح ملف."
+   ],
+   "options_en": [
+    "It reads text from the user and returns a str.",
+    "It converts the text to a number by itself.",
+    "It prints to the screen.",
+    "It opens a file."
+   ],
+   "answer": 0,
+   "why": "input بترجع نص دايمًا، والتحويل بـ int خطوة بعدها.",
+   "why_en": "input always returns text and converting with int is a separate step.",
+   "src": "Slide 30: input."
+  },
+  {
+   "id": "q01499",
+   "slide": 31,
+   "type": "recall",
+   "q": "إيه اللي بيحصل عند x = 5؟",
+   "q_en": "What happens at x = 5?",
+   "options": [
+    "الاسم x بيتشاور على القيمة 5.",
+    "القيمة 5 بتتحفظ في x للأبد.",
+    "x بيتطبع.",
+    "x بيبقى نص."
+   ],
+   "options_en": [
+    "The name x points at the value 5.",
+    "The value 5 is stored in x forever.",
+    "x is printed.",
+    "x becomes text."
+   ],
+   "answer": 0,
+   "why": "التخصيص بيربط الاسم بالقيمة، ولو أعدت التخصيص بيربطه بغيرها.",
+   "why_en": "Assignment binds the name to the value, and reassigning binds it to another.",
+   "src": "Slide 31: assignment."
+  },
+  {
+   "id": "q01500",
+   "slide": 37,
+   "type": "apply",
+   "q": "عايز تحسب متوسط تلات قيم. إيه الشكل الصح؟",
+   "q_en": "You want the mean of three values. Which shape is right?",
+   "options": [
+    "(a + b + c) / 3",
+    "a + b + c / 3",
+    "a + b + c // 3",
+    "(a + b + c) // 3"
+   ],
+   "options_en": [
+    "(a + b + c) / 3",
+    "a + b + c / 3",
+    "a + b + c // 3",
+    "(a + b + c) // 3"
+   ],
+   "answer": 0,
+   "why": "الأقواس بتجمع الأول، والقسمة العادية بتدي المتوسط بكسر لو موجود.",
+   "why_en": "The brackets add first and true division keeps any fraction.",
+   "src": "Slide 37: average."
   }
  ]
 }

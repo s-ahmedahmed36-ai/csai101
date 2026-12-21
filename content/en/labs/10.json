@@ -1,0 +1,152 @@
+{
+ "id": "10",
+ "n": 10,
+ "lecture": "10",
+ "title_ar": "لاب ١٠: القوائم والقواميس المتقدمة",
+ "title_en": "Lab 10: Advanced Lists and Dictionaries",
+ "intro_ar": "This lab covers two-dimensional lists, dictionaries, tuples, sets and exceptions, and ends with the whole grades problem split into functions. Every program was run and the output shown is what it printed.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "Fix the errors",
+   "title_en": "",
+   "sub_ar": "Three broken programs: one replaces a row with an element, one indexes a dict, one catches the wrong error.",
+   "items": [
+    {
+     "n": 1,
+     "code": "a = [[1, 2, 3], [4, 5, 6]]\na[1] = 10\nprint(a)",
+     "answer": "a = [[1, 2, 3], [4, 5, 6]]\na[1][0] = 10\nprint(a)",
+     "errors": [
+      {
+       "bad": "a[1] = 10",
+       "fix": "a[1][0] = 10",
+       "why_ar": "a[1] is the whole row, so assigning replaces it with a number: one element needs two indices."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "ID_grades = {20201234: 9, 20204321: 8.5}\nprint(ID_grades[0])",
+     "answer": "ID_grades = {20201234: 9, 20204321: 8.5}\nprint(ID_grades[20201234])",
+     "errors": [
+      {
+       "bad": "ID_grades[0]",
+       "fix": "ID_grades[20201234]",
+       "why_ar": "A dict opens by key, not by index: 0 is not a key, so it raises KeyError."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "try:\n    x = int('abc')\nexcept IndexError:\n    print('bad input')",
+     "answer": "try:\n    x = int('abc')\nexcept ValueError:\n    print('bad input')",
+     "errors": [
+      {
+       "bad": "except IndexError:",
+       "fix": "except ValueError:",
+       "why_ar": "int('abc') raises ValueError, not IndexError: catching the wrong type lets the error through."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "kind": "run",
+   "title_ar": "Programs to run",
+   "title_en": "",
+   "sub_ar": "Eleven programs: 2D lists from creation to deletion and summing, reading a matrix from text, dicts and their functions, tuples and sets, try and except, and the whole grades problem.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Reaching into a 2D list",
+     "hint_ar": "Print the second row, slice it, then print one element with two indices.",
+     "code": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nprint(a[1])\nprint(a[1][0:2])\nprint(a[2][1])",
+     "inputs": [],
+     "run": "[4, 5, 6]\n[4, 5]\n8"
+    },
+    {
+     "n": 2,
+     "en": "Walking rows and columns",
+     "hint_ar": "Outer loop on rows, inner on items, with end=' | ' between.",
+     "code": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nfor x in a:\n    print(x)\n    for y in x:\n        print(y, end=' | ')\n    print('')",
+     "inputs": [],
+     "run": "[1, 2, 3]\n1 | 2 | 3 | \n[4, 5, 6]\n4 | 5 | 6 | \n[7, 8, 9]\n7 | 8 | 9 | "
+    },
+    {
+     "n": 3,
+     "en": "Replacing a whole row",
+     "hint_ar": "a[1] = [10, 11] replaces the whole row.",
+     "code": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\na[1] = [10, 11]\nfor x in a:\n    for y in x:\n        print(y, end=' | ')\n    print('')",
+     "inputs": [],
+     "run": "1 | 2 | 3 | \n10 | 11 | \n7 | 8 | 9 | "
+    },
+    {
+     "n": 4,
+     "en": "Deleting a row",
+     "hint_ar": "del a[1] removes the second row and shortens the list.",
+     "code": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\ndel a[1]\nfor x in a:\n    for y in x:\n        print(y, end=' | ')\n    print('')",
+     "inputs": [],
+     "run": "1 | 2 | 3 | \n7 | 8 | 9 | "
+    },
+    {
+     "n": 5,
+     "en": "Summing the whole matrix",
+     "hint_ar": "Two nested loops add every element, then len for rows and columns.",
+     "code": "a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\ntotal = 0\nfor i in range(len(a)):\n    for j in range(len(a[i])):\n        total += a[i][j]\nprint('sum:', total)\nprint('rows:', len(a))\nprint('cols of row 0:', len(a[0]))",
+     "inputs": [],
+     "run": "sum: 45\nrows: 3\ncols of row 0: 3"
+    },
+    {
+     "n": 6,
+     "en": "Reading a matrix from text",
+     "hint_ar": "Split on commas for rows, on spaces for columns, then convert to float.",
+     "code": "x = '1 2 3, 4 5 6, 7 8 9'\nrows = x.split(',')\nfor i in range(len(rows)):\n    rows[i] = rows[i].split()\nprint(rows)\n\ndef conv_list_float(z):\n    return [float(v) for v in z]\n\nfor i in range(len(rows)):\n    rows[i] = conv_list_float(rows[i])\nprint(rows)",
+     "inputs": [],
+     "run": "[['1', '2', '3'], ['4', '5', '6'], ['7', '8', '9']]\n[[1.0, 2.0, 3.0], [4.0, 5.0, 6.0], [7.0, 8.0, 9.0]]"
+    },
+    {
+     "n": 7,
+     "en": "A dict: read, update, delete",
+     "hint_ar": "Access by key, not index; update and delete with the same key.",
+     "code": "ID_grades = {20201234: 9, 20204321: 8.5}\nprint(ID_grades[20201234])\nID_grades[20201234] = 10\nprint(ID_grades[20201234])\ndel ID_grades[20204321]\nprint(ID_grades)\nprint(len(ID_grades))",
+     "inputs": [],
+     "run": "9\n10\n{20201234: 10}\n1"
+    },
+    {
+     "n": 8,
+     "en": "Iterating a dict and its functions",
+     "hint_ar": "keys, values and items, with list to turn them into lists.",
+     "code": "ID_grades = {1: 11, 3: 33, 5: 55}\nfor key in ID_grades:\n    print(key, ID_grades[key])\n\nprint(list(ID_grades))\nprint(list(ID_grades.keys()))\nprint(list(ID_grades.values()))\nprint(list(ID_grades.items()))",
+     "inputs": [],
+     "run": "1 11\n3 33\n5 55\n[1, 3, 5]\n[1, 3, 5]\n[11, 33, 55]\n[(1, 11), (3, 33), (5, 55)]"
+    },
+    {
+     "n": 9,
+     "en": "Tuples and sets",
+     "hint_ar": "A tuple uses round brackets; a set drops duplicates; union and intersection.",
+     "code": "shapes = ('circle', 'square', 'triangle')\nnew_shapes = shapes + ('pentagon', 'rectangle')\nprint(new_shapes)\nprint(new_shapes[0])\nprint(new_shapes[-1])\nprint(new_shapes[1:3])\n\ns1 = {1, 2, 3}\ns2 = {3, 4, 5}\nprint(s1.union(s2))\nprint(s1.intersection(s2))\nprint(set([1, 2, 1, 3, 2]))\nprint(set('awarw'))",
+     "inputs": [],
+     "run": "('circle', 'square', 'triangle', 'pentagon', 'rectangle')\ncircle\nrectangle\n('square', 'triangle')\n{1, 2, 3, 4, 5}\n{3}\n{1, 2, 3}\n{'r', 'a', 'w'}"
+    },
+    {
+     "n": 10,
+     "en": "try and except",
+     "hint_ar": "try attempts, and except ValueError catches the error and returns None.",
+     "code": "def safe_int(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None\n\nfor t in ['42', 'abc', '7']:\n    print(t, '->', safe_int(t))\n\ncount = 0\nwhile True:\n    try:\n        x = int('nope')\n        break\n    except ValueError:\n        count += 1\n        if count == 2:\n            x = 0\n            break\nprint('attempts:', count, 'x:', x)",
+     "inputs": [],
+     "run": "42 -> 42\nabc -> None\n7 -> 7\nattempts: 2 x: 0"
+    },
+    {
+     "n": 11,
+     "en": "The grades problem, fully split into functions",
+     "hint_ar": "The file is read line by line, a dict holds marks by ID, and the functions complete each other.",
+     "code": "def get_filename():\n    return 'grades.txt'\n\ndef read_grades_file(name):\n    f = open(name, 'r')\n    data = {}\n    for line in f:\n        vals = line.strip().split(',')\n        if vals[0].isnumeric():\n            vals = [int(v) for v in vals]\n            data[vals[0]] = [vals[1], vals[2], vals[3]]\n        else:\n            header = vals\n    f.close()\n    return header, data\n\ndef compute_total(data):\n    for id in data:\n        total = sum(data[id])\n        data[id].append(total)\n\ndef print_above_avg(data):\n    totals = [data[id][3] for id in data]\n    avg = sum(totals) / len(totals)\n    print('average:', avg)\n    print('Students above average:')\n    for id in data:\n        if data[id][3] > avg:\n            print('ID =', id)\n\nheader, data = read_grades_file(get_filename())\ncompute_total(data)\nprint(header)\nprint(data)\nprint_above_avg(data)",
+     "inputs": [],
+     "run": "['ID', 'Math', 'Chemistry', 'Physics']\n{202012345: [9, 8, 9, 26], 202054321: [10, 9, 8, 27], 202022222: [10, 7, 8, 25]}\naverage: 26.0\nStudents above average:\nID = 202054321"
+    }
+   ]
+  }
+ ]
+}

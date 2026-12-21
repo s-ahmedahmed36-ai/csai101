@@ -1,0 +1,162 @@
+{
+ "id": "09",
+ "n": 9,
+ "lecture": "09",
+ "title_ar": "لاب ٠٩: الدوال",
+ "title_en": "Lab 09: Functions",
+ "intro_ar": "اللاب ده بيبني الدوال من أولها: تعريف، استدعاء، ناتج، نطاق محلي، واستيراد من ملف تاني. كل برنامج اتشغّل فعلًا والناتج المكتوب هو اللي طلع. ابدأ بالتصليحات التلاتة.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "تلات دوال بايظة: واحدة بتنسى return، وواحدة بترجع من جوه الحلقة، وواحدة بتنادي دالة من ملف مش مستورد.",
+   "items": [
+    {
+     "n": 1,
+     "code": "def fact(x):\n    fx = 1\n    for i in range(1, x + 1):\n        fx = fx * i\n\nprint(fact(5))",
+     "answer": "def fact(x):\n    fx = 1\n    for i in range(1, x + 1):\n        fx = fx * i\n    return fx\n\nprint(fact(5))",
+     "errors": [
+      {
+       "bad": "print(fact(5))",
+       "fix": "return fx قبل نهاية الدالة",
+       "why_ar": "من غير return الدالة بترجع None، فالطباعة تطلع None مش 120. الـ return هي اللي بتحدد الناتج اللي بيحل محل الاستدعاء."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "def fact(x):\n    fx = 1\n    for i in range(1, x + 1):\n        fx = fx * i\n        return fx\n\nprint(fact(5))",
+     "answer": "def fact(x):\n    fx = 1\n    for i in range(1, x + 1):\n        fx = fx * i\n    return fx\n\nprint(fact(5))",
+     "errors": [
+      {
+       "bad": "        return fx",
+       "fix": "رجّع الـ return بره الحلقة",
+       "why_ar": "الـ return جوه الحلقة بيوقف الدالة من أول لفة، فبيرجع 1 بدل 120. الـ return بيخرج من الدالة زي break مع الحلقة."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "code": "print(myfact.fact(5))",
+     "answer": "import myfact\nprint(myfact.fact(5))",
+     "errors": [
+      {
+       "bad": "print(myfact.fact(5))",
+       "fix": "import myfact قبل الاستدعاء",
+       "why_ar": "الملف التاني مش معروف للبايثون غير لما تستورده. من غير import الاسم myfact مش موجود، فبيطلع NameError."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "kind": "run",
+   "title_ar": "برامج تشتغل",
+   "title_en": "Programs to run",
+   "sub_ar": "حداشر برنامج بيغطوا المحاضرة: تعريف واستدعاء، دوال بترجع أكتر من قيمة، نطاق محلي، قوائم كمدخلات، واستيراد بين ملفين.",
+   "items": [
+    {
+     "n": 1,
+     "en": "The factorial function",
+     "hint_ar": "عرّف fact وبعدها اطبع fact(5) و fact(3) و fact(0).",
+     "code": "def fact(x):\n    # calculates the factorial of a number\n    fx = 1\n    for i in range(1, x + 1):\n        fx = fx * i\n    return fx\n\nprint(fact(5))\nprint(fact(3))\nprint(fact(0))",
+     "inputs": [],
+     "run": "120\n6\n1"
+    },
+    {
+     "n": 2,
+     "en": "Degrees to radians, and distance",
+     "hint_ar": "دالتين: واحدة للدرجات وواحدة للمسافة، والاستيراد من math.",
+     "code": "from math import pi, sqrt\n\ndef degree2rad(deg):\n    # convert degrees to radians\n    rad = deg * pi / 180\n    return rad\n\ndef distance(x1, y1, x2, y2):\n    # distance between two points\n    dist = sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)\n    return dist\n\nprint(degree2rad(180))\nprint(degree2rad(90))\nprint(distance(0, 0, 3, 4))",
+     "inputs": [],
+     "run": "3.141592653589793\n1.5707963267948966\n5.0"
+    },
+    {
+     "n": 3,
+     "en": "Input checking inside a function",
+     "hint_ar": "الحلقة جوه الدالة بتعيد السؤال لحد ما القيمة تبقى بين 0 و10. جرّب -5 وبعدها 11 وبعدها 4.",
+     "code": "def correct_input(msg, low, high):\n    # keep asking until the value is between low and high\n    x = float(input(msg))\n    while x < low or x > high:\n        x = float(input('Error! ' + msg))\n    return x\n\nx = correct_input('Enter num:', 0, 10)\nprint('accepted:', x)",
+     "inputs": [
+      "-5",
+      "11",
+      "4",
+      ""
+     ],
+     "run": "Enter num:Error! Enter num:Error! Enter num:accepted: 4.0"
+    },
+    {
+     "n": 4,
+     "en": "Drawing a line of a given length",
+     "hint_ar": "n عدد التكرارات و ch المحرف. لاحظ draw_line(0, 'X') مابتطبعش حاجة.",
+     "code": "def draw_line(n, ch):\n    # draw a line of length n using the character ch\n    if ch == '' or n == 0:\n        return\n    for i in range(n):\n        print(ch, end='')\n    print('')\n\ndraw_line(5, '*')\ndraw_line(5, '-x-')\ndraw_line(0, 'X')\nprint('done')",
+     "inputs": [],
+     "run": "*****\n-x--x--x--x--x-\ndone"
+    },
+    {
+     "n": 5,
+     "en": "A function with no inputs",
+     "hint_ar": "دالة بترجع قيمة ومش بتاخد مدخلات، والتحقق جواها. جرّب -3 وبعدها -5 وبعدها 5.",
+     "code": "def get_positive_number():\n    x = int(input('Enter positive number:'))\n    while x < 0:\n        x = int(input('Error! Enter positive number:'))\n    return x\n\nx = get_positive_number()\nprint('you entered', x)",
+     "inputs": [
+      "-3",
+      "-5",
+      "5",
+      ""
+     ],
+     "run": "Enter positive number:Error! Enter positive number:Error! Enter positive number:you entered 5"
+    },
+    {
+     "n": 6,
+     "en": "A function returning two values",
+     "hint_ar": "الدالة بترجع tuple، ويمكن تفكيكها لمتغيرين أو فهرستها.",
+     "code": "def sort2(x, y):\n    # returns the two inputs, larger first\n    if x >= y:\n        large = x\n        small = y\n    else:\n        large = y\n        small = x\n    return large, small\n\nl, s = sort2(5, 10)\nprint('large =', l)\nprint('small =', s)\n\na = sort2(5, 10)\nprint('a[0] =', a[0])\nprint('a[1] =', a[1])\nprint('type of a:', type(a).__name__)",
+     "inputs": [],
+     "run": "large = 10\nsmall = 5\na[0] = 10\na[1] = 5\ntype of a: tuple"
+    },
+    {
+     "n": 7,
+     "en": "The function's local workspace",
+     "hint_ar": "اطبع هل fx و x معروفين في السكربت بعد استدعاء الدالة.",
+     "code": "def fact(x):\n    fx = 1\n    for i in range(1, x + 1):\n        fx = fx * i\n    return fx\n\nw = 4\ny = fact(w)\nprint('y =', y)\nprint('fx inside script?', 'fx' in dir())\nprint('x inside script?', 'x' in dir())",
+     "inputs": [],
+     "run": "y = 24\nfx inside script? False\nx inside script? False"
+    },
+    {
+     "n": 8,
+     "en": "Lists and numbers as arguments",
+     "hint_ar": "قارن بين تعديل قائمة وتعديل عدد جوه دالة.",
+     "code": "def l_app(x):\n    x.append(3)\n\ndef n_app(n):\n    n = n + 1\n\nl = [1, 2]\nl_app(l)\nprint('list after function:', l)\n\nk = 5\nn_app(k)\nprint('int after function:', k)",
+     "inputs": [],
+     "run": "list after function: [1, 2, 3]\nint after function: 5"
+    },
+    {
+     "n": 9,
+     "en": "Turning a grade into a rank",
+     "hint_ar": "سلسلة elif، وبعدها لفة على قيم مختلفة.",
+     "code": "def grade2rank(x):\n    if x >= 90:\n        r = 'Excellent'\n    elif x >= 80:\n        r = 'Very Good'\n    elif x >= 70:\n        r = 'Good'\n    elif x >= 60:\n        r = 'Fair'\n    else:\n        r = 'Fail'\n    return r\n\nfor g in [94, 87, 77, 65, 40]:\n    print(g, grade2rank(g))",
+     "inputs": [],
+     "run": "94 Excellent\n87 Very Good\n77 Good\n65 Fair\n40 Fail"
+    },
+    {
+     "n": 10,
+     "en": "Calling a function from another file",
+     "hint_ar": "myfact.py فيه الدالة وحارس __main__، و p10 بيستوردها بطريقتين.",
+     "code": "import myfact\n\nprint(myfact.fact(5))\n\nfrom myfact import fact\nprint(fact(6))",
+     "inputs": [],
+     "run": "120\n720"
+    },
+    {
+     "n": 11,
+     "en": "A function calling a function",
+     "hint_ar": "دالة بتحسب المساحة وأخرى بتستخدمها وتكوّن النص.",
+     "code": "def area(w, h):\n    return w * h\n\ndef describe(w, h):\n    a = area(w, h)\n    return 'a %dx%d rectangle has area %d' % (w, h, a)\n\nprint(describe(3, 4))\nprint(describe(10, 2))",
+     "inputs": [],
+     "run": "a 3x4 rectangle has area 12\na 10x2 rectangle has area 20"
+    }
+   ]
+  }
+ ]
+}
