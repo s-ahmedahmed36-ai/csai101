@@ -20,7 +20,8 @@ async function loadJSON(path) {
 /* Latin runs inside Arabic prose get their own direction so brackets and
    multi-word English phrases cannot flip or split. */
 const isolateParens = (s) => s.replace(/\(([A-Za-z][A-Za-z0-9 _.,+\-*/&'’]*)\)/g, "\u2066($1)\u2069");
-const dirify = (s) => isolateParens(String(s == null ? "" : s)).replace(
+const isolateSpec = (s) => String(s).replace(/%[-+ 0-9.]*[sdife]/g, (m) => "\u2066" + m + "\u2069");
+const dirify = (s) => isolateSpec(isolateParens(String(s == null ? "" : s))).replace(
   /[A-Za-z][A-Za-z0-9_.+\-*/=()'"#%:;,\[\]{}]*(?:[ \u00A0]+[A-Za-z0-9_.+\-*/=()'"#%:;,\[\]{}]+)*/g,
   (m) => "\u2066" + m + "\u2069");
 const prose = (s) => esc(dirify(s));  /* isolate first, escape second: entities must not be split */
