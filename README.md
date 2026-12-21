@@ -5,6 +5,47 @@
 
 Static site, no build step, no server. GitHub Pages serves it as-is.
 
+
+## اللغتين (عربي / English)
+
+الموقع بيشتغل بلغتين من زرار واحد في الهيدر، والاختيار بيتحفظ في المتصفح
+(`localStorage: csai101:lang`). العربي RTL والإنجليزي LTR، والاتجاه بيتغير مع اللغة
+لأن كل المسافات والحدود في الـ CSS مكتوبة بـ logical properties (`margin-inline`, `border-inline-start`).
+
+- نصوص الواجهة كلها في `assets/js/i18n.js` (كائن `STR` للغتين). أي نص جديد بيتضاف هناك
+  ويتستخدم في الـ JS بـ `t("key")` أو في الـ HTML بـ `data-i18n="key"`.
+- المحتوى: العربي في `content/lectures/01.json` و `content/labs/01.json`،
+  والإنجليزي في `content/en/lectures/01.json` و `content/en/labs/01.json` و `content/en/course.json`.
+  نفس الشكل بالظبط، فالرندر واحد.
+- الأسئلة ملف واحد بلغتين: كل سؤال فيه `q` و `q_en`، و `options` و `options_en`،
+  و `why` و `why_en`، و `src` (جملة المصدر من الشرح).
+
+## بنك الأسئلة (practice mode)
+
+`content/questions/01.json` — ٢٠٠ سؤال، كل واحد فيه:
+
+```json
+{
+  "id": "q001", "slide": 4, "type": "recall",
+  "q": "السؤال بالعربي", "q_en": "The question in English",
+  "options": ["...", "...", "...", "..."],
+  "options_en": ["...", "...", "...", "..."],
+  "answer": 0,
+  "why": "ليه الإجابة صح", "why_en": "Why this is right",
+  "src": "The line from the lecture this came from"
+}
+```
+
+`type` واحد من: `recall` / `apply` / `code` / `trap` / `arith` / `trace` / `error` / `combined`.
+`slide` لازم يكون رقم شريحة موجودة، و `src` لازم يكون فيه جملة من الشرح نفسه — ده اللي بيخلي
+البنك موثوق.
+
+## شيتات اللاب
+
+`content/labs/01.json` بنفس فكرة المحاضرات: أقسام، وكل قسم فيه بنود. بند `fix` فيه كود غلط
+وحل وقائمة أخطاء، وبند `write` فيه نص التمرين الإنجليزي، وشرح بالمصري، والحل، والتشغيل الحقيقي
+(`inputs` و `run` — الاتنين متولّدين من تشغيل الكود فعلًا، مش مكتوبين بإيد).
+
 ## إزاي تضيف محاضرة جديدة
 
 Adding lecture 2 is a content job, not a code job. Two steps:

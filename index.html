@@ -18,45 +18,60 @@
   <div class="wrap topbar-in">
     <a class="brand" href="index.html">
       <span class="brand-mark">101</span>
-      <span>CSAI 101<small>أساسيات البرمجة وعلوم الحاسب</small></span>
+      <span>CSAI 101<small data-i18n="brand_sub">أساسيات البرمجة وعلوم الحاسب</small></span>
     </a>
-    <nav class="topbar-links">
-      <a class="hide-sm" href="#lectures">المحاضرات</a>
-      <a class="hide-sm" href="#how">إزاي تستخدم الموقع</a>
-      <a class="cta-mini" href="lecture.html?id=01">ابدأ من المحاضرة الأولى</a>
-    </nav>
+    <div class="topbar-right">
+      <nav class="topbar-links">
+        <a class="hide-sm" href="index.html#lectures" data-i18n="nav_lectures">كل المحاضرات</a>
+        <a class="cta-mini" href="index.html" data-i18n="nav_home">الرئيسية</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-set="ar">عربي</button>
+        <button type="button" data-lang-set="en">EN</button>
+      </div>
+    </div>
   </div>
 </header>
 
 <main>
   <section class="hero">
     <div class="wrap hero-in">
+      <div class="hero-text">
       <span class="eyebrow"><span class="dot"></span>Zewail City · CSAI 101 · Fall 2026</span>
-      <h1>كل محاضرات البايثون<br><em>في مكان واحد.</em></h1>
-      <p class="hero-lead">
+      <h1 data-i18n-html="hero_h1">كل محاضرات البايثون<br><em>في مكان واحد.</em></h1>
+      <p class="hero-lead" data-i18n="hero_lead">
         شرح كل كلمة ومصطلح في المحاضرة، بالمصري، وبنفس ترتيب الشرائح. المصطلح سايبه إنجليزي
         لأنه هو اللي هيجيلك في الامتحان — وجنبه معناه وليه هو هنا. الكود كله جاهز تنسخه،
         وكل محاضرة ليها ملف PDF تنزّله وتذاكر منه من غير نت.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="lecture.html?id=01">افتح المحاضرة الأولى <span aria-hidden="true">←</span></a>
-        <a class="btn btn-ghost" href="#lectures">شوف الـ ١٢ محاضرة</a>
+        <a class="btn btn-primary" href="lecture.html?id=01"><span data-i18n="hero_cta1">افتح المحاضرة الأولى</span> <span aria-hidden="true" class="arw">←</span></a>
+        <a class="btn btn-ghost" href="#lectures" data-i18n="hero_cta2">شوف الـ ١٢ محاضرة</a>
       </div>
       <div class="hero-stats" id="heroStats">
-        <div><b id="statLectures">١٢</b><span>محاضرة في الكورس</span></div>
-        <div><b id="statReady">١</b><span>منزّلة بالكامل</span></div>
-        <div><b id="statSlides">٣٩</b><span>شريحة مشروحة</span></div>
-        <div><b id="statTerms">٢٢٢</b><span>مصطلح بمعناه</span></div>
+        <div><b id="statLectures">١٢</b><span data-i18n="stat_lectures">محاضرة في الكورس</span></div>
+        <div><b id="statReady">١</b><span data-i18n="stat_ready">منزّلة بالكامل</span></div>
+        <div><b id="statSlides">٣٩</b><span data-i18n="stat_slides">شريحة مشروحة</span></div>
+        <div><b id="statTerms">٢٢٢</b><span data-i18n="stat_terms">مصطلح بمعناه</span></div>
       </div>
+      </div>
+
+      <figure class="hero-portrait">
+        <img src="assets/img/ahmed.jpg" alt="أحمد" width="959" height="1198" loading="eager">
+        <figcaption>
+          <strong data-i18n="portrait_name">أحمد</strong>
+          <span data-i18n="portrait_line">علوم الحاسب والذكاء الاصطناعي — مدينة زويل للعلوم والتكنولوجيا</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="section" id="lectures">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">المحاضرات</span>
-        <h2>١٢ محاضرة، من أول برنامج لآخر الكورس</h2>
-        <p>«الشرح كامل» معناها المحاضرة جاهزة بالكامل: الشرح شريحة شريحة والكود والـ PDF. «الشرائح متاحة» معناها تقدر تنزّل شرائح المحاضرة الأصلية، والشرح المكتوب هينزل هنا بعدها. الباقي هينزل أول ما يخلص.</p>
+        <span class="kicker" data-i18n="sec_lectures_kicker">المحاضرات</span>
+        <h2 data-i18n="sec_lectures_title">١٢ محاضرة، من أول برنامج لآخر الكورس</h2>
+        <p data-i18n="sec_lectures_lead">«الشرح كامل» معناها المحاضرة جاهزة بالكامل: الشرح شريحة شريحة والكود والـ PDF. «الشرائح متاحة» معناها تقدر تنزّل شرائح المحاضرة الأصلية، والشرح المكتوب هينزل هنا بعدها. الباقي هينزل أول ما يخلص.</p>
       </div>
       <div id="introStrip"></div>
       <div class="grid-lectures" id="lectureGrid">
@@ -68,30 +83,30 @@
   <section class="section" id="how">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">إزاي تستخدم الموقع</span>
-        <h2>اقرا، جرّب، ونزّل</h2>
-        <p>كل محاضرة مبنية بنفس الترتيب اللي بتمشي بيه المحاضرة نفسها.</p>
+        <span class="kicker" data-i18n="sec_how_kicker">إزاي تستخدم الموقع</span>
+        <h2 data-i18n="sec_how_title">اقرا، جرّب، ونزّل</h2>
+        <p data-i18n="sec_how_lead">كل محاضرة مبنية بنفس الترتيب اللي بتمشي بيه المحاضرة نفسها.</p>
       </div>
       <div class="steps">
         <div class="step">
           <div class="n">01</div>
-          <h4>اقرا الشرح شريحة شريحة</h4>
-          <p>كل شريحة في المحاضرة ليها بلوك: سطر بيقول الشريحة بتقول إيه، وبعده المصطلحات اللي فيها بمعناها بالمصري.</p>
+          <h4 data-i18n="step1_t">اقرا الشرح شريحة شريحة</h4>
+          <p data-i18n="step1_d">كل شريحة في المحاضرة ليها بلوك: يعني إيه، وليه، ومثال، وبعدها المصطلحات اللي فيها بمعناها.</p>
         </div>
         <div class="step">
           <div class="n">02</div>
-          <h4>خد الكود جاهز</h4>
-          <p>أي كود في المحاضرة موجود في بلوك تقدر تنسخه بزرار واحد، وتشغّله عندك زي ما هو.</p>
+          <h4 data-i18n="step2_t">خد الكود جاهز</h4>
+          <p data-i18n="step2_d">أي كود في المحاضرة موجود في بلوك تقدر تنسخه بزرار واحد، وتشغّله عندك زي ما هو.</p>
         </div>
         <div class="step">
           <div class="n">03</div>
-          <h4>خد بالك من الغلطة</h4>
-          <p>في كل جزء تقريبًا ملاحظة «خد بالك» — دي الغلطة اللي الطلبة بيقعوا فيها في النقطة دي بالظبط.</p>
+          <h4 data-i18n="step3_t">خد بالك من الغلطة</h4>
+          <p data-i18n="step3_d">في كل جزء تقريبًا ملاحظة «خد بالك» — دي الغلطة اللي الطلبة بيقعوا فيها في النقطة دي بالظبط.</p>
         </div>
         <div class="step">
           <div class="n">04</div>
-          <h4>نزّل الـ PDF</h4>
-          <p>في آخر كل محاضرة ملف PDF كامل بنفس المحتوى، للمراجعة قبل الامتحان من غير ما تحتاج نت.</p>
+          <h4 data-i18n="step4_t">نزّل الـ PDF</h4>
+          <p data-i18n="step4_d">٢٠٠ سؤال على المحاضرة الأولى، كل واحد جنبه رقم الشريحة، وتصحيح فوري، وشيت اللاب بالحل والتشغيل.</p>
         </div>
       </div>
     </div>
@@ -100,11 +115,12 @@
 
 <footer class="footer">
   <div class="wrap footer-in">
-    <div>CSAI 101 · أساسيات البرمجة وعلوم الحاسب · <span id="footYear">2026</span></div>
-    <div>الشرح مبني على شرائح المحاضرات من إعداد د. أحمد حمدي عبد الجواد</div>
+    <div>CSAI 101 · <span data-i18n="brand_sub">أساسيات البرمجة وعلوم الحاسب</span> · <span id="footYear">2026</span></div>
+    <div data-i18n="footer_note">الشرح مبني على شرائح المحاضرات من إعداد د. أحمد حمدي عبد الجواد</div>
   </div>
 </footer>
 
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/course.js"></script>
 </body>
 </html>

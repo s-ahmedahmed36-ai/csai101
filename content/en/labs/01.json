@@ -1,0 +1,206 @@
+{
+ "id": "01",
+ "n": 1,
+ "lecture": "01",
+ "title_ar": "Lab 01 — First Program",
+ "title_en": "Lab 01 — First Program",
+ "intro_ar": "The first lab sheet, in the same order as the first lecture: first you fix broken code, then you write eleven programs yourself. Each program comes with the full solution, its real run, and the idea from the lecture behind it.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "items": [
+    {
+     "n": 1,
+     "code": "1x=input (your id)\nNext id= 1x+1\nprint(next id)",
+     "answer": "x = int(input(\"Your id: \"))\nnext_id = x + 1\nprint(next_id)",
+     "errors": [
+      {
+       "bad": "1x",
+       "fix": "x",
+       "why_ar": "A variable name cannot start with a digit. It must start with a letter or an underscore, so 1x is not a valid name."
+      },
+      {
+       "bad": "input (your id)",
+       "fix": "input(\"Your id: \")",
+       "why_ar": "The message shown to the user has to be inside quotes, otherwise Python reads it as a variable name."
+      },
+      {
+       "bad": "Next id",
+       "fix": "next_id",
+       "why_ar": "A variable name cannot contain a space. Use an underscore instead."
+      },
+      {
+       "bad": "print(next id)",
+       "fix": "print(next_id)",
+       "why_ar": "With next id, Python looks for a variable called next and another called id, and finds neither. Case matters too: Next is not next."
+      },
+      {
+       "bad": "1x+1",
+       "fix": "int(input(...)) + 1",
+       "why_ar": "Input is always text, so '5' + 1 raises a TypeError. Convert it with int before adding."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "X = int(input(“Enter your age:”))\nX = 10\nprint(“Your age is X”)",
+     "answer": "X = int(input(\"Enter your age: \"))\nprint(\"Your age is\", X)",
+     "errors": [
+      {
+       "bad": "“ ”",
+       "fix": "\" \"",
+       "why_ar": "The quotes that come from Word (“ ”) are not Python quotes. Use \" \" or ' ' typed on the keyboard."
+      },
+      {
+       "bad": "X = 10",
+       "fix": "(السطر كله يتشال)",
+       "why_ar": "This line throws away what the user typed and replaces it with 10, so the program never hears the user."
+      },
+      {
+       "bad": "print(“Your age is X”)",
+       "fix": "print(\"Your age is\", X)",
+       "why_ar": "This prints the letter X, not the value. Put X outside the quotes after a comma, or use str(X) with +."
+      },
+      {
+       "bad": "Enter your age:",
+       "fix": "Enter your age: ",
+       "why_ar": "A space after the colon keeps the number away from the text the user types next to it."
+      }
+     ]
+    }
+   ],
+   "title_ar": "Fix the errors",
+   "title_en": "Fix the errors",
+   "sub_ar": "The code below has deliberate mistakes. Try to find them yourself first, then open the solution."
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "items": [
+    {
+     "n": 1,
+     "en": "Calculate and print the area of a circle.",
+     "hint_ar": "Area = π × r². Read the radius, convert it to float so decimals work, and use math.pi instead of 3.14.",
+     "code": "import math\n\nr = float(input(\"Enter radius: \"))\narea = math.pi * r ** 2\nprint(\"Area =\", area)",
+     "run": "Area = 78.53981633974483",
+     "inputs": [
+      "5"
+     ]
+    },
+    {
+     "n": 2,
+     "en": "Calculate and print the average of 3 numbers.",
+     "hint_ar": "Average = the sum of the three ÷ 3. Use float so decimals work, and mind the brackets: (a + b + c) / 3.",
+     "code": "a = float(input(\"Enter first number: \"))\nb = float(input(\"Enter second number: \"))\nc = float(input(\"Enter third number: \"))\n\naverage = (a + b + c) / 3\nprint(\"Average =\", average)",
+     "run": "Average = 20.0",
+     "inputs": [
+      "10",
+      "20",
+      "30"
+     ]
+    },
+    {
+     "n": 3,
+     "en": "Calculate and print the distance between two points (x1,y1) and (x2,y2).",
+     "hint_ar": "Distance = √((x2−x1)² + (y2−y1)²). The square root is math.sqrt and the power is **.",
+     "code": "import math\n\nx1 = float(input(\"Enter x1: \"))\ny1 = float(input(\"Enter y1: \"))\nx2 = float(input(\"Enter x2: \"))\ny2 = float(input(\"Enter y2: \"))\n\ndistance = math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)\nprint(\"Distance =\", distance)",
+     "run": "Distance = 5.0",
+     "inputs": [
+      "0",
+      "0",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "n": 4,
+     "en": "Given number of weeks, calculate and print the number of minutes.",
+     "hint_ar": "One week = 7 days, a day = 24 hours, an hour = 60 minutes. Multiply them in order.",
+     "code": "weeks = int(input(\"Enter number of weeks: \"))\n\nminutes = weeks * 7 * 24 * 60\nprint(\"Minutes =\", minutes)",
+     "run": "Minutes = 20160",
+     "inputs": [
+      "2"
+     ]
+    },
+    {
+     "n": 5,
+     "en": "Calculate and print the number of days in N hours and the remaining hours.",
+     "hint_ar": "Division with a remainder: days = N // 24 and the leftover = N % 24. Same idea as the dozens in the lecture.",
+     "code": "N = int(input(\"Enter number of hours: \"))\n\ndays = N // 24\nremaining = N % 24\nprint(\"Days =\", days)\nprint(\"Remaining hours =\", remaining)",
+     "run": "Days = 1\nRemaining hours = 6",
+     "inputs": [
+      "30"
+     ]
+    },
+    {
+     "n": 6,
+     "en": "Calculate and print the number of trays, N, needed to hold X glasses if each tray contains Y glasses.",
+     "hint_ar": "If X does not divide evenly by Y you need one more tray: round up with math.ceil(X / Y).",
+     "code": "import math\n\nX = int(input(\"Enter number of glasses: \"))\nY = int(input(\"Enter glasses per tray: \"))\n\nN = math.ceil(X / Y)\nprint(\"Trays needed =\", N)",
+     "run": "Trays needed = 5",
+     "inputs": [
+      "25",
+      "6"
+     ]
+    },
+    {
+     "n": 7,
+     "en": "If you distribute N apples in groups of 7 apples each, how many groups will contain exactly 7 apples and how many apples remain?",
+     "hint_ar": "Same as the dozens: groups = N // 7 and the remainder = N % 7.",
+     "code": "N = int(input(\"Enter number of apples: \"))\n\ngroups = N // 7\nremaining = N % 7\nprint(\"Groups =\", groups)\nprint(\"Remaining apples =\", remaining)",
+     "run": "Groups = 3\nRemaining apples = 4",
+     "inputs": [
+      "25"
+     ]
+    },
+    {
+     "n": 8,
+     "en": "Display N grams in the form of number of kilograms and number of grams.",
+     "hint_ar": "A kilogram is 1000 grams: kilograms = N // 1000 and the leftover = N % 1000.",
+     "code": "N = int(input(\"Enter weight in grams: \"))\n\nkilograms = N // 1000\ngrams = N % 1000\nprint(kilograms, \"kg and\", grams, \"g\")",
+     "run": "3 kg and 500 g",
+     "inputs": [
+      "3500"
+     ]
+    },
+    {
+     "n": 9,
+     "en": "Given temperature values in Celsius units (Tc), calculate the corresponding values of Kelvin units (Tk).",
+     "hint_ar": "The relation is Tk = Tc + 273.15. Use float, because temperatures come with decimals.",
+     "code": "Tc = float(input(\"Enter temperature in Celsius: \"))\n\nTk = Tc + 273.15\nprint(\"Temperature in Kelvin =\", Tk)",
+     "run": "Temperature in Kelvin = 298.15",
+     "inputs": [
+      "25"
+     ]
+    },
+    {
+     "n": 10,
+     "en": "Write a program that reads two values, X and Y, from the user, then swaps the values of X and Y. Print X and Y before and after the swap.",
+     "hint_ar": "Swapping needs a third, temporary variable: temp = x, then x = y, then y = temp. Without it the first value is lost.",
+     "code": "x = int(input(\"Enter x: \"))\ny = int(input(\"Enter y: \"))\n\nprint(\"Before swap: x=\" + str(x) + \", y =\" + str(y))\n\ntemp = x\nx = y\ny = temp\n\nprint(\"After swap: x=\" + str(x) + \", y =\" + str(y))",
+     "run": "Before swap: x=10, y =20\nAfter swap: x=20, y =10",
+     "inputs": [
+      "10",
+      "20"
+     ]
+    },
+    {
+     "n": 11,
+     "en": "Write a program that asks the user for three one-digit numbers and then uses them as units, tens, and hundreds to evaluate one 3-digit number out of them.",
+     "hint_ar": "The number = hundreds × 100 + tens × 10 + units. Addition, not gluing: that is why you multiply.",
+     "code": "units = int(input(\"Please enter units: \"))\ntens = int(input(\"Please enter tens: \"))\nhundreds = int(input(\"Please enter hundreds: \"))\n\nnumber = hundreds * 100 + tens * 10 + units\nprint(\"The number is:\", number)",
+     "run": "The number is: 925",
+     "inputs": [
+      "5",
+      "2",
+      "9"
+     ]
+    }
+   ],
+   "title_ar": "Write the programs",
+   "title_en": "Write Python programs",
+   "sub_ar": "The same four steps: read the problem, fix the input, the output and the relation, turn it into code, then test it with numbers you already know the answer to."
+  }
+ ]
+}

@@ -1,0 +1,2171 @@
+{
+ "id": "01",
+ "n": 1,
+ "title_ar": "First Program",
+ "title_en": "",
+ "subtitle_ar": "Every word and term in the lecture, explained plainly, in the same order as the slides.",
+ "pdf": "assets/pdf/CSAI101-L01-First-Program-Explained-AR.pdf",
+ "stats": {
+  "slides": 39,
+  "parts": 8,
+  "terms": 222,
+  "minutes": 55
+ },
+ "outcomes": [
+  "Tell hardware from software, name the five units of a computer, and say what each one does.",
+  "Write an algorithm for a simple problem: fix the input, the output and the relation between them, then put the steps in the right order.",
+  "Turn a problem written in words into pseudocode or a flowchart, and know which path the program takes.",
+  "Follow Python code by substituting values by hand, and say what it prints before you ever run it.",
+  "Know the value types in Python — int, float and str — tell them apart, and convert between them.",
+  "Take input from the user, turn it into a number, and print a tidy result mixing text and values.",
+  "Write complete programs yourself: area of a rectangle, area of a circle, number of buses, dozens and the remainder."
+ ],
+ "practice": {
+  "count": 200,
+  "kinds": [
+   "تعريف",
+   "تطبيق",
+   "كود",
+   "غلطة شائعة"
+  ]
+ },
+ "lab": {
+  "id": "01",
+  "title_ar": "Lab 01 — First Program",
+  "summary_ar": "Code fixes plus eleven programs written from the lecture slides, each with its solution and its real run."
+ },
+ "parts": [
+  {
+   "id": "intro",
+   "title_ar": "Before we start",
+   "title_en": "",
+   "range": "1–2",
+   "slides": [
+    {
+     "n": 1,
+     "title_ar": "Lecture cover",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The first lecture of the course, called First Program: the first program you write yourself.",
+       "why": "Because everything after this is built on it: the machine, the algorithm, variables, input and output.",
+       "example": "The words on the cover are the parts of the lecture: fundamentals, programming, computer science.",
+       "trap": "The cover is not an information slide. It is the table of contents."
+      },
+      {
+       "type": "term",
+       "t": "CSAI",
+       "d": "The department's acronym: Computer Science and Artificial Intelligence."
+      },
+      {
+       "type": "term",
+       "t": "101",
+       "d": "The course number. In American universities 101 means the first course in the major, an introductory level."
+      },
+      {
+       "type": "term",
+       "t": "Fundamentals",
+       "d": "The basics, plural of fundamental: the thing everything else is built on."
+      },
+      {
+       "type": "term",
+       "t": "Programming",
+       "d": "Writing instructions for a computer to carry out."
+      },
+      {
+       "type": "term",
+       "t": "Computer Science",
+       "d": "The study of computation itself. Not the same as programming: programming is a tool, computer science is the thinking behind it."
+      },
+      {
+       "type": "term",
+       "t": "Lecture 01",
+       "d": "The first lecture in the series."
+      },
+      {
+       "type": "term",
+       "t": "First Program",
+       "d": "The title: by the end of this lecture you will have written a working program yourself."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title_ar": "Agenda",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The agenda: nine items, each one a part of the lecture.",
+       "why": "So you know where you are and can jump to the part you need.",
+       "example": "The item “How to write a program?” is the part with the four steps.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "Agenda",
+       "d": "The agenda: what we will cover today, in order."
+      },
+      {
+       "type": "term",
+       "t": "Computer hardware and software",
+       "d": "The machine you can touch, and the programs you cannot."
+      },
+      {
+       "type": "term",
+       "t": "How to write a program?",
+       "d": "The method: how to start from a problem written in words and reach working code."
+      },
+      {
+       "type": "term",
+       "t": "Substitution in mathematics & programming",
+       "d": "Substitution: the same move you make in maths when you put a number where a letter was."
+      },
+      {
+       "type": "term",
+       "t": "Building our first program",
+       "d": "We build the first program, step by step."
+      },
+      {
+       "type": "term",
+       "t": "Memory",
+       "d": "Where values live while the program runs."
+      },
+      {
+       "type": "term",
+       "t": "Getting input / Displaying output",
+       "d": "Taking data from the user, and showing results back."
+      },
+      {
+       "type": "term",
+       "t": "Arithmetic expressions",
+       "d": "Expressions built from numbers and operators, and the order they are evaluated in."
+      },
+      {
+       "type": "term",
+       "t": "Sample programs",
+       "d": "Complete programs, end to end."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title_ar": "Hardware and software",
+   "title_en": "",
+   "range": "3–5",
+   "slides": [
+    {
+     "n": 3,
+     "title_ar": "Computer hardware",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A picture of the machine from the inside: the user puts something in, the processor works on it, and the result comes out.",
+       "why": "So you see that a program is not magic: it is instructions running on real parts.",
+       "example": "5 + 3: the keyboard takes it in, the processor works out 8, the screen shows 8.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "Hardware",
+       "d": "The physical machine: everything you can touch."
+      },
+      {
+       "type": "term",
+       "t": "Processor",
+       "d": "The part that executes instructions, the brain in the middle of the picture."
+      },
+      {
+       "type": "term",
+       "t": "Diagram",
+       "d": "An explanatory drawing that shows the parts and how they connect, not a photograph."
+      },
+      {
+       "type": "note",
+       "text": "This diagram is the map for the next slide. If you know the machine has four jobs around the processor (take in, put out, compute, store) plus one unit that coordinates them all, you have understood the picture without memorising it."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "title_ar": "The five units of a computer",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The machine splits into five units, and each unit does one clear job.",
+       "why": "So that any device you see, you can say which unit it belongs to instead of guessing.",
+       "example": "Mouse is input, screen is output, RAM is memory, and the ALU inside the processor does the arithmetic.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "Input Unit",
+       "d": "The unit that takes data in from the outside world."
+      },
+      {
+       "type": "term",
+       "t": "accepts / translates / transmits",
+       "d": "What the input unit does with data: it accepts it, translates it into the machine's form, and transmits it inward."
+      },
+      {
+       "type": "term",
+       "t": "Output Unit",
+       "d": "The unit that sends results back out to the user."
+      },
+      {
+       "type": "term",
+       "t": "Arithmetic and Logic Unit (ALU)",
+       "d": "The part of the processor that does arithmetic and comparisons."
+      },
+      {
+       "type": "term",
+       "t": "operands",
+       "d": "The values an operation works on, such as the two numbers in 5 + 3."
+      },
+      {
+       "type": "term",
+       "t": "resultant value",
+       "d": "The value an operation produces."
+      },
+      {
+       "type": "term",
+       "t": "Memory Unit",
+       "d": "The unit that stores data and programs."
+      },
+      {
+       "type": "term",
+       "t": "Control Unit",
+       "d": "The unit that coordinates all the others, sends control signals and checks their status."
+      },
+      {
+       "type": "term",
+       "t": "nerve center",
+       "d": "The nickname the slide gives the Control Unit: the point everything passes through."
+      },
+      {
+       "type": "term",
+       "t": "senses their status",
+       "d": "The Control Unit checks whether each unit is ready and how it is doing."
+      },
+      {
+       "type": "note",
+       "text": "The ALU only computes; it does not decide what to do next. Deciding and ordering is the Control Unit's job. And input versus output is not about how a device looks, it is about which way the information travels: towards the processor or away from it."
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title_ar": "Software: the program",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A program is a set of ordered instructions, and the computer carries them out one at a time.",
+       "why": "Without a program the machine is just metal with nothing to do.",
+       "example": "A calculator: you type two numbers, press =, it computes and shows the result. That is a program.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "specific set of instructions",
+       "d": "A program is not vague advice: it is a specific list of instructions."
+      },
+      {
+       "type": "term",
+       "t": "one at a time",
+       "d": "The computer carries out instructions one after another."
+      },
+      {
+       "type": "term",
+       "t": "Get input",
+       "d": "Capability one: take data in."
+      },
+      {
+       "type": "term",
+       "t": "Display output",
+       "d": "Capability two: show results."
+      },
+      {
+       "type": "term",
+       "t": "Compute an arithmetic expression",
+       "d": "Capability three: do arithmetic."
+      },
+      {
+       "type": "term",
+       "t": "Compute a logical expression and branch selection",
+       "d": "Capability four: compare, then choose which path to take."
+      },
+      {
+       "type": "term",
+       "t": "branch selection",
+       "d": "Choosing one path or another depending on a condition."
+      },
+      {
+       "type": "term",
+       "t": "Repeat instructions",
+       "d": "Capability five: loop."
+      },
+      {
+       "type": "term",
+       "t": "sequence",
+       "d": "Instructions running in order, one after another."
+      },
+      {
+       "type": "note",
+       "text": "The five capabilities on the slide (input and output, arithmetic, logic and branching, repetition) are all of programming. Every program in the world, from a calculator to YouTube, is built from them. Learn those five and any “what can a computer do” question becomes easy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title_ar": "The cooking example",
+   "title_en": "",
+   "range": "6–9",
+   "slides": [
+    {
+     "n": 6,
+     "title_ar": "Cooking",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A bridging slide: the lecture leaves the machine and starts on thinking, using an omelette recipe.",
+       "why": "Because a recipe is the clearest analogy for an algorithm in the whole lecture, and everything after builds on it.",
+       "example": "Eggs + salt + mixing + a hot pan = an omelette.",
+       "trap": "There is no technical term here, but this example is what the next slides keep coming back to."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title_ar": "The recipe is an algorithm",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "An algorithm is an ordered set of steps, and each step depends on the ones before it.",
+       "why": "Because the same steps in the wrong order give the wrong result, even when nothing is missing.",
+       "example": "Swapping steps 1 and 2 is fine. Swapping 2 and 3 is not: the salt never gets mixed in.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "Omelette recipe:",
+        "1. Break 2 eggs in the bowl",
+        "2. Put grains of salt in the bowl",
+        "3. Mix together in the bowl",
+        "4. Pour in a hot pan"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "algorithm",
+       "d": "An ordered set of steps that solves a problem."
+      },
+      {
+       "type": "term",
+       "t": "Sequence of steps",
+       "d": "The steps come in a sequence, not as a pile."
+      },
+      {
+       "type": "term",
+       "t": "Performing step 3 means steps 1 and 2 are complete",
+       "d": "By the time you reach step 3, steps 1 and 2 are already done."
+      },
+      {
+       "type": "term",
+       "t": "order",
+       "d": "The arrangement of the steps, which decides whether the result is right."
+      },
+      {
+       "type": "term",
+       "t": "dependencies",
+       "d": "Which steps need which earlier steps to be finished first."
+      },
+      {
+       "type": "term",
+       "t": "homogeneous",
+       "d": "Of the same kind, uniform."
+      },
+      {
+       "type": "note",
+       "text": "This is not a memorising question, it is a reasoning one. Ask yourself: does this step need something done before it? If yes, it comes after. That is exactly what you will do in code, line by line."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title_ar": "Repetition: the while loop",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A while loop repeats a step as long as the condition stays true.",
+       "why": "For when the number of repetitions is not known in advance: mix until it is smooth, not five times exactly.",
+       "example": "While not well mixed: mix. It keeps mixing and re-checking until the condition turns false.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "1. Break 2 eggs in the bowl",
+        "2. Put grains of salt in the bowl",
+        "3. While not well mixed:",
+        "i. Mix together in the bowl",
+        "4. Pour in a hot pan"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "while loop",
+       "d": "A loop that repeats while a condition stays true."
+      },
+      {
+       "type": "term",
+       "t": "condition",
+       "d": "The test the loop checks before each repetition."
+      },
+      {
+       "type": "term",
+       "t": "valid (True)",
+       "d": "The condition holds, so the loop repeats."
+      },
+      {
+       "type": "term",
+       "t": "iterate / iterating",
+       "d": "To repeat a cycle; each pass is one iteration."
+      },
+      {
+       "type": "term",
+       "t": "repeats as long as",
+       "d": "Keeps repeating for as long as the condition is true."
+      },
+      {
+       "type": "note",
+       "text": "The condition is what stops the loop, so it is sensitive: while not well mixed keeps mixing until it is mixed. Write while well mixed and you mix while it is already mixed and stop while it is not, the exact opposite. The same mistake happens in code, and a loop whose condition never changes never ends."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title_ar": "Repetition: the for loop",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A for loop repeats a known number of times.",
+       "why": "For when you know the count from the start: five omelettes means exactly five times.",
+       "example": "Repeat 5 times: make an omelette, with a while loop inside each one for the mixing.",
+       "trap": "The difference between while and for is not how the code looks: while is for an unknown count, for is for a known one."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "Omelette recipe:",
+        "1. Repeat 5 times:",
+        "i. Break 2 eggs in the bowl",
+        "ii. Put grains of salt in the bowl",
+        "iii. While not well mixed:",
+        "a. Mix together in the bowl",
+        "iv. Pour in a hot pan"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "for loop",
+       "d": "A loop that repeats a known number of times."
+      },
+      {
+       "type": "term",
+       "t": "Repeat 5 times",
+       "d": "The count is stated up front."
+      },
+      {
+       "type": "term",
+       "t": "Count (number of iterations)",
+       "d": "The counter: how many passes the loop makes."
+      },
+      {
+       "type": "term",
+       "t": "known number of times",
+       "d": "You know the number of repetitions before the loop starts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title_ar": "How to write a program",
+   "title_en": "",
+   "range": "10–13",
+   "slides": [
+    {
+     "n": 10,
+     "title_ar": "How do you write a program? Four steps",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Four steps for any program: read the problem, write the steps, turn them into code, test it.",
+       "why": "Because jumping straight from the problem to code is the cause of most mistakes.",
+       "example": "Rectangle area: input height and width, output area, relation area = h * w.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "problem statement",
+       "d": "The problem written in words."
+      },
+      {
+       "type": "term",
+       "t": "The input and its range",
+       "d": "What data comes in, and what values it can take."
+      },
+      {
+       "type": "term",
+       "t": "The output",
+       "d": "What the program must produce."
+      },
+      {
+       "type": "term",
+       "t": "relationship between input and output",
+       "d": "The rule that turns the input into the output."
+      },
+      {
+       "type": "term",
+       "t": "Comprehend / understood",
+       "d": "Step one: actually understand the problem before anything else."
+      },
+      {
+       "type": "term",
+       "t": "Algorithm",
+       "d": "Step two: write the solution as ordered steps."
+      },
+      {
+       "type": "term",
+       "t": "Program",
+       "d": "Step three: turn the steps into code."
+      },
+      {
+       "type": "term",
+       "t": "Testing",
+       "d": "Step four: run it and check the result against a human answer."
+      },
+      {
+       "type": "note",
+       "text": "Most students jump from the problem straight to code, and that causes most errors. Step 2 (the algorithm) is what exposes the mistake before you type a single character of code. And in an exam, testing is not “the code ran without an error”, it is “the result is right”, which is why you compare against a human result."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title_ar": "Where the word algorithm comes from",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The word algorithm comes from al-Khwarizmi, a mathematician of the ninth century in the House of Wisdom.",
+       "why": "Because the idea is older than the computer: mathematical steps that reach a solution.",
+       "example": "Long division on paper is an algorithm: ordered steps that finish.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "algorithm (informal definition)",
+       "d": "A loose, everyday description of what an algorithm is."
+      },
+      {
+       "type": "term",
+       "t": "Fundamental concept",
+       "d": "A core idea, one that everything else rests on."
+      },
+      {
+       "type": "term",
+       "t": "Muḥammad ibn Musa al-Khwarizmi",
+       "d": "The ninth-century mathematician the word algorithm comes from."
+      },
+      {
+       "type": "term",
+       "t": "House of Wisdom",
+       "d": "The Baghdad centre of learning where al-Khwarizmi worked."
+      },
+      {
+       "type": "term",
+       "t": "9th century",
+       "d": "When al-Khwarizmi lived."
+      },
+      {
+       "type": "term",
+       "t": "Began as a subject in mathematics",
+       "d": "Algorithms started as mathematics, long before computers."
+      },
+      {
+       "type": "term",
+       "t": "“If no algorithm exists for solving a problem, then the solution of that problem lies beyond the capabilities of machines.” Brookshear",
+       "d": "Brookshear's line: no algorithm means no machine can solve it."
+      },
+      {
+       "type": "note",
+       "text": "The last sentence says something deeper than it looks: a fast computer does not mean any problem can be solved. Some problems have a mathematical solution but no known algorithm, and then the machine cannot reach it."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title_ar": "The formal definition of an algorithm",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The formal definition: an ordered set of executable steps that terminates.",
+       "why": "Those three conditions are what separate an algorithm from any written paragraph.",
+       "example": "“Make a list of all the positive integers” is not an algorithm, because it never finishes.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "ordered set of executable steps",
+       "d": "The formal definition of an algorithm: steps, in order, that a machine can carry out."
+      },
+      {
+       "type": "term",
+       "t": "ordered",
+       "d": "The steps have a defined order."
+      },
+      {
+       "type": "term",
+       "t": "parallel algorithms",
+       "d": "Algorithms whose steps run at the same time, so the strict order does not hold."
+      },
+      {
+       "type": "term",
+       "t": "nondeterministic algorithms",
+       "d": "Algorithms where the next step is not fixed in advance."
+      },
+      {
+       "type": "term",
+       "t": "executable",
+       "d": "Each step can actually be carried out."
+      },
+      {
+       "type": "term",
+       "t": "Make a list of all the positive integers",
+       "d": "The classic non-algorithm: the steps exist but never finish."
+      },
+      {
+       "type": "term",
+       "t": "terminating",
+       "d": "It finishes after a finite number of steps."
+      },
+      {
+       "type": "term",
+       "t": "non-terminating processes",
+       "d": "Processes that never finish, so they fail the terminating condition."
+      },
+      {
+       "type": "note",
+       "text": "The order to remember: the definition is ordered, executable, terminating, and the exceptions follow the same order: parallel algorithms break ordered, non-terminating processes break terminating. The word “unambiguous” appears in Brookshear's original definition but not on this slide, and it does not change your answer in the exam."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title_ar": "How we write an algorithm",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "An algorithm is written one of two ways: pseudocode in words, or a flowchart in shapes.",
+       "why": "So the steps are agreed before anyone writes code, and mistakes are caught early.",
+       "example": "Read h and w, compute area = h * w, print area.",
+       "trap": ""
+      },
+      {
+       "type": "term",
+       "t": "Pseudocode",
+       "d": "Steps written in a notation close to code but not tied to a language."
+      },
+      {
+       "type": "term",
+       "t": "intuitive notational system",
+       "d": "A notation you understand at first sight without learning it."
+      },
+      {
+       "type": "term",
+       "t": "Less formal than target programming language",
+       "d": "Looser than real code: no semicolons, no types, no strict syntax."
+      },
+      {
+       "type": "term",
+       "t": "Flexible",
+       "d": "You can write it the way that reads best; there is no fixed shape."
+      },
+      {
+       "type": "term",
+       "t": "Flowchart",
+       "d": "The same steps drawn as shapes and arrows."
+      },
+      {
+       "type": "term",
+       "t": "graphical representation",
+       "d": "Showing something with a drawing instead of words."
+      },
+      {
+       "type": "term",
+       "t": "visualize transitions",
+       "d": "Seeing the moves with your own eyes: step to step, branch to branch."
+      },
+      {
+       "type": "term",
+       "t": "execution paths",
+       "d": "The routes the program can take through the steps."
+      },
+      {
+       "type": "note",
+       "text": "Pseudocode is not a programming language and does not run on a machine. It is for the programmer and the reader, so the steps are agreed before anyone writes code. That is why it is flexible: there is no exam on its shape, only on whether the steps are right."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title_ar": "Pseudocode examples",
+   "title_en": "",
+   "range": "14–16",
+   "slides": [
+    {
+     "n": 14,
+     "title_ar": "Example: area of a circle",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The first complete example: area of a circle, from the problem to the four steps.",
+       "why": "So you see the four steps working on a real problem with no code at all.",
+       "example": "Radius = 5, Pi = 3.14, Area = 3.14 × 5 × 5 = 78.5.",
+       "trap": "Pi = 3.14 here is only for simplicity; in Python you use math.pi and get 78.5398."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "Step 1: Get Radius from user",
+        "Step 2: Set Pi = 3.14",
+        "Step 3: Calculate Area = Pi * Radius * Radius",
+        "Step 4: Print Area"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Determine inputs, outputs, and relation",
+       "d": "First fix what goes in, what comes out, and how they connect."
+      },
+      {
+       "type": "term",
+       "t": "Radius",
+       "d": "The distance from the centre of the circle to its edge."
+      },
+      {
+       "type": "term",
+       "t": "Pi",
+       "d": "The constant π, roughly 3.14, used in circle formulas."
+      },
+      {
+       "type": "term",
+       "t": "Set",
+       "d": "Assign a value to a name."
+      },
+      {
+       "type": "term",
+       "t": "Calculate",
+       "d": "Work out a value from others."
+      },
+      {
+       "type": "term",
+       "t": "Print",
+       "d": "Show the result on screen."
+      },
+      {
+       "type": "term",
+       "t": "Get … from user",
+       "d": "Take a value from the user."
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title_ar": "Example: converting temperature",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same four steps, this time converting Fahrenheit to Celsius.",
+       "why": "Because the relation here is a ready-made formula, so the order of the arithmetic is everything.",
+       "example": "F = 212: C = 5/9 × (212 − 32) = 100.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "T(°C) = (T(°F) - 32) × 5/9",
+        "Step 1: Get Temp in Fahrenheit (F) from user",
+        "Step 2: Calculate C = 5/9 * (F-32)",
+        "Step 3: Print C"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Fahrenheit (F)",
+       "d": "The temperature scale where water freezes at 32."
+      },
+      {
+       "type": "term",
+       "t": "Celsius (C)",
+       "d": "The scale where water freezes at 0 and boils at 100."
+      },
+      {
+       "type": "term",
+       "t": "Convert",
+       "d": "Change a value from one scale to another."
+      },
+      {
+       "type": "term",
+       "t": "T(°C)",
+       "d": "The temperature in Celsius."
+      },
+      {
+       "type": "note",
+       "text": "The brackets are everything here. F − 32 must happen first, then multiply by 5/9. Write 5/9*F-32 without brackets and multiplication and division take precedence over subtraction, so the result is completely wrong. And in Python 5/9 gives 0.555…"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title_ar": "Exercise: X² and X³",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "An exercise: compute X² and X³ from one value.",
+       "why": "So you get used to each step using the result of the one before it instead of starting over.",
+       "example": "X = 3: XSquare = 9, then XCube = 9 × 3 = 27.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "Step 1: Get X from user",
+        "Step 2: Set XSquare = X * X",
+        "Step 3: Set XCube = XSquare * X",
+        "Step 4: Print XSquare, XCube"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Exercise",
+       "d": "A practice problem the slide solves, of the kind that shows up in the exam."
+      },
+      {
+       "type": "term",
+       "t": "X² (X square)",
+       "d": "X multiplied by itself."
+      },
+      {
+       "type": "term",
+       "t": "X³ (X cube)",
+       "d": "X multiplied by itself twice."
+      },
+      {
+       "type": "term",
+       "t": "XSquare / XCube",
+       "d": "The variable names holding X² and X³."
+      },
+      {
+       "type": "note",
+       "text": "Step 3 says XCube = XSquare * X, not X * X * X. Both give the same answer, but the second recomputes instead of using the value already worked out, and this lecture's style is that every step builds on the one before it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title_ar": "Substitution",
+   "title_en": "",
+   "range": "17–19",
+   "slides": [
+    {
+     "n": 17,
+     "title_ar": "Substitution in maths and in programming",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Substitution means putting a variable's value in its place and computing.",
+       "why": "Because that is exactly what the computer does, and it is what the exam asks.",
+       "example": "x = 4 and y = x × 2: put 4 where x is, and y = 8.",
+       "trap": "Substitution is not memorising: change the value and the result changes with it."
+      },
+      {
+       "type": "term",
+       "t": "Substitution",
+       "d": "Putting a value in place of a symbol and computing."
+      },
+      {
+       "type": "term",
+       "t": "evaluating expressions",
+       "d": "Working out an expression's value after substitution."
+      },
+      {
+       "type": "term",
+       "t": "Software evolved first to serve solving mathematical problems",
+       "d": "Early software existed to do mathematics."
+      },
+      {
+       "type": "term",
+       "t": "the same way in code",
+       "d": "The code does exactly the same substitution you do on paper."
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title_ar": "Substitution, worked by hand",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A pure substitution example, no code: x = 4 and y = e^√x.",
+       "why": "So you see the steps one at a time before meeting them written as code.",
+       "example": "√4 = 2, then e² = 7.389, so y = 7.39.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = 4",
+        "y = e^√x",
+        "y = e^√4",
+        "y = e^2",
+        "y = 2.71828...",
+        "y = 7.39"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "e",
+       "d": "Euler's number, about 2.71828, the base of the exponential function."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "math.e = 2.71828..."
+       ]
+      },
+      {
+       "type": "term",
+       "t": "(square root) √",
+       "d": "The operation that gives the number which, multiplied by itself, produces the value."
+      },
+      {
+       "type": "term",
+       "t": "e^x",
+       "d": "The exponential function: e raised to the power x."
+      },
+      {
+       "type": "term",
+       "t": "Substituting manually step by step",
+       "d": "Replacing values one line at a time, by hand."
+      },
+      {
+       "type": "note",
+       "text": "e² = 7.389056, so the correct rounding is 7.39, not 7.38. The slide prints 7.38, which is a slightly loose rounding. What matters in the exam is the path: √4 = 2, then e² = 7.389."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title_ar": "The same example in Python",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same example as code: y = math.exp(math.sqrt(x)).",
+       "why": "Because the functions already exist in the math library, so you do not compute by hand.",
+       "example": "x = 4 → math.sqrt(4) = 2 → math.exp(2) = 7.389 → stored in y.",
+       "trap": ""
+      },
+      {
+       "type": "answer",
+       "text": "The slide breaks the evaluation into four steps, and that is the important part:\n1. 4 is stored in x.\n2. x is replaced by its value: y = math.exp(math.sqrt(4)).\n3. math.sqrt(4) runs and returns 2, so it becomes y = math.exp(2).\n4. math.exp(2) runs and returns 7.389, and that is stored in y.\n\nExercise and answer: x = 4, y = math.cos(math.exp(x/2 - 2) * math.pi) / math.sin(math.pi/2).\nOrder: x/2 − 2 = 0, math.exp(0) = 1, so it becomes math.cos(math.pi) / math.sin(math.pi/2) = −1 / 1 = −1.0. Division returns a float, so the answer is −1.0, not −1."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "import math",
+        "x = 4",
+        "y = math.exp(math.sqrt(x))"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "import math",
+       "d": "The line that brings the math library into the program before you use it."
+      },
+      {
+       "type": "term",
+       "t": "library",
+       "d": "A collection of ready-made functions."
+      },
+      {
+       "type": "term",
+       "t": "module",
+       "d": "A file of code you can import; math is one."
+      },
+      {
+       "type": "term",
+       "t": "Refer to the library before calling any function",
+       "d": "You must import the library before you call its functions."
+      },
+      {
+       "type": "term",
+       "t": "math.sqrt(x)",
+       "d": "The square root function from the math library."
+      },
+      {
+       "type": "term",
+       "t": "math.exp(x)",
+       "d": "The exponential function from the math library."
+      },
+      {
+       "type": "term",
+       "t": "function call",
+       "d": "Asking a function to run, with brackets and arguments."
+      },
+      {
+       "type": "term",
+       "t": "argument / input of the function",
+       "d": "The value you hand to a function."
+      },
+      {
+       "type": "term",
+       "t": "returns",
+       "d": "What the function gives back."
+      },
+      {
+       "type": "term",
+       "t": "assigned to x",
+       "d": "Stored in x."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = 4",
+        "y = math.cos(math.exp(x/2-2)*math.pi)/math.sin(math.pi/2)"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Evaluation always goes from the inside out: the innermost brackets run first. And if you forget import math, the moment you reach that line you get NameError: name 'math' is not defined, not a wrong formula."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title_ar": "Memory and variables",
+   "title_en": "",
+   "range": "20–25",
+   "slides": [
+    {
+     "n": 20,
+     "title_ar": "Memory",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Memory is split into small cells, each with an address, and a value is stored in one under a name.",
+       "why": "Because a variable is not magic: it is a name on a place in memory, and that name is what you use in code.",
+       "example": "x = 15: the cell named x holds 15, and the other cells have their own names.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "name value",
+        "x 15",
+        "y 12",
+        "sum 45",
+        "A 2",
+        "A1 -3",
+        "numOfBus 4"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Memory",
+       "d": "The store where values live while the program runs."
+      },
+      {
+       "type": "term",
+       "t": "byte",
+       "d": "The basic unit of memory, eight bits."
+      },
+      {
+       "type": "term",
+       "t": "address",
+       "d": "The position of a cell in memory."
+      },
+      {
+       "type": "term",
+       "t": "binary numbers",
+       "d": "Numbers written with only 0 and 1, how memory holds data."
+      },
+      {
+       "type": "term",
+       "t": "memory location",
+       "d": "One cell in memory, identified by its address."
+      },
+      {
+       "type": "term",
+       "t": "integer",
+       "d": "A whole number."
+      },
+      {
+       "type": "term",
+       "t": "floating (float)",
+       "d": "A number with a decimal part."
+      },
+      {
+       "type": "term",
+       "t": "name the memory location",
+       "d": "Give a cell a name so you can use it in code."
+      },
+      {
+       "type": "note",
+       "text": "The numbers in the table are examples for illustration, not computed results: sum is written 45 although 15 + 12 = 27. The point of the table is that every place in memory has a name and a value, and the name can be a letter (x), a word (sum), or a letter with a number."
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "title_ar": "Naming memory locations (variables)",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A variable is a name for a place in memory, and names follow rules.",
+       "why": "Because a bad name stops the program on the first line, before any computation.",
+       "example": "ab2cd is valid, 3xyz is not because it starts with a digit, and x-y is not because the dash is subtraction.",
+       "trap": ""
+      },
+      {
+       "type": "answer",
+       "text": "Exercise answer: seven names, five valid and two invalid.\nXyz is valid: starts with a letter.\n3xyz is invalid: starts with a digit.\nx-y is invalid: the dash means subtraction to Python.\nab2cd is valid: starts with a letter, then digits and letters.\na12345 is valid.\nmyvar is valid.\nAbCdE1234 is valid: mixed case and digits, and it starts with a letter.\n\nThe rule people forget: ab2cd is valid and 2abcd is not, one character apart."
+      },
+      {
+       "type": "term",
+       "t": "Variable",
+       "d": "A name for a place in memory that holds a value."
+      },
+      {
+       "type": "term",
+       "t": "named space",
+       "d": "A place in memory you reach by its name."
+      },
+      {
+       "type": "term",
+       "t": "‘_’ Must start with a letter or",
+       "d": "A name must begin with a letter or an underscore."
+      },
+      {
+       "type": "term",
+       "t": "‘_’ Can contain any combination of letters, digits, or",
+       "d": "After the first character, letters, digits and underscores are allowed."
+      },
+      {
+       "type": "term",
+       "t": "meaningful variable names",
+       "d": "Names that say what the value is for."
+      },
+      {
+       "type": "term",
+       "t": "reserved words",
+       "d": "Words the language keeps for itself, such as if and for, that you cannot use as names."
+      },
+      {
+       "type": "term",
+       "t": "case sensitive",
+       "d": "X and x are two different names."
+      },
+      {
+       "type": "note",
+       "text": "The rule people forget: ab2cd is valid and 2abcd is not. Also: Python accepts Arabic or any other letters in a name, but the lecture works in English, and you should stay there so the code stays readable for anyone."
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title_ar": "Variable types: integer",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "int is the type that holds whole numbers only.",
+       "why": "So the language knows what kind of value it has and how to treat it in arithmetic.",
+       "example": "x = 4 and y = x * 2 = 8, and both are int.",
+       "trap": ""
+      },
+      {
+       "type": "answer",
+       "text": "Slide answer: y = 4 * 2 = 8.\ntype(x) gives <class 'int'>, type(y) gives <class 'int'>, and type(x * 2) is the same. So int × int gives int.\nNote: the slide writes int, while Python 3 prints <class 'int'>. Same thing."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = 4",
+        "y = x * 2",
+        "type(x)",
+        "type(y)",
+        "type(x * 2)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Variable type",
+       "d": "The kind of value a variable holds."
+      },
+      {
+       "type": "term",
+       "t": "Integer (int)",
+       "d": "The type for whole numbers."
+      },
+      {
+       "type": "term",
+       "t": "type()",
+       "d": "The built-in function that tells you a value's type."
+      },
+      {
+       "type": "term",
+       "t": "Built-in function",
+       "d": "A function that comes with Python, no import needed."
+      },
+      {
+       "type": "term",
+       "t": "object",
+       "d": "Every value in Python is an object with a type."
+      },
+      {
+       "type": "note",
+       "text": "The slide writes int, but Python 3 prints <class 'int'>. They mean the same thing; only the printing differs. If the exam asks for the type of y, the answer is int."
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title_ar": "Variable types: float",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "float is the type that holds numbers with a decimal part.",
+       "why": "Because some values cannot be stored as whole numbers: 4.5, 3.14, half a metre.",
+       "example": "x = 4.0 and y = x * 2 = 8.0, and all three are float.",
+       "trap": ""
+      },
+      {
+       "type": "answer",
+       "text": "Slide answer: y = 4.0 * 2 = 8.0, and the type is float for x, y and x * 2.\nThe rule: any operation involving a float produces a float."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = 4.0",
+        "y = x * 2",
+        "type(x)",
+        "type(y)",
+        "type(x * 2)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Float / decimal",
+       "d": "The type for numbers with a decimal part."
+      },
+      {
+       "type": "term",
+       "t": "4 vs 4.0",
+       "d": "Same value, different type: int versus float."
+      },
+      {
+       "type": "note",
+       "text": "8.0 is not 8. If you answer int for type(y) you have lost the point. It also shows up in output: print(8.0) prints 8.0, not 8."
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title_ar": "Variable types: string",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "str is text: anything between quotes, single or double.",
+       "why": "Because programs deal with a lot of text: names, messages, and even numbers written down.",
+       "example": "'4' + '3' gives '43' (joining), and 'A' * 2 gives 'AA' (repetition).",
+       "trap": ""
+      },
+      {
+       "type": "answer",
+       "text": "Order matters in this slide: x is reassigned four times, so the last value before x * 2 is '4.0'.\nSo x * 2 gives '4.04.0', x + '3' gives '4.03' as str, and after that x + 3 raises a TypeError."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "x = 'A'",
+        "x = 'abc'",
+        "x = '4'",
+        "x = '4.0'",
+        "x * 2",
+        "x + '3'",
+        "type(x + '3')",
+        "x + 3"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "String (str)",
+       "d": "The type for text."
+      },
+      {
+       "type": "term",
+       "t": "‘4’ vs 4",
+       "d": "Text four versus the number four."
+      },
+      {
+       "type": "term",
+       "t": "x + ‘3’",
+       "d": "Joining text, which gives text back."
+      },
+      {
+       "type": "term",
+       "t": "concatenation",
+       "d": "Joining two texts end to end."
+      },
+      {
+       "type": "term",
+       "t": "x + 3",
+       "d": "Text plus a number, which raises a TypeError."
+      },
+      {
+       "type": "term",
+       "t": "TypeError",
+       "d": "The error Python raises when types cannot be combined."
+      },
+      {
+       "type": "note",
+       "text": "One = is assignment (store), two == is comparison (is it equal). This whole slide is assignment. The common mistake: thinking '4' + 3 gives 7. It raises an error, and the fix is int('4') + 3."
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "title_ar": "Converting between types",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Conversion changes the type of a value without changing the value itself.",
+       "why": "Because input arrives as text, arithmetic needs numbers, and printing needs text.",
+       "example": "int('4') = 4, float('4') = 4.0, and str(4.2) = '4.2'.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "int('4') → 4",
+        "int(4.5) → 4",
+        "float('4.2') → 4.2",
+        "float('4') → 4.0",
+        "str(4.2) → '4.2'",
+        "'Area=' + str(4.2) → 'Area=4.2'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Conversion (casting)",
+       "d": "Changing a value's type."
+      },
+      {
+       "type": "term",
+       "t": "int(‘4’)",
+       "d": "Text to whole number."
+      },
+      {
+       "type": "term",
+       "t": "int(4.5)",
+       "d": "Float to whole number, by truncating the fraction."
+      },
+      {
+       "type": "term",
+       "t": "float(‘4.2’)",
+       "d": "Text to decimal number."
+      },
+      {
+       "type": "term",
+       "t": "float(‘4’)",
+       "d": "Text to decimal number, giving 4.0."
+      },
+      {
+       "type": "term",
+       "t": "str(4.2)",
+       "d": "Number to text."
+      },
+      {
+       "type": "term",
+       "t": "‘Area=’ + str(4.2)",
+       "d": "Converting first, then joining, to print text with a number."
+      },
+      {
+       "type": "note",
+       "text": "Two things get confused: int(4.5) gives 4 (truncation), round(4.5) gives 4 in Python (it rounds to the even neighbour), and math.ceil(4.5) gives 5. Also int('4.5') is an error because the text has a point and is not a whole number: you need int(float('4.5'))."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "title_ar": "Input and output",
+   "title_en": "",
+   "range": "26–29",
+   "slides": [
+    {
+     "n": 26,
+     "title_ar": "Getting input from the user",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "input() pauses the program, waits for the user to type, and returns what they typed.",
+       "why": "So the program reacts to the user instead of printing the same thing every time.",
+       "example": "h = input('Enter height: ') and the user types 5, so h is the string '5'.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "h = input('Enter height: ')",
+        "Enter height: 5",
+        "h → '5'"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "input()",
+       "d": "The function that takes what the user types."
+      },
+      {
+       "type": "term",
+       "t": "keyword to hold the program execution",
+       "d": "The program pauses and waits for the user."
+      },
+      {
+       "type": "term",
+       "t": "input('Enter height: ')",
+       "d": "The prompt: the message shown to the user while waiting."
+      },
+      {
+       "type": "term",
+       "t": "Memory location to store the input",
+       "d": "The variable the typed value is stored in."
+      },
+      {
+       "type": "term",
+       "t": "the default input is string data type",
+       "d": "Whatever the user types arrives as text."
+      },
+      {
+       "type": "note",
+       "text": "This is the biggest trap in the whole lecture: after h = input('Enter height: ') with the user typing 5, h * 2 does not give 10, it gives '55', because '5' * 2 means repeating the text. To compute, you need int(input(..)), which is the next slide."
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "title_ar": "Turning the input into a number",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The fix: wrap the input in int so what comes back is a number.",
+       "why": "Because input always returns text, and '5' * 2 repeats the text instead of multiplying.",
+       "example": "h = int(input('Enter height: ')) and the user types 5, so h is the number 5.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "h = int(input('Enter height: '))",
+        "Enter height: 5",
+        "h → 5"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "int(input(‘…’))",
+       "d": "Read the input, then convert it to a whole number."
+      },
+      {
+       "type": "term",
+       "t": "Returns (substitutes in its place)",
+       "d": "A call produces a value that takes its place in the line."
+      },
+      {
+       "type": "term",
+       "t": "Nested call",
+       "d": "One call inside another, evaluated from the inside out."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "R = int(input('Enter radius: '))"
+       ]
+      },
+      {
+       "type": "note",
+       "text": "If the user types 5.5 while the code has int(input(..)), the program stops with ValueError. int does not accept text with a decimal point."
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "title_ar": "Displaying on the screen",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "print() shows a value on the screen.",
+       "why": "So you can see the result; otherwise the program runs and you have no idea what it did.",
+       "example": "h = 5: print(h) shows 5, while print('h') shows the letter h.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "print(h)   # h = 5",
+        "→ 5",
+        "print(a)   # a = 102",
+        "→ 102"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "print()",
+       "d": "The function that displays a value."
+      },
+      {
+       "type": "term",
+       "t": "keyword to display to the screen",
+       "d": "It writes to the screen."
+      },
+      {
+       "type": "term",
+       "t": "Memory location to display",
+       "d": "The variable whose value you show."
+      },
+      {
+       "type": "note",
+       "text": "The difference between print(h) and print('h'): the first shows 5 (the variable's value), the second shows the letter h (text). This is asked often, and the quotes are what decide it."
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "title_ar": "Displaying with text",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Showing a number next to words: two ways, with str and +, or with a comma.",
+       "why": "Because print(h) alone is not enough when you want to say Height = 5.",
+       "example": "print('Height =', h) shows Height = 5, and the comma inserts the space for you.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "print('Height = ' + str(h)) → Height = 5",
+        "print('Height =', h) → Height = 5",
+        "print('Height =', h, 'and area =', a) → Height = 5 and area = 102"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "str(h)",
+       "d": "The variable's value as text."
+      },
+      {
+       "type": "term",
+       "t": "‘Height = ‘ + str(h)",
+       "d": "Joining text with a converted value."
+      },
+      {
+       "type": "term",
+       "t": "print(‘Height =’, h)",
+       "d": "Showing text and value separated by a comma."
+      },
+      {
+       "type": "term",
+       "t": "No type conversion needed",
+       "d": "With a comma, print handles the conversion itself."
+      },
+      {
+       "type": "term",
+       "t": "Automatically inserts space",
+       "d": "The comma adds one space between items."
+      },
+      {
+       "type": "term",
+       "t": "separating by a comma",
+       "d": "Listing items inside print separated by commas."
+      },
+      {
+       "type": "note",
+       "text": "Watch the spacing: print('Height =' + str(h)) without a trailing space prints Height =5, because + adds no spaces. The comma inserts one by itself. And print('Height =' , h) gives two spaces."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "title_ar": "Arithmetic expressions and complete programs",
+   "title_en": "",
+   "range": "30–39",
+   "slides": [
+    {
+     "n": 30,
+     "title_ar": "Arithmetic expressions",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "An arithmetic expression is numbers and operators, and Python evaluates them by precedence.",
+       "why": "Because the order of evaluation changes the result, especially with brackets.",
+       "example": "x = 4, y = 3.5, z = 2: a = x + y − 5/(3+z) = 4 + 3.5 − 1.0 = 6.5.",
+       "trap": ""
+      },
+      {
+       "type": "answer",
+       "text": "Worked in detail: 3 + z = 5, 5 / 5 = 1.0, and 4 + 3.5 − 1.0 = 6.5, so a = 6.5.\nThen b = a + x/2: x/2 = 2.0, and 6.5 + 2.0 = 8.5, so b = 8.5."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "** Exponentiation (5**2 = 25)",
+        "*, /, // Multiplication, division, floor division",
+        "+, - Addition and subtraction",
+        "x = 4 ; y = 3.5 ; z = 2",
+        "a = x + y - 5 / (3+z) → a = 6.5",
+        "b = a + x / 2 → b = 8.5"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Expression",
+       "d": "A combination of values and operators that produces a value."
+      },
+      {
+       "type": "term",
+       "t": "Operator",
+       "d": "A symbol that performs an operation, such as + or *."
+      },
+      {
+       "type": "term",
+       "t": "(**) Exponentiation",
+       "d": "Raising to a power: 5**2 is 25."
+      },
+      {
+       "type": "term",
+       "t": "*",
+       "d": "Multiplication."
+      },
+      {
+       "type": "term",
+       "t": "/",
+       "d": "Division, which always returns a float in Python 3."
+      },
+      {
+       "type": "term",
+       "t": "(floor division) //",
+       "d": "Division that keeps the whole part and drops the fraction."
+      },
+      {
+       "type": "term",
+       "t": "- / +",
+       "d": "Subtraction and addition."
+      },
+      {
+       "type": "term",
+       "t": "Precedence",
+       "d": "Which operation runs first."
+      },
+      {
+       "type": "term",
+       "t": "Operations are executed only one at a time",
+       "d": "Python evaluates one operation per step, in priority order."
+      },
+      {
+       "type": "term",
+       "t": "(;) Semicolon",
+       "d": "Separates two statements on one line."
+      },
+      {
+       "type": "note",
+       "text": "/ returns a float even when the division is exact, so a is a float here because of 5/(3+z). Remove the brackets and write 5/3+z and Python computes 5/3 first and adds 2, which is wrong. Precedence decides, not the order you read."
+      }
+     ]
+    },
+    {
+     "n": 31,
+     "title_ar": "The same four steps, again",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same four steps from slide 10, but now you know the code.",
+       "why": "To confirm the method is the same for every program that follows, not just that slide.",
+       "example": "Rectangle: problem → algorithm → program → testing.",
+       "trap": "The slide repeats on purpose; it is not a mistake in the file."
+      },
+      {
+       "type": "term",
+       "t": "1. Read the problem statement",
+       "d": "First step: read the problem carefully."
+      },
+      {
+       "type": "term",
+       "t": "2. Write your thoughts as a sequence of steps",
+       "d": "Second step: write the solution as ordered steps."
+      },
+      {
+       "type": "term",
+       "t": "3. Convert these steps to code",
+       "d": "Third step: turn the steps into code."
+      },
+      {
+       "type": "term",
+       "t": "4. Test your code and compare against a human result",
+       "d": "Fourth step: run it and compare with an answer you trust."
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "title_ar": "Rectangle area: problem to steps",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Rectangle area: turning a sentence into ordered steps.",
+       "why": "Because the steps are what expose a mistake before you write a single line of code.",
+       "example": "Read height into h, read width into w, compute area = h*w, print area.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "Get height as h → h = ?",
+        "Get width as w → w = ?",
+        "Calculate area = h*w → area = h * w",
+        "Print area → print(area)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Problem → Algorithm",
+       "d": "From the problem in words to the ordered steps."
+      },
+      {
+       "type": "term",
+       "t": "height / width",
+       "d": "The two sides of the rectangle."
+      },
+      {
+       "type": "term",
+       "t": "I store them in my memory",
+       "d": "The computer keeps the values in variables."
+      },
+      {
+       "type": "term",
+       "t": "I multiply them in my brain",
+       "d": "The computation step."
+      },
+      {
+       "type": "term",
+       "t": "And inform you about the resultant value",
+       "d": "The output step."
+      },
+      {
+       "type": "term",
+       "t": "h, w, area",
+       "d": "The names of the three values in the program."
+      },
+      {
+       "type": "note",
+       "text": "The step that fixes the input must come before the computation, because h and w do not exist before it. This is the same dependency lesson as the omelette: you cannot multiply before you have the values."
+      }
+     ]
+    },
+    {
+     "n": 33,
+     "title_ar": "Rectangle area: steps to code",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Each of the four steps becomes one line of Python.",
+       "why": "So you see the steps and the code side by side, one line each, nothing extra.",
+       "example": "h = int(input(...)), w = int(input(...)), area = h * w, print(area).",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "h = int(input('Enter height: '))",
+        "w = int(input('Enter width: '))",
+        "area = h * w",
+        "print(area)"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Algorithm → Program",
+       "d": "From the steps to real code."
+      },
+      {
+       "type": "term",
+       "t": "h = int(input('Enter height: '))",
+       "d": "Read the height as a whole number into h."
+      },
+      {
+       "type": "term",
+       "t": "area = h * w",
+       "d": "The computation line."
+      },
+      {
+       "type": "term",
+       "t": "print(area)",
+       "d": "The output line."
+      },
+      {
+       "type": "note",
+       "text": "area = h * w has one assignment sign, not a comparison. Write area == h * w and the line stores nothing; Python treats it as a comparison and throws the result away."
+      }
+     ]
+    },
+    {
+     "n": 34,
+     "title_ar": "Rectangle area: testing",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The same code, but with the run: what the program asks and what memory holds after each line.",
+       "why": "Because that trace is what the exam asks for: every variable and its value after each line.",
+       "example": "h = 5, w = 4 → area = 20 → the program prints 20.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "h = int(input('Enter height: ')) h → 5",
+        "w = int(input('Enter width: ')) w → 4",
+        "area = h * w area → 20",
+        "print(area)",
+        "Enter height: 5",
+        "Enter width: 4",
+        "20"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "Program and Testing",
+       "d": "The program, and what happens when it runs."
+      },
+      {
+       "type": "term",
+       "t": "Expected output",
+       "d": "What the program should print."
+      },
+      {
+       "type": "term",
+       "t": "Compare against a human result",
+       "d": "Check the program's answer against one you worked out yourself."
+      },
+      {
+       "type": "note",
+       "text": "The order the program asks is the order of the lines: height first, then width. If the user types something that is not a number, the program stops at int() with a ValueError."
+      }
+     ]
+    },
+    {
+     "n": 35,
+     "title_ar": "Area of a circle",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Area of a circle in code, using math.pi.",
+       "why": "Because pi is a ready constant in the math library and more accurate than 3.14.",
+       "example": "r = 5 → math.pi × 25 = 78.5398.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "import math",
+        "r = int(input('Enter radius: '))",
+        "area = math.pi*r**2",
+        "print(area)",
+        "Enter radius: 5",
+        "78.5398"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "math.pi",
+       "d": "The constant π from the math library."
+      },
+      {
+       "type": "term",
+       "t": "r**2",
+       "d": "The radius squared."
+      },
+      {
+       "type": "term",
+       "t": "radius r",
+       "d": "The variable holding the radius."
+      },
+      {
+       "type": "term",
+       "t": "78.5398",
+       "d": "The area of a circle with radius 5, using math.pi."
+      },
+      {
+       "type": "note",
+       "text": "Precedence is the trap here: math.pi*r**2 is right, and (math.pi*r)**2 is completely wrong. Using 3.14 instead of math.pi gives 78.5 instead of 78.5398. The slide uses int for the radius, so 5.5 would stop the program."
+      }
+     ]
+    },
+    {
+     "n": 36,
+     "title_ar": "Number of buses: the steps",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "Number of buses: a division that has to round up.",
+       "why": "Because half a bus does not exist, so any fraction means one more whole bus.",
+       "example": "60 students, 50 per bus: 60/50 = 1.2, so you need 2 buses.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "1. Get number of students as numS",
+        "2. Get the bus capacity as busC",
+        "3. Calculate num of buses as numB = numS/busC (round up)",
+        "4. Print numB"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "numS",
+       "d": "The number of students."
+      },
+      {
+       "type": "term",
+       "t": "busC",
+       "d": "The capacity of one bus."
+      },
+      {
+       "type": "term",
+       "t": "numB",
+       "d": "The number of buses needed."
+      },
+      {
+       "type": "term",
+       "t": "capacity",
+       "d": "How much one bus can carry."
+      },
+      {
+       "type": "term",
+       "t": "round up",
+       "d": "Move to the next whole number, however small the fraction."
+      },
+      {
+       "type": "note",
+       "text": "The words “round up” in step 3 are the whole problem. Without them, plain division gives a fraction, and 1.2 buses means nothing. That step is what makes this problem different from ordinary division."
+      }
+     ]
+    },
+    {
+     "n": 37,
+     "title_ar": "Number of buses: the code and ceil",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "math.ceil rounds up and math.floor rounds down.",
+       "why": "Because int truncates, and truncating leaves students standing on the street.",
+       "example": "math.ceil(1.2) = 2 and math.floor(1.2) = 1.",
+       "trap": ""
+      },
+      {
+       "type": "code",
+       "lines": [
+        "import math",
+        "numS = int(input('Enter number of students:'))",
+        "busC = int(input('Enter bus capacity:'))",
+        "numB = math.ceil(numS/busC)",
+        "print(numB)",
+        "numS = 60 , busC = 50 → 60/50 = 1.2 → math.ceil(1.2) = 2"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "math.ceil()",
+       "d": "Round up to the next whole number."
+      },
+      {
+       "type": "term",
+       "t": "math.floor()",
+       "d": "Round down to the previous whole number."
+      },
+      {
+       "type": "term",
+       "t": "ceil = ceiling",
+       "d": "The name comes from ceiling: the next level up."
+      },
+      {
+       "type": "term",
+       "t": "numS/busC",
+       "d": "Students divided by capacity."
+      },
+      {
+       "type": "term",
+       "t": "1.2 buses",
+       "d": "The division gives 1.2, and 1.2 buses is not a thing."
+      },
+      {
+       "type": "note",
+       "text": "Use int(numS/busC) instead of math.ceil and you get 1, leaving 10 students on the street, because int truncates instead of rounding. ceil and floor both need import math, and without that line you get a NameError."
+      }
+     ]
+    },
+    {
+     "n": 38,
+     "title_ar": "Dozens and the remainder: the steps",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "A division problem with two parts: how many whole dozens, and what is left over.",
+       "why": "To introduce two new operations: whole division // and remainder %.",
+       "example": "25 = two whole dozens (24) plus 1 left over.",
+       "trap": "“No fraction” means the whole part only, not rounding to the nearest number."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "1. Get a number as N",
+        "2. Calculate dozen = N/12 (no fraction)",
+        "3. Calculate the remainder (r) of dividing N by 12",
+        "4. Print dozen",
+        "5. Print r"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "dozen",
+       "d": "A dozen: twelve items."
+      },
+      {
+       "type": "term",
+       "t": "(no fraction)",
+       "d": "Take the whole part only."
+      },
+      {
+       "type": "term",
+       "t": "remainder (r)",
+       "d": "What is left after removing the whole dozens."
+      },
+      {
+       "type": "term",
+       "t": "dividing N by 12",
+       "d": "Splitting the number into groups of twelve."
+      }
+     ]
+    },
+    {
+     "n": 39,
+     "title_ar": "Dozens and the remainder: the code",
+     "title_en": "",
+     "blocks": [
+      {
+       "type": "explain",
+       "what": "The code: // for whole division and % for the remainder.",
+       "why": "Because those two give you the dozens and the leftover in two lines, with no extra arithmetic.",
+       "example": "N = 25 → 25 // 12 = 2 and 25 % 12 = 1.",
+       "trap": "// is not /: the first gives a whole number, the second gives a fraction."
+      },
+      {
+       "type": "code",
+       "lines": [
+        "import math",
+        "N = int(input('Enter a number'))",
+        "dozen = N // 12",
+        "r = N % 12",
+        "print(dozen)",
+        "print(r)",
+        "N = 25 → dozen = 2 , r = 1"
+       ]
+      },
+      {
+       "type": "term",
+       "t": "(floor division) //",
+       "d": "Whole division: 25 // 12 gives 2."
+      },
+      {
+       "type": "term",
+       "t": "(modulo / remainder) %",
+       "d": "The remainder: 25 % 12 gives 1."
+      },
+      {
+       "type": "term",
+       "t": "r = remainder",
+       "d": "The remainder is stored in r."
+      },
+      {
+       "type": "term",
+       "t": "N // 12 is the same as math.floor(N / 12)",
+       "d": "Both drop the fraction and keep the whole part."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

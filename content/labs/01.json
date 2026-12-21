@@ -1,0 +1,217 @@
+{
+ "id": "01",
+ "n": 1,
+ "lecture": "01",
+ "title_ar": "لاب ٠١: أول برنامج",
+ "title_en": "Lab 01 — First Program",
+ "intro_ar": "شيت اللاب الأول بنفس ترتيب المحاضرة الأولى: أول جزء تصحّح أخطاء في كود مكتوب، وبعدها ١١ برنامج تكتبهم بنفسك. كل برنامج جنبه الحل الكامل، والتشغيل الحقيقي بتاعه، والفكرة اللي جواه من المحاضرة.",
+ "sections": [
+  {
+   "id": "fix",
+   "kind": "fix",
+   "title_ar": "صحّح الأخطاء",
+   "title_en": "Fix the errors",
+   "sub_ar": "الكود ده فيه أخطاء متعمّدة. جرّب تلاقيها بنفسك الأول، وبعدين افتح الحل.",
+   "items": [
+    {
+     "n": 1,
+     "code": "1x=input (your id)\nNext id= 1x+1\nprint(next id)",
+     "answer": "x = int(input(\"Your id: \"))\nnext_id = x + 1\nprint(next_id)",
+     "errors": [
+      {
+       "bad": "1x",
+       "fix": "x",
+       "why_ar": "اسم المتغير مينفعش يبدأ برقم. لازم يبدأ بحرف أو _، فـ 1x مش اسم صالح."
+      },
+      {
+       "bad": "input (your id)",
+       "fix": "input(\"Your id: \")",
+       "why_ar": "الرسالة اللي بتظهر للمستخدم لازم تكون بين علامتي تنصيص، وإلا بايثون بيفتكرها اسم متغير."
+      },
+      {
+       "bad": "Next id",
+       "fix": "next_id",
+       "why_ar": "اسم المتغير مينفعش يكون فيه مسافة. بنستخدم _ بدل المسافة."
+      },
+      {
+       "bad": "print(next id)",
+       "fix": "print(next_id)",
+       "why_ar": "لو كتبت next id، بايثون بيدوّر على متغير اسمه next ومتغير اسمه id ومش بيلاقيهم. والاسم كمان لازم يكون بنفس الحروف: Next ≠ next."
+      },
+      {
+       "bad": "1x+1",
+       "fix": "int(input(...)) + 1",
+       "why_ar": "الدخل من input نوعه نص دايمًا، فـ '5' + 1 بيدي TypeError. لازم تحوّله لرقم بـ int قبل الجمع."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "code": "X = int(input(“Enter your age:”))\nX = 10\nprint(“Your age is X”)",
+     "answer": "X = int(input(\"Enter your age: \"))\nprint(\"Your age is\", X)",
+     "errors": [
+      {
+       "bad": "“ ”",
+       "fix": "\" \"",
+       "why_ar": "العلامات اللي جاية من Word (“ ”) مش علامات بايثون. لازم \" \" أو ' ' عادية من الكيبورد."
+      },
+      {
+       "bad": "X = 10",
+       "fix": "(السطر كله يتشال)",
+       "why_ar": "السطر ده بيمسح اللي المستخدم كتبه ويحط 10 مكانه، فالبرنامج بيبقى مش سامع حد."
+      },
+      {
+       "bad": "print(“Your age is X”)",
+       "fix": "print(\"Your age is\", X)",
+       "why_ar": "كده هتطبع الحرف X نفسه، مش القيمة. يا إما تحط X خارج العلامات بفاصلة، يا إما str(X) وتلزقها بـ +."
+      },
+      {
+       "bad": "Enter your age:",
+       "fix": "Enter your age: ",
+       "why_ar": "مسافة بعد النقطتين بتخلي الرقم يبان بعيد عن الكلام اللي المستخدم بيكتب جنبه."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "kind": "write",
+   "title_ar": "اكتب البرامج",
+   "title_en": "Write Python programs",
+   "sub_ar": "نفس الأربع خطوات: اقرا المسألة، حدّد الدخل والمخرَج والعلاقة، حوّلها كود، وبعدها اختبره بأرقام تعرف إجابتها.",
+   "items": [
+    {
+     "n": 1,
+     "en": "Calculate and print the area of a circle.",
+     "hint_ar": "المساحة = π × r². خُد نصف القطر من المستخدم، وحوّله لـ float عشان يقبل الكسر، واستخدم math.pi بدل 3.14.",
+     "code": "import math\n\nr = float(input(\"Enter radius: \"))\narea = math.pi * r ** 2\nprint(\"Area =\", area)",
+     "stdin": "5\n",
+     "run": "Area = 78.53981633974483",
+     "inputs": [
+      "5"
+     ]
+    },
+    {
+     "n": 2,
+     "en": "Calculate and print the average of 3 numbers.",
+     "hint_ar": "المتوسط = مجموع التلاتة ÷ 3. استخدم float عشان الأرقام تقبل الكسور، وخد بالك من الأقواس: (a + b + c) / 3.",
+     "code": "a = float(input(\"Enter first number: \"))\nb = float(input(\"Enter second number: \"))\nc = float(input(\"Enter third number: \"))\n\naverage = (a + b + c) / 3\nprint(\"Average =\", average)",
+     "stdin": "10\n20\n30\n",
+     "run": "Average = 20.0",
+     "inputs": [
+      "10",
+      "20",
+      "30"
+     ]
+    },
+    {
+     "n": 3,
+     "en": "Calculate and print the distance between two points (x1,y1) and (x2,y2).",
+     "hint_ar": "المسافة = جذر((x2−x1)² + (y2−y1)²). الجذر هو math.sqrt، والأس في بايثون **.",
+     "code": "import math\n\nx1 = float(input(\"Enter x1: \"))\ny1 = float(input(\"Enter y1: \"))\nx2 = float(input(\"Enter x2: \"))\ny2 = float(input(\"Enter y2: \"))\n\ndistance = math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)\nprint(\"Distance =\", distance)",
+     "stdin": "0\n0\n3\n4\n",
+     "run": "Distance = 5.0",
+     "inputs": [
+      "0",
+      "0",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "n": 4,
+     "en": "Given number of weeks, calculate and print the number of minutes.",
+     "hint_ar": "الأسبوع = 7 أيام، اليوم = 24 ساعة، الساعة = 60 دقيقة. اضربهم في بعض بالترتيب.",
+     "code": "weeks = int(input(\"Enter number of weeks: \"))\n\nminutes = weeks * 7 * 24 * 60\nprint(\"Minutes =\", minutes)",
+     "stdin": "2\n",
+     "run": "Minutes = 20160",
+     "inputs": [
+      "2"
+     ]
+    },
+    {
+     "n": 5,
+     "en": "Calculate and print the number of days in N hours and the remaining hours.",
+     "hint_ar": "دي مسألة قسمة وباقي: الأيام = N // 24، والباقي = N % 24. نفس فكرة الدستات في المحاضرة.",
+     "code": "N = int(input(\"Enter number of hours: \"))\n\ndays = N // 24\nremaining = N % 24\nprint(\"Days =\", days)\nprint(\"Remaining hours =\", remaining)",
+     "stdin": "30\n",
+     "run": "Days = 1\nRemaining hours = 6",
+     "inputs": [
+      "30"
+     ]
+    },
+    {
+     "n": 6,
+     "en": "Calculate and print the number of trays, N, needed to hold X glasses if each tray contains Y glasses.",
+     "hint_ar": "لو الـ X مش منقسّم بالظبط على Y، محتاج صينية زيادة: يعني تقريب لأعلى بـ math.ceil(X / Y).",
+     "code": "import math\n\nX = int(input(\"Enter number of glasses: \"))\nY = int(input(\"Enter glasses per tray: \"))\n\nN = math.ceil(X / Y)\nprint(\"Trays needed =\", N)",
+     "stdin": "25\n6\n",
+     "run": "Trays needed = 5",
+     "inputs": [
+      "25",
+      "6"
+     ]
+    },
+    {
+     "n": 7,
+     "en": "If you distribute N apples in groups of 7 apples each, how many groups will contain exactly 7 apples and how many apples remain?",
+     "hint_ar": "نفس مسألة الدستات: المجموعات = N // 7، والباقي = N % 7.",
+     "code": "N = int(input(\"Enter number of apples: \"))\n\ngroups = N // 7\nremaining = N % 7\nprint(\"Groups =\", groups)\nprint(\"Remaining apples =\", remaining)",
+     "stdin": "25\n",
+     "run": "Groups = 3\nRemaining apples = 4",
+     "inputs": [
+      "25"
+     ]
+    },
+    {
+     "n": 8,
+     "en": "Display N grams in the form of number of kilograms and number of grams.",
+     "hint_ar": "الكيلو = 1000 جرام. الكيلوجرامات = N // 1000، والجرامات الفاضلة = N % 1000.",
+     "code": "N = int(input(\"Enter weight in grams: \"))\n\nkilograms = N // 1000\ngrams = N % 1000\nprint(kilograms, \"kg and\", grams, \"g\")",
+     "stdin": "3500\n",
+     "run": "3 kg and 500 g",
+     "inputs": [
+      "3500"
+     ]
+    },
+    {
+     "n": 9,
+     "en": "Given temperature values in Celsius units (Tc), calculate the corresponding values of Kelvin units (Tk).",
+     "hint_ar": "العلاقة: Tk = Tc + 273.15. حوّل لـ float عشان الحرارة بتبقى كسر.",
+     "code": "Tc = float(input(\"Enter temperature in Celsius: \"))\n\nTk = Tc + 273.15\nprint(\"Temperature in Kelvin =\", Tk)",
+     "stdin": "25\n",
+     "run": "Temperature in Kelvin = 298.15",
+     "inputs": [
+      "25"
+     ]
+    },
+    {
+     "n": 10,
+     "en": "Write a program that reads two values, X and Y, from the user, then swaps the values of X and Y. Print X and Y before and after the swap.",
+     "hint_ar": "التبديل محتاج متغير تالت مؤقت: temp = x، بعدها x = y، بعدها y = temp. من غير المتغير التالت القيمة الأولى بتضيع.",
+     "code": "x = int(input(\"Enter x: \"))\ny = int(input(\"Enter y: \"))\n\nprint(\"Before swap: x=\" + str(x) + \", y =\" + str(y))\n\ntemp = x\nx = y\ny = temp\n\nprint(\"After swap: x=\" + str(x) + \", y =\" + str(y))",
+     "stdin": "10\n20\n",
+     "run": "Before swap: x=10, y =20\nAfter swap: x=20, y =10",
+     "inputs": [
+      "10",
+      "20"
+     ]
+    },
+    {
+     "n": 11,
+     "en": "Write a program that asks the user for three one-digit numbers and then uses them as units, tens, and hundreds to evaluate one 3-digit number out of them.",
+     "hint_ar": "الرقم = المئات × 100 + العشرات × 10 + الآحاد. جمع مش لصق: عشان كده بنضرب في 100 و 10.",
+     "code": "units = int(input(\"Please enter units: \"))\ntens = int(input(\"Please enter tens: \"))\nhundreds = int(input(\"Please enter hundreds: \"))\n\nnumber = hundreds * 100 + tens * 10 + units\nprint(\"The number is:\", number)",
+     "stdin": "5\n2\n9\n",
+     "run": "The number is: 925",
+     "inputs": [
+      "5",
+      "2",
+      "9"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4606 @@
+{
+ "lecture": "01",
+ "count": 200,
+ "questions": [
+  {
+   "id": "q001",
+   "slide": 1,
+   "type": "recall",
+   "q": "كلمة CSAI اختصار لإيه؟",
+   "q_en": "What does CSAI stand for?",
+   "options": [
+    "Computer Systems and Internet",
+    "Control Systems and Information",
+    "Computer Science and Artificial Intelligence",
+    "Computer Software and Applications"
+   ],
+   "options_en": [
+    "Computer Systems and Internet",
+    "Control Systems and Information",
+    "Computer Science and Artificial Intelligence",
+    "Computer Software and Applications"
+   ],
+   "answer": 2,
+   "why": "الشريحة الأولى بتقول إن CSAI هي اختصار Computer Science and Artificial Intelligence، يعني علوم الحاسب والذكاء الاصطناعي، وعشان كده أي مادة كودها CSAI.",
+   "why_en": "The department's name: Computer Science and Artificial Intelligence.",
+   "src": "Slide 1: CSAI = Computer Science and Artificial Intelligence."
+  },
+  {
+   "id": "q002",
+   "slide": 1,
+   "type": "recall",
+   "q": "رقم 101 في اسم المادة معناه إيه في الجامعات الأمريكية؟",
+   "q_en": "What does the number 101 in a course name mean at American universities?",
+   "options": [
+    "أول مادة في التخصص، المستوى التمهيدي",
+    "مادة متقدمة للطلبة الشاطرين",
+    "المادة رقم 101 في ترتيب الجامعة",
+    "مادة اختيارية من غير متطلبات"
+   ],
+   "options_en": [
+    "The first course in the major, introductory level",
+    "An advanced course for top students",
+    "The 101st course in the university's list",
+    "An elective with no prerequisites"
+   ],
+   "answer": 0,
+   "why": "الشريحة بتقول إن 101 معناها أول مادة في التخصص، المستوى التمهيدي، يعني مش متوقع منك أي خلفية قبلها.",
+   "why_en": "In American universities 101 marks the first course in a major, at introductory level.",
+   "src": "Slide 1: 101 means the first course in the major, introductory level."
+  },
+  {
+   "id": "q003",
+   "slide": 1,
+   "type": "recall",
+   "q": "كلمة Fundamentals معناها إيه؟",
+   "q_en": "What does the word Fundamentals mean?",
+   "options": [
+    "الأساسيات، الحاجة اللي كل حاجة تانية مبنية عليها",
+    "المراجعة",
+    "المتقدمة",
+    "التطبيقات"
+   ],
+   "options_en": [
+    "The basics, what everything else is built on",
+    "Revision",
+    "Advanced material",
+    "Applications"
+   ],
+   "answer": 0,
+   "why": "Fundamentals هي جمع fundamental، ومعناها الأساسيات: الحاجة اللي كل حاجة تانية مبنية عليها.",
+   "why_en": "Fundamentals are the basics: the thing everything else rests on.",
+   "src": "Slide 1: fundamentals are the basics."
+  },
+  {
+   "id": "q004",
+   "slide": 1,
+   "type": "apply",
+   "q": "حسب الشريحة، إيه الفرق بين Computer Science والبرمجة؟",
+   "q_en": "According to the slide, what is the difference between Computer Science and programming?",
+   "options": [
+    "البرمجة للجامعة وعلوم الحاسب للشغل",
+    "الاتنين نفس الحاجة بالظبط",
+    "البرمجة أداة، وعلوم الحاسب هي الفكر اللي ورا الأداة",
+    "علوم الحاسب أداة، والبرمجة هي الفكر"
+   ],
+   "options_en": [
+    "Programming is for university and computer science is for work",
+    "They are exactly the same thing",
+    "Programming is the tool and computer science is the thinking behind it",
+    "Computer science is the tool and programming is the thinking"
+   ],
+   "answer": 2,
+   "why": "الشريحة بتفرّق بينهم: البرمجة أداة، وعلوم الحاسب هي الفكر اللي ورا الأداة.",
+   "why_en": "Programming is the tool; computer science is the thinking behind the tool.",
+   "src": "Slide 1: programming is a tool, computer science is the thinking behind it."
+  },
+  {
+   "id": "q005",
+   "slide": 2,
+   "type": "recall",
+   "q": "كلمة Agenda معناها إيه؟",
+   "q_en": "What does the word Agenda mean?",
+   "options": [
+    "أسماء الطلبة الحاضرين",
+    "قائمة المحاضرة: هنقول إيه النهاردة بالترتيب",
+    "أسئلة الامتحان",
+    "ملخص المحاضرة في آخرها"
+   ],
+   "options_en": [
+    "The names of the students present",
+    "The lecture's list: what we will cover today, in order",
+    "The exam questions",
+    "A summary of the lecture at the end"
+   ],
+   "answer": 1,
+   "why": "الأجندة هي قائمة المحاضرة، وكل بند فيها جزء، وهي بنفس ترتيب الشرائح اللي جاية.",
+   "why_en": "The agenda is the list of what the lecture will cover, in order.",
+   "src": "Slide 2: the agenda is what we will cover today, in order."
+  },
+  {
+   "id": "q006",
+   "slide": 2,
+   "type": "apply",
+   "q": "لو حفظت ترتيب الأجندة، إيه اللي بتعرفه؟",
+   "q_en": "If you know the order of the agenda, what do you know?",
+   "options": [
+    "تعرف أسئلة الامتحان",
+    "تعرف مواعيد المحاضرات",
+    "تعرف درجاتك في المادة",
+    "تعرف المحاضرة كلها وترتيب أجزائها"
+   ],
+   "options_en": [
+    "You know the exam questions",
+    "You know the lecture times",
+    "You know your grades in the course",
+    "You know the whole lecture and the order of its parts"
+   ],
+   "answer": 3,
+   "why": "الشريحة بتقول: الأجندة بنفس ترتيب الشرائح اللي جاية، فلو حفظت الترتيب ده عرفت المحاضرة كلها.",
+   "why_en": "The agenda follows the slides, so knowing it gives you the lecture's shape.",
+   "src": "Slide 2: the agenda items are the parts of the lecture, in the same order as the slides."
+  },
+  {
+   "id": "q007",
+   "slide": 2,
+   "type": "recall",
+   "q": "أي بند من دول مش موجود في أجندة المحاضرة الأولى؟",
+   "q_en": "Which item is NOT in the first lecture's agenda?",
+   "options": [
+    "الذاكرة والمتغيرات",
+    "الدخل والعرض",
+    "الوراثة في الكائنات (inheritance)",
+    "التعبيرات الحسابية"
+   ],
+   "options_en": [
+    "Memory and variables",
+    "Input and output",
+    "Inheritance in objects",
+    "Arithmetic expressions"
+   ],
+   "answer": 2,
+   "why": "أجندة المحاضرة فيها: الجهاز والبرامج، إزاي تكتب برنامج، التعويض، الذاكرة، الدخل والعرض، التعبيرات الحسابية، وبرامج نموذجية. الوراثة مش من المحاضرة دي.",
+   "why_en": "Inheritance is not on this agenda; it belongs to object-oriented programming later on.",
+   "src": "Slide 2: the agenda lists hardware and software, writing a program, substitution, the first program, memory, input and output, arithmetic expressions, sample programs."
+  },
+  {
+   "id": "q008",
+   "slide": 3,
+   "type": "recall",
+   "q": "في الرسمة، إيه اللي جوه الـ Processor؟",
+   "q_en": "In , what is inside the Processor?",
+   "options": [
+    "Control Unit و Arithmetic Logic Unit",
+    "Memory Unit و Bus",
+    "Memory Unit بس",
+    "Input Unit و Output Unit"
+   ],
+   "options_en": [
+    "The Control Unit and the Arithmetic Logic Unit.",
+    "The Memory Unit and the Bus.",
+    "The Memory Unit only.",
+    "The Input Unit and the Output Unit."
+   ],
+   "answer": 0,
+   "why": "الرسم بيحط الـ Control Unit والـ ALU جوه صندوق اسمه Processor.",
+   "why_en": "",
+   "src": "The diagram places the Control Unit and the ALU inside a box labelled Processor."
+  },
+  {
+   "id": "q009",
+   "slide": 3,
+   "type": "recall",
+   "q": "في الرسمة، كل الوحدات متوصلة بإيه؟",
+   "q_en": "In , what are all the units connected to?",
+   "options": [
+    "الـ ALU",
+    "الـ Bus",
+    "الـ Memory Unit",
+    "الـ Input Unit"
+   ],
+   "options_en": [
+    "الـ ALU",
+    "الـ Bus",
+    "الـ Memory Unit",
+    "الـ Input Unit"
+   ],
+   "answer": 1,
+   "why": "الرسم بيرسم شريط أفقي اسمه Bus، وكل الوحدات ليها سهم عليه. مابتعرّفش الـ Bus في النص، الرسم هو اللي بيوضّحه.",
+   "why_en": "",
+   "src": "The diagram draws a horizontal bar labelled Bus with an arrow to it from every unit. does not define the Bus in text; the diagram is what shows it."
+  },
+  {
+   "id": "q010",
+   "slide": 3,
+   "type": "recall",
+   "q": "كلمة Hardware معناها إيه؟",
+   "q_en": "What does Hardware mean?",
+   "options": [
+    "الشبكة والإنترنت",
+    "العتاد: كل حاجة في الكمبيوتر تقدر تلمسها بإيدك",
+    "الملفات اللي على الهارد",
+    "البرامج اللي على الجهاز"
+   ],
+   "options_en": [
+    "The network and the internet",
+    "The physical machine: everything in the computer you can touch",
+    "The files on the disk",
+    "The programs on the machine"
+   ],
+   "answer": 1,
+   "why": "العتاد هو كل حاجة في الكمبيوتر تقدر تلمسها بإيدك، وعكسه بالظبط الـ software.",
+   "why_en": "Hardware is the physical side; software is the programs.",
+   "src": "Slide 3: hardware is the machine you can touch."
+  },
+  {
+   "id": "q011",
+   "slide": 3,
+   "type": "recall",
+   "q": "الـ Processor في رسمة الشريحة بيعمل إيه؟",
+   "q_en": "What does the Processor do in the slide's diagram?",
+   "options": [
+    "بيدخل البيانات من الكيبورد",
+    "بيعرض الصورة على الشاشة",
+    "بينفذ الأوامر، وهو العقل اللي في نص الرسمة",
+    "بيحفظ الملفات"
+   ],
+   "options_en": [
+    "It takes data in from the keyboard",
+    "It shows the picture on the screen",
+    "It executes instructions; it is the brain in the middle of the drawing",
+    "It stores files"
+   ],
+   "answer": 2,
+   "why": "المعالج هو العقل اللي بينفذ الأوامر، وده اللي بيظهر في نص الرسمة والباقي حواليه.",
+   "why_en": "The processor executes the instructions.",
+   "src": "Slide 3: the processor executes instructions and sits at the centre of the diagram."
+  },
+  {
+   "id": "q012",
+   "slide": 3,
+   "type": "recall",
+   "q": "كلمة Diagram معناها إيه؟",
+   "q_en": "What does Diagram mean?",
+   "options": [
+    "صورة فوتوغرافية للجهاز",
+    "جدول أرقام",
+    "ملف فيديو",
+    "رسمة توضيحية بتبيّن الأجزاء وعلاقتها، مش صورة حقيقية"
+   ],
+   "options_en": [
+    "A photograph of the machine",
+    "A table of numbers",
+    "A video file",
+    "An explanatory drawing showing the parts and how they relate, not a photograph"
+   ],
+   "answer": 3,
+   "why": "الـ diagram رسمة توضيحية بتبيّن الأجزاء وعلاقتها ببعض، مش صورة حقيقية للجهاز.",
+   "why_en": "A diagram is a simplified explanatory drawing.",
+   "src": "Slide 3: the slide shows a diagram of the computer."
+  },
+  {
+   "id": "q013",
+   "slide": 3,
+   "type": "apply",
+   "q": "حسب رسمة الشريحة، الجهاز بيتكوّن من كام وظيفة حوالين المعالج؟",
+   "q_en": "According to the slide's diagram, how many jobs sit around the processor?",
+   "options": [
+    "أربع وظايف: تدخل، تطلع، تحسب، وتحفظ",
+    "خمس وظايف من غير المعالج",
+    "تلات: تدخل، تحسب، تطبع",
+    "وظيفتين: تدخل وتطلع"
+   ],
+   "options_en": [
+    "Four jobs: take in, put out, compute and store",
+    "Five jobs, excluding the processor",
+    "Three: input, compute, print",
+    "Two jobs: input and output"
+   ],
+   "answer": 0,
+   "why": "الملاحظة في الشريحة بتقول: الجهاز أربع وظايف حوالين المعالج (تدخل، تطلع، تحسب، تحفظ) وعليهم وحدة بتنظّم الكل.",
+   "why_en": "Input, output, ALU and memory sit around the control unit and processor.",
+   "src": "Slide 3: the diagram shows input, output, arithmetic, memory around the processor."
+  },
+  {
+   "id": "q014",
+   "slide": 4,
+   "type": "recall",
+   "q": "إيه الوحدة اللي بتنسّق عمل كل الوحدات التانية، وتبعت إشارات التحكم، وتحس بحالتها؟",
+   "q_en": "Which unit coordinates the operation of all the other units, sends control signals to them, and senses their status?",
+   "options": [
+    "Input Unit",
+    "Control Unit",
+    "Memory Unit",
+    "Arithmetic and Logic Unit (ALU)"
+   ],
+   "options_en": [
+    "Input Unit",
+    "Control Unit",
+    "Memory Unit",
+    "Arithmetic and Logic Unit (ALU)"
+   ],
+   "answer": 1,
+   "why": "بتسمي الـ Control Unit «nerve center»: بيبعت إشارات التحكم لكل الوحدات ويحس بحالتها.",
+   "why_en": "",
+   "src": "calls the Control Unit the nerve center that sends control signals to all units and senses their status."
+  },
+  {
+   "id": "q015",
+   "slide": 4,
+   "type": "recall",
+   "q": "إيه اللي بتعمله الـ Arithmetic and Logic Unit؟",
+   "q_en": "What does the Arithmetic and Logic Unit do?",
+   "options": [
+    "بتعرض المعلومات للعالم الخارجي",
+    "بتقرأ المعاملات من الذاكرة، وتعمل العملية، وتخزّن الناتج في الذاكرة",
+    "بتنسّق عمل الوحدات التانية",
+    "بتستقبل الإدخال من المستخدم وتترجمه"
+   ],
+   "options_en": [
+    "It displays processed information to the outside world.",
+    "It reads the operands from memory, performs the operation, and stores the resultant value in memory.",
+    "It coordinates the other units.",
+    "It accepts input from the user and translates it."
+   ],
+   "answer": 1,
+   "why": "ده نص تعريف للـ ALU بالحرف.",
+   "why_en": "",
+   "src": "This is 's definition of the ALU word for word."
+  },
+  {
+   "id": "q016",
+   "slide": 4,
+   "type": "recall",
+   "q": "الكيبورد والـ joystick والـ microphone والـ mouse أمثلة على إيه؟",
+   "q_en": "A keyboard, a joystick, a microphone and a mouse are examples of what?",
+   "options": [
+    "Control Unit",
+    "Memory Unit",
+    "Output Unit",
+    "Input Unit"
+   ],
+   "options_en": [
+    "Control Unit",
+    "Memory Unit",
+    "Output Unit",
+    "Input Unit"
+   ],
+   "answer": 3,
+   "why": "بتديهم كأمثلة على الـ Input Unit، اللي بيستقبل الإدخال ويترجمه ويبعته للمعالج.",
+   "why_en": "",
+   "src": "gives them as examples of the Input Unit, which accepts input, translates it, and transmits it to the processor."
+  },
+  {
+   "id": "q017",
+   "slide": 4,
+   "type": "recall",
+   "q": "الشاشات والطابعات (2D و3D) والسماعات والبروجكتور أمثلة على إيه؟",
+   "q_en": "Monitors, printers (2D and 3D), speakers and projectors are examples of what?",
+   "options": [
+    "Memory Unit",
+    "Output Unit",
+    "ALU",
+    "Input Unit"
+   ],
+   "options_en": [
+    "Memory Unit",
+    "Output Unit",
+    "ALU",
+    "Input Unit"
+   ],
+   "answer": 1,
+   "why": "دي أمثلة على الـ Output Unit اللي بيعرض المعلومات للعالم برّه.",
+   "why_en": "",
+   "src": "These are 's examples of the Output Unit, which displays processed information to the outside world."
+  },
+  {
+   "id": "q018",
+   "slide": 4,
+   "type": "recall",
+   "q": "وظيفة الـ Memory Unit إيه بالظبط؟",
+   "q_en": "What exactly is the job of the Memory Unit?",
+   "options": [
+    "بتترجم الإدخال للمعالج",
+    "بتنفّذ العمليات الحسابية",
+    "بتخزّن البيانات بس",
+    "بتخزّن البرامج والبيانات"
+   ],
+   "options_en": [
+    "It translates input for the processor.",
+    "It performs arithmetic operations.",
+    "It stores data only.",
+    "It stores programs and data."
+   ],
+   "answer": 3,
+   "why": "«Memory Unit: stores programs and data». البرامج نفسها بتتخزن، مش البيانات بس.",
+   "why_en": "",
+   "src": "\"Memory Unit: stores programs and data.\" The programs themselves are stored, not just data."
+  },
+  {
+   "id": "q019",
+   "slide": 4,
+   "type": "recall",
+   "q": "الذاكرة بتتقسم لكام فئة، وإيه هما؟",
+   "q_en": "According to , memory has how many classes, and what are they?",
+   "options": [
+    "فئة واحدة بس",
+    "فئتين: primary و secondary",
+    "فئتين: input و output",
+    "تلاتة: cache و RAM و disk"
+   ],
+   "options_en": [
+    "One class only.",
+    "Two classes: primary and secondary.",
+    "Two classes: input and output.",
+    "Three: cache, RAM and disk."
+   ],
+   "answer": 1,
+   "why": "بتقول «two classes primary and secondary» — وبس، من غير تفاصيل زيادة.",
+   "why_en": "",
+   "src": "The slide says \"two classes primary and secondary\" — and nothing more about them."
+  },
+  {
+   "id": "q020",
+   "slide": 4,
+   "type": "recall",
+   "q": "الوحدة اللي بتستقبل الإدخال من المستخدم وتترجمه وتبعته للمعالج هي:",
+   "q_en": "The unit that accepts input from users, translates it and transmits it to the processor is:",
+   "options": [
+    "Control Unit",
+    "Input Unit",
+    "Memory Unit",
+    "Output Unit"
+   ],
+   "options_en": [
+    "Control Unit",
+    "Input Unit",
+    "Memory Unit",
+    "Output Unit"
+   ],
+   "answer": 1,
+   "why": "ده نص تعريف للـ Input Unit.",
+   "why_en": "",
+   "src": "That is 's definition of the Input Unit."
+  },
+  {
+   "id": "q021",
+   "slide": 4,
+   "type": "recall",
+   "q": "الوحدة اللي بتعرض المعلومات بعد ما اتشغّلت للعالم برّه هي:",
+   "q_en": "The unit that displays processed information to the outside world is:",
+   "options": [
+    "Memory Unit",
+    "ALU",
+    "Input Unit",
+    "Output Unit"
+   ],
+   "options_en": [
+    "Memory Unit",
+    "ALU",
+    "Input Unit",
+    "Output Unit"
+   ],
+   "answer": 3,
+   "why": "\"Output Unit: display processed information to the outside world.\"",
+   "why_en": "",
+   "src": "\"Output Unit: display processed information to the outside world.\""
+  },
+  {
+   "id": "q022",
+   "slide": 4,
+   "type": "recall",
+   "q": "أنهي جملة صح عن الذاكرة؟",
+   "q_en": "Which statement about memory is correct?",
+   "options": [
+    "بتخزّن البرامج بس",
+    "بتخزّن البرامج والبيانات مع بعض",
+    "بتخزّن البيانات بس",
+    "هي جزء من الـ ALU"
+   ],
+   "options_en": [
+    "It stores programs only.",
+    "It stores programs and data.",
+    "It stores data only.",
+    "It is part of the ALU."
+   ],
+   "answer": 1,
+   "why": "بتقول «stores programs and data». والذاكرة وحدة مستقلة، مش جزء من الـ ALU.",
+   "why_en": "",
+   "src": "says \"stores programs and data\". Memory is its own unit, not part of the ALU."
+  },
+  {
+   "id": "q023",
+   "slide": 5,
+   "type": "recall",
+   "q": "إيه تعريف الـ software program؟",
+   "q_en": "How does define a software program?",
+   "options": [
+    "مكان في الذاكرة بيتخزن فيه رقم",
+    "برنامج بلغة Python بس",
+    "سلسلة من التعليمات",
+    "مجموعة أجهزة متوصلة ببعض"
+   ],
+   "options_en": [
+    "A memory location that holds a number.",
+    "A program written only in Python.",
+    "A sequence of instructions.",
+    "A set of connected devices."
+   ],
+   "answer": 2,
+   "why": "«A software program is a sequence of such instructions» — التعليمات دي هي القدرات اللي الكمبيوتر بينفذها.",
+   "why_en": "",
+   "src": "\"A software program is a sequence of such instructions\" — those instructions being the capabilities the computer performs."
+  },
+  {
+   "id": "q024",
+   "slide": 5,
+   "type": "recall",
+   "q": "الكمبيوتر بينفّذ كام تعليمة في المرة الواحدة؟",
+   "q_en": "How many instructions does a computer perform at a time?",
+   "options": [
+    "واحدة",
+    "حسب سرعة المعالج",
+    "اتنين",
+    "كل التعليمات مع بعض"
+   ],
+   "options_en": [
+    "One.",
+    "As many as the processor speed allows.",
+    "Two.",
+    "All of them together."
+   ],
+   "answer": 0,
+   "why": "\"A computer can perform a specific set of instructions, one at a time.\"",
+   "why_en": "",
+   "src": "\"A computer can perform a specific set of instructions, one at a time.\""
+  },
+  {
+   "id": "q025",
+   "slide": 5,
+   "type": "recall",
+   "q": "إيه اللي مش من القدرات الخمسة اللي عدّدتها؟",
+   "q_en": "Which of these is NOT one of the five capabilities listed ?",
+   "options": [
+    "تحميل فيديو من الإنترنت",
+    "Repeat instructions",
+    "Display output",
+    "Get input"
+   ],
+   "options_en": [
+    "Downloading a video from the internet.",
+    "Repeat instructions",
+    "Display output",
+    "Get input"
+   ],
+   "answer": 0,
+   "why": "القايمة: get input، display output، compute an arithmetic expression، compute a logical expression and branch، repeat instructions. مفيش تحميل من الإنترنت.",
+   "why_en": "",
+   "src": "'s list is: get input, display output, compute an arithmetic expression, compute a logical expression and branch, repeat instructions. Downloading is not on it."
+  },
+  {
+   "id": "q026",
+   "slide": 5,
+   "type": "recall",
+   "q": "أنهي قدرة من الخمسة بتخلي البرنامج يختار مسار بدل ما يمشي في سطر واحد؟",
+   "q_en": "Which of the five capabilities lets a program choose a path instead of following one straight line?",
+   "options": [
+    "Compute an arithmetic expression.",
+    "Get input.",
+    "Display output.",
+    "Compute a logical expression and branch."
+   ],
+   "options_en": [
+    "Compute an arithmetic expression",
+    "Get input",
+    "Display output",
+    "Compute a logical expression and branch"
+   ],
+   "answer": 3,
+   "why": "الـ branch هو التفرّع، وبيتبني على تقييم تعبير منطقي.",
+   "why_en": "",
+   "src": "Branching is the fork in the path, and it is built on evaluating a logical expression."
+  },
+  {
+   "id": "q027",
+   "slide": 5,
+   "type": "combined",
+   "q": "برنامج بياخد ٣ أرقام من المستخدم ويطبع أكبرهم — محتاج أنهي قدرات من قايمة؟",
+   "q_en": "A program that reads three numbers from the user and prints the largest needs which capabilities 's list?",
+   "options": [
+    "Repeat instructions بس",
+    "Compute an arithmetic expression بس",
+    "Get input، و compute a logical expression and branch، و display output",
+    "Get input بس"
+   ],
+   "options_en": [
+    "Repeat instructions only.",
+    "Compute an arithmetic expression only.",
+    "Get input, compute a logical expression and branch, and display output.",
+    "Get input only."
+   ],
+   "answer": 2,
+   "why": "لازم تاخد إدخال، وتقارن (تعبير منطقي وتفرّع) عشان تعرف الأكبر، وتطبع الناتج.",
+   "why_en": "",
+   "src": "You need input, a comparison (logical expression and branch) to find the largest, and output to show it."
+  },
+  {
+   "id": "q028",
+   "slide": 6,
+   "type": "recall",
+   "q": "شريحة الطبخ بتشرح إيه؟",
+   "q_en": "What does the cooking slide explain?",
+   "options": [
+    "الفرق بين int و float",
+    "فكرة الـ algorithm بمثال وصفة أومليت",
+    "أنواع أجهزة الكمبيوتر",
+    "طريقة تنصيب بايثون"
+   ],
+   "options_en": [
+    "The difference between int and float",
+    "The idea of an algorithm through an omelette recipe",
+    "The types of computers",
+    "How to install Python"
+   ],
+   "answer": 1,
+   "why": "الشريحة دي فاصلة بين الجزء الأول واللي بعده، وبتنقل من «الجهاز» لـ«إزاي نفكر»، وبتشرح التفكير ده بمثال وصفة أومليت.",
+   "why_en": "The omelette recipe is the analogy used to introduce algorithms.",
+   "src": "Slide 6: the lecture moves to the omelette recipe to explain algorithms."
+  },
+  {
+   "id": "q029",
+   "slide": 6,
+   "type": "apply",
+   "q": "ليه مثال الطبخ مهم في المحاضرة؟",
+   "q_en": "Why does the cooking example matter in this lecture?",
+   "options": [
+    "لأنه بيشرح أجزاء الكمبيوتر",
+    "لأنه بيشرح أنواع البيانات",
+    "لأنه بيتكلم عن الأكل",
+    "لأنه أوضح تشبيه للـ algorithm في المحاضرة كلها"
+   ],
+   "options_en": [
+    "Because it explains the parts of the computer",
+    "Because it explains data types",
+    "Because it talks about food",
+    "Because it is the clearest analogy for an algorithm in the whole lecture"
+   ],
+   "answer": 3,
+   "why": "الشريحة بتقول إن المثال ده أوضح تشبيه للـ algorithm في المحاضرة كلها، وكل حاجة بعده هتتبني عليه.",
+   "why_en": "The recipe carries the whole idea: ordered steps, dependencies, loops.",
+   "src": "Slide 7: a recipe is a sequence of steps with dependencies, which is what an algorithm is."
+  },
+  {
+   "id": "q030",
+   "slide": 7,
+   "type": "recall",
+   "q": "حسب الوصفة، تغيير ترتيب الخطوات:",
+   "q_en": "According to , changing the order of a recipe's steps:",
+   "options": [
+    "مابيأثرش خالص",
+    "بايظها دايماً",
+    "بيخليها أسرع",
+    "ممكن يخرّبها — مش لازم دايماً"
+   ],
+   "options_en": [
+    "Never matters.",
+    "Always ruins it.",
+    "Makes it faster.",
+    "May ruin it — not always."
+   ],
+   "answer": 3,
+   "why": "بتكتب «changing order MAY ruin it» وبتسأل عن أمثلة من غير ما تجزم.",
+   "why_en": "",
+   "src": "The slide writes \"changing order MAY ruin it\" and asks about examples without asserting an outcome."
+  },
+  {
+   "id": "q031",
+   "slide": 7,
+   "type": "recall",
+   "q": "إيه اللي بيحدد الترتيب الصح للخطوات؟",
+   "q_en": "What determines the correct order of the steps?",
+   "options": [
+    "ترتيب الحروف",
+    "طول الخطوة",
+    "عدد الخطوات",
+    "الاعتماديات: كل خطوة بتبني على اللي قبلها"
+   ],
+   "options_en": [
+    "Alphabetical order.",
+    "The length of each step.",
+    "The number of steps.",
+    "Dependencies: each step builds on the previous ones."
+   ],
+   "answer": 3,
+   "why": "\"Dependencies (building on previous steps) is the key to determine the order.\"",
+   "why_en": "",
+   "src": "\"Dependencies (building on previous steps) is the key to determine the order.\""
+  },
+  {
+   "id": "q032",
+   "slide": 7,
+   "type": "combined",
+   "q": "ليه بتشبّه الوصفة بالخوارزمية؟",
+   "q_en": "Why does the deck compare a recipe to an algorithm?",
+   "options": [
+    "لأن الاتنين بيتكتبوا بـ Python",
+    "لأن الاتنين بيتنفذوا على الكمبيوتر",
+    "لأن الاتنين مالهمش نهاية",
+    "لأن الاتنين سلسلة خطوات ليها ترتيب"
+   ],
+   "options_en": [
+    "Because both are written in Python.",
+    "Because both run on a computer.",
+    "Because neither terminates.",
+    "Because both are a sequence of steps that has an order."
+   ],
+   "answer": 3,
+   "why": "بتقول المشترك: sequence of steps، وليه ترتيب، والترتيب بيتحدد بالاعتماديات.",
+   "why_en": "",
+   "src": "states the common ground: a sequence of steps, with an order, and dependencies determine that order."
+  },
+  {
+   "id": "q033",
+   "slide": 8,
+   "type": "recall",
+   "q": "في وصفة الأومليت بـ while، إيه الشرط اللي لازم يفضل صح عشان التكرار يكمل؟",
+   "q_en": "In the while-loop omelette recipe, which condition must stay true for the loop to keep repeating?",
+   "options": [
+    "«hot pan» — الطاسة سخنة",
+    "«grains of salt» — شوية ملح",
+    "«not well mixed» — لسه مش مختلط كويس",
+    "«2 eggs» — بيضتين"
+   ],
+   "options_en": [
+    "\"hot pan\".",
+    "\"grains of salt\".",
+    "\"not well mixed\".",
+    "\"2 eggs\"."
+   ],
+   "answer": 2,
+   "why": "«While not well mixed: mix together in the bowl» — والشرط هو اللي بيخلي الـ while تكرر.",
+   "why_en": "",
+   "src": "\"While not well mixed: mix together in the bowl\" — the condition is what keeps the while iterating."
+  },
+  {
+   "id": "q034",
+   "slide": 8,
+   "type": "recall",
+   "q": "الـ while loop بتكرر إمتى؟",
+   "q_en": "When does a while loop repeat?",
+   "options": [
+    "لما المستخدم يقفل البرنامج",
+    "مرة واحدة بس",
+    "طالما الشرط صح، وبتتوقف أول ما الشرط يبقى غلط",
+    "عدد مرات معروف مقدمًا"
+   ],
+   "options_en": [
+    "Until the user closes the program",
+    "Once only",
+    "As long as the condition is true, stopping when it turns false",
+    "A known number of times"
+   ],
+   "answer": 2,
+   "why": "حلقة while تفضل تكرر الخطوة اللي جواها طول ما الشرط صح، وبتتوقف أول ما الشرط يبقى غلط.",
+   "why_en": "while repeats while its condition holds and stops when it fails.",
+   "src": "Slide 8: while not well mixed — repeat while the condition is true."
+  },
+  {
+   "id": "q035",
+   "slide": 8,
+   "type": "recall",
+   "q": "كلمة valid (True) في الشريحة معناها إيه؟",
+   "q_en": "What does valid (True) mean on the slide?",
+   "options": [
+    "الحلقة خلصت",
+    "الشرط محقق، يعني الحلقة بتكرر",
+    "الشرط غلط",
+    "البرنامج وقف"
+   ],
+   "options_en": [
+    "The loop has finished",
+    "The condition holds, so the loop repeats",
+    "The condition is false",
+    "The program stopped"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتقول: الحلقة بتكرر طالما الشرط صالح أو True، يعني الشرط محقق.",
+   "why_en": "Valid or True means the condition is met and the loop keeps going.",
+   "src": "Slide 8: the condition is valid (True), so the loop iterates."
+  },
+  {
+   "id": "q036",
+   "slide": 8,
+   "type": "recall",
+   "q": "كلمة iterate / iterating معناها إيه؟",
+   "q_en": "What does iterate / iterating mean?",
+   "options": [
+    "يحفظ قيمة",
+    "يكرر دورة، وكل مرة هي iteration واحدة",
+    "يقرا من الملف",
+    "يطبع على الشاشة"
+   ],
+   "options_en": [
+    "Save a value",
+    "Repeat a cycle; each pass is one iteration",
+    "Read from a file",
+    "Print to the screen"
+   ],
+   "answer": 1,
+   "why": "iterate يعني يكرر دورة، وكل مرة بتخلط فيها هي iteration واحدة.",
+   "why_en": "Iterating is repeating the loop body once per pass.",
+   "src": "Slide 8: iterate means repeat, and each pass is one iteration."
+  },
+  {
+   "id": "q037",
+   "slide": 8,
+   "type": "trap",
+   "q": "عبارة «repeats as long as» معناها «يتكرر لحد» ولا «يتكرر طالما»؟",
+   "q_en": "Does “repeats as long as” mean “repeats until” or “repeats while”?",
+   "options": [
+    "مفيش فرق بينهم",
+    "يتكرر طالما: الحلقة شغالة طول ما الشرط صح",
+    "يتكرر مرة واحدة",
+    "يتكرر لحد: الحلقة شغالة لحد ما الشرط يبقى صح"
+   ],
+   "options_en": [
+    "There is no difference",
+    "It repeats while: the loop runs as long as the condition is true",
+    "It repeats once",
+    "It repeats until: the loop runs until the condition becomes true"
+   ],
+   "answer": 1,
+   "why": "الفرق مهم: «طالما» مش «لحد». الحلقة بتفضل شغالة طول ما الشرط صح، وبتوقف أول ما يبقى غلط.",
+   "why_en": "“As long as” keeps the loop running while the condition holds.",
+   "src": "Slide 8: repeats as long as the condition is valid."
+  },
+  {
+   "id": "q038",
+   "slide": 8,
+   "type": "code",
+   "q": "لو كتبت `while well mixed:` بدل `while not well mixed:` في وصفة الأومليت، إيه المشكلة؟",
+   "q_en": "If you write `while well mixed:` instead of `while not well mixed:` in the omelette recipe, what goes wrong?",
+   "options": [
+    "هيطبع رسالة خطأ",
+    "هيخلط مرة واحدة",
+    "هتخلط وهو مخلوط وتسيب وهو مش مخلوط، والعكس تمامًا",
+    "هيشتغل صح زي الأول"
+   ],
+   "options_en": [
+    "It prints an error",
+    "It mixes once",
+    "It mixes while already mixed and stops while not mixed, the exact opposite",
+    "It works exactly as before"
+   ],
+   "answer": 2,
+   "why": "الشرط هو اللي بيوقف الحلقة، فهو حساس: لو عكسته، بتبقى بتخلط في الحالة الغلط، وده نفس الغلطة اللي هتقع فيها في الكود.",
+   "why_en": "The condition is inverted, so the loop stops when it should run.",
+   "src": "Slide 8: while not well mixed keeps mixing until it is mixed."
+  },
+  {
+   "id": "q039",
+   "slide": 8,
+   "type": "apply",
+   "q": "حلقة شرطها مش بيتغير أصلًا (زي `while well mixed` والخلط مش بيغيّر حاجة) هيحصل فيها إيه؟",
+   "q_en": "A loop whose condition never changes (the body does not affect it) does what?",
+   "options": [
+    "هتبدأ من الأول",
+    "هتخلص بعد أول لفة",
+    "مش هتخلص أبدًا",
+    "هتطبع النتيجة"
+   ],
+   "options_en": [
+    "Starts over",
+    "Ends after the first pass",
+    "Never ends",
+    "Prints the result"
+   ],
+   "answer": 2,
+   "why": "الملاحظة في الشريحة بتقول: حلقة شرطها مش بيتغير أصلًا مش هتخلص أبدًا.",
+   "why_en": "If nothing changes the condition, it stays true and the loop never finishes.",
+   "src": "Slide 8: the condition is what stops the loop."
+  },
+  {
+   "id": "q040",
+   "slide": 9,
+   "type": "recall",
+   "q": "لو عايز تعمل ٥ أطباق أومليت، بتستخدم أنهي نوع تكرار؟",
+   "q_en": "To make five omelette plates, which kind of loop does the deck use?",
+   "options": [
+    "دالة جاهزة",
+    "while loop بشرط",
+    "for loop بعدد مرات معروف",
+    "مفيش تكرار"
+   ],
+   "options_en": [
+    "A built-in function.",
+    "A while loop with a condition.",
+    "A for loop, repeating a known number of times.",
+    "No loop at all."
+   ],
+   "answer": 2,
+   "why": "«Repeat 5 times» — وده الـ for loop اللي بيتكرر عدد معروف من المرات.",
+   "why_en": "",
+   "src": "\"Repeat 5 times\" — the for loop, which repeats a known number of times."
+  },
+  {
+   "id": "q041",
+   "slide": 9,
+   "type": "recall",
+   "q": "الـ for loop بتتكتب إمتى؟",
+   "q_en": "When do you write a for loop?",
+   "options": [
+    "لما تكون عارف مقدمًا عدد مرات التكرار",
+    "لما تحب تكرر لحد ما تدوس زرار",
+    "لما ميكونش فيه تكرار أصلًا",
+    "لما يكون الشرط متغير ومش عارف عدد اللفات"
+   ],
+   "options_en": [
+    "When you know the number of repetitions in advance",
+    "When you want to repeat until a button is pressed",
+    "When there is no repetition at all",
+    "When the condition changes and you do not know the count"
+   ],
+   "answer": 0,
+   "why": "for loop حلقة تكرار بعدد معروف من المرات، بتتكتب لما تكون عارف مقدمًا: كرر 5 مرات.",
+   "why_en": "for is for a count you know before the loop starts.",
+   "src": "Slide 9: for repeats a known number of times."
+  },
+  {
+   "id": "q042",
+   "slide": 9,
+   "type": "apply",
+   "q": "في المثال «اعمل 5 أطباق أومليت»، ده for ولا while؟",
+   "q_en": "In the example “make 5 omelettes”, is that for or while?",
+   "options": [
+    "for، لأن فيه شرط",
+    "while، لأن فيه شرط",
+    "for، لأن عدد المرات معروف مقدمًا",
+    "مش حلقة أصلًا"
+   ],
+   "options_en": [
+    "for, because there is a condition",
+    "while, because there is a condition",
+    "for, because the count is known in advance",
+    "It is not a loop at all"
+   ],
+   "answer": 2,
+   "why": "«اعمل 5 أطباق» عدد مرات معروف، وده for. أما «اخلط لحد ما يتجانس» فشرط، وده while.",
+   "why_en": "Five omelettes is a known count, so it is a for loop.",
+   "src": "Slide 9: repeat 5 times is a for loop."
+  },
+  {
+   "id": "q043",
+   "slide": 9,
+   "type": "recall",
+   "q": "كلمة Count (number of iterations) معناها إيه؟",
+   "q_en": "What does Count (number of iterations) mean?",
+   "options": [
+    "الشرط",
+    "الناتج",
+    "الدخل",
+    "العدّاد: عدد اللفات"
+   ],
+   "options_en": [
+    "The condition",
+    "The result",
+    "The input",
+    "The counter: how many passes the loop makes"
+   ],
+   "answer": 3,
+   "why": "Count هي العدّاد: عدد اللفات، في المثال ده 5.",
+   "why_en": "The count is how many times the loop body runs.",
+   "src": "Slide 9: count is the number of iterations."
+  },
+  {
+   "id": "q044",
+   "slide": 9,
+   "type": "apply",
+   "q": "إيه الفرق الجوهري بين for و while؟",
+   "q_en": "What is the essential difference between for and while?",
+   "options": [
+    "for بعدد مرات معروف، وwhile بشرط ومش عارف مقدمًا هتلف كام لفة",
+    "مفيش فرق، الاتنين نفس الحاجة",
+    "while بيشتغل على الأرقام بس",
+    "for أسرع من while"
+   ],
+   "options_en": [
+    "for runs a known number of times; while runs on a condition with an unknown count",
+    "There is no difference",
+    "while only works with numbers",
+    "for is faster than while"
+   ],
+   "answer": 0,
+   "why": "while بتكرر طالما شرط صح ومش عارف مقدمًا هتلف كام لفة، و for بتكرر عدد مرات معروف.",
+   "why_en": "Known count means for; condition means while.",
+   "src": "Slide 9: for is for a known number of times, while is for a condition."
+  },
+  {
+   "id": "q045",
+   "slide": 9,
+   "type": "apply",
+   "q": "في مثال الأطباق، الـ for بيلف على إيه والـ while بيلف على إيه؟",
+   "q_en": "In the omelettes example, what does the for loop go over, and what does the while loop go over?",
+   "options": [
+    "الـ for للخلط والـ while للأطباق",
+    "الـ for بيلف على الأطباق، والـ while جوّه كل طبق للخلط",
+    "الاتنين بيلفوا على الأطباق",
+    "الاتنين بيلفوا على نفس الحاجة"
+   ],
+   "options_en": [
+    "The for loop does the mixing and the while loop goes over the plates",
+    "The for loop goes over the plates, and the while loop inside each one does the mixing",
+    "Both go over the plates",
+    "Both go over the same thing"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتقول: الـ for بيلف على الأطباق، وجوّه كل طبق فيه while للخلط.",
+   "why_en": "The outer for repeats plates; the inner while repeats mixing.",
+   "src": "Slide 9: repeat 5 times, and inside each plate while not well mixed: mix."
+  },
+  {
+   "id": "q046",
+   "slide": 10,
+   "type": "recall",
+   "q": "إيه الترتيب الصح للخطوات الأربعة لكتابة برنامج؟",
+   "q_en": "What is the correct order of the four steps for writing a program?",
+   "options": [
+    "اقرأ المشكلة ← اكتب الكود ← اكتب الخطوات ← اختبر",
+    "اقرأ المشكلة وحدد المدخلات والمخرجات ← اكتب الخطوات (algorithm) ← حوّلها كود (program) ← اختبر",
+    "اختبر ← اكتب الكود ← اقرأ المشكلة ← اكتب الخطوات",
+    "اكتب الكود ← اختبر ← اقرأ المشكلة ← اكتب الخطوات"
+   ],
+   "options_en": [
+    "Read the problem → write code → write the steps → test.",
+    "Read the problem and identify input/output → write the steps (algorithm) → convert to code (program) → test.",
+    "Test → write code → read the problem → write the steps.",
+    "Write code → test → read the problem → write the steps."
+   ],
+   "answer": 1,
+   "why": "بترقّمهم: 1) افهم المشكلة، 2) algorithm، 3) program، 4) testing.",
+   "why_en": "",
+   "src": "numbers them: 1) understand the problem, 2) algorithm, 3) program, 4) testing."
+  },
+  {
+   "id": "q047",
+   "slide": 10,
+   "type": "recall",
+   "q": "الخطوة الأولى بتطلب تحدد إيه بالتحديد؟",
+   "q_en": "What exactly does the first step ask you to identify?",
+   "options": [
+    "عدد الأسطر في الكود",
+    "الـ input ومداه، والـ output، والعلاقة بينهم",
+    "اسم البرنامج وامتداد الملف",
+    "نوع الكمبيوتر ولغة البرمجة"
+   ],
+   "options_en": [
+    "The number of lines in the code.",
+    "The input and its range, the output, and the relationship between them.",
+    "The program name and file extension.",
+    "The computer model and the programming language."
+   ],
+   "answer": 1,
+   "why": "input و range، و output، والعلاقة (how to compute the output) اللي هي خطوة الفهم.",
+   "why_en": "",
+   "src": "the input and its range, the output, and the relationship (how to compute the output) — comprehension."
+  },
+  {
+   "id": "q048",
+   "slide": 10,
+   "type": "recall",
+   "q": "الخطوة اللي بتطلع منها الـ Algorithm هي أنهي واحدة؟",
+   "q_en": "Which step produces the Algorithm?",
+   "options": [
+    "التانية: اكتب أفكارك كسلسلة خطوات",
+    "الأولى: اقرأ المشكلة",
+    "الرابعة: اختبر",
+    "التالتة: حوّل لغة البرمجة"
+   ],
+   "options_en": [
+    "Step 2: write your thoughts as a sequence of steps.",
+    "Step 1: read the problem.",
+    "Step 4: test.",
+    "Step 3: convert to code."
+   ],
+   "answer": 0,
+   "why": "بتحط [Algorithm] جنب الخطوة 2.",
+   "why_en": "",
+   "src": "The slide puts [Algorithm] next to step 2."
+  },
+  {
+   "id": "q049",
+   "slide": 10,
+   "type": "recall",
+   "q": "الخطوة اللي بتطلع منها الـ Program هي:",
+   "q_en": "The step that produces the Program is:",
+   "options": [
+    "الرابعة: اختبر",
+    "التالتة: حوّل الخطوات لكود",
+    "الأولى: اقرأ المشكلة",
+    "التانية: اكتب الخطوات"
+   ],
+   "options_en": [
+    "Step 4: test.",
+    "Step 3: convert the steps to code.",
+    "Step 1: read the problem.",
+    "Step 2: write the steps."
+   ],
+   "answer": 1,
+   "why": "بتحط [Program] جنب الخطوة 3.",
+   "why_en": "",
+   "src": "The slide puts [Program] next to step 3."
+  },
+  {
+   "id": "q050",
+   "slide": 10,
+   "type": "recall",
+   "q": "الـ Testing في الخطوة الرابعة معناه إيه بالظبط؟",
+   "q_en": "What does Testing in step 4 actually mean?",
+   "options": [
+    "تخلي حد تاني يكتبه",
+    "تتأكد إن الكود بيشتغل من غير أخطاء بس",
+    "تقارن ناتج برنامجك بناتج بشر",
+    "تقرأ الكود تاني"
+   ],
+   "options_en": [
+    "Have someone else write it.",
+    "Only check that the code runs without errors.",
+    "Compare your program's result against a human result.",
+    "Read the code again."
+   ],
+   "answer": 2,
+   "why": "«compare your program result against a human result» — مش مجرد إنه اشتغل.",
+   "why_en": "",
+   "src": "\"compare your program result against a human result\" — not merely that it ran."
+  },
+  {
+   "id": "q051",
+   "slide": 10,
+   "type": "combined",
+   "q": "طالب قفز من المشكلة للكود على طول. إيه اللي ناقص في شغله؟",
+   "q_en": "A student jumped straight from the problem to the code. What is missing?",
+   "options": [
+    "مفيش حاجة ناقصة",
+    "خطوة الاختبار بس",
+    "محتاج لغة برمجة تانية",
+    "خطوة الخوارزمية: الخطوات المكتوبة قبل الكود"
+   ],
+   "options_en": [
+    "Nothing is missing.",
+    "Only the testing step.",
+    "A different programming language.",
+    "The algorithm step: the written steps before the code."
+   ],
+   "answer": 3,
+   "why": "الخطوة 2 هي اللي بتحوّل الفهم لخطوات، والكود بيتبني عليها.",
+   "why_en": "",
+   "src": "Step 2 turns understanding into steps, and the code is built on it."
+  },
+  {
+   "id": "q052",
+   "slide": 11,
+   "type": "recall",
+   "q": "كلمة Algorithm جاية من مين، وفين، وإمتى؟",
+   "q_en": "Where does the word algorithm come from, where, and when?",
+   "options": [
+    "الخوارزمي، القاهرة، القرن الحداشر",
+    "ألان تورينج، مانشستر، القرن العشرين",
+    "محمد بن موسى الخوارزمي، بيت الحكمة في بغداد، القرن التاسع",
+    "إسحاق نيوتن، لندن، القرن السابع عشر"
+   ],
+   "options_en": [
+    "al-Khwarizmi, Cairo, 11th century.",
+    "Alan Turing, Manchester, 20th century.",
+    "Muḥammad ibn Musa al-Khwarizmi, the House of Wisdom in Baghdad, 9th century.",
+    "Isaac Newton, London, 17th century."
+   ],
+   "answer": 2,
+   "why": "الخوارزمي، من أول مديري بيت الحكمة، بغداد، القرن التاسع.",
+   "why_en": "",
+   "src": "al-Khwarizmi, one of the first Directors of the House of Wisdom, Baghdad, 9th century."
+  },
+  {
+   "id": "q053",
+   "slide": 11,
+   "type": "recall",
+   "q": "التعريف غير الرسمي للخوارزمية هو:",
+   "q_en": "The informal definition of an algorithm is:",
+   "options": [
+    "رسم بياني للبيانات",
+    "مجموعة خطوات بتوصف إزاي تتعمل مهمة",
+    "برنامج مكتوب بلغة Python",
+    "قاعدة بيانات فيها النتائج"
+   ],
+   "options_en": [
+    "A graph of the data.",
+    "A set of steps that describes how a task can be performed.",
+    "A program written in Python.",
+    "A database holding the results."
+   ],
+   "answer": 1,
+   "why": "ده نص: «a set of steps that describes how a task can be performed».",
+   "why_en": "",
+   "src": "The slide says: \"a set of steps that describes how a task can be performed.\""
+  },
+  {
+   "id": "q054",
+   "slide": 11,
+   "type": "recall",
+   "q": "عبارة «لو مفيش خوارزمية لحل مشكلة، يبقى حلها خارج قدرات الأجهزة» معناها إيه؟",
+   "q_en": "\"If no algorithm exists for solving a problem, then the solution lies beyond the capabilities of machines\" means what?",
+   "options": [
+    "الخوارزمية لازم تكون بلغة برمجة",
+    "الآلة مش هتحل مشكلة مفيش لها خطوات محددة",
+    "كل مشكلة ليها خوارزمية لازم",
+    "الأجهزة أسرع من البشر دايماً"
+   ],
+   "options_en": [
+    "An algorithm must be in a programming language.",
+    "A machine cannot solve a problem that has no defined steps.",
+    "Every problem has an algorithm.",
+    "Machines are always faster than people."
+   ],
+   "answer": 1,
+   "why": "بتقول إن الخوارزمية شرط: من غيرها مفيش حل على الآلة. الجملة من كتاب Brookshear اللي بتستشهد بيه.",
+   "why_en": "",
+   "src": "The slide makes the algorithm a precondition: without one there is no machine solution. The line comes from Brookshear, which the slide cites."
+  },
+  {
+   "id": "q055",
+   "slide": 12,
+   "type": "recall",
+   "q": "التعريف الرسمي للخوارزمية بيقوم على تلات صفات. إيه هما؟",
+   "q_en": "The formal definition rests on three properties. What are they?",
+   "options": [
+    "Readable و Short و Simple",
+    "Input و Output و Memory",
+    "Fast و Short و Pretty",
+    "Ordered و Executable و Terminating"
+   ],
+   "options_en": [
+    "Readable, Short, Simple.",
+    "Input, Output, Memory.",
+    "Fast, Short, Pretty.",
+    "Ordered, Executable, Terminating."
+   ],
+   "answer": 3,
+   "why": "\"an ordered set of executable steps that defines a terminating process.\"",
+   "why_en": "",
+   "src": "\"an ordered set of executable steps that defines a terminating process.\""
+  },
+  {
+   "id": "q056",
+   "slide": 12,
+   "type": "recall",
+   "q": "يعني إيه «Ordered» في تعريف الخوارزمية؟",
+   "q_en": "What does \"ordered\" mean in the definition of an algorithm?",
+   "options": [
+    "الخطوات اختيارية",
+    "الخطوات مرتبة أبجدياً",
+    "الخطوات مكتوبة بالترتيب التنازلي",
+    "الخطوات بتتنفذ في تسلسل"
+   ],
+   "options_en": [
+    "The steps are optional.",
+    "The steps are sorted alphabetically.",
+    "The steps are written in descending order.",
+    "The steps are executed in a sequence."
+   ],
+   "answer": 3,
+   "why": "«Steps are executed in a sequence» — وبتذكر إن الخوارزميات المتوازية ليها أكتر من مسار تنفيذ.",
+   "why_en": "",
+   "src": "\"Steps are executed in a sequence\" — noting that parallel algorithms may have more than one execution path."
+  },
+  {
+   "id": "q057",
+   "slide": 12,
+   "type": "recall",
+   "q": "أنهي مثال بيوضّح خطوة مش Executable؟",
+   "q_en": "Which example shows a step that is not executable?",
+   "options": [
+    "اطبع المساحة",
+    "احسب المساحة = Pi * R * R",
+    "اقرأ نصف القطر من المستخدم",
+    "اعمل ليستة بكل الأعداد الصحيحة الموجبة"
+   ],
+   "options_en": [
+    "Print Area.",
+    "Calculate Area = Pi * Radius * Radius.",
+    "Get the radius from the user.",
+    "Make a list of all the positive integers."
+   ],
+   "answer": 3,
+   "why": "بتحط السؤال ده تحت «Executable» — الليستة دي مالهاش نهاية، فمش خطوة تتعمل.",
+   "why_en": "",
+   "src": "puts this question under \"Executable\" — that list never ends, so it is not a step that can be done."
+  },
+  {
+   "id": "q058",
+   "slide": 12,
+   "type": "recall",
+   "q": "بتذكر استثناء لإيه في صفة «Terminating»؟",
+   "q_en": "What exception does the deck give for \"terminating\"?",
+   "options": [
+    "عمليات مفيدة مالهاش نهاية زي متابعة العلامات الحيوية لمريض",
+    "البرامج اللي فيها while loop",
+    "البرامج اللي بتطبع كتير",
+    "البرامج اللي بتاخد إدخال من المستخدم"
+   ],
+   "options_en": [
+    "Meaningful non-terminating processes such as monitoring a patient's vital signs.",
+    "Programs with a while loop.",
+    "Programs that print a lot.",
+    "Programs that read user input."
+   ],
+   "answer": 0,
+   "why": "\"some meaningful non-terminating processes such as monitoring the vital signs of a patient.\"",
+   "why_en": "",
+   "src": "\"some meaningful non-terminating processes such as monitoring the vital signs of a patient.\""
+  },
+  {
+   "id": "q059",
+   "slide": 12,
+   "type": "recall",
+   "q": "الخوارزميات المتوازية (parallel) إيه اللي بيختلف فيها عن صفة «Ordered»؟",
+   "q_en": "What is different about parallel algorithms with respect to \"ordered\"?",
+   "options": [
+    "ممكن يكون ليها أكتر من مسار تنفيذ",
+    "مبتنتهيش أبداً",
+    "مالهاش خطوات",
+    "بتنفّذ خطوة واحدة بس"
+   ],
+   "options_en": [
+    "They may have more than one execution path.",
+    "They never terminate.",
+    "They have no steps.",
+    "They execute only one step."
+   ],
+   "answer": 0,
+   "why": "بين قوسين: «In parallel algorithms, we may have more than one execution path».",
+   "why_en": "",
+   "src": "in parentheses: \"In parallel algorithms, we may have more than one execution path.\""
+  },
+  {
+   "id": "q060",
+   "slide": 12,
+   "type": "recall",
+   "q": "الخوارزميات الـ nondeterministic بالنسبة لصفة «Ordered»:",
+   "q_en": "Nondeterministic algorithms, with respect to \"ordered\":",
+   "options": [
+    "مش بتلتزم بالقيد ده",
+    "بتلتزم أكتر من غيرها",
+    "هي نفس المتوازية بالظبط",
+    "مبتنفعش تبقى خوارزمية"
+   ],
+   "options_en": [
+    "Do not conform to that restriction.",
+    "Conform more strictly than others.",
+    "Are exactly the same as parallel ones.",
+    "Cannot be algorithms at all."
+   ],
+   "answer": 0,
+   "why": "\"Some algorithms (nondeterministic algorithms) do not conform to this restriction.\"",
+   "why_en": "",
+   "src": "\"Some algorithms (nondeterministic algorithms) do not conform to this restriction.\""
+  },
+  {
+   "id": "q061",
+   "slide": 12,
+   "type": "apply",
+   "q": "ليه «اكتب كل الأعداد الصحيحة الموجبة» مش algorithm؟",
+   "q_en": "Why is “make a list of all the positive integers” not an algorithm?",
+   "options": [
+    "لأنه مكتوب بالإنجليزي",
+    "لأنه مش بيخلص، فبيكسر شرط terminating",
+    "لأنه مش قابل للتنفيذ",
+    "لأنه مش مرتب"
+   ],
+   "options_en": [
+    "It is written in English",
+    "It never finishes, so it breaks the terminating condition",
+    "It cannot be executed",
+    "It is not ordered"
+   ],
+   "answer": 1,
+   "why": "الخطوات موجودة ومرتبة وقابلة للتنفيذ، بس مفيش نهاية ليها، فبتفشل في شرط terminating.",
+   "why_en": "The steps exist, are ordered and executable, but there is no end to them, so it fails the terminating condition.",
+   "src": "Slide 12: make a list of all the positive integers is the classic non-terminating example."
+  },
+  {
+   "id": "q062",
+   "slide": 13,
+   "type": "recall",
+   "q": "إيه وصف الـ Pseudocode؟",
+   "q_en": "How does describe pseudocode?",
+   "options": [
+    "نظام كتابة بديهي تتكتب فيه الأفكار بشكل غير رسمي، وأقل رسمية من لغة البرمجة",
+    "لغة برمجة رسمية معتمدة",
+    "تمثيل رسومي بالأسهم والأشكال",
+    "كود Python جاهز للتشغيل"
+   ],
+   "options_en": [
+    "An intuitive notational system where ideas are expressed informally; less formal than the target language.",
+    "A formal, standardized programming language.",
+    "A graphical representation with arrows and shapes.",
+    "Ready-to-run Python code."
+   ],
+   "answer": 0,
+   "why": "intuitive، informal، less formal من اللغة الهدف، وأسهل وأوضح.",
+   "why_en": "",
+   "src": "intuitive, informal, less formal than the target language, flexible and easy to understand."
+  },
+  {
+   "id": "q063",
+   "slide": 13,
+   "type": "recall",
+   "q": "الـ Flowchart هو:",
+   "q_en": "A flowchart, per , is:",
+   "options": [
+    "تمثيل رسومي للخوارزمية بيوضّح الانتقالات ومسارات التنفيذ",
+    "نوع من أنواع الذاكرة",
+    "اختصار لـ for loop",
+    "طريقة كتابة أفكار بشكل نصي غير رسمي"
+   ],
+   "options_en": [
+    "A graphical representation of an algorithm that shows transitions and execution paths.",
+    "A kind of memory.",
+    "Short for a for loop.",
+    "A way of writing ideas informally as text."
+   ],
+   "answer": 0,
+   "why": "graphical representation، وبتدي طريقة بسيطة لتصوّر الانتقالات وتحليل مسارات التنفيذ.",
+   "why_en": "",
+   "src": "a graphical representation that provides a simple way to visualize transitions and analyze execution paths."
+  },
+  {
+   "id": "q064",
+   "slide": 13,
+   "type": "recall",
+   "q": "كلمة intuitive notational system معناها إيه؟",
+   "q_en": "What does intuitive notational system mean?",
+   "options": [
+    "نظام كتابة بديهي: تفهمه من أول نظرة من غير ما تتعلمه",
+    "لغة رسمية",
+    "نظام معقد",
+    "لغة آلة"
+   ],
+   "options_en": [
+    "A notation you understand at first sight without learning it",
+    "A formal language",
+    "A complicated system",
+    "Machine language"
+   ],
+   "answer": 0,
+   "why": "نظام كتابة بديهي تفهمه من أول نظرة من غير ما تتعلمه، وده اللي بيخلي pseudocode سهل.",
+   "why_en": "Intuitive means it reads naturally without training.",
+   "src": "Slide 13: pseudocode is an intuitive notational system."
+  },
+  {
+   "id": "q065",
+   "slide": 13,
+   "type": "apply",
+   "q": "الـ pseudocode أقل رسمية من لغة البرمجة في إيه؟",
+   "q_en": "In what way is pseudocode less formal than a programming language?",
+   "options": [
+    "مفيش فيه `;` ولا أقواس ولا أنواع بيانات",
+    "مفيش فيه خطوات",
+    "مفيش فيه ترتيب",
+    "مفيش فيه كلام"
+   ],
+   "options_en": [
+    "It has no semicolons, brackets or data types",
+    "It has no steps",
+    "It has no order",
+    "It has no words"
+   ],
+   "answer": 0,
+   "why": "أقل رسمية من لغة البرمجة اللي هتكتب بيها في الآخر: مفيش ; ولا أقواس ولا أنواع بيانات.",
+   "why_en": "It drops the syntax a real language enforces.",
+   "src": "Slide 13: pseudocode is less formal than the target programming language."
+  },
+  {
+   "id": "q066",
+   "slide": 13,
+   "type": "recall",
+   "q": "كلمة graphical representation معناها إيه؟",
+   "q_en": "What does graphical representation mean?",
+   "options": [
+    "تمثيل بالأرقام",
+    "تمثيل بالرسم بدل الكلام",
+    "تمثيل بالكلام",
+    "تمثيل بالكود"
+   ],
+   "options_en": [
+    "Representing with numbers",
+    "Representing with a drawing instead of words",
+    "Representing with words",
+    "Representing with code"
+   ],
+   "answer": 1,
+   "why": "graphical representation هو تمثيل بالرسم بدل الكلام، وده اللي بيميز الـ flowchart.",
+   "why_en": "Graphical means drawn, which is what a flowchart is.",
+   "src": "Slide 13: a flowchart is a graphical representation."
+  },
+  {
+   "id": "q067",
+   "slide": 13,
+   "type": "recall",
+   "q": "كلمة visualize transitions معناها إيه؟",
+   "q_en": "What does visualize transitions mean?",
+   "options": [
+    "تحسب الانتقالات",
+    "تحفظ الانتقالات",
+    "تشوف الانتقالات بعينك: من خطوة لخطوة، ومن فرع لفرع",
+    "تكتب الانتقالات"
+   ],
+   "options_en": [
+    "Computing the moves",
+    "Memorising the moves",
+    "Seeing the moves with your own eyes: step to step and branch to branch",
+    "Writing the moves"
+   ],
+   "answer": 2,
+   "why": "visualize transitions يعني تشوف الانتقالات بعينك: من خطوة لخطوة، ومن فرع لفرع.",
+   "why_en": "The drawing lets you see how control moves between steps.",
+   "src": "Slide 13: a flowchart lets you visualize transitions."
+  },
+  {
+   "id": "q068",
+   "slide": 13,
+   "type": "recall",
+   "q": "كلمة execution paths معناها إيه؟",
+   "q_en": "What do execution paths mean?",
+   "options": [
+    "مسارات التنفيذ: الطرق اللي البرنامج ممكن يمشي فيها",
+    "رسائل الخطأ",
+    "أسماء المتغيرات",
+    "عدد الأسطر"
+   ],
+   "options_en": [
+    "The routes the program can take",
+    "The error messages",
+    "The variable names",
+    "The number of lines"
+   ],
+   "answer": 0,
+   "why": "execution paths هي مسارات التنفيذ: الطرق اللي البرنامج ممكن يمشي فيها، وده اللي بيبان في الـ flowchart.",
+   "why_en": "An execution path is one route through the program's steps.",
+   "src": "Slide 13: a flowchart shows the execution paths."
+  },
+  {
+   "id": "q069",
+   "slide": 13,
+   "type": "trap",
+   "q": "الـ pseudocode بيتنفذ على الجهاز زي بايثون. صح ولا غلط؟",
+   "q_en": "Pseudocode runs on the machine like Python. True or false?",
+   "options": [
+    "صح: بيتنفذ لو مكتوب صح",
+    "غلط: مش لغة برمجة ومش بيتنفذ، هو للمبرمج وللي هيقرا",
+    "صح، بس أبطأ من بايثون",
+    "غلط، لأنه مكتوب بالإنجليزي"
+   ],
+   "options_en": [
+    "True, if it is written correctly",
+    "False: it is not a programming language and does not run; it is for the programmer and the reader",
+    "True, but slower than Python",
+    "False, because it is written in English"
+   ],
+   "answer": 1,
+   "why": "pseudocode مش لغة برمجة ومش بيتنفذ على الجهاز، هو للمبرمج وللي هيقرا عشان يتفقوا على الخطوات قبل ما حد يكتب كود.",
+   "why_en": "Pseudocode is for people, not for the machine.",
+   "src": "Slide 13: pseudocode is not a programming language and is not executed."
+  },
+  {
+   "id": "q070",
+   "slide": 14,
+   "type": "recall",
+   "q": "في pseudocode مساحة الدايرة، أنهي خطوة بتحدد Pi = 3.14؟",
+   "q_en": "In the circle-area pseudocode, which step sets Pi = 3.14?",
+   "options": [
+    "الخطوة 4",
+    "الخطوة 3",
+    "الخطوة 1",
+    "الخطوة 2"
+   ],
+   "options_en": [
+    "Step 4.",
+    "Step 3.",
+    "Step 1.",
+    "Step 2."
+   ],
+   "answer": 3,
+   "why": "الخطوة 2: «Set Pi = 3.14» — ودي قيمة ثابتة، مش إدخال من المستخدم.",
+   "why_en": "",
+   "src": "Step 2: \"Set Pi = 3.14\" — a constant, not user input."
+  },
+  {
+   "id": "q071",
+   "slide": 14,
+   "type": "recall",
+   "q": "في نفس المثال، الخطوة 1 بتعمل إيه؟",
+   "q_en": "In the same example, what does step 1 do?",
+   "options": [
+    "تحدد قيمة Pi",
+    "تحسب المساحة",
+    "تطبع المساحة",
+    "تاخد نصف القطر من المستخدم"
+   ],
+   "options_en": [
+    "Set the value of Pi.",
+    "Calculate the area.",
+    "Print the area.",
+    "Get the radius from the user."
+   ],
+   "answer": 3,
+   "why": "«Step 1: Get Radius from user» — ده الـ input في المسألة.",
+   "why_en": "",
+   "src": "\"Step 1: Get Radius from user\" — that is the problem's input."
+  },
+  {
+   "id": "q072",
+   "slide": 14,
+   "type": "apply",
+   "q": "في مثال مساحة الدايرة، إيه الدخل وإيه الناتج وإيه العلاقة؟",
+   "q_en": "In the circle area example, what are the input, the output and the relation?",
+   "options": [
+    "الدخل Area والناتج Radius",
+    "الدخل Radius، والناتج Area، والعلاقة `Area = Pi × r²`",
+    "مفيش دخل في المثال",
+    "الدخل Pi والناتج Radius"
+   ],
+   "options_en": [
+    "Input Area, output Radius",
+    "Input Radius, output Area, relation `Area = Pi × r²`",
+    "There is no input in this example",
+    "Input Pi, output Radius"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتحدد: الدخل Radius، الناتج Area، العلاقة Area = Pi × r².",
+   "why_en": "Radius goes in, area comes out, and pi times r squared links them.",
+   "src": "Slide 14: get radius, set pi = 3.14, area = pi * radius * radius, print area."
+  },
+  {
+   "id": "q073",
+   "slide": 14,
+   "type": "apply",
+   "q": "في المثال، لو نصف القطر 5، المساحة بـ 3.14 تطلع كام؟",
+   "q_en": "In the example, if the radius is 5, what is the area using 3.14?",
+   "options": [
+    "78.5",
+    "31.4",
+    "25",
+    "15.7"
+   ],
+   "options_en": [
+    "78.5",
+    "31.4",
+    "25",
+    "15.7"
+   ],
+   "answer": 0,
+   "why": "Area = 3.14 × 5 × 5 = 78.5، وبـ math.pi بتطلع 78.5398، وده اللي هيظهر في الشريحة 35.",
+   "why_en": "3.14 × 5 × 5 = 78.5.",
+   "src": "Slide 14: with radius 5, area = 3.14 × 5 × 5 = 78.5."
+  },
+  {
+   "id": "q074",
+   "slide": 15,
+   "type": "recall",
+   "q": "العلاقة الصحيحة لتحويل Fahrenheit لـ Celsius هي:",
+   "q_en": "The correct relationship for converting Fahrenheit to Celsius is:",
+   "options": [
+    "C = F * 5/9",
+    "C = 9/5 * F + 32",
+    "C = (F - 32) * 9/5",
+    "C = 5/9 * (F - 32)"
+   ],
+   "options_en": [
+    "C = F * 5/9",
+    "C = 9/5 * F + 32",
+    "C = (F - 32) * 9/5",
+    "C = 5/9 * (F - 32)"
+   ],
+   "answer": 3,
+   "why": "T(°C) = (T(°F) - 32) × 5/9، والخطوة 2 بتكتبها C = 5/9 * (F-32).",
+   "why_en": "",
+   "src": "T(°C) = (T(°F) - 32) × 5/9, and step 2 writes it as C = 5/9 * (F-32)."
+  },
+  {
+   "id": "q075",
+   "slide": 15,
+   "type": "trace",
+   "q": "لو F = 212، يبقى C كام؟",
+   "q_en": "If F = 212, then C = ?",
+   "options": [
+    "180",
+    "100",
+    "32",
+    "212"
+   ],
+   "options_en": [
+    "180",
+    "100",
+    "32",
+    "212"
+   ],
+   "answer": 1,
+   "why": "(212 − 32) × 5/9 = 180 × 5/9 = 100.",
+   "why_en": "",
+   "src": "(212 − 32) × 5/9 = 180 × 5/9 = 100."
+  },
+  {
+   "id": "q076",
+   "slide": 15,
+   "type": "recall",
+   "q": "في مسألة تحويل درجة الحرارة، إيه الـ input وإيه الـ output؟",
+   "q_en": "In the temperature problem, what is the input and what is the output?",
+   "options": [
+    "الاتنين مخرجات",
+    "الـ input بالمئوية، والـ output بالفهرنهايت",
+    "الـ input درجة الحرارة بالفهرنهايت، والـ output بالمئوية",
+    "الاتنين إدخال"
+   ],
+   "options_en": [
+    "Both are outputs.",
+    "Input in Celsius, output in Fahrenheit.",
+    "Input: the temperature in Fahrenheit. Output: the temperature in Celsius.",
+    "Both are inputs."
+   ],
+   "answer": 2,
+   "why": "الخطوة 1 بتاخد F من المستخدم، والخطوة 3 بتطبع C.",
+   "why_en": "",
+   "src": "Step 1 gets F from the user; step 3 prints C."
+  },
+  {
+   "id": "q077",
+   "slide": 16,
+   "type": "recall",
+   "q": "في مثال X² و X³، إزاي بيتحسب XCube؟",
+   "q_en": "In the X²/X³ example, how is XCube computed?",
+   "options": [
+    "XCube = XSquare * X",
+    "XCube = XSquare * XSquare",
+    "XCube = XSquare / X",
+    "XCube = X * X"
+   ],
+   "options_en": [
+    "XCube = XSquare * X",
+    "XCube = XSquare * XSquare",
+    "XCube = XSquare / X",
+    "XCube = X * X"
+   ],
+   "answer": 0,
+   "why": "«Step 3: Set XCube = XSquare * X» — بيستخدم ناتج الخطوة اللي قبلها.",
+   "why_en": "",
+   "src": "\"Step 3: Set XCube = XSquare * X\" — it uses the result of the previous step."
+  },
+  {
+   "id": "q078",
+   "slide": 16,
+   "type": "error",
+   "q": "لو عكسنا الخطوة 2 والخطوة 3 في مثال X² و X³، إيه المشكلة؟",
+   "q_en": "If we swap step 2 and step 3 in the X²/X³ example, what goes wrong?",
+   "options": [
+    "مفيش مشكلة خالص",
+    "X هيبقى نص",
+    "البرنامج هيطبع مرتين",
+    "الخطوة بقت بتستخدم XSquare قبل ما يتحسب"
+   ],
+   "options_en": [
+    "No problem at all.",
+    "X would become a string.",
+    "The program would print twice.",
+    "A step uses XSquare before it has been computed."
+   ],
+   "answer": 3,
+   "why": "XCube = XSquare * X محتاج XSquare موجود. الاعتماديات هي اللي بتحدد الترتيب (شريحة 7).",
+   "why_en": "",
+   "src": "XCube = XSquare * X needs XSquare to exist. Dependencies determine the order ()."
+  },
+  {
+   "id": "q079",
+   "slide": 16,
+   "type": "apply",
+   "q": "في تمرين X² و X³، الخطوة التالتة بتقول إيه؟",
+   "q_en": "In the X² and X³ exercise, what does step 3 say?",
+   "options": [
+    "`XCube = XSquare * XSquare`",
+    "`XCube = XSquare * X`، يعني بتستخدم نتيجة الخطوة اللي قبلها",
+    "`XCube = X + X`",
+    "`XCube = X * X * X`"
+   ],
+   "options_en": [
+    "`XCube = XSquare * XSquare`",
+    "`XCube = XSquare * X`, so it uses the result of the previous step",
+    "`XCube = X + X`",
+    "`XCube = X * X * X`"
+   ],
+   "answer": 1,
+   "why": "الخطوة 3 بتقول XCube = XSquare * X، مش X * X * X. الاتنين بيطلعوا نفس النتيجة، بس التانية بتستخدم الناتج المحسوب، وده أسلوب المحاضرة.",
+   "why_en": "Step 3 builds on the value computed in step 2.",
+   "src": "Slide 16: set XCube = XSquare * X."
+  },
+  {
+   "id": "q080",
+   "slide": 16,
+   "type": "recall",
+   "q": "كلمة Exercise في الشريحة معناها إيه؟",
+   "q_en": "What does Exercise mean on the slide?",
+   "options": [
+    "مثال اختياري",
+    "تمرين، الشريحة بتحله، بس هو من نوع اللي بيتسأل في الامتحان",
+    "سؤال إضافي مش مهم",
+    "كود جاهز"
+   ],
+   "options_en": [
+    "An optional example",
+    "A practice problem the slide solves, of the kind asked in the exam",
+    "An extra question that does not matter",
+    "Ready-made code"
+   ],
+   "answer": 1,
+   "why": "الشريحة بتحل التمرين، بس هو من نوع اللي بيتسأل في الامتحان.",
+   "why_en": "It is a practice problem, worked out on the slide.",
+   "src": "Slide 16: exercise, solved step by step."
+  },
+  {
+   "id": "q081",
+   "slide": 16,
+   "type": "apply",
+   "q": "لو X = 3، الـ XSquare والـ XCube يطلعوا كام؟",
+   "q_en": "If X = 3, what are XSquare and XCube?",
+   "options": [
+    "3 و 9",
+    "9 و 18",
+    "9 و 27",
+    "6 و 9"
+   ],
+   "options_en": [
+    "3 and 9",
+    "9 and 18",
+    "9 and 27",
+    "6 and 9"
+   ],
+   "answer": 2,
+   "why": "XSquare = 3 × 3 = 9، و XCube = XSquare × X = 9 × 3 = 27.",
+   "why_en": "XSquare = 9, then XCube = 9 × 3 = 27.",
+   "src": "Slide 16: XSquare = X * X, XCube = XSquare * X."
+  },
+  {
+   "id": "q082",
+   "slide": 16,
+   "type": "recall",
+   "q": "ليه أسماء زي XSquare و XCube تعتبر كويسة؟",
+   "q_en": "Why are names like XSquare and XCube considered good?",
+   "options": [
+    "لأنها وصفية: بتقول القيمة اللي جواها إيه",
+    "لأنها إنجليزية",
+    "لأنها بحروف كبيرة",
+    "لأنها قصيرة"
+   ],
+   "options_en": [
+    "Because they are descriptive: they say what value they hold",
+    "Because they are English",
+    "Because they use capital letters",
+    "Because they are short"
+   ],
+   "answer": 0,
+   "why": "الأسماء دي وصفية، وده مطلوب: الاسم يقول القيمة اللي جواه إيه، والكود بيتقرا أكتر من ما بيتكتب.",
+   "why_en": "A descriptive name tells the reader what the value means.",
+   "src": "Slide 21: use meaningful variable names."
+  },
+  {
+   "id": "q083",
+   "slide": 16,
+   "type": "trap",
+   "q": "`XCube = XSquare * X` و `XCube = X * X * X` بيطلعوا نتايج مختلفة. صح ولا غلط؟",
+   "q_en": "`XCube = XSquare * X` and `XCube = X * X * X` give different results. True or false?",
+   "options": [
+    "غلط: التانية مش بتشتغل",
+    "صح: التانية أسرع",
+    "غلط: نفس النتيجة، بس الأولى بتستخدم الناتج المحسوب",
+    "صح: الأولى غلط"
+   ],
+   "options_en": [
+    "False: the second does not work",
+    "True: the second is faster",
+    "False: the same result, but the first uses the value already computed",
+    "True: the first is wrong"
+   ],
+   "answer": 2,
+   "why": "الاتنين بيطلعوا نفس النتيجة، لكن الأولى بتعتمد على نتيجة الخطوة اللي قبلها، وده أسلوب المحاضرة.",
+   "why_en": "Both give the same number; the first reuses the computed value.",
+   "src": "Slide 16: step 3 uses XSquare * X, the same value as X * X * X."
+  },
+  {
+   "id": "q084",
+   "slide": 17,
+   "type": "recall",
+   "q": "ليه بتقول إن السوفتوير بيتبع نفس مفاهيم تقييم التعابير الرياضية؟",
+   "q_en": "Why does the deck say software follows the same concepts as evaluating mathematical expressions?",
+   "options": [
+    "لأن كل البرامج بتتكتب بمعادلات",
+    "لأن الرياضيات أسهل من البرمجة",
+    "لأن السوفتوير اتطوّر الأول عشان يحل مسائل رياضية",
+    "لأن الكمبيوتر بيفهم الرياضيات بس"
+   ],
+   "options_en": [
+    "Because all programs are written as equations.",
+    "Because mathematics is easier than programming.",
+    "Because software evolved first to serve solving mathematical problems.",
+    "Because computers understand only mathematics."
+   ],
+   "answer": 2,
+   "why": "\"Software evolved first to serve solving mathematical problems. Therefore, it follows the main concepts of evaluating expressions.\"",
+   "why_en": "",
+   "src": "\"Software evolved first to serve solving mathematical problems. Therefore, it follows the main concepts of evaluating expressions.\""
+  },
+  {
+   "id": "q085",
+   "slide": 17,
+   "type": "recall",
+   "q": "يعني إيه Substitution؟",
+   "q_en": "What is substitution?",
+   "options": [
+    "إنك تحذف سطر من الكود",
+    "إنك تطبع القيمة",
+    "إنك تحط قيمة الاسم مكانه وتكمّل خطوة خطوة",
+    "إنك تغيّر اسم المتغير"
+   ],
+   "options_en": [
+    "Deleting a line of code.",
+    "Printing the value.",
+    "Replacing a name with its value and continuing step by step.",
+    "Renaming a variable."
+   ],
+   "answer": 2,
+   "why": "«Substitution in mathematical expressions works the same way in code» — الاسم بيتشال وقيمته بتتحط مكانه.",
+   "why_en": "",
+   "src": "\"Substitution in mathematical expressions works the same way in code\" — the name is replaced by its value."
+  },
+  {
+   "id": "q086",
+   "slide": 17,
+   "type": "recall",
+   "q": "كلمة Substitution معناها إيه؟",
+   "q_en": "What does Substitution mean?",
+   "options": [
+    "التكرار",
+    "الطباعة",
+    "التعويض: تحط قيمة مكان الرمز",
+    "التحويل بين الأنواع"
+   ],
+   "options_en": [
+    "Repetition",
+    "Printing",
+    "Putting a value in place of a symbol and computing",
+    "Converting between types"
+   ],
+   "answer": 2,
+   "why": "Substitution هي التعويض: تحط قيمة مكان الرمز. عندك x = 4، فكل x في أي معادلة بتبقى 4.",
+   "why_en": "Substitution replaces a name with its value.",
+   "src": "Slide 17: substitution in mathematics and programming."
+  },
+  {
+   "id": "q087",
+   "slide": 17,
+   "type": "recall",
+   "q": "كلمة evaluating expressions معناها إيه؟",
+   "q_en": "What does evaluating expressions mean?",
+   "options": [
+    "تقييم التعبيرات: تحسب قيمة التعبير بعد ما تعوّض",
+    "كتابة التعبير",
+    "حذف التعبير",
+    "طباعة التعبير"
+   ],
+   "options_en": [
+    "Working out the expression's value after substituting",
+    "Writing the expression",
+    "Deleting the expression",
+    "Printing the expression"
+   ],
+   "answer": 0,
+   "why": "evaluating expressions يعني تحسب قيمة التعبير بعد ما تعوّض القيم مكان المتغيرات.",
+   "why_en": "Evaluating means computing the value once the names are replaced.",
+   "src": "Slide 17: substitution and evaluating expressions."
+  },
+  {
+   "id": "q088",
+   "slide": 17,
+   "type": "apply",
+   "q": "في الامتحان، سؤال «trace» بيتحل بإيه؟",
+   "q_en": "In the exam, how do you solve a trace question?",
+   "options": [
+    "بحفظ الكود",
+    "بتخمين الناتج",
+    "بتشغيل البرنامج على الجهاز",
+    "بالتعويض: هات قيمة المتغير، حطها، احسب"
+   ],
+   "options_en": [
+    "By memorising the code",
+    "By guessing the output",
+    "By running the program on the machine",
+    "By substitution: take each variable's value, put it in, compute"
+   ],
+   "answer": 3,
+   "why": "من هنا لآخر المحاضرة، كل ما تشوف سطر كود فيه متغير، اعمل زي ما بتعمل في الرياضة: هات قيمة المتغير، حطها، احسب. ده اسمه substitution.",
+   "why_en": "A trace is substitution done line by line.",
+   "src": "Slide 17: the same substitution you do in maths, applied in code."
+  },
+  {
+   "id": "q089",
+   "slide": 18,
+   "type": "trace",
+   "q": "x = 4 و y = e^√x — الناتج النهائي لـ y؟",
+   "q_en": "With x = 4 and y = e^√x, the final value of y is?",
+   "options": [
+    "7.38",
+    "2.7182",
+    "4",
+    "2"
+   ],
+   "options_en": [
+    "7.38",
+    "2.7182",
+    "4",
+    "2"
+   ],
+   "answer": 0,
+   "why": "√4 = 2، و e² = 7.38. بتمشي: e^√4 ← e^2 ← 2.7182² ← 7.38.",
+   "why_en": "",
+   "src": "√4 = 2, and e² = 7.38. The slide goes: e^√4 → e^2 → 2.7182² → 7.38."
+  },
+  {
+   "id": "q090",
+   "slide": 18,
+   "type": "recall",
+   "q": "في سطور: y = e^√4، بعدها y = e^2، بعدها y = 2.7182، بعدها y = 7.38. السطر «y = 2.7182» بيعمل إيه؟",
+   "q_en": "On: y = e^√4, then y = e^2, then y = 2.7182, then y = 7.38. What does the line \"y = 2.7182\" do?",
+   "options": [
+    "ده الناتج النهائي",
+    "بيعوّض عن e بقيمتها قبل الحساب",
+    "ده خطأ",
+    "بيعرّف متغير جديد اسمه y"
+   ],
+   "options_en": [
+    "It is the final answer.",
+    "It replaces e with its value before computing.",
+    "It is an error in the slide.",
+    "It defines a new variable named y."
+   ],
+   "answer": 1,
+   "why": "بتستبدل e بـ 2.7182 وبعدها بتحسب 2.7182² = 7.38. الناتج النهائي هو 7.38.",
+   "why_en": "",
+   "src": "The slide replaces e with 2.7182 and then computes 2.7182² = 7.38. The final answer is 7.38."
+  },
+  {
+   "id": "q091",
+   "slide": 19,
+   "type": "recall",
+   "q": "في `math.exp(math.sqrt(x))`، إيه أول حاجة بتتحسب؟",
+   "q_en": "In math.exp(math.sqrt(x)), what is computed first?",
+   "options": [
+    "math.exp",
+    "math.sqrt(x)",
+    "اللي على الشمال",
+    "الاتنين مع بعض"
+   ],
+   "options_en": [
+    "math.exp",
+    "math.sqrt(x)",
+    "The leftmost one",
+    "Both at the same time"
+   ],
+   "answer": 1,
+   "why": "بتمشي من جوّه لبرّه: أول حاجة math.sqrt(4) بترجع 2، وبعدها math.exp(2).",
+   "why_en": "",
+   "src": "works inside-out: first math.sqrt(4) returns 2, then math.exp(2)."
+  },
+  {
+   "id": "q092",
+   "slide": 19,
+   "type": "trace",
+   "q": "`math.sqrt(4)` بترجع إيه؟",
+   "q_en": "What does math.sqrt(4) return?",
+   "options": [
+    "2",
+    "4",
+    "2.0 فقط كنص",
+    "16"
+   ],
+   "options_en": [
+    "2",
+    "4",
+    "2.0 as a string",
+    "16"
+   ],
+   "answer": 0,
+   "why": "\"Function math.sqrt(4)... returns back 2.\"",
+   "why_en": "",
+   "src": "\"Function math.sqrt(4) ... returns back 2.\""
+  },
+  {
+   "id": "q093",
+   "slide": 19,
+   "type": "trace",
+   "q": "`math.exp(2)` بترجع إيه (زي ما بتحسبها)؟",
+   "q_en": "What does math.exp(2) return, as the slide computes it?",
+   "options": [
+    "7.38",
+    "2.7182",
+    "2",
+    "4"
+   ],
+   "options_en": [
+    "7.38",
+    "2.7182",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "why": "«Function math.exp(2)... returns back 7.38 which gets assigned to y». و2.7182 هي قيمة e نفسها، مش الناتج.",
+   "why_en": "",
+   "src": "\"Function math.exp(2) ... returns back 7.38 which gets assigned to y.\" 2.7182 is the value of e itself, not the result."
+  },
+  {
+   "id": "q094",
+   "slide": 19,
+   "type": "recall",
+   "q": "`import math` بتعمل إيه؟",
+   "q_en": "What does import math do?",
+   "options": [
+    "بتستورد المكتبة اللي فيها الدوال الرياضية",
+    "بتطبع قيمة pi",
+    "بتحسب الجذر التربيعي",
+    "بتعرّف متغير اسمه math"
+   ],
+   "options_en": [
+    "It imports the library that contains the mathematical functions.",
+    "It prints the value of pi.",
+    "It computes a square root.",
+    "It defines a variable named math."
+   ],
+   "answer": 0,
+   "why": "\"import the library called math which contains mathematical functions.\"",
+   "why_en": "",
+   "src": "\"import the library called math which contains mathematical functions.\""
+  },
+  {
+   "id": "q095",
+   "slide": 19,
+   "type": "error",
+   "q": "لو ناديت `math.sqrt(4)` من غير `import math`، إيه اللي يحصل؟",
+   "q_en": "If you call math.sqrt(4) without import math, what happens?",
+   "options": [
+    "بيطبع 2 عادي",
+    "بيطبع 0",
+    "البرنامج بيفشل لأن math مش معرّفة",
+    "بيشتغل بس ببطء"
+   ],
+   "options_en": [
+    "It prints 2 anyway.",
+    "It prints 0.",
+    "The program fails because math is not defined.",
+    "It runs, only slower."
+   ],
+   "answer": 2,
+   "why": "«Refer to the library before calling any function from inside it» — من غير الاستيراد الاسم math مش موجود.",
+   "why_en": "",
+   "src": "\"Refer to the library before calling any function from inside it\" — without the import the name math does not exist."
+  },
+  {
+   "id": "q096",
+   "slide": 19,
+   "type": "recall",
+   "q": "`math.exp(x)` معناها إيه رياضيًا؟",
+   "q_en": "What does math.exp(x) mean mathematically?",
+   "options": [
+    "e مرفوعة لأس x",
+    "x مرفوعة لأس 2",
+    "الأس الطبيعي لـ 10",
+    "الجذر التربيعي لـ x"
+   ],
+   "options_en": [
+    "e raised to the power x.",
+    "x squared.",
+    "The natural log of 10.",
+    "The square root of x."
+   ],
+   "answer": 0,
+   "why": "بتعوّض math.exp(2) بـ e² وتساويها 7.38.",
+   "why_en": "",
+   "src": "substitutes math.exp(2) with e² and evaluates it as 7.38."
+  },
+  {
+   "id": "q097",
+   "slide": 19,
+   "type": "trace",
+   "q": "لو x = 9، قيمة `math.exp(math.sqrt(x))` تكون حوالي كام؟",
+   "q_en": "If x = 9, math.exp(math.sqrt(x)) is approximately?",
+   "options": [
+    "3",
+    "7.39",
+    "90.02",
+    "20.09"
+   ],
+   "options_en": [
+    "3",
+    "7.39",
+    "90.02",
+    "20.09"
+   ],
+   "answer": 3,
+   "why": "√9 = 3، و e³ ≈ 20.09. (لو حسبتها بالعكس: √(e⁹) ≈ 90.02 — وده اللي يوضّح إن الترتيب مهم.)",
+   "why_en": "",
+   "src": "√9 = 3, and e³ ≈ 20.09. (Reversed: √(e⁹) ≈ 90.02 — which shows the order matters.)"
+  },
+  {
+   "id": "q098",
+   "slide": 19,
+   "type": "combined",
+   "q": "`math.exp(math.sqrt(9))` و `math.sqrt(math.exp(9))` — إيه الصح؟",
+   "q_en": "math.exp(math.sqrt(9)) versus math.sqrt(math.exp(9)) — which is true?",
+   "options": [
+    "النتايج متساوية دايماً",
+    "النتايج مختلفة لأن ترتيب التقييم مختلف",
+    "الاتنين بيدّوا خطأ",
+    "التانية أسرع بس بنفس الناتج"
+   ],
+   "options_en": [
+    "They are always equal.",
+    "The results differ because the evaluation order differs.",
+    "Both raise an error.",
+    "The second is faster with the same result."
+   ],
+   "answer": 1,
+   "why": "الأولى = e³ ≈ 20.09، والتانية = √(e⁹) ≈ 90.02. التعويض بيمشي من جوّه لبرّه، فالترتيب بيغيّر الناتج.",
+   "why_en": "",
+   "src": "The first is e³ ≈ 20.09; the second is √(e⁹) ≈ 90.02. Substitution runs inside-out, so order changes the result."
+  },
+  {
+   "id": "q099",
+   "slide": 19,
+   "type": "trace",
+   "q": "تمرين: x = 4 و y = math.cos(math.exp(x/2-2)*math.pi)/math.sin(math.pi/2). قيمة y؟",
+   "q_en": "The slide's exercise: x = 4 and y = math.cos(math.exp(x/2-2)*math.pi)/math.sin(math.pi/2). What is y?",
+   "options": [
+    "-1.0",
+    "0.0",
+    "1.0",
+    "3.14"
+   ],
+   "options_en": [
+    "-1.0",
+    "0.0",
+    "1.0",
+    "3.14"
+   ],
+   "answer": 0,
+   "why": "x/2-2 = 0، exp(0) = 1، 1*π = π، cos(π) = -1، sin(π/2) = 1، فـ y = -1/1 = -1.0.",
+   "why_en": "",
+   "src": "x/2-2 = 0, exp(0) = 1, 1*π = π, cos(π) = -1, sin(π/2) = 1, so y = -1/1 = -1.0."
+  },
+  {
+   "id": "q100",
+   "slide": 19,
+   "type": "trace",
+   "q": "في نفس التمرين، قيمة `math.exp(x/2-2)` لما x = 4؟",
+   "q_en": "In the same exercise, what is math.exp(x/2-2) when x = 4?",
+   "options": [
+    "2",
+    "7.38",
+    "0",
+    "1"
+   ],
+   "options_en": [
+    "2",
+    "7.38",
+    "0",
+    "1"
+   ],
+   "answer": 3,
+   "why": "4/2-2 = 0، و e⁰ = 1.",
+   "why_en": "",
+   "src": "4/2-2 = 0, and e⁰ = 1."
+  },
+  {
+   "id": "q101",
+   "slide": 19,
+   "type": "trace",
+   "q": "قيمة `math.cos(math.pi)`؟",
+   "q_en": "What is math.cos(math.pi)?",
+   "options": [
+    "3.14",
+    "0",
+    "-1",
+    "1"
+   ],
+   "options_en": [
+    "3.14",
+    "0",
+    "-1",
+    "1"
+   ],
+   "answer": 2,
+   "why": "جيب تمام π = -1، وده اللي بيخلي ناتج التمرين سالب.",
+   "why_en": "",
+   "src": "The cosine of π is -1, which is why the exercise comes out negative."
+  },
+  {
+   "id": "q102",
+   "slide": 19,
+   "type": "trace",
+   "q": "قيمة `math.sin(math.pi/2)`؟",
+   "q_en": "What is math.sin(math.pi/2)?",
+   "options": [
+    "0",
+    "-1",
+    "1.57",
+    "1"
+   ],
+   "options_en": [
+    "0",
+    "-1",
+    "1.57",
+    "1"
+   ],
+   "answer": 3,
+   "why": "جيب π/2 = 1، فالقسمة على 1 مابتغيّرش الناتج.",
+   "why_en": "",
+   "src": "The sine of π/2 is 1, so dividing by it does not change the result."
+  },
+  {
+   "id": "q103",
+   "slide": 19,
+   "type": "recall",
+   "q": "في التتبّع، الخطوة الأولى إيه؟",
+   "q_en": "In trace, what is step 1?",
+   "options": [
+    "القيمة 4 بتتخصص للمتغير x",
+    "math.sqrt بتتحسب",
+    "y بتتطبع",
+    "math بتتستورد"
+   ],
+   "options_en": [
+    "4 is assigned to x.",
+    "math.sqrt is evaluated.",
+    "y is printed.",
+    "math is imported."
+   ],
+   "answer": 0,
+   "why": "«1. First 4 is assigned to x». التعويض بيبدأ بعد التخصيص.",
+   "why_en": "",
+   "src": "The slide: \"1. First 4 is assigned to x.\" Substitution starts after assignment."
+  },
+  {
+   "id": "q104",
+   "slide": 20,
+   "type": "recall",
+   "q": "الذاكرة بتتقسم لإيه؟",
+   "q_en": "Memory is divided into what?",
+   "options": [
+    "bytes",
+    "functions",
+    "variables",
+    "files"
+   ],
+   "options_en": [
+    "bytes",
+    "functions",
+    "variables",
+    "files"
+   ],
+   "answer": 0,
+   "why": "\"Memory is divided into bytes.\"",
+   "why_en": "",
+   "src": "\"Memory is divided into bytes.\""
+  },
+  {
+   "id": "q105",
+   "slide": 20,
+   "type": "recall",
+   "q": "عنوان كل بايت بيتكتب بأي نظام؟",
+   "q_en": "Each byte's address is represented in which system?",
+   "options": [
+    "النظام الست عشري فقط",
+    "الحروف اللاتينية",
+    "الأرقام العشرية",
+    "الأرقام الثنائية (binary)"
+   ],
+   "options_en": [
+    "Hexadecimal only.",
+    "Latin letters.",
+    "Decimal numbers.",
+    "Binary numbers."
+   ],
+   "answer": 3,
+   "why": "\"Each byte has its own address represented by binary numbers.\"",
+   "why_en": "",
+   "src": "\"Each byte has its own address represented by binary numbers.\""
+  },
+  {
+   "id": "q106",
+   "slide": 20,
+   "type": "recall",
+   "q": "كام بايت بيكوّنوا memory location لتخزين عدد صحيح أو عشري؟",
+   "q_en": "How many bytes form a memory location for an integer or a floating number?",
+   "options": [
+    "1 أو 2",
+    "4 أو 8",
+    "2 أو 4",
+    "16 بس"
+   ],
+   "options_en": [
+    "1 or 2.",
+    "4 or 8.",
+    "2 or 4.",
+    "16 only."
+   ],
+   "answer": 1,
+   "why": "\"4 or 8 bytes form a memory location to store integer or floating (Ex 10.2345) numbers.\"",
+   "why_en": "",
+   "src": "\"4 or 8 bytes form a memory location to store integer or floating (Ex 10.2345) numbers.\""
+  },
+  {
+   "id": "q107",
+   "slide": 20,
+   "type": "combined",
+   "q": "في رسم الذاكرة (شريحة 20)، إيه علاقة الاسم زي x بالـ memory location؟",
+   "q_en": "In the memory diagram (), what is the relation between a name like x and the memory location?",
+   "options": [
+    "الاسم هو القيمة نفسها",
+    "الاسم بيدل على المكان اللي فيه القيمة",
+    "الاسم بيتخزن في الـ ALU",
+    "الاسم هو عنوان البايت بالثنائي"
+   ],
+   "options_en": [
+    "The name is the value itself.",
+    "The name refers to the location that holds the value.",
+    "The name is stored in the ALU.",
+    "The name is the byte address in binary."
+   ],
+   "answer": 1,
+   "why": "«Software programs use letters and numbers to name the memory location» — الاسم عنوان مقروء، والقيمة جوه المكان.",
+   "why_en": "",
+   "src": "\"Software programs use letters and numbers to name the memory location\" — the name is a readable address; the value sits inside the location."
+  },
+  {
+   "id": "q108",
+   "slide": 21,
+   "type": "recall",
+   "q": "إيه تعريف الـ Variable؟",
+   "q_en": "What is a variable?",
+   "options": [
+    "نوع من أنواع الذاكرة الخارجية",
+    "مساحة ليها اسم لتخزين قيمة",
+    "عنوان بيتكتب بالثنائي",
+    "دالة جاهزة في Python"
+   ],
+   "options_en": [
+    "A kind of secondary memory.",
+    "A named space for storing a value.",
+    "An address written in binary.",
+    "A built-in Python function."
+   ],
+   "answer": 1,
+   "why": "\"Variable: a named space for storing a value.\"",
+   "why_en": "",
+   "src": "\"Variable: a named space for storing a value.\""
+  },
+  {
+   "id": "q109",
+   "slide": 21,
+   "type": "recall",
+   "q": "اسم المتغير لازم يبدأ بـ:",
+   "q_en": "A variable name must start with:",
+   "options": [
+    "علامة ناقص",
+    "رقم",
+    "حرف أو _",
+    "أي رمز"
+   ],
+   "options_en": [
+    "A minus sign",
+    "A digit",
+    "A letter or _",
+    "Any symbol"
+   ],
+   "answer": 2,
+   "why": "\"Must start with a letter or _.\"",
+   "why_en": "",
+   "src": "\"Must start with a letter or _.\""
+  },
+  {
+   "id": "q110",
+   "slide": 21,
+   "type": "recall",
+   "q": "أنهي اسم من دول غير صالح؟",
+   "q_en": "Which of these names is not valid?",
+   "options": [
+    "a12345",
+    "ab2cd",
+    "3xyz",
+    "AbCdE1234"
+   ],
+   "options_en": [
+    "a12345",
+    "ab2cd",
+    "3xyz",
+    "AbCdE1234"
+   ],
+   "answer": 2,
+   "why": "3xyz بيبدأ برقم. التلاتة التانيين كلهم بيبدأوا بحرف وفي منهم أرقام في النص، وده مسموح.",
+   "why_en": "",
+   "src": "3xyz starts with a digit. The other three start with a letter and contain digits later, which is allowed."
+  },
+  {
+   "id": "q111",
+   "slide": 21,
+   "type": "recall",
+   "q": "في Python، المتغيرين area و Area:",
+   "q_en": "In Python, the variables area and Area are:",
+   "options": [
+    "غلط استخدام واحد منهم",
+    "بيتعاملوا كأرقام",
+    "نفس المتغير",
+    "مختلفين، لأن اللغة case sensitive"
+   ],
+   "options_en": [
+    "Both invalid.",
+    "Treated as numbers.",
+    "The same variable.",
+    "Different, because the language is case sensitive."
+   ],
+   "answer": 3,
+   "why": "\"Python (as well as most others) is case sensitive (area and Area are different).\"",
+   "why_en": "",
+   "src": "\"Python (as well as most others) is case sensitive (area and Area are different).\""
+  },
+  {
+   "id": "q112",
+   "slide": 21,
+   "type": "recall",
+   "q": "ليه x-y مش اسم متغير صالح؟",
+   "q_en": "Why is x-y not a valid variable name?",
+   "options": [
+    "فيه حرف كبير",
+    "بيبدأ بحرف",
+    "الشرطة مش من الحروف ولا الأرقام ولا _",
+    "طويل جداً"
+   ],
+   "options_en": [
+    "It has an uppercase letter",
+    "It starts with a letter",
+    "The hyphen is not a letter, a digit, or _",
+    "It is too long"
+   ],
+   "answer": 2,
+   "why": "بتسمح بحروف وأرقام و _ بس. x-y شكله طرح، مش اسم واحد.",
+   "why_en": "",
+   "src": "allows letters, digits and _ only. x-y reads as a subtraction, not a single name."
+  },
+  {
+   "id": "q113",
+   "slide": 21,
+   "type": "recall",
+   "q": "بتقول استخدم أسماء معبّرة وابعد عن إيه؟",
+   "q_en": "says use meaningful names and avoid what?",
+   "options": [
+    "الـ reserved words",
+    "الأرقام",
+    "الحروف الكبيرة",
+    "الـ _"
+   ],
+   "options_en": [
+    "Reserved words.",
+    "Digits.",
+    "Uppercase letters.",
+    "The _ character."
+   ],
+   "answer": 0,
+   "why": "«Use meaningful variable names (avoid reserved words)» — الكلمات المحجوزة للغة نفسها.",
+   "why_en": "",
+   "src": "\"Use meaningful variable names (avoid reserved words)\" — words the language reserves for itself."
+  },
+  {
+   "id": "q114",
+   "slide": 21,
+   "type": "error",
+   "q": "إيه الغلط في الاسم `total price`؟",
+   "q_en": "What is wrong with the name `total price`?",
+   "options": [
+    "مكتوب بحروف صغيرة",
+    "بيبدأ بحرف",
+    "فيه مسافة، وأسماء المتغيرات مينفعش يكون فيها مسافة",
+    "طويل أوي"
+   ],
+   "options_en": [
+    "It is written in lowercase",
+    "It starts with a letter",
+    "It contains a space, and variable names cannot contain spaces",
+    "It is too long"
+   ],
+   "answer": 2,
+   "why": "اسم المتغير مينفعش يكون فيه مسافة، لأن بايثون بيفهمها كلمتين. الصح `total_price`.",
+   "why_en": "A variable name cannot contain a space, because Python reads it as two names. The fix is `total_price`.",
+   "src": "Slide 21: a name may contain letters, digits and underscores, not spaces."
+  },
+  {
+   "id": "q115",
+   "slide": 22,
+   "type": "trace",
+   "q": "x = 4 و y = x * 2. قيمة y بالتعويض؟",
+   "q_en": "x = 4 and y = x * 2. By substitution, y is?",
+   "options": [
+    "4",
+    "8",
+    "42",
+    "x2"
+   ],
+   "options_en": [
+    "4",
+    "8",
+    "42",
+    "x2"
+   ],
+   "answer": 1,
+   "why": "بتعوّض عن x بقيمتها: y = 4 * 2 = 8.",
+   "why_en": "",
+   "src": "Substitute x with its value: y = 4 * 2 = 8."
+  },
+  {
+   "id": "q116",
+   "slide": 22,
+   "type": "trace",
+   "q": "x = 4. ناتج `type(x)`؟",
+   "q_en": "x = 4. What does type(x) return?",
+   "options": [
+    "bool",
+    "float",
+    "str",
+    "int"
+   ],
+   "options_en": [
+    "bool",
+    "float",
+    "str",
+    "int"
+   ],
+   "answer": 3,
+   "why": "4 عدد صحيح من غير علامة عشرية، فنوعه int.",
+   "why_en": "",
+   "src": "4 is a whole number with no decimal point, so its type is int."
+  },
+  {
+   "id": "q117",
+   "slide": 22,
+   "type": "recall",
+   "q": "`type(4)` في بايثون 3 بيطبع إيه؟",
+   "q_en": "What does `type(4)` print in Python 3?",
+   "options": [
+    "`<class 'float'>`",
+    "`<class 'int'>`",
+    "`int`",
+    "`4`"
+   ],
+   "options_en": [
+    "`<class 'float'>`",
+    "`<class 'int'>`",
+    "`int`",
+    "`4`"
+   ],
+   "answer": 1,
+   "why": "بايثون 3 بيطبع النوع بين علامتي أصغر وأكبر: `<class 'int'>`. لو حد سألك في الامتحان «النوع إيه» الجواب int.",
+   "why_en": "Python 3 prints the type inside angle brackets: `<class 'int'>`. If the exam asks what the type is, the answer is int.",
+   "src": "Slide 22: type(x) prints the class of the value."
+  },
+  {
+   "id": "q118",
+   "slide": 23,
+   "type": "trace",
+   "q": "x = 4.0. ناتج `type(x)`؟",
+   "q_en": "x = 4.0. What does type(x) return?",
+   "options": [
+    "float",
+    "int",
+    "double",
+    "str"
+   ],
+   "options_en": [
+    "float",
+    "int",
+    "double",
+    "str"
+   ],
+   "answer": 0,
+   "why": "النقطة العشرية بتخلي القيمة float حتى لو الكسر صفر.",
+   "why_en": "",
+   "src": "The decimal point makes the value a float even when the fraction is zero."
+  },
+  {
+   "id": "q119",
+   "slide": 23,
+   "type": "trace",
+   "q": "x = 4.0 و y = x * 2. قيمة y ونوعها؟",
+   "q_en": "x = 4.0 and y = x * 2. What is y and its type?",
+   "options": [
+    "42 ونوعه str",
+    "8.0 ونوعه float",
+    "8 ونوعه int",
+    "8.0 ونوعه int"
+   ],
+   "options_en": [
+    "42, and its type is str.",
+    "8.0, and its type is float.",
+    "8, and its type is int.",
+    "8.0, and its type is int."
+   ],
+   "answer": 1,
+   "why": "x = 4.0 و y = x * 2 بتطلع 8.0 — الـ float بيفضل float.",
+   "why_en": "",
+   "src": "x = 4.0 and y = x * 2 gives 8.0 — the float stays a float."
+  },
+  {
+   "id": "q120",
+   "slide": 24,
+   "type": "trace",
+   "q": "x = 'A'. ناتج `x * 2`؟",
+   "q_en": "x = 'A'. What is x * 2?",
+   "options": [
+    "2",
+    "'A2'",
+    "'AA'",
+    "خطأ"
+   ],
+   "options_en": [
+    "2",
+    "'A2'",
+    "'AA'",
+    "An error"
+   ],
+   "answer": 2,
+   "why": "ضرب النص في عدد بيكرره. بتعرض x*2 كنص مكرر.",
+   "why_en": "",
+   "src": "Multiplying a string by a number repeats it. shows x*2 as the repeated string."
+  },
+  {
+   "id": "q121",
+   "slide": 24,
+   "type": "error",
+   "q": "x = 'A'. إيه اللي بيحصل في `x + 3`؟",
+   "q_en": "x = 'A'. What happens with x + 3?",
+   "options": [
+    "خطأ، لأنك بتجمع نص برقم",
+    "بيطبع A",
+    "بيطبع A3",
+    "بيطبع 3"
+   ],
+   "options_en": [
+    "An error, because you are adding a string and a number.",
+    "It prints A.",
+    "It prints A3.",
+    "It prints 3."
+   ],
+   "answer": 0,
+   "why": "بتحط x + 3 كسؤال: جمع نص ورقم من غير تحويل مش بيشتغل — لازم str(3) الأول.",
+   "why_en": "",
+   "src": "poses x + 3 as a question: adding a string and a number without conversion does not work — you need str(3) first."
+  },
+  {
+   "id": "q122",
+   "slide": 24,
+   "type": "recall",
+   "q": "أنهي قيمة من دول نص (string)؟",
+   "q_en": "Which of these values is a string?",
+   "options": [
+    "4.0",
+    "4",
+    "'4'",
+    "int(4)"
+   ],
+   "options_en": [
+    "4.0",
+    "4",
+    "'4'",
+    "int(4)"
+   ],
+   "answer": 2,
+   "why": "العلامات حوالين الرقم بتخليه نص. 4 لوحدها int و4.0 float.",
+   "why_en": "",
+   "src": "The quotes around the digit make it a string. Plain 4 is an int and 4.0 is a float."
+  },
+  {
+   "id": "q123",
+   "slide": 24,
+   "type": "trace",
+   "q": "ناتج `print('5' * 2)`؟",
+   "q_en": "What does print('5' * 2) output?",
+   "options": [
+    "55",
+    "'5' * 2",
+    "خطأ",
+    "10"
+   ],
+   "options_en": [
+    "55",
+    "'5' * 2",
+    "An error",
+    "10"
+   ],
+   "answer": 0,
+   "why": "نفس قاعدة: نص × عدد = تكرار النص.",
+   "why_en": "",
+   "src": "Same rule as : string × number repeats the string."
+  },
+  {
+   "id": "q124",
+   "slide": 25,
+   "type": "trace",
+   "q": "ناتج `int('4')`؟",
+   "q_en": "What is int('4')?",
+   "options": [
+    "4.0",
+    "'4'",
+    "خطأ",
+    "4"
+   ],
+   "options_en": [
+    "4.0",
+    "'4'",
+    "An error",
+    "4"
+   ],
+   "answer": 3,
+   "why": "int('4') بتحوّل النص لعدد صحيح 4.",
+   "why_en": "",
+   "src": "int('4') converts the string to the integer 4."
+  },
+  {
+   "id": "q125",
+   "slide": 25,
+   "type": "trace",
+   "q": "ناتج `float('4.2')`؟",
+   "q_en": "What is float('4.2')?",
+   "options": [
+    "4.2",
+    "'4.2'",
+    "42",
+    "4"
+   ],
+   "options_en": [
+    "4.2",
+    "'4.2'",
+    "42",
+    "4"
+   ],
+   "answer": 0,
+   "why": "float('4.2') = 4.2 كعدد عشري.",
+   "why_en": "",
+   "src": "float('4.2') = 4.2 as a floating number."
+  },
+  {
+   "id": "q126",
+   "slide": 25,
+   "type": "trace",
+   "q": "ناتج `str(4.2)`؟",
+   "q_en": "What is str(4.2)?",
+   "options": [
+    "4",
+    "4.2",
+    "'4.2'",
+    "خطأ"
+   ],
+   "options_en": [
+    "4",
+    "4.2",
+    "'4.2'",
+    "An error"
+   ],
+   "answer": 2,
+   "why": "str(4.2) بتحوّل الرقم لنص '4.2'.",
+   "why_en": "",
+   "src": "str(4.2) turns the number into the string '4.2'."
+  },
+  {
+   "id": "q127",
+   "slide": 25,
+   "type": "trace",
+   "q": "ناتج `'Area=' + str(4.2)`؟",
+   "q_en": "What is 'Area=' + str(4.2)?",
+   "options": [
+    "'Area=4.2'",
+    "خطأ",
+    "'Area= 4.2'",
+    "'Area=4'"
+   ],
+   "options_en": [
+    "'Area=4.2'",
+    "An error",
+    "'Area= 4.2'",
+    "'Area=4'"
+   ],
+   "answer": 0,
+   "why": "الناتج 'Area=4.2' — والـ str هي اللي خلت الجمع ممكن.",
+   "why_en": "",
+   "src": "the result is 'Area=4.2' — str is what made the addition possible."
+  },
+  {
+   "id": "q128",
+   "slide": 25,
+   "type": "apply",
+   "q": "عندك النص `'7'` وعايز تجمعه على 3. إيه اللي تكتبه؟",
+   "q_en": "You have the text `'7'` and you want to add 3 to it. What do you write?",
+   "options": [
+    "`int('7') + 3`",
+    "`'7' + 3`",
+    "`str('7') + 3`",
+    "`float('7') + '3'`"
+   ],
+   "options_en": [
+    "`int('7') + 3`",
+    "`'7' + 3`",
+    "`str('7') + 3`",
+    "`float('7') + '3'`"
+   ],
+   "answer": 0,
+   "why": "النص لازم يتحوّل رقم الأول: `int('7')` بيدي 7، وبعدها 7 + 3 = 10. من غير التحويل بايثون بيرمي TypeError.",
+   "why_en": "The text has to become a number first: `int('7')` gives 7, then 7 + 3 = 10. Without the conversion Python raises a TypeError.",
+   "src": "Slide 25: conversion changes the type; '4' + 3 raises TypeError, int('4') + 3 works."
+  },
+  {
+   "id": "q129",
+   "slide": 26,
+   "type": "recall",
+   "q": "لو المستخدم كتب 5 في `input()`، إيه نوع القيمة اللي بترجع؟",
+   "q_en": "If the user types 5 into input(), what type does it return?",
+   "options": [
+    "عدد عشري (float)",
+    "عدد صحيح (int)",
+    "حسب اللي كتبه",
+    "نص (string)"
+   ],
+   "options_en": [
+    "A float.",
+    "An integer.",
+    "Whatever they typed.",
+    "A string."
+   ],
+   "answer": 3,
+   "why": "\"Note: the default input is string data type.\"",
+   "why_en": "",
+   "src": "\"Note: the default input is string data type.\""
+  },
+  {
+   "id": "q130",
+   "slide": 26,
+   "type": "recall",
+   "q": "إيه دور `'Enter height: '` جوه `input()`؟",
+   "q_en": "What is the role of 'Enter height: ' inside input()?",
+   "options": [
+    "اسم مكان الذاكرة",
+    "القيمة الافتراضية للإدخال",
+    "الكلمة اللي بتوقف البرنامج",
+    "الرسالة اللي بتظهر للمستخدم"
+   ],
+   "options_en": [
+    "The name of the memory location.",
+    "The default value of the input.",
+    "The keyword that pauses the program.",
+    "The message shown to the user."
+   ],
+   "answer": 3,
+   "why": "بتسميها «Message to the user».",
+   "why_en": "",
+   "src": "labels it \"Message to the user\"."
+  },
+  {
+   "id": "q131",
+   "slide": 26,
+   "type": "recall",
+   "q": "كلمة `input` بتعمل إيه في تنفيذ البرنامج؟",
+   "q_en": "What does the keyword input do to program execution?",
+   "options": [
+    "بتحوّل النص لرقم",
+    "بتطبع الناتج على الشاشة",
+    "بتوقف التنفيذ لحد ما تاخد إدخال من الكيبورد",
+    "بتستورد مكتبة"
+   ],
+   "options_en": [
+    "It converts the text to a number.",
+    "It prints output to the screen.",
+    "It holds execution to get input from the keyboard.",
+    "It imports a library."
+   ],
+   "answer": 2,
+   "why": "\"Keyword to hold the program execution to get input from the keyboard.\"",
+   "why_en": "",
+   "src": "\"Keyword to hold the program execution to get input from the keyboard.\""
+  },
+  {
+   "id": "q132",
+   "slide": 26,
+   "type": "trace",
+   "q": "h = input('Enter height: ') والمستخدم كتب 5. ناتج `h * 2`؟",
+   "q_en": "h = input('Enter height: ') and the user types 5. What is h * 2?",
+   "options": [
+    "10",
+    "7",
+    "خطأ",
+    "'55'"
+   ],
+   "options_en": [
+    "10",
+    "7",
+    "An error",
+    "'55'"
+   ],
+   "answer": 3,
+   "why": "h نص، وضرب النص في عدد بيكرره: '5' * 2 = '55' — مش 10.",
+   "why_en": "",
+   "src": "h is a string, and multiplying a string by a number repeats it: '5' * 2 = '55', not 10."
+  },
+  {
+   "id": "q133",
+   "slide": 26,
+   "type": "recall",
+   "q": "h = input('Enter height: ') والمستخدم كتب 5. القيمة اللي في h؟",
+   "q_en": "h = input('Enter height: ') and the user types 5. What does h hold?",
+   "options": [
+    "لا شيء",
+    "العدد 5",
+    "النص '5'",
+    "العدد 5.0"
+   ],
+   "options_en": [
+    "Nothing",
+    "The number 5",
+    "The string '5'",
+    "The number 5.0"
+   ],
+   "answer": 2,
+   "why": "بتوضّح إن h بياخد '5' كنص.",
+   "why_en": "",
+   "src": "shows h taking '5' as a string."
+  },
+  {
+   "id": "q134",
+   "slide": 27,
+   "type": "recall",
+   "q": "`int(input('Enter height: '))` بتعمل إيه زيادة عن `input()`؟",
+   "q_en": "What does int(input('Enter height: ')) do that input() alone does not?",
+   "options": [
+    "بتمنع المستخدم يكتب نص",
+    "بتحوّل النص اللي رجع لعدد صحيح",
+    "بتطبع الرسالة مرتين",
+    "بتخزن النص في int"
+   ],
+   "options_en": [
+    "It stops the user typing text.",
+    "It converts the returned string to an integer.",
+    "It prints the message twice.",
+    "It stores the string inside int."
+   ],
+   "answer": 1,
+   "why": "int('5') = 5 — الـ int بتحوّل النص اللي رجع من الـ input.",
+   "why_en": "",
+   "src": "int('5') = 5 — int converts the string that input returned."
+  },
+  {
+   "id": "q135",
+   "slide": 27,
+   "type": "trace",
+   "q": "h = int(input('Enter height: ')) والمستخدم كتب 5. نوع h؟",
+   "q_en": "h = int(input('Enter height: ')) and the user types 5. What is the type of h?",
+   "options": [
+    "int",
+    "'5'",
+    "float",
+    "str"
+   ],
+   "options_en": [
+    "int",
+    "'5'",
+    "float",
+    "str"
+   ],
+   "answer": 0,
+   "why": "الـ int حوّلت النص، فـ h بقت عدد صحيح 5.",
+   "why_en": "",
+   "src": "int converted the string, so h now holds the integer 5."
+  },
+  {
+   "id": "q136",
+   "slide": 27,
+   "type": "recall",
+   "q": "تمرين: جملة تاخد نصف القطر من المستخدم وتخزنه في R؟",
+   "q_en": ": a statement that takes the radius from the user and stores it in R?",
+   "options": [
+    "R = int(input('Enter radius: '))",
+    "input('Enter radius: ')",
+    "R = print('Enter radius: ')",
+    "R = input('Enter radius: ')"
+   ],
+   "options_en": [
+    "R = int(input('Enter radius: '))",
+    "input('Enter radius: ')",
+    "R = print('Enter radius: ')",
+    "R = input('Enter radius: ')"
+   ],
+   "answer": 0,
+   "why": "زي بالظبط: تخزين في مكان اسمه R وتحويل بـ int. الاختيار التاني بيخزن نص.",
+   "why_en": "",
+   "src": "Exactly pattern: store in R and convert with int. The second choice stores a string."
+  },
+  {
+   "id": "q137",
+   "slide": 27,
+   "type": "combined",
+   "q": "لو عايز تقرأ نصف القطر كعدد عشري (زي 2.5) بدل صحيح، تكتب إيه؟",
+   "q_en": "To read the radius as a decimal number (like 2.5) instead of a whole number, you write:",
+   "options": [
+    "r = str(input('Enter radius: '))",
+    "r = float(input('Enter radius: '))",
+    "r = input('Enter radius: ')",
+    "r = int(input('Enter radius: '))"
+   ],
+   "options_en": [
+    "r = str(input('Enter radius: '))",
+    "r = float(input('Enter radius: '))",
+    "r = input('Enter radius: ')",
+    "r = int(input('Enter radius: '))"
+   ],
+   "answer": 1,
+   "why": "نفس بس بـ float بدل int، عشان تقبل الكسر العشري.",
+   "why_en": "",
+   "src": "The pattern with float instead of int, so a decimal fraction is accepted."
+  },
+  {
+   "id": "q138",
+   "slide": 28,
+   "type": "trace",
+   "q": "h = 5. ناتج `print(h)`؟",
+   "q_en": "h = 5. What does print(h) output?",
+   "options": [
+    "خطأ",
+    "5",
+    "'5'",
+    "h"
+   ],
+   "options_en": [
+    "An error",
+    "5",
+    "'5'",
+    "h"
+   ],
+   "answer": 1,
+   "why": "print(h) بتطبع قيمة h اللي في الذاكرة، يعني 5.",
+   "why_en": "",
+   "src": "print(h) prints the value of h in memory, which is 5."
+  },
+  {
+   "id": "q139",
+   "slide": 28,
+   "type": "recall",
+   "q": "دالة `print()` بتعمل إيه؟",
+   "q_en": "What does the `print()` function do?",
+   "options": [
+    "بتوقف البرنامج",
+    "بتحوّل النوع",
+    "بتقرا من المستخدم",
+    "بتطبع اللي جواها على الشاشة"
+   ],
+   "options_en": [
+    "It stops the program",
+    "It converts the type",
+    "It reads from the user",
+    "It displays what is inside it on the screen"
+   ],
+   "answer": 3,
+   "why": "print() هي دالة العرض: بتطبع اللي جواها على الشاشة.",
+   "why_en": "print displays values on the screen.",
+   "src": "Slide 28: print() displays to the screen."
+  },
+  {
+   "id": "q140",
+   "slide": 28,
+   "type": "trap",
+   "q": "لو h = 5، الفرق بين `print(h)` و `print('h')` إيه؟",
+   "q_en": "If h = 5, what is the difference between `print(h)` and `print('h')`?",
+   "options": [
+    "التانية بتطلع خطأ",
+    "الاتنين بيعرضوا h",
+    "الأولى بتعرض 5 (قيمة المتغير)، والتانية بتعرض الحرف h (نص)",
+    "الاتنين بيعرضوا 5"
+   ],
+   "options_en": [
+    "The second one raises an error",
+    "Both show h",
+    "The first shows 5 (the variable's value) and the second shows the letter h (text)",
+    "Both show 5"
+   ],
+   "answer": 2,
+   "why": "print(h) بتعرض قيمة المتغير، و print('h') بتعرض الحرف h كنص. ده سؤال بيتسأل كتير، والإجابة بتتحدد بالعلامات.",
+   "why_en": "Without quotes you get the value; with quotes you get the characters.",
+   "src": "Slide 28: print(h) shows the value, print('h') shows the letter."
+  },
+  {
+   "id": "q141",
+   "slide": 29,
+   "type": "trace",
+   "q": "h = 5. ناتج `print('Height = ' + str(h))`؟",
+   "q_en": "h = 5. What does print('Height = ' + str(h)) output?",
+   "options": [
+    "خطأ",
+    "Height = 5",
+    "Height =5",
+    "Height = '5'"
+   ],
+   "options_en": [
+    "An error",
+    "Height = 5",
+    "Height =5",
+    "Height = '5'"
+   ],
+   "answer": 1,
+   "why": "الناتج «Height = 5» — المسافة جاية من النص نفسه.",
+   "why_en": "",
+   "src": "the output is \"Height = 5\" — the space comes from the string itself."
+  },
+  {
+   "id": "q142",
+   "slide": 29,
+   "type": "recall",
+   "q": "ليه محتاجين `str(h)` في الصيغة اللي بالـ +؟",
+   "q_en": "Why is str(h) needed in the + form?",
+   "options": [
+    "لأن الـ + بيدمج نصوص بس، مش نص مع رقم",
+    "عشان يطبع h في سطر جديد",
+    "لأن h نص أصلاً",
+    "عشان يقرّب الرقم"
+   ],
+   "options_en": [
+    "Because + joins strings only, not a string with a number.",
+    "To print h on a new line.",
+    "Because h is already a string.",
+    "To round the number."
+   ],
+   "answer": 0,
+   "why": "الـ + بين نص ورقم بيدي خطأ، فبنحوّل الرقم لنص الأول.",
+   "why_en": "",
+   "src": "+ between a string and a number raises an error, so the number is converted to a string first."
+  },
+  {
+   "id": "q143",
+   "slide": 29,
+   "type": "recall",
+   "q": "في `print('Height =', h)`، إيه اللي مش محتاجينه؟",
+   "q_en": "In print('Height =', h), what is not needed?",
+   "options": [
+    "الرسالة النصية",
+    "اسم المتغير",
+    "الفاصلة",
+    "تحويل النوع بـ str"
+   ],
+   "options_en": [
+    "The text message.",
+    "The variable name.",
+    "The comma.",
+    "A type conversion with str."
+   ],
+   "answer": 3,
+   "why": "«No type conversion needed» مع الفاصلة.",
+   "why_en": "",
+   "src": "\"No type conversion needed\" with the comma."
+  },
+  {
+   "id": "q144",
+   "slide": 29,
+   "type": "recall",
+   "q": "الفاصلة في `print` بتضيف إيه أوتوماتيك بين العناصر؟",
+   "q_en": "The comma inside print automatically adds what between the elements?",
+   "options": [
+    "مسافة",
+    "فاصلة",
+    "سطر جديد",
+    "لا حاجة"
+   ],
+   "options_en": [
+    "A space.",
+    "A comma.",
+    "A new line.",
+    "Nothing."
+   ],
+   "answer": 0,
+   "why": "\"Automatically inserts space between the elements.\"",
+   "why_en": "",
+   "src": "\"Automatically inserts space between the elements.\""
+  },
+  {
+   "id": "q145",
+   "slide": 29,
+   "type": "trace",
+   "q": "h = 5 و a = 102. ناتج `print('Height =', h, 'and area =', a)`؟",
+   "q_en": "h = 5 and a = 102. What does print('Height =', h, 'and area =', a) output?",
+   "options": [
+    "Height =5 and area =102",
+    "Height = 5 and area = 102 مع فاصلات",
+    "Height = 5 and area = 102",
+    "خطأ"
+   ],
+   "options_en": [
+    "Height =5 and area =102",
+    "Height = 5 and area = 102 with commas between them",
+    "Height = 5 and area = 102",
+    "An error"
+   ],
+   "answer": 2,
+   "why": "ده ناتج بالحرف.",
+   "why_en": "",
+   "src": "That is 's output exactly."
+  },
+  {
+   "id": "q146",
+   "slide": 29,
+   "type": "error",
+   "q": "h = 5. إيه اللي بيحصل في `print('Height = ' + h)`؟",
+   "q_en": "h = 5. What happens with print('Height = ' + h)?",
+   "options": [
+    "بيطبع Height = 5",
+    "خطأ، لأن الـ + بين نص ورقم مش مسموح",
+    "بيطبع Height =",
+    "بيطبع 5"
+   ],
+   "options_en": [
+    "It prints Height = 5.",
+    "An error, because + between a string and a number is not allowed.",
+    "It prints Height =.",
+    "It prints 5."
+   ],
+   "answer": 1,
+   "why": "نفس سبب الحاجة لـ str: الجمع بين نص ورقم مش بيشتغل.",
+   "why_en": "",
+   "src": "Same reasneeds str: adding a string and a number does not work."
+  },
+  {
+   "id": "q147",
+   "slide": 29,
+   "type": "combined",
+   "q": "`print('Height = ' + str(h))` و `print('Height =', h)` — إيه الصح؟",
+   "q_en": "print('Height = ' + str(h)) versus print('Height =', h) — which is true?",
+   "options": [
+    "الاتنين بيطبعوا نفس الشكل «Height = 5»",
+    "الاتنين بيطبعوا من غير مسافة",
+    "الأولى بس اللي شغالة",
+    "التانية بس اللي شغالة"
+   ],
+   "options_en": [
+    "Both print the same thing: \"Height = 5\".",
+    "Both print with no space.",
+    "Only the first works.",
+    "Only the second works."
+   ],
+   "answer": 0,
+   "why": "بتعرض الاتنين بنفس الناتج: المسافة مرة جاية من النص، ومرة من الفاصلة.",
+   "why_en": "",
+   "src": "shows both with the same output: the space comes from the string in one case and from the comma in the other."
+  },
+  {
+   "id": "q148",
+   "slide": 30,
+   "type": "recall",
+   "q": "`**` في Python معناها إيه؟",
+   "q_en": "What does ** mean in Python?",
+   "options": [
+    "الباقي",
+    "القسمة",
+    "الضرب",
+    "الأس (exponentiation)"
+   ],
+   "options_en": [
+    "Remainder.",
+    "Division.",
+    "Multiplication.",
+    "Exponentiation."
+   ],
+   "answer": 3,
+   "why": "\"** Exponentiation (5**2 is 25).\"",
+   "why_en": "",
+   "src": "\"** Exponentiation (5**2 is 25).\""
+  },
+  {
+   "id": "q149",
+   "slide": 30,
+   "type": "recall",
+   "q": "`//` معناها إيه؟",
+   "q_en": "What does // mean?",
+   "options": [
+    "الباقي",
+    "القسمة العادية",
+    "الأس",
+    "القسمة اللي بترمي الكسر (floor division)"
+   ],
+   "options_en": [
+    "Remainder.",
+    "Ordinary division.",
+    "Exponentiation.",
+    "Floor division."
+   ],
+   "answer": 3,
+   "why": "«*, /, // Multiplication, division, and floor division» — والتالتة floor division.",
+   "why_en": "",
+   "src": "\"*, /, // Multiplication, division, and floor division\" — the third is floor division."
+  },
+  {
+   "id": "q150",
+   "slide": 30,
+   "type": "trace",
+   "q": "ناتج `5 / 2`؟",
+   "q_en": "What is 5 / 2?",
+   "options": [
+    "2",
+    "3",
+    "25",
+    "2.5"
+   ],
+   "options_en": [
+    "2",
+    "3",
+    "25",
+    "2.5"
+   ],
+   "answer": 3,
+   "why": "الـ / قسمة عادية بترجع الناتج بالكسر، يعني float.",
+   "why_en": "",
+   "src": "/ is ordinary division and keeps the fraction, so the result is a float."
+  },
+  {
+   "id": "q151",
+   "slide": 30,
+   "type": "trace",
+   "q": "x = 4; y = 3.5; z = 2. ناتج `a = x + y - 5 / (3+z)`؟",
+   "q_en": "x = 4; y = 3.5; z = 2. What is a = x + y - 5 / (3+z)?",
+   "options": [
+    "7.5",
+    "8.5",
+    "6.5",
+    "4.5"
+   ],
+   "options_en": [
+    "7.5",
+    "8.5",
+    "6.5",
+    "4.5"
+   ],
+   "answer": 2,
+   "why": "(3+z) = 5، و5/5 = 1، يبقى 4 + 3.5 - 1 = 6.5 — وده اللي في ذاكرة.",
+   "why_en": "",
+   "src": "(3+z) = 5, and 5/5 = 1, so 4 + 3.5 - 1 = 6.5 — the value the slide's memory shows."
+  },
+  {
+   "id": "q152",
+   "slide": 30,
+   "type": "trace",
+   "q": "وبعدين `b = a + x / 2` لما a = 6.5 و x = 4؟",
+   "q_en": "Then b = a + x / 2 with a = 6.5 and x = 4?",
+   "options": [
+    "10.5",
+    "4.5",
+    "8.5",
+    "6.5"
+   ],
+   "options_en": [
+    "10.5",
+    "4.5",
+    "8.5",
+    "6.5"
+   ],
+   "answer": 2,
+   "why": "x/2 = 2، يبقى 6.5 + 2 = 8.5 — زي ذاكرة.",
+   "why_en": "",
+   "src": "x/2 = 2, so 6.5 + 2 = 8.5 — matching the slide's memory."
+  },
+  {
+   "id": "q153",
+   "slide": 30,
+   "type": "recall",
+   "q": "في `x + y - 5 / (3+z)`، إيه أول حاجة بتتحسب؟",
+   "q_en": "In x + y - 5 / (3+z), what is computed first?",
+   "options": [
+    "5 / (3+z)",
+    "y - 5",
+    "(3+z)",
+    "x + y"
+   ],
+   "options_en": [
+    "5 / (3+z)",
+    "y - 5",
+    "(3+z)",
+    "x + y"
+   ],
+   "answer": 2,
+   "why": "الأقواس الأول، وبعدها القسمة، وبعدها الجمع والطرح.",
+   "why_en": "",
+   "src": "Parentheses first, then the division, then addition and subtraction."
+  },
+  {
+   "id": "q154",
+   "slide": 30,
+   "type": "recall",
+   "q": "الفاصلة المنقوطة `;` بتعمل إيه؟",
+   "q_en": "What does the semicolon ; do?",
+   "options": [
+    "بتطبع الناتج",
+    "بتفصل أكتر من جملة في سطر واحد",
+    "بتعرّف متغير",
+    "بتنهي البرنامج"
+   ],
+   "options_en": [
+    "It prints the result.",
+    "It separates multiple statements on one line.",
+    "It declares a variable.",
+    "It ends the program."
+   ],
+   "answer": 1,
+   "why": "«(semicolon can be used to separate multiple lines)» — زي x=4; y=3.5; z=2.",
+   "why_en": "",
+   "src": "\"(semicolon can be used to separate multiple lines)\" — as in x=4; y=3.5; z=2."
+  },
+  {
+   "id": "q155",
+   "slide": 30,
+   "type": "recall",
+   "q": "حسب الشريحة، العمليات بتتنفذ إزاي؟",
+   "q_en": "According to , how are operations executed?",
+   "options": [
+    "من اليمين للشمال دايماً",
+    "بترتيب كتابتها بس",
+    "كلها مع بعض",
+    "واحدة في المرة حسب الـ precedence"
+   ],
+   "options_en": [
+    "Always right to left.",
+    "In the order written only.",
+    "All at once.",
+    "One at a time, according to precedence."
+   ],
+   "answer": 3,
+   "why": "«Operations are executed only one at a time according to their precedence (priority)» — وبترجع للـ precedence في محاضرة جاية.",
+   "why_en": "",
+   "src": "The slide: \"Operations are executed only one at a time according to their precedence (priority)\" — and defers precedence to a future lecture."
+  },
+  {
+   "id": "q156",
+   "slide": 30,
+   "type": "arith",
+   "q": "ناتج `17 // 5`؟",
+   "q_en": "What is 17 // 5?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "3.4"
+   ],
+   "options_en": [
+    "4",
+    "2",
+    "3",
+    "3.4"
+   ],
+   "answer": 2,
+   "why": "الـ // بترمي الكسر: 17/5 = 3.4، والقسمة الصحيحة 3.",
+   "why_en": "",
+   "src": "// drops the fraction: 17/5 = 3.4, and the whole part is 3."
+  },
+  {
+   "id": "q157",
+   "slide": 30,
+   "type": "arith",
+   "q": "ناتج `2 + 3 * 4`؟",
+   "q_en": "What is 2 + 3 * 4?",
+   "options": [
+    "24",
+    "14",
+    "9",
+    "20"
+   ],
+   "options_en": [
+    "24",
+    "14",
+    "9",
+    "20"
+   ],
+   "answer": 1,
+   "why": "الضرب بيتحسب قبل الجمع: 3*4 = 12، يبقى 2 + 12 = 14.",
+   "why_en": "",
+   "src": "Multiplication is computed before addition: 3*4 = 12, so 2 + 12 = 14."
+  },
+  {
+   "id": "q158",
+   "slide": 30,
+   "type": "trace",
+   "q": "x = 4. ناتج `x ** 2`؟",
+   "q_en": "x = 4. What is x ** 2?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "2"
+   ],
+   "options_en": [
+    "4",
+    "8",
+    "16",
+    "2"
+   ],
+   "answer": 2,
+   "why": "الأس: 4² = 16. بتدي 5**2 = 25 كتأكيد.",
+   "why_en": "",
+   "src": "Exponentiation: 4² = 16. The slide gives 5**2 = 25 as its example."
+  },
+  {
+   "id": "q159",
+   "slide": 30,
+   "type": "recall",
+   "q": "في المثال، أنهي قيمة float؟",
+   "q_en": "In 's example, which value is a float?",
+   "options": [
+    "a = 6.5 بس مش b",
+    "x = 4",
+    "y = 3.5",
+    "z = 2"
+   ],
+   "options_en": [
+    "a = 6.5 but not b",
+    "x = 4",
+    "y = 3.5",
+    "z = 2"
+   ],
+   "answer": 2,
+   "why": "y = 3.5 هي الوحيدة اللي فيها نقطة عشرية في التخصيص. (a و b بيطلعوا float نتيجة الحساب.)",
+   "why_en": "",
+   "src": "y = 3.5 is the only one with a decimal point in its assignment. (a and b come out as floats from the arithmetic.)"
+  },
+  {
+   "id": "q160",
+   "slide": 30,
+   "type": "trace",
+   "q": "في المثال، نوع `a` إيه؟",
+   "q_en": "In the example, what is the type of a?",
+   "options": [
+    "float",
+    "int",
+    "str",
+    "bool"
+   ],
+   "options_en": [
+    "float",
+    "int",
+    "str",
+    "bool"
+   ],
+   "answer": 0,
+   "why": "a فيها 3.5 (float)، فالناتج 6.5 وهو float كمان.",
+   "why_en": "",
+   "src": "a involves 3.5 (a float), so the result 6.5 is a float too."
+  },
+  {
+   "id": "q161",
+   "slide": 30,
+   "type": "arith",
+   "q": "لما z = 2، قيمة `5 / (3+z)`؟",
+   "q_en": "With z = 2, what is 5 / (3+z)?",
+   "options": [
+    "1.0",
+    "0",
+    "5/5 كنص",
+    "5"
+   ],
+   "options_en": [
+    "1.0",
+    "0",
+    "5/5 as text",
+    "5"
+   ],
+   "answer": 0,
+   "why": "3+2 = 5، و5/5 = 1.0 (والـ / بترجع float).",
+   "why_en": "",
+   "src": "3+2 = 5, and 5/5 = 1.0 (and / returns a float)."
+  },
+  {
+   "id": "q162",
+   "slide": 31,
+   "type": "apply",
+   "q": "الخطوة التالتة في الأربع خطوات اسمها إيه؟",
+   "q_en": "What is the third of the four steps called?",
+   "options": [
+    "Convert these steps to code: حوّل الخطوات لكود",
+    "Write your thoughts",
+    "Read the problem statement",
+    "Test your code"
+   ],
+   "options_en": [
+    "Convert these steps to code",
+    "Write your thoughts",
+    "Read the problem statement",
+    "Test your code"
+   ],
+   "answer": 0,
+   "why": "الخطوة 3 هي Convert these steps to code: حوّل الخطوات لكود، وده الـ program.",
+   "why_en": "Step 3 is turning the written steps into code.",
+   "src": "Slide 31: 1 read the problem, 2 write the steps, 3 convert the steps to code, 4 test."
+  },
+  {
+   "id": "q163",
+   "slide": 32,
+   "type": "recall",
+   "q": "في خوارزمية مساحة المستطيل، إيه ترتيب الخطوات؟",
+   "q_en": "In the rectangle-area algorithm, what is the order of the steps?",
+   "options": [
+    "خد الطول، احسب area، خد العرض، اطبع",
+    "اطبع، خد الطول، خد العرض، احسب",
+    "احسب area، اطبع، خد الطول، خد العرض",
+    "خد الطول، خد العرض، احسب area = h*w، اطبع area"
+   ],
+   "options_en": [
+    "Get height, calculate area, get width, print.",
+    "Print, get height, get width, calculate.",
+    "Calculate area, print, get height, get width.",
+    "Get height, get width, calculate area = h*w, print area."
+   ],
+   "answer": 3,
+   "why": "Get height as h → Get width as w → Calculate area = h*w → Print area.",
+   "why_en": "",
+   "src": "Get height as h → Get width as w → Calculate area = h*w → Print area."
+  },
+  {
+   "id": "q164",
+   "slide": 32,
+   "type": "apply",
+   "q": "في مساحة المستطيل، الدخل والناتج والعلاقة إيه؟",
+   "q_en": "In the rectangle area problem, what are the input, the output and the relation?",
+   "options": [
+    "الدخل area والناتج h",
+    "الدخل الطول والعرض، والناتج area، والعلاقة `area = h * w`",
+    "مفيش دخل",
+    "الدخل pi والناتج area"
+   ],
+   "options_en": [
+    "Input area, output h",
+    "Input height and width, output area, relation `area = h * w`",
+    "There is no input",
+    "Input pi, output area"
+   ],
+   "answer": 1,
+   "why": "الدخل height و width، الناتج area، والعلاقة area = h * w.",
+   "why_en": "Two sides go in, the area comes out, and the relation multiplies them.",
+   "src": "Slide 32: get height and width, calculate area = h*w, print area."
+  },
+  {
+   "id": "q165",
+   "slide": 32,
+   "type": "recall",
+   "q": "كلمة height / width معناها إيه؟",
+   "q_en": "What do height and width mean here?",
+   "options": [
+    "متغيرين مش مستخدمين",
+    "نوعين بيانات",
+    "دالتين في بايثون",
+    "الطول (الارتفاع) والعرض، الاتنين أضلاع المستطيل"
+   ],
+   "options_en": [
+    "Two unused variables",
+    "Two data types",
+    "Two Python functions",
+    "The two sides of the rectangle"
+   ],
+   "answer": 3,
+   "why": "height هو الطول (الارتفاع) و width هو العرض، والاتنين أضلاع المستطيل.",
+   "why_en": "They are the rectangle's two sides.",
+   "src": "Slide 32: get height as h and width as w."
+  },
+  {
+   "id": "q166",
+   "slide": 32,
+   "type": "apply",
+   "q": "عبارة «بخزنهم في ذاكرتي» في الشريحة هي ترجمة لفكرة إيه؟",
+   "q_en": "“I store them in my memory” on the slide translates which idea?",
+   "options": [
+    "فكرة الطباعة",
+    "فكرة الدالة",
+    "فكرة المتغير: كل قيمة بتتخزن في مكان ليه اسم",
+    "فكرة التكرار"
+   ],
+   "options_en": [
+    "The idea of printing",
+    "The idea of a function",
+    "The idea of a variable: every value is stored in a named place",
+    "The idea of a loop"
+   ],
+   "answer": 2,
+   "why": "«I store them in my memory» هي ترجمة فكرة المتغير: كل قيمة بتتخزن في مكان ليه اسم.",
+   "why_en": "Storing a value under a name is exactly what a variable does.",
+   "src": "Slide 32: I store them in my memory — the values go into variables."
+  },
+  {
+   "id": "q167",
+   "slide": 33,
+   "type": "recall",
+   "q": "أنهي سطر في البرنامج بيحسب المساحة؟",
+   "q_en": "Which line of the program computes the area?",
+   "options": [
+    "w = int(input('Enter width: '))",
+    "area = h * w",
+    "h = int(input('Enter height: '))",
+    "print(area)"
+   ],
+   "options_en": [
+    "w = int(input('Enter width: '))",
+    "area = h * w",
+    "h = int(input('Enter height: '))",
+    "print(area)"
+   ],
+   "answer": 1,
+   "why": "السطر اللي بيحسب العلاقة بين المدخلات والمخرجات. الـ print بتعرض بس.",
+   "why_en": "",
+   "src": "The line that computes the relationship between input and output. print only displays."
+  },
+  {
+   "id": "q168",
+   "slide": 33,
+   "type": "error",
+   "q": "لو كتبنا h = input(...) و w = input(...) من غير int، إيه اللي يحصل في `area = h * w`؟",
+   "q_en": "If we write h = input(...) and w = input(...) without int, what happens at area = h * w?",
+   "options": [
+    "بيطلع خطأ فورًا",
+    "بيطبع 20 زي العادي",
+    "النصين بيتكرروا بدل ما يتضربوا",
+    "بيطبع 0"
+   ],
+   "options_en": [
+    "It raises an error immediately.",
+    "It prints 20 as usual.",
+    "The two strings get repeated instead of multiplied.",
+    "It prints 0."
+   ],
+   "answer": 2,
+   "why": "بالنص، * معناها تكرار: '5'*'' مش حساب. عشان كده بتستخدم int().",
+   "why_en": "",
+   "src": "With strings, * means repetition, not arithmetic. That is why the slide uses int()."
+  },
+  {
+   "id": "q169",
+   "slide": 33,
+   "type": "recall",
+   "q": "ليه بنلف الـ input بـ int في برنامج المستطيل؟",
+   "q_en": "Why wrap input in int in the rectangle program?",
+   "options": [
+    "عشان h و w يبقوا أرقام ويتضربوا حسابيًا",
+    "عشان البرنامج يشتغل أسرع",
+    "عشان الرسالة تظهر بالعربي",
+    "عشان نطبع عدد صحيح"
+   ],
+   "options_en": [
+    "So h and w are numbers and multiply arithmetically.",
+    "So the program runs faster.",
+    "So the message shows in Arabic.",
+    "So the output is a whole number."
+   ],
+   "answer": 0,
+   "why": "من غير التحويل القيم بتفضل نصوص، والضرب هيبقى تكرار نص.",
+   "why_en": "",
+   "src": "Without the conversion the values stay strings, and * would repeat text."
+  },
+  {
+   "id": "q170",
+   "slide": 33,
+   "type": "trace",
+   "q": "في كود مساحة المستطيل، لو المستخدم دخل 6 و 3، إيه اللي بيتطبع؟",
+   "q_en": "In the rectangle code, if the user enters 6 and 3, what is printed?",
+   "options": [
+    "63",
+    "18",
+    "2",
+    "9"
+   ],
+   "options_en": [
+    "63",
+    "18",
+    "2",
+    "9"
+   ],
+   "answer": 1,
+   "why": "area = h * w = 6 × 3 = 18، والبرنامج بيطبع area.",
+   "why_en": "area = h * w = 6 × 3 = 18, and the program prints area.",
+   "src": "Slide 33: area = h * w, then print(area)."
+  },
+  {
+   "id": "q171",
+   "slide": 34,
+   "type": "trace",
+   "q": "لو المستخدم دخل height = 5 و width = 4، البرنامج بيطبع إيه؟",
+   "q_en": "If the user enters height = 5 and width = 4, what does the program print?",
+   "options": [
+    "9",
+    "5 4",
+    "54",
+    "20"
+   ],
+   "options_en": [
+    "9",
+    "5 4",
+    "54",
+    "20"
+   ],
+   "answer": 3,
+   "why": "5 * 4 = 20 — وده اللي في ذاكرة (area = 20).",
+   "why_en": "",
+   "src": "5 * 4 = 20 — the value 's memory picture (area = 20)."
+  },
+  {
+   "id": "q172",
+   "slide": 34,
+   "type": "trace",
+   "q": "نفس البرنامج بـ height = 7 و width = 6، الناتج؟",
+   "q_en": "The same program with height = 7 and width = 6 outputs?",
+   "options": [
+    "42",
+    "1",
+    "76",
+    "13"
+   ],
+   "options_en": [
+    "42",
+    "1",
+    "76",
+    "13"
+   ],
+   "answer": 0,
+   "why": "7 * 6 = 42، ونفس خطوات بالظبط.",
+   "why_en": "",
+   "src": "7 * 6 = 42, following 's steps exactly."
+  },
+  {
+   "id": "q173",
+   "slide": 34,
+   "type": "recall",
+   "q": "بعد تشغيل البرنامج بـ 5 و4، ذاكرة فيها إيه؟",
+   "q_en": "After running with 5 and 4, what does 's memory hold?",
+   "options": [
+    "h = 5 و w = 4 و area = 20",
+    "h = 20 و w = 4",
+    "area = 5 بس",
+    "المتغيرات بتتمسح بعد الطباعة"
+   ],
+   "options_en": [
+    "h = 5, w = 4, area = 20.",
+    "h = 20 and w = 4.",
+    "area = 5 only.",
+    "The variables are erased after printing."
+   ],
+   "answer": 0,
+   "why": "بترسم h و w و area والقيم 5 و4 و20.",
+   "why_en": "",
+   "src": "The slide draws h, w and area holding 5, 4 and 20."
+  },
+  {
+   "id": "q174",
+   "slide": 34,
+   "type": "error",
+   "q": "لو حطينا `print(area)` قبل سطر `area = h * w`، إيه اللي يحصل؟",
+   "q_en": "If print(area) comes before area = h * w, what happens?",
+   "options": [
+    "بيطبع 0",
+    "بيطبع None",
+    "خطأ، لأن area لسه مش معرّفة",
+    "بيطبع 20"
+   ],
+   "options_en": [
+    "It prints 0.",
+    "It prints None.",
+    "An error, because area is not defined yet.",
+    "It prints 20."
+   ],
+   "answer": 2,
+   "why": "الترتيب مقصود: الحساب قبل الطباعة. لو عكست، الاسم لسه مش موجود.",
+   "why_en": "",
+   "src": "The order is deliberate: compute, then print. Reversed, the name does not exist yet."
+  },
+  {
+   "id": "q175",
+   "slide": 34,
+   "type": "recall",
+   "q": "الـ Testing في مثال المستطيل كان إيه؟",
+   "q_en": "What was the Testing in the rectangle example?",
+   "options": [
+    "ندخل 5 و4 ونتأكد إن الناتج 20",
+    "نطبع الكود",
+    "نتأكد إن الكود مافيهوش أخطاء إملائية",
+    "نشغّل البرنامج مرتين"
+   ],
+   "options_en": [
+    "Enter 5 and 4 and check the output is 20.",
+    "Print the code.",
+    "Check the code has no typos.",
+    "Run the program twice."
+   ],
+   "answer": 0,
+   "why": "بتعرض المدخلات 5 و4 والناتج 20 — مقارنة بنتيجة بشر متوقعة.",
+   "why_en": "",
+   "src": "shows inputs 5 and 4 and output 20 — compared against the expected human result."
+  },
+  {
+   "id": "q176",
+   "slide": 34,
+   "type": "apply",
+   "q": "إيه فايدة الـ trace في الاختبار؟",
+   "q_en": "Why do you trace a program when testing?",
+   "options": [
+    "عشان تعرف قيمة كل متغير بعد كل سطر وتقارنها بنتيجة إنسان",
+    "عشان تطبع كل السطور",
+    "عشان الكود يشتغل أسرع",
+    "عشان تمسح الأخطاء لوحدها"
+   ],
+   "options_en": [
+    "So you know each variable's value after every line and compare it with a human result",
+    "So it prints every line",
+    "So the code runs faster",
+    "So it fixes the errors by itself"
+   ],
+   "answer": 0,
+   "why": "الـ trace بيوريك كل متغير وقيمته بعد كل سطر، فتقدر تقارن بنتيجة حسبتها بإيدك وتعرف فين الغلط.",
+   "why_en": "A trace shows every variable and its value after each line, so you can compare with a result you worked out yourself and see where it went wrong.",
+   "src": "Slide 34: testing compares the program's output against a human result."
+  },
+  {
+   "id": "q177",
+   "slide": 35,
+   "type": "recall",
+   "q": "ليه برنامج مساحة الدايرة بيبدأ بـ `import math`؟",
+   "q_en": "Why does the circle-area program start with import math?",
+   "options": [
+    "عشان يستخدم math.pi",
+    "عشان يحوّل الأنواع",
+    "عشان يطبع الأرقام",
+    "عشان ياخد إدخال"
+   ],
+   "options_en": [
+    "To use math.pi.",
+    "To convert types.",
+    "To print numbers.",
+    "To read input."
+   ],
+   "answer": 0,
+   "why": "area = math.pi*r**2 — الـ pi جاية من المكتبة.",
+   "why_en": "",
+   "src": "area = math.pi*r**2 — pi comes from the library."
+  },
+  {
+   "id": "q178",
+   "slide": 35,
+   "type": "trace",
+   "q": "برنامج الدايرة بـ radius = 5 بيطبع إيه؟",
+   "q_en": "The circle program with radius = 5 prints what?",
+   "options": [
+    "25",
+    "15.7",
+    "78.5398",
+    "31.4"
+   ],
+   "options_en": [
+    "25",
+    "15.7",
+    "78.5398",
+    "31.4"
+   ],
+   "answer": 2,
+   "why": "π × 5² = π × 25 ≈ 78.5398 — ناتج.",
+   "why_en": "",
+   "src": "π × 5² = π × 25 ≈ 78.5398 — 's output."
+  },
+  {
+   "id": "q179",
+   "slide": 35,
+   "type": "trace",
+   "q": "نفس البرنامج بـ radius = 10، الناتج حوالي كام؟",
+   "q_en": "The same program with radius = 10 gives approximately?",
+   "options": [
+    "62.83",
+    "314.16",
+    "100",
+    "31.42"
+   ],
+   "options_en": [
+    "62.83",
+    "314.16",
+    "100",
+    "31.42"
+   ],
+   "answer": 1,
+   "why": "π × 100 ≈ 314.1593 — بنفس علاقة area = math.pi*r**2.",
+   "why_en": "",
+   "src": "π × 100 ≈ 314.1593 — the same relationship as the slide, area = math.pi*r**2."
+  },
+  {
+   "id": "q180",
+   "slide": 35,
+   "type": "trace",
+   "q": "في برنامج الدايرة، نوع `area` إيه؟",
+   "q_en": "In the circle program, what is the type of area?",
+   "options": [
+    "float",
+    "int",
+    "حسب الإدخال",
+    "str"
+   ],
+   "options_en": [
+    "float",
+    "int",
+    "It depends on the input",
+    "str"
+   ],
+   "answer": 0,
+   "why": "math.pi عدد عشري، فضربها في r**2 بيطلع float دايمًا — حتى لو r عدد صحيح.",
+   "why_en": "",
+   "src": "math.pi is a float, so multiplying it by r**2 always gives a float — even when r is an integer."
+  },
+  {
+   "id": "q181",
+   "slide": 35,
+   "type": "recall",
+   "q": "الخطوة 2 في خوارزمية الدايرة بتقول إيه؟",
+   "q_en": "What does step 2 of the circle algorithm say?",
+   "options": [
+    "خد نصف القطر r",
+    "احسب area = pi*r**2",
+    "اطبع area",
+    "استورد math"
+   ],
+   "options_en": [
+    "Get radius r.",
+    "Calculate area = pi*r**2.",
+    "Print area.",
+    "Import math."
+   ],
+   "answer": 1,
+   "why": "1) Get radius r، 2) Calculate area = pi*r**2، 3) Print area.",
+   "why_en": "",
+   "src": "1) Get radius r, 2) Calculate area = pi*r**2, 3) Print area."
+  },
+  {
+   "id": "q182",
+   "slide": 35,
+   "type": "recall",
+   "q": "في `r = int(input('Enter radius:'))`، معنى int إيه هنا؟",
+   "q_en": "In r = int(input('Enter radius:')), what does int mean here?",
+   "options": [
+    "نصف القطر لازم يكون عدد صحيح",
+    "المساحة هتتقرب لعدد صحيح",
+    "البرنامج بيشتغل عدد صحيح من المرات",
+    "نصف القطر هيتطبع كعدد صحيح"
+   ],
+   "options_en": [
+    "The radius must be a whole number.",
+    "The area will be rounded to a whole number.",
+    "The program runs a whole number of times.",
+    "The radius will be printed as a whole number."
+   ],
+   "answer": 0,
+   "why": "الـ int بتحوّل الإدخال لعدد صحيح، فالكسر العشري مش مقبول. ده قيد نفسها.",
+   "why_en": "",
+   "src": "int converts the input to a whole number, so a decimal is not accepted. That is a limit of the slide's own program."
+  },
+  {
+   "id": "q183",
+   "slide": 35,
+   "type": "error",
+   "q": "لو كتبت `area = (math.pi*r)**2` بدل `math.pi*r**2`، إيه اللي يحصل؟",
+   "q_en": "If you write `area = (math.pi*r)**2` instead of `math.pi*r**2`, what happens?",
+   "options": [
+    "الناتج يبقى أدق",
+    "البرنامج يرمي NameError",
+    "مفيش فرق",
+    "الناتج يبقى غلط، لأن الأس بيبقى على القوس كله مش على r لوحدها"
+   ],
+   "options_en": [
+    "The result is more accurate",
+    "The program raises a NameError",
+    "There is no difference",
+    "The result is wrong, because the power applies to the whole bracket instead of r alone"
+   ],
+   "answer": 3,
+   "why": "الأولوية: `r**2` الأول وبعدها الضرب في باي. مع الأقواس، باي × r بيتحسبوا الأول وبعدها الناتج كله بيتربع، والقيمة تختلف تمامًا.",
+   "why_en": "Precedence: `r**2` runs first, then multiply by pi. With the brackets, pi × r is computed first and the whole thing is squared, which is a completely different number.",
+   "src": "Slide 35: area = math.pi*r**2, and the brackets change the result."
+  },
+  {
+   "id": "q184",
+   "slide": 36,
+   "type": "recall",
+   "q": "خوارزمية عدد الأتوبيسات بتبدأ إزاي؟",
+   "q_en": "How does the buses algorithm start?",
+   "options": [
+    "خد عدد الطلبة numS",
+    "احسب numB",
+    "خد سعة الأتوبيس busC",
+    "اطبع numB"
+   ],
+   "options_en": [
+    "Get number of students as numS.",
+    "Calculate numB.",
+    "Get the bus capacity as busC.",
+    "Print numB."
+   ],
+   "answer": 0,
+   "why": "1) Get number of students as numS، 2) Get bus capacity as busC، 3) احسب numB، 4) اطبع.",
+   "why_en": "",
+   "src": "1) Get number of students as numS, 2) Get the bus capacity as busC, 3) calculate numB, 4) print."
+  },
+  {
+   "id": "q185",
+   "slide": 36,
+   "type": "apply",
+   "q": "في مسألة الأتوبيسات، إيه الفكرة الجديدة اللي محتاجة تقريب؟",
+   "q_en": "In the buses problem, what is the new idea that needs rounding?",
+   "options": [
+    "ضرب الأعداد",
+    "التقريب لأعلى: أي كسر، حتى لو صغير، بيبقى أتوبيس كامل",
+    "التقريب لأقل",
+    "حذف الكسر"
+   ],
+   "options_en": [
+    "Multiplying numbers",
+    "Rounding up: any fraction, however small, means one more whole bus",
+    "Rounding down",
+    "Dropping the fraction"
+   ],
+   "answer": 1,
+   "why": "الفكرة الجديدة هي round up: أي كسر، حتى لو صغير، بيبقى أتوبيس كامل، لأنه مفيش نص أتوبيس.",
+   "why_en": "A fraction of a bus is not a thing, so you always move up to a whole bus.",
+   "src": "Slide 36: calculate the number of buses as numS/busC, round up."
+  },
+  {
+   "id": "q186",
+   "slide": 37,
+   "type": "trace",
+   "q": "numS = 60 و busC = 50. قيمة `numS/busC` قبل أي تقريب؟",
+   "q_en": "numS = 60 and busC = 50. What is numS/busC before any rounding?",
+   "options": [
+    "0.83",
+    "2",
+    "1.2",
+    "1"
+   ],
+   "options_en": [
+    "0.83",
+    "2",
+    "1.2",
+    "1"
+   ],
+   "answer": 2,
+   "why": "60/50 = 1.2 — وده اللي بتقول عليه «??? But it should be 2».",
+   "why_en": "",
+   "src": "60/50 = 1.2 — the value the slide flags with \"??? But it should be 2\"."
+  },
+  {
+   "id": "q187",
+   "slide": 37,
+   "type": "trace",
+   "q": "`math.ceil(1.2)` كام؟",
+   "q_en": "math.ceil(1.2) = ?",
+   "options": [
+    "1.2",
+    "1",
+    "2",
+    "0"
+   ],
+   "options_en": [
+    "1.2",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "why": "\"math.ceil(1.2) = 2 — ceil rounds up to nearest integer.\"",
+   "why_en": "",
+   "src": "\"math.ceil(1.2) = 2 — ceil rounds up to nearest integer.\""
+  },
+  {
+   "id": "q188",
+   "slide": 37,
+   "type": "trace",
+   "q": "`math.floor(1.2)` كام؟",
+   "q_en": "math.floor(1.2) = ?",
+   "options": [
+    "2",
+    "0",
+    "1.2",
+    "1"
+   ],
+   "options_en": [
+    "2",
+    "0",
+    "1.2",
+    "1"
+   ],
+   "answer": 3,
+   "why": "\"math.floor(1.2) = 1 — floor rounds down to nearest integer.\"",
+   "why_en": "",
+   "src": "\"math.floor(1.2) = 1 — floor rounds down to nearest integer.\""
+  },
+  {
+   "id": "q189",
+   "slide": 37,
+   "type": "trace",
+   "q": "numS = 101 و busC = 50. البرنامج بيطبع كام أتوبيس؟",
+   "q_en": "numS = 101 and busC = 50. How many buses does the program print?",
+   "options": [
+    "101",
+    "3",
+    "2",
+    "2.02"
+   ],
+   "options_en": [
+    "101",
+    "3",
+    "2",
+    "2.02"
+   ],
+   "answer": 1,
+   "why": "101/50 = 2.02، والـ ceil بتطلع 3 — لأن 2 مش كفاية لـ 101.",
+   "why_en": "",
+   "src": "101/50 = 2.02, and ceil gives 3 — because 2 buses are not enough for 101 students."
+  },
+  {
+   "id": "q190",
+   "slide": 37,
+   "type": "trace",
+   "q": "numS = 100 و busC = 50. الناتج؟",
+   "q_en": "numS = 100 and busC = 50. The output?",
+   "options": [
+    "50",
+    "2",
+    "3",
+    "2.0"
+   ],
+   "options_en": [
+    "50",
+    "2",
+    "3",
+    "2.0"
+   ],
+   "answer": 1,
+   "why": "100/50 = 2.0 بالظبط، والـ ceil مبتغيّرش العدد الصحيح: 2.",
+   "why_en": "",
+   "src": "100/50 = 2.0 exactly, and ceil leaves a whole number unchanged: 2."
+  },
+  {
+   "id": "q191",
+   "slide": 37,
+   "type": "apply",
+   "q": "عندك 100 طالب وأتوبيس بيشيل 30. كام أتوبيس محتاج؟",
+   "q_en": "You have 100 students and a bus holds 30. How many buses do you need?",
+   "options": [
+    "3.3",
+    "4",
+    "2",
+    "3"
+   ],
+   "options_en": [
+    "3.3",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "why": "100/30 = 3.33، و math.ceil(3.33) = 4. القسمة العادية بتدي كسر، والكسر معناه أتوبيس زيادة.",
+   "why_en": "100/30 = 3.33, and math.ceil(3.33) = 4. Plain division gives a fraction, and a fraction means one more bus.",
+   "src": "Slide 37: numB = math.ceil(numS/busC)."
+  },
+  {
+   "id": "q192",
+   "slide": 38,
+   "type": "recall",
+   "q": "كلمة dozen معناها إيه؟",
+   "q_en": "What does the word dozen mean?",
+   "options": [
+    "دستة: 12 حاجة",
+    "24 حاجة",
+    "6 حاجات",
+    "10 حاجات"
+   ],
+   "options_en": [
+    "A dozen: twelve items",
+    "Twenty-four items",
+    "Six items",
+    "Ten items"
+   ],
+   "answer": 0,
+   "why": "dozen هي دستة: 12 حاجة. وفي مسألة الدستات، بنقسم العدد على 12.",
+   "why_en": "A dozen is twelve; the dozens problem divides a number by 12.",
+   "src": "Slide 38: dozen = twelve, and the problem divides N by 12."
+  },
+  {
+   "id": "q193",
+   "slide": 38,
+   "type": "apply",
+   "q": "في مسألة «عدد الدستات والباقي»، «من غير كسر» معناها إيه؟",
+   "q_en": "In the dozens problem, what does “no fraction” mean?",
+   "options": [
+    "اضرب في 12",
+    "خد الجزء الصحيح بس: لو N = 25 فـ 25/12 = 2.083 وإحنا عايزين 2",
+    "قرّب لأقرب رقم",
+    "اطبع الكسر"
+   ],
+   "options_en": [
+    "Multiply by 12",
+    "Take the whole part only: 25/12 = 2.083 and we want 2",
+    "Round to the nearest number",
+    "Print the fraction"
+   ],
+   "answer": 1,
+   "why": "no fraction معناها خد الجزء الصحيح بس: 25/12 = 2.083، وإحنا عايزين 2.",
+   "why_en": "No fraction means drop the decimal part and keep the whole dozens.",
+   "src": "Slide 38: calculate dozen = N/12 with no fraction."
+  },
+  {
+   "id": "q194",
+   "slide": 38,
+   "type": "apply",
+   "q": "في مسألة الدستات، إيه هو الـ remainder؟",
+   "q_en": "In the dozens problem, what is the remainder?",
+   "options": [
+    "عدد العناصر",
+    "الباقي اللي فضل بعد ما شيلنا الدستات الكاملة: 25 = 2×12 + 1 فالباقي 1",
+    "ناتج القسمة العشرية",
+    "عدد الدستات الكاملة"
+   ],
+   "options_en": [
+    "The number of items",
+    "What is left after removing the whole dozens: 25 = 2×12 + 1, so 1",
+    "The decimal result of the division",
+    "The number of whole dozens"
+   ],
+   "answer": 1,
+   "why": "remainder (r) هو الباقي: اللي فضل بعد ما شيلنا الدستات الكاملة. 25 = 2×12 + 1، فالباقي 1.",
+   "why_en": "The remainder is what stays after the whole dozens are taken out.",
+   "src": "Slide 38: calculate the remainder r of dividing N by 12."
+  },
+  {
+   "id": "q195",
+   "slide": 39,
+   "type": "trace",
+   "q": "N = 100 في برنامج الدرزن. القيمتين اللي بيطبعهم؟",
+   "q_en": "N = 100 in the dozens program. What two values does it print?",
+   "options": [
+    "dozen = 12 و r = 4",
+    "dozen = 4 و r = 8",
+    "dozen = 8.33 و r = 4",
+    "dozen = 8 و r = 4"
+   ],
+   "options_en": [
+    "dozen = 12 and r = 4",
+    "dozen = 4 and r = 8",
+    "dozen = 8.33 and r = 4",
+    "dozen = 8 and r = 4"
+   ],
+   "answer": 3,
+   "why": "100 // 12 = 8 (٨ درازن كاملة)، و100 % 12 = 4 (الباقي).",
+   "why_en": "",
+   "src": "100 // 12 = 8 (eight whole dozens), and 100 % 12 = 4 (the remainder)."
+  },
+  {
+   "id": "q196",
+   "slide": 39,
+   "type": "trace",
+   "q": "N = 25. القيمتين؟",
+   "q_en": "N = 25. The two values?",
+   "options": [
+    "dozen = 2 و r = 0",
+    "dozen = 2.08 و r = 1",
+    "dozen = 2 و r = 1",
+    "dozen = 1 و r = 2"
+   ],
+   "options_en": [
+    "dozen = 2 and r = 0",
+    "dozen = 2.08 and r = 1",
+    "dozen = 2 and r = 1",
+    "dozen = 1 and r = 2"
+   ],
+   "answer": 2,
+   "why": "25 // 12 = 2، و25 % 12 = 1.",
+   "why_en": "",
+   "src": "25 // 12 = 2, and 25 % 12 = 1."
+  },
+  {
+   "id": "q197",
+   "slide": 39,
+   "type": "recall",
+   "q": "حسب الشريحة، `N // 12` بتساوي إيه؟",
+   "q_en": "According to , N // 12 is the same as:",
+   "options": [
+    "N % 12",
+    "math.ceil(N / 12)",
+    "N / 12",
+    "math.floor(N / 12)"
+   ],
+   "options_en": [
+    "N % 12",
+    "math.ceil(N / 12)",
+    "N / 12",
+    "math.floor(N / 12)"
+   ],
+   "answer": 3,
+   "why": "\"N // 12 is the same as math.floor(N / 12).\"",
+   "why_en": "",
+   "src": "\"N // 12 is the same as math.floor(N / 12).\""
+  },
+  {
+   "id": "q198",
+   "slide": 39,
+   "type": "recall",
+   "q": "`%` بترجع إيه؟",
+   "q_en": "What does % return?",
+   "options": [
+    "الأس",
+    "القسمة الصحيحة",
+    "باقي القسمة",
+    "نسبة مئوية"
+   ],
+   "options_en": [
+    "The exponent.",
+    "The whole-number division.",
+    "The remainder of the division.",
+    "A percentage."
+   ],
+   "answer": 2,
+   "why": "بتطلب «the remainder (r) of dividing N by 12»، وبتحلها بـ N % 12.",
+   "why_en": "",
+   "src": "asks for \"the remainder (r) of dividing N by 12\", and solves it with N % 12."
+  },
+  {
+   "id": "q199",
+   "slide": 39,
+   "type": "error",
+   "q": "لو كتبنا `dozen = N / 12` بـ / واحدة بس، إيه الغلط؟",
+   "q_en": "If we write dozen = N / 12 with a single /, what is wrong?",
+   "options": [
+    "هيحصل خطأ فورًا",
+    "الناتج هيطلع كسر، والخطوة طالبة من غير كسر",
+    "هيطبع عدد صحيح عادي",
+    "هيطلع باقي القسمة"
+   ],
+   "options_en": [
+    "It raises an error immediately.",
+    "The result comes out as a fraction, and the step asks for no fraction.",
+    "It prints a whole number anyway.",
+    "It gives the remainder instead."
+   ],
+   "answer": 1,
+   "why": "بتقول «(no fraction)»، وبتحلها بـ // اللي هي floor division.",
+   "why_en": "",
+   "src": "says \"(no fraction)\", and solves it with //, which is floor division."
+  },
+  {
+   "id": "q200",
+   "slide": 39,
+   "type": "trace",
+   "q": "لو N = 50، إيه اللي هيطبع من `print(dozen)` و `print(r)`؟",
+   "q_en": "If N = 50, what do `print(dozen)` and `print(r)` print?",
+   "options": [
+    "4 و 0",
+    "4 و 2",
+    "5 و 0",
+    "3 و 14"
+   ],
+   "options_en": [
+    "4 and 0",
+    "4 and 2",
+    "5 and 0",
+    "3 and 14"
+   ],
+   "answer": 1,
+   "why": "50 // 12 = 4 (أربع دستات كاملة = 48)، و 50 % 12 = 2 (الباقي).",
+   "why_en": "50 // 12 = 4 (four whole dozens = 48), and 50 % 12 = 2 (the remainder).",
+   "src": "Slide 39: dozen = N // 12 and r = N % 12, with N = 25 giving 2 and 1."
+  }
+ ]
+}

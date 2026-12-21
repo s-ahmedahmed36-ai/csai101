@@ -1,0 +1,117 @@
+{
+ "code": "CSAI 101",
+ "title_ar": "Fundamentals of Programming and Computer Science",
+ "title_en": "Fundamentals of Programming and Computer Science",
+ "institution": "Zewail City of Science and Technology",
+ "tagline_ar": "Every Python lecture in one place. Explained in plain language, with the English term kept next to its meaning.",
+ "source_note": "الشرح مبني على شرائح المحاضرات من إعداد د. أحمد حمدي عبد الجواد ود. غادة ضاحي، CSAI 101، خريف 2026.",
+ "total_lectures": 12,
+ "lectures": [
+  {
+   "id": "00",
+   "n": 0,
+   "title_ar": "Introduction to the course",
+   "title_en": "",
+   "kind": "intro",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L00.pdf",
+   "summary_ar": "What computer science actually is, and why this course is the first step."
+  },
+  {
+   "id": "01",
+   "n": 1,
+   "title_ar": "First Program",
+   "title_en": "",
+   "status": "published",
+   "file": "content/en/lectures/01.json",
+   "meta": "39 slides · 222 terms · 200 questions · Lab 01",
+   "summary_ar": "What the machine is made of, how to think before you type, and your first Python code."
+  },
+  {
+   "id": "02",
+   "n": 2,
+   "title_ar": "Selection and Looping",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L02.pdf"
+  },
+  {
+   "id": "03",
+   "n": 3,
+   "title_ar": "Strings and Lists",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L03.pdf"
+  },
+  {
+   "id": "04",
+   "n": 4,
+   "title_ar": "Advanced Selection",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L04.pdf"
+  },
+  {
+   "id": "05",
+   "n": 5,
+   "title_ar": "Advanced Looping",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L05.pdf"
+  },
+  {
+   "id": "06",
+   "n": 6,
+   "title_ar": "Advanced Output",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L06.pdf"
+  },
+  {
+   "id": "07",
+   "n": 7,
+   "title_ar": "Algorithms I",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L07.pdf"
+  },
+  {
+   "id": "08",
+   "n": 8,
+   "title_ar": "Libraries",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L08.pdf"
+  },
+  {
+   "id": "09",
+   "n": 9,
+   "title_ar": "Functions",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L09.pdf"
+  },
+  {
+   "id": "10",
+   "n": 10,
+   "title_ar": "Advanced Functions",
+   "title_en": "",
+   "status": "soon"
+  },
+  {
+   "id": "11",
+   "n": 11,
+   "title_ar": "Advanced Lists and Dictionaries",
+   "title_en": "",
+   "status": "deck",
+   "deck": "assets/pdf/lectures/L11.pdf"
+  },
+  {
+   "id": "12",
+   "n": 12,
+   "title_ar": "Lecture 12",
+   "title_en": "",
+   "status": "soon"
+  }
+ ]
+}
