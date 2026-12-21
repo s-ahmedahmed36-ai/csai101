@@ -149,7 +149,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "Before any code, the lecture fixes what you are dealing with. This part is short: a cover and an agenda. The cover names the lecture and its goal; the agenda lists nine parts in order. Read the agenda once quickly, then come back to it when you finish, so you can see which part you understood and which one needs another pass."
   },
   {
    "id": "p1",
@@ -321,7 +322,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "This part answers one question: what is a computer made of? The answer is five units, each with one job — one takes data in, one puts results out, one computes, one stores, and one coordinates everything and makes the decisions. A program is not magic: it is ordered instructions for those units, carried out one at a time. And every program in the world is built from just five capabilities: take input, display output, compute, compare and branch, and repeat. Learn those five and any question about what a computer can do becomes easy."
   },
   {
    "id": "p2",
@@ -500,7 +502,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "Here the lecture leaves the machine and talks about thinking, using an omelette recipe. A recipe and an algorithm are the same idea: ordered steps, each depending on the ones before it, which is why swapping two steps can ruin the result even when nothing is missing. The recipe also shows the first two shapes of repetition: while when the count is unknown (mix until smooth), and for when the count is known (five plates). Everything that follows is built on this example."
   },
   {
    "id": "p3",
@@ -735,7 +738,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "This part is the method the whole lecture runs on: four steps for any program. Read the problem and fix the input, the output and the relation between them; write the steps as an algorithm; convert the steps into code; then test it and compare the result with a human answer. Most mistakes come from jumping straight from the problem to code. And testing is not “it ran without an error” — testing is that the result itself is right."
   },
   {
    "id": "p4",
@@ -895,7 +899,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "This part applies the four steps to two complete examples with no code at all: the area of a circle, and a temperature conversion. The point is to see the shape of an algorithm before code gets in the way: numbered steps, input first, computation in the middle, printing at the end. The exercise (X² and X³) adds an important idea: each step uses the result of the one before it instead of computing everything from scratch."
   },
   {
    "id": "p5",
@@ -1079,7 +1084,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "Substitution is the skill behind every “what does this code print” question. The idea is simple: take the variable's value, put it where the name is, and compute. This part does it twice — once on paper in maths (x = 4, y = e^√x) and once in Python with the same numbers. The only difference is that the functions are ready in the math library, and evaluation runs inside out, so the innermost brackets are computed first."
   },
   {
    "id": "p6",
@@ -1442,7 +1448,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "This is where real programming starts: where values are stored, how you name them, and what types they have. Memory is split into cells with addresses, you give a cell a name so you can use it, and that name is a variable. Three types appear here: int for whole numbers, float for numbers with a fraction, and str for text. Conversion is the bridge between them: int, float and str. The rule that settles half the questions: the quotes decide the type, and '4' is not 4."
   },
   {
    "id": "p7",
@@ -1646,7 +1653,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "This part makes the program interact: take input from the user and show a result. The key idea is that input always arrives as text, even when the user types a number, which is why the input is wrapped in int or float before any arithmetic. For output there are two ways: str with + (and you own the spaces), or a comma inside print (which inserts the space itself). The difference between print(h) and print('h') comes up in exams a lot."
   },
   {
    "id": "p8",
@@ -2165,7 +2173,8 @@
       }
      ]
     }
-   ]
+   ],
+   "summary_en": "The last part holds all the arithmetic and four complete programs. Precedence is the central idea: brackets, then exponentiation, then multiplication and division, then addition and subtraction. Then four problems built with the same four steps: rectangle area, circle area, number of buses (rounding up with math.ceil), and dozens with a remainder (// and %). Once the pattern is yours, any new problem gets solved the same way."
   }
  ]
 }
